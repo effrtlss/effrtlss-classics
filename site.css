@@ -255,6 +255,6 @@ nav .panel a:hover{background:var(--bg)}
 nav .menu:last-child .panel{left:auto;right:-14px}
 @media(max-width:620px){nav{overflow:visible;flex-wrap:wrap}nav .menu:last-child .panel{left:-14px;right:auto}}
 /* Native Voices header: two covers, with the circle sized to sit behind them */
-#v-mohican-history .chead .fan{padding:48px 0}
-#v-mohican-history .chead .fan img{width:clamp(128px,16vw,200px)}
-#v-mohican-history .chead .fan::before{width:auto;height:100%}
+#v-mohican-history .chead .fan,#v-markets-money .chead .fan{padding:48px 0}
+#v-mohican-history .chead .fan img,#v-markets-money .chead .fan img{width:clamp(128px,16vw,200px)}
+#v-mohican-history .chead .fan::before,#v-markets-money .chead .fan::before{width:auto;height:100%}
