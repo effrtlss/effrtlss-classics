@@ -254,3 +254,7 @@ nav .panel a{display:flex;padding:10px 16px;min-height:44px;line-height:1.3}
 nav .panel a:hover{background:var(--bg)}
 nav .menu:last-child .panel{left:auto;right:-14px}
 @media(max-width:620px){nav{overflow:visible;flex-wrap:wrap}nav .menu:last-child .panel{left:-14px;right:auto}}
+/* Native Voices header: two covers, with the circle sized to sit behind them */
+#v-mohican-history .chead .fan{padding:48px 0}
+#v-mohican-history .chead .fan img{width:clamp(128px,16vw,200px)}
+#v-mohican-history .chead .fan::before{width:auto;height:100%}
