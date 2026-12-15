@@ -22,6 +22,7 @@ window.LINKS = {
   "kz-2":  { status: "soon",   url: "" },  // Carved and Polished, Vol II
   "kz-3":  { status: "soon",   url: "" },  // Carved and Polished, Vol III
   "rem-2": { status: "soon",   url: "" },  // Reminiscences of a Stock Operator (Annotated), 2nd ed.
-  "sb":    { status: "works",  url: "" }   // Muh-he-ka-ne-ok: A History of the Stockbridge Nation
+  "sb":    { status: "works",  url: "" },  // Muh-he-ka-ne-ok: A History of the Stockbridge Nation, Second Edition
+  "sb-1":  { status: "live",   url: "" }   // Muh-he-ka-ne-ok, first edition (on sale now; add its Amazon link here)
 };
 window.AUTHOR_PAGE = "https://www.amazon.com/author/effrtlss";
