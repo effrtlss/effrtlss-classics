@@ -23,7 +23,7 @@
    effrtlss classics
   </a>
   <nav aria-label="Pages">
-   <a href="#eastern-voices">Eastern Voices</a><a href="#markets-money">Markets &amp; Money</a><a href="#mohican-history">Mohican History</a><a href="#made">How they’re made</a><a href="#about">About</a>
+   <details class="menu"><summary>Collections</summary><div class="panel"><a href="#eastern-voices">Eastern Voices Collection</a><a href="#markets-money">Money, Markets &amp; Speculation Collection</a><a href="#mohican-history">Native Voices Collection</a></div></details><details class="menu"><summary>About</summary><div class="panel"><a href="#made">How they’re made</a><a href="#about">About the imprint</a></div></details>
   </nav>
  </div>
 </header>
@@ -34,8 +34,8 @@
 <div class="view" id="v-home">
 <section class="band hero" aria-labelledby="h-hero">
  <div class="wrap">
+  <h1 id="h-hero" class="mega"><span class="sr">Classics, made for the modern reader</span><span class="big" aria-hidden="true"><span>C</span><span>L</span><span>A</span><span>S</span><span>S</span><span>I</span><span>C</span><span>S</span></span><span class="sub" aria-hidden="true">Made for the modern reader</span></h1>
   <div>
-   <h1 id="h-hero">Classics, made for modern readers</h1>
    <div class="tag"><span>doing without doing</span><span class="zh">为无为</span></div>
    <p class="lede">effrtlss classics takes great public-domain books and makes them into beautifully designed ebooks, with help built in wherever a modern reader needs it: glosses, notes that open where you are reading, maps, glossaries and a Who’s Who.</p>
    <p class="lede">Each collection gets the kind of help its books need. The Chinese classics come with pinyin and an English gloss under every character. Reminiscences of a Stock Operator gives every sum of money in today’s dollars. Mohican history is on the way.</p>
@@ -190,7 +190,7 @@
  <div class="wrap">
   <div>
    <div class="crumb"><a href="#home">‹ effrtlss classics</a></div>
-   <h1 id="h-mm">Markets, Money &amp; Speculation</h1>
+   <h1 id="h-mm">Money, Markets &amp; Speculation Collection</h1>
    <p class="note2">Trading classics, annotated for today</p>
    <p class="lede" data-intro="mm"></p>
   </div>
@@ -273,7 +273,7 @@
  <div class="wrap">
   <div>
    <div class="crumb"><a href="#home">‹ effrtlss classics</a></div>
-   <h1 id="h-mh">Mohican History</h1>
+   <h1 id="h-mh">Native Voices Collection</h1>
    <p class="note2">In the works</p>
    <p class="lede" data-intro="mh"></p>
    <p class="lede">A new edition of John Nelson Davidson’s 1893 history is being prepared. Its page here will fill in as the book takes shape.</p>
@@ -324,19 +324,19 @@ const COLLS = [
          {id:"kz-2", cover:"covers/kz2.jpg", t:"Volume II · Lunyu (Collected Sayings), Books 11–20", m:"effrtlss classics 011"},
          {id:"kz-3", cover:"covers/kz3.jpg", t:"Volume III · Daxue (The Great Learning) and Zhongyong (Centered in the Ordinary)", m:"effrtlss classics 012"}]}
  ]},
- {key:"mm", page:"markets-money", name:"Markets, Money & Speculation", note:"Trading classics, annotated for today",
+ {key:"mm", page:"markets-money", name:"Money, Markets & Speculation Collection", note:"Trading classics, annotated for today",
   intro:"The great books on markets and speculation, in their original words, with the people, the jargon and the money explained right where you meet them.",
   series:[
   {id:"rem", title:"Reminiscences of a Stock Operator", zh:"Edwin Lefèvre · Annotated", sub:"The 1923 classic, Second Edition",
    blurb:"The trading memoir still read on Wall Street a century later, with a Who’s Who, a glossary, chapter notes, a timeline, and every sum of money given in today’s dollars.",
    vols:[{id:"rem-2", cover:"covers/rem.jpg", t:"Second Edition", m:"effrtlss classics 002"}]}
  ]},
- {key:"mh", page:"mohican-history", name:"Mohican History", note:"In the works",
+ {key:"mh", page:"mohican-history", name:"Native Voices Collection", note:"In the works",
   intro:"The history of the Mohican people of Stockbridge, edited for modern readers.",
   series:[
   {id:"sb", title:"Muh-he-ka-ne-ok", zh:"A History of the Stockbridge Nation", sub:"John Nelson Davidson, 1893",
    blurb:"A history of the Mohican people of Stockbridge, in a new edition for modern readers.",
-   vols:[{id:"sb", cover:"covers/sb.jpg", t:"New edition", m:"In preparation · cover shown is from the earlier edition"}]}
+   vols:[{id:"sb", cover:"covers/sb.jpg", t:"Second Edition", m:"In preparation · effrtlss classics 003"}]}
  ]}
 ];
 
@@ -379,6 +379,18 @@ document.getElementById("shelf").innerHTML = COLLS.flatMap(c => c.series.flatMap
 
 document.getElementById("herofan").innerHTML = ["covers/lz1.jpg","covers/ddj.jpg","covers/rem.jpg","covers/zz1.jpg","covers/kz1.jpg"].map(u => `<img src="${u}" alt="">`).join("");
 
+const menus = [...document.querySelectorAll("nav .menu")];
+const hov = matchMedia("(hover:hover) and (pointer:fine)");
+menus.forEach(d => {
+ d.addEventListener("toggle", () => { if (d.open) menus.forEach(o => { if (o !== d) o.open = false; }); });
+ d.addEventListener("mouseenter", () => { if (hov.matches) d.open = true; });
+ d.addEventListener("mouseleave", () => { if (hov.matches) d.open = false; });
+ d.querySelector("summary").addEventListener("click", e => { if (hov.matches && d.open && d.matches(":hover")) e.preventDefault(); });
+ d.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { d.open = false; }));
+});
+document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+
 const VIEWS = ["home", "eastern-voices", "markets-money", "mohican-history"];
 const route = () => {
  const h = decodeURIComponent(location.hash.slice(1));
@@ -387,6 +399,7 @@ const route = () => {
  const target = !VIEWS.includes(h) && h && document.getElementById(h);
  if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
  document.querySelectorAll("nav a").forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === "#" + v ? "page" : "false"));
+ menus.forEach(d => { d.open = false; d.classList.toggle("cur", !!d.querySelector('a[aria-current="page"]')); });
 };
 window.addEventListener("hashchange", route);
 route();
