@@ -10,3 +10,7 @@ Joel asked for both sites to be set up so search engines can find them. Added on
 - **`robots.txt`**, **`sitemap.xml`**, **`og-image.jpg`** (1200×630 share preview) and an IndexNow key file for Bing and other engines.
 
 When `index.html` is next copied from the artifact, run `patch_classics.py` (in the Mohican project folder, `explore-mohican/search-setup/`) again to put these back.
+
+## 2026-12-16
+
+- Added llms.txt: a plain summary of the imprint and its collections for AI tools.

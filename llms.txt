@@ -1,0 +1,22 @@
+# effrtlss classics
+
+> effrtlss classics takes great public-domain books and makes them into beautifully designed ebooks, with help built in wherever a modern reader needs it: glosses, notes that open where you are reading, maps, glossaries and a Who's Who. All titles are DRM-free and sold on Amazon.
+
+The site is one page with sections for each collection. Publisher: Joel DesArmo (effrtlss), Milwaukee. Motto: "doing without doing" (为无为, Dao De Jing, chapters 3 and 63).
+
+## Collections
+
+- Eastern Voices Collection: bilingual editions of Chinese classics in simplified Chinese with pinyin and an English gloss under every character, a modern translation, classical commentators in Chinese and English, character deep dives and chengyu. Titles: Dao De Jing (Laozi), second edition; Riding on Clouds: The Wisdom of Liezi (two volumes); Unpolished Jade: The Wisdom of Zhuangzi (three volumes); Carved and Polished: The Wisdom of Kongzi (three volumes).
+- Money, Markets & Speculation Collection: Reminiscences of a Stock Operator by Edwin Lefèvre, annotated, with every sum of money in today's dollars.
+- Native Voices Collection: Muh-he-ka-ne-ok: A History of the Stockbridge Nation, by John Nelson Davidson (1893), edited for modern readers.
+
+## How the books are made
+
+The Chinese editions are vibe translated by Joel DesArmo with Claude AI, credited "Vibe translated by Joel DesArmo with Claude AI." The English classics keep their original text. Notes are researched with AI and then checked against outside sources, with a separate chapter-by-chapter fact-check. Covers were generated with Microsoft Copilot to Joel's designs.
+
+## Links
+
+- [effrtlss classics home](https://effrtlss.one/)
+- [Every title on Amazon](https://www.amazon.com/author/effrtlss)
+- [Explore Mohican](https://mohican.effrtlss.one/): a free Mohican–English dictionary from the same imprint
+- X: [@effrtlss1](https://x.com/effrtlss1)
