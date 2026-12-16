@@ -1,0 +1,5 @@
+# effrtlss classics: all pages may be read by search engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://effrtlss.one/sitemap.xml
