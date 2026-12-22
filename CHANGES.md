@@ -14,3 +14,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 ## 2026-12-16
 
 - Added llms.txt: a plain summary of the imprint and its collections for AI tools.
+
+## 2026-12-22: Muh-he-ka-ne-ok Second Edition on sale
+
+- `links.js`: `sb` is now live with its Amazon page, https://www.amazon.com/dp/B0HX4HL3CH (Kindle since Dec 21).
+- `index.html`: the Native Voices page and catalogue now present the Second Edition as on sale (header, blurb, Buy on Amazon), the first edition row is off the page (as with Liezi), and the collection card counts the title instead of saying "In the works". The schema.org data and the `<noscript>` summary point to the new Amazon page.
+- `llms.txt` and `sitemap.xml` updated to match.
