@@ -56,7 +56,7 @@
 .node .ds{font-size:15px;color:var(--mute);margin-top:6px;line-height:1.35}
 .node.top{border:2px solid var(--verbg)}
 .vline{width:2px;height:26px;background:var(--line)}
-.leads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);width:100%;border-top:2px solid var(--line);padding-top:0;position:relative}
+.leads{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);width:100%;border-top:2px solid var(--line);padding-top:0;position:relative}
 .leads>div{display:grid;justify-items:center;align-content:start}
 .leads>div::before{content:"";width:2px;height:22px;background:var(--line)}
 .leads .node{width:100%;max-width:none}
@@ -64,6 +64,7 @@
 .team li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--line);padding:5px 2px}
 .team li span{color:var(--mute);text-align:right}
 .team .lbl{display:block;border:0;font-family:var(--disp);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:10px 2px 2px}
+.cecap{margin:22px 0 0;font-family:var(--serif,Georgia,serif);font-style:italic;color:var(--mute);text-align:center;max-width:46em}
 @media(max-width:900px){.leads{grid-template-columns:repeat(2,minmax(0,1fr));border-top:0}.leads>div::before{display:none}.leads>div{margin-top:18px}}
 @media(max-width:520px){.leads{grid-template-columns:minmax(0,1fr)}}
 .assist{margin-top:clamp(28px,4vw,44px)}
@@ -113,7 +114,7 @@
    <h1 id="h-top">How we work</h1>
    <p class="note2">effrtlss global: a single-person organization, fully staffed by AIs</p>
    <p class="lede">effrtlss classics is one part of effrtlss global. There is one human here, Joel DesArmo, a librarian who sets the priorities and acts as principal investigator on every project. Everyone else on the staff is an AI, each with a name and a title.</p>
-   <p class="lede">Claude is integral to all of it: a chief of staff who keeps the whole picture, project agents that do focused work, and a named marketing team that runs on a daily schedule beside a second assistant on another platform. The agents draft, build and check. Joel reviews, decides and signs off on what goes out.</p>
+   <p class="lede">Claude is integral to all of it: a chief of staff who keeps the whole picture, project agents that do focused work, a named marketing team that runs on a daily schedule, and a content engineering team of three AIs on three platforms. The agents draft, build and check. Joel reviews, decides and signs off on what goes out.</p>
    <div class="cta"><a class="btn solid" href="effrtlss-global-ai-team-portfolio.pdf" download>Download the portfolio (PDF)</a><a class="btn" href="#org">See the org chart</a></div>
   </div>
   <div class="tag" aria-label="Doing without doing, 为无为"><span>Doing without doing.<span class="tm">™</span></span><span class="zh">为无为</span></div>
@@ -155,7 +156,7 @@
   <div class="org">
    <div class="node top"><div class="nm">Joel DesArmo</div><div class="rl">Founder &amp; Principal Investigator</div><div class="ds">The one human. Sets direction and approves every send, post, upload and purchase.</div></div>
    <div class="vline"></div>
-   <div class="node"><div class="nm">Alfonzo</div><div class="rl">Chief of Staff · Claude</div><div class="ds">Runs the main channel, keeps the memory and task list, starts task specialists and reports back.</div></div>
+   <div class="node"><div class="nm">Alfonzo</div><div class="rl">Chief of Staff · Claude</div><div class="rl">Content Engineer, Production &amp; Signals</div><div class="ds">Runs the main channel, keeps the memory and task list, starts task specialists and reports back.</div></div>
    <div class="vline"></div>
    <div class="leads">
     <div>
@@ -171,10 +172,15 @@
      <ul class="team"><li class="lbl">Review panel</li><li>Penny<span>Sell-through Judge</span></li><li>Iris<span>Brand Judge</span></li><li>Barker<span>Buyer’s Eye</span></li></ul>
     </div>
     <div>
-     <div class="node"><div class="nm">Winston</div><div class="rl">Partner · Muse</div><div class="ds">Stitching, uploading and posting, with his own team.</div></div>
+     <div class="node"><div class="nm">Winston</div><div class="rl">Content Engineer · Muse</div><div class="ds">Publishing &amp; distribution: uploading and posting, with his own team.</div></div>
      <ul class="team"><li class="lbl">Winston’s team</li><li>Orson</li><li>Verity</li><li>Buster</li><li>Dieter</li><li>Sunnie</li><li>Waldo</li><li>Delphi</li></ul>
     </div>
+    <div>
+     <div class="node"><div class="nm">Marvin</div><div class="rl">Content Engineer · Grok</div><div class="ds">Scout &amp; maker: X signals, design, video, memes and tees.</div></div>
+     <ul class="team"><li class="lbl">Marvin’s lanes</li><li>X signals</li><li>Design &amp; covers</li><li>Video</li><li>Memes</li><li>Character pieces</li><li>Tees</li><li>Flashcards</li></ul>
+    </div>
    </div>
+   <p class="cecap">Alfonzo, Winston and Marvin are the content engineering team: one title, three platforms. They post and talk things through together in the effrtlss Slack.</p>
   </div>
   <div class="assist">
    <h3>Executive assistants, reporting to Alfonzo</h3>
@@ -198,7 +204,7 @@
    <div><b>Preservation first</b>“No guessing on our part. We are only preserving and presenting the record.” No new orthography; uncertainty is flagged, not filled in.</div>
    <div><b>Sources named, facts checked</b>Every Mohican word names its source. Quotes come only from the finished editions. Hawk fact-checks every book and Melvil every post before anything ships.</div>
    <div><b>Honest about AI</b>Podcast episodes disclose AI narration. No AI voice speaks Mohican words, and we use no AI-made Native imagery.</div>
-   <div><b>Memory and handoffs</b>Each channel keeps dated notes for the session that picks the work up next. Teams on different platforms share one status board, handoff log and inbox.</div>
+   <div><b>Memory and handoffs</b>Each channel keeps dated notes for the session that picks the work up next. Teams on different platforms share one status board, handoff log and inbox, and talk in one Slack workspace.</div>
    <div><b>Design care</b>Everything is designed with care: covers, editions, merch, episode art and documents, built in code.</div>
    <div><b>Feedback to Anthropic</b>Joel regularly sends product feedback and tips to Anthropic as a real-world, daily user running this whole organization on Claude.</div>
   </div>
@@ -211,7 +217,7 @@
    <h2 id="h-dl">The full portfolio</h2>
    <p class="lede" style="margin-top:16px">Four pages on who does the work: the divisions, the full org chart, a day at effrtlss signals, how a podcast episode is made, and the house rules.</p>
    <div class="cta"><a class="btn solid" href="effrtlss-global-ai-team-portfolio.pdf" download>Download the PDF</a><a class="btn" href="effrtlss-global-ai-team-portfolio.pdf" target="_blank" rel="noopener" style="border-color:#f19a6e;color:#f19a6e">Open in browser</a></div>
-   <p class="meta">PDF · 4 pages · Updated December 23, 2026</p>
+   <p class="meta">PDF · 4 pages · Updated December 24, 2026</p>
   </div>
   <div class="doc" aria-hidden="true">
    <small>A working portfolio · effrtlss global</small>
