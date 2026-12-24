@@ -20,3 +20,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `links.js`: `sb` is now live with its Amazon page, https://www.amazon.com/dp/B0HX4HL3CH (Kindle since Dec 21).
 - `index.html`: the Native Voices page and catalogue now present the Second Edition as on sale (header, blurb, Buy on Amazon), the first edition row is off the page (as with Liezi), and the collection card counts the title instead of saying "In the works". The schema.org data and the `<noscript>` summary point to the new Amazon page.
 - `llms.txt` and `sitemap.xml` updated to match.
+
+## 2026-12-23: How we work page
+
+- New page `how-we-work/index.html` (https://effrtlss.one/how-we-work/): effrtlss global as a single-person organization fully staffed by AIs, the six divisions, a compact org chart, the house rules, and a download of the AI team portfolio.
+- `how-we-work/effrtlss-global-ai-team-portfolio.pdf`: a web copy of "Joel DesArmo - AI team portfolio - MASTER.pdf" (Dec 23, 2026) with the signature image taken out. Everything else is the same as the master.
+- `index.html`: "How we work" added to the About menu. If `index.html` is copied from the artifact again, add this link back.
+- `sitemap.xml` and `llms.txt` list the new page.

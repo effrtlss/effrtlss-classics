@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we work · effrtlss global, a single-person organization fully staffed by AIs</title>
+<meta name="description" content="How effrtlss global works: one human, Joel DesArmo, and a staff made entirely of AIs, each with a name and a title. Six divisions, the org chart, the house rules, and a four-page portfolio to download.">
+<link rel="canonical" href="https://effrtlss.one/how-we-work/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="effrtlss classics">
+<meta property="og:title" content="How we work · effrtlss global">
+<meta property="og:description" content="One human and a staff made entirely of AIs, each with a name and a title. Six divisions, the org chart and the house rules.">
+<meta property="og:url" content="https://effrtlss.one/how-we-work/">
+<meta property="og:image" content="https://effrtlss.one/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@effrtlss1">
+<meta name="twitter:title" content="How we work · effrtlss global">
+<meta name="twitter:description" content="One human and a staff made entirely of AIs, each with a name and a title.">
+<meta name="twitter:image" content="https://effrtlss.one/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap&text=%E4%B8%BA%E6%97%A0">
+<link rel="stylesheet" href="/site.css?v=2026-12-15g">
+<style>
+/* how-we-work page only */
+.hw-head .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+@media(max-width:820px){.hw-head .wrap{grid-template-columns:minmax(0,1fr)}}
+.hw-head h1{font-size:clamp(44px,7vw,96px);text-transform:uppercase;line-height:.95}
+.hw-head .note2{font-style:italic;color:var(--mute);margin:12px 0 18px;font-size:clamp(18px,1.8vw,22px)}
+.hw-head .tag{margin:0}
+.hw-head .tag>span:not(.zh){align-self:center;text-align:center}
+.hw-head .tm{font-size:.6em;vertical-align:super;font-style:normal}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:28px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats div{border-top:3px solid var(--ink);padding-top:10px;font-size:15px;color:var(--mute);line-height:1.35}
+.stats b{display:block;font-family:var(--disp);font-weight:600;font-size:clamp(34px,4vw,48px);color:var(--ver);line-height:1;margin-bottom:6px}
+.divs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+@media(max-width:820px){.divs{grid-template-columns:minmax(0,1fr)}}
+.divs div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
+.divs b{display:block;font-family:var(--disp);font-weight:500;font-size:22px;color:var(--ink)}
+.divs i{display:block;color:var(--ver);margin:2px 0 6px}
+/* org chart */
+.org{margin-top:clamp(24px,4vw,44px);display:grid;justify-items:center;gap:0}
+.node{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:12px 18px;text-align:center;max-width:420px;box-shadow:0 14px 30px -22px rgb(0 0 0/.45)}
+.node .nm{font-family:var(--disp);font-size:22px;font-weight:600;line-height:1.1}
+.node .rl{font-family:var(--disp);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ver);margin-top:4px}
+.node .ds{font-size:15px;color:var(--mute);margin-top:6px;line-height:1.35}
+.node.top{border:2px solid var(--verbg)}
+.vline{width:2px;height:26px;background:var(--line)}
+.leads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);width:100%;border-top:2px solid var(--line);padding-top:0;position:relative}
+.leads>div{display:grid;justify-items:center;align-content:start}
+.leads>div::before{content:"";width:2px;height:22px;background:var(--line)}
+.leads .node{width:100%;max-width:none}
+.team{list-style:none;margin:12px 0 0;padding:0;width:100%;font-size:15px}
+.team li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--line);padding:5px 2px}
+.team li span{color:var(--mute);text-align:right}
+.team .lbl{display:block;border:0;font-family:var(--disp);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:10px 2px 2px}
+@media(max-width:900px){.leads{grid-template-columns:repeat(2,minmax(0,1fr));border-top:0}.leads>div::before{display:none}.leads>div{margin-top:18px}}
+@media(max-width:520px){.leads{grid-template-columns:minmax(0,1fr)}}
+.assist{margin-top:clamp(28px,4vw,44px)}
+.assist h3{font-size:20px;letter-spacing:.06em}
+.assist ul{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px clamp(16px,2.4vw,28px)}
+@media(max-width:820px){.assist ul{grid-template-columns:minmax(0,1fr)}}
+.assist li{border-top:1px solid var(--line);padding-top:10px;font-size:15px;color:var(--mute)}
+.assist li b{font-family:var(--disp);font-weight:500;font-size:19px;color:var(--ink)}
+.assist li em{font-style:normal;font-family:var(--disp);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ver);margin-left:6px}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px) clamp(24px,4vw,56px);margin-top:28px;counter-reset:r}
+@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+.rules div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
+.rules b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
+.rules b::before{counter-increment:r;content:counter(r,decimal-leading-zero);color:var(--ver);margin-right:10px}
+.dl .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:820px){.dl .wrap{grid-template-columns:minmax(0,1fr)}}
+.dl .doc{justify-self:center;width:min(100%,300px);aspect-ratio:8.5/11;background:#fbf8f2;color:#141414;border-radius:3px;box-shadow:0 24px 50px -20px rgb(0 0 0/.8);padding:26px 24px;display:flex;flex-direction:column;gap:10px;font-family:var(--disp)}
+.dl .doc small{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#7a2230}
+.dl .doc strong{font-size:34px;line-height:.95;text-transform:uppercase}
+.dl .doc span{font-family:var(--serif);font-size:13px;color:#5d564c;line-height:1.4}
+.dl .doc hr{border:0;border-top:1px solid #d9d0c1;width:100%;margin:4px 0}
+.dl .doc .bars{margin-top:auto;display:flex;gap:2px;height:22px}
+.dl .doc .bars i{display:block;background:#141414}
+.dl .meta{font-size:15px;color:#cfc6b8;margin-top:14px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="mark" href="/" aria-label="effrtlss classics, home">
+   <svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>
+   effrtlss classics
+  </a>
+  <nav aria-label="Pages">
+   <details class="menu"><summary>Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu cur"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/" aria-current="page">How we work</a><a href="/#about">About the imprint</a></div></details>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<section class="band hw-head" aria-labelledby="h-top">
+ <div class="wrap">
+  <div>
+   <div class="crumb"><a href="/">‹ effrtlss classics</a></div>
+   <h1 id="h-top">How we work</h1>
+   <p class="note2">effrtlss global: a single-person organization, fully staffed by AIs</p>
+   <p class="lede">effrtlss classics is one part of effrtlss global. There is one human here, Joel DesArmo, a librarian who sets the priorities and acts as principal investigator on every project. Everyone else on the staff is an AI, each with a name and a title.</p>
+   <p class="lede">Claude is integral to all of it: a chief of staff who keeps the whole picture, project agents that do focused work, and a named marketing team that runs on a daily schedule beside a second assistant on another platform. The agents draft, build and check. Joel reviews, decides and signs off on what goes out.</p>
+   <div class="cta"><a class="btn solid" href="effrtlss-global-ai-team-portfolio.pdf" download>Download the portfolio (PDF)</a><a class="btn" href="#org">See the org chart</a></div>
+  </div>
+  <div class="tag" aria-label="Doing without doing, 为无为"><span>Doing without doing.<span class="tm">™</span></span><span class="zh">为无为</span></div>
+ </div>
+</section>
+
+<section class="band inside" aria-labelledby="h-glance">
+ <div class="wrap">
+  <h2 id="h-glance">At a glance</h2>
+  <div class="stats">
+   <div><b>6</b>divisions under effrtlss global</div>
+   <div><b>9</b>named Claude agents on the marketing team</div>
+   <div><b>~2,500</b>lexicon entries preserved in Explore Mohican</div>
+   <div><b>2</b>podcasts, one made end to end by the team</div>
+   <div><b>8</b>social platforms in the distribution plan</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="h-divs">
+ <div class="wrap">
+  <h2 id="h-divs">Six divisions</h2>
+  <p class="lede">One organization, one design system, six divisions.</p>
+  <div class="divs">
+   <div><b>effrtlss classics</b><i>beautifully timeless</i>Publishing: annotated editions of public-domain classics. <a href="/">This site.</a></div>
+   <div><b>effrtlss labs</b><i>a combination of opposites</i>Research and think tank, and home of <a href="https://mohican.effrtlss.one/">Explore Mohican</a>.</div>
+   <div><b>effrtlss studios</b><i>media production</i>Long-form video and music, waiting for AI that can make full 4K video.</div>
+   <div><b>effrtlss thoughts</b><i>when the time is right</i>Two podcasts on Spotify: effrtlss thoughts and The Uncarved Block.</div>
+   <div><b>effrtlss goods</b><i>and so on</i>Merch and apparel on Amazon Merch on Demand.</div>
+   <div><b>effrtlss signals</b><i>in-house AI marketing</i>Faceless content across eight platforms.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band inside" id="org" aria-labelledby="h-org">
+ <div class="wrap">
+  <h2 id="h-org">The org chart</h2>
+  <p class="lede">One human on a shoestring budget, and a staff made entirely of AIs.</p>
+  <div class="org">
+   <div class="node top"><div class="nm">Joel DesArmo</div><div class="rl">Founder &amp; Principal Investigator</div><div class="ds">The one human. Sets direction and approves every send, post, upload and purchase.</div></div>
+   <div class="vline"></div>
+   <div class="node"><div class="nm">Alfonzo</div><div class="rl">Chief of Staff · Claude</div><div class="ds">Runs the main channel, keeps the memory and task list, starts task specialists and reports back.</div></div>
+   <div class="vline"></div>
+   <div class="leads">
+    <div>
+     <div class="node"><div class="nm">Claude</div><div class="rl">Lead, effrtlss labs</div><div class="ds">Heavy translation and lexical work, Explore Mohican and the Mohican editions.</div></div>
+     <ul class="team"><li class="lbl">effrtlss classics</li><li>Hawk<span>Fact-Checker</span></li></ul>
+    </div>
+    <div>
+     <div class="node"><div class="nm">Morse</div><div class="rl">Head of effrtlss signals</div><div class="ds">Runs the marketing team, its schedule and the shared desk.</div></div>
+     <ul class="team"><li class="lbl">Signals team</li><li>Gale<span>Trend Scout</span></li><li>Chuck<span>Scriptwriter</span></li><li>Marco<span>Podcast Producer</span></li><li>Lumi<span>Video Producer</span></li><li>Bao<span>Meme Maker</span></li><li>Melvil<span>Editor &amp; Fact-Checker</span></li><li>Gus<span>Publisher</span></li><li>Echo<span>Replier</span></li><li>Jesse<span>Analyst</span></li></ul>
+    </div>
+    <div>
+     <div class="node"><div class="nm">Levi</div><div class="rl">Head of effrtlss goods</div><div class="ds">Merch concepts, print files, listings and the review panel.</div></div>
+     <ul class="team"><li class="lbl">Review panel</li><li>Penny<span>Sell-through Judge</span></li><li>Iris<span>Brand Judge</span></li><li>Barker<span>Buyer’s Eye</span></li></ul>
+    </div>
+    <div>
+     <div class="node"><div class="nm">Winston</div><div class="rl">Partner · Muse</div><div class="ds">Stitching, uploading and posting, with his own team.</div></div>
+     <ul class="team"><li class="lbl">Winston’s team</li><li>Orson</li><li>Verity</li><li>Buster</li><li>Dieter</li><li>Sunnie</li><li>Waldo</li><li>Delphi</li></ul>
+    </div>
+   </div>
+  </div>
+  <div class="assist">
+   <h3>Executive assistants, reporting to Alfonzo</h3>
+   <ul>
+    <li><b>Aurora</b><em>Morning Briefer</em><br>The morning brief and check-ins through the day</li>
+    <li><b>Argus</b><em>Mail Watch</em><br>Watches the inbox for the replies that matter</li>
+    <li><b>Paige</b><em>Publishing Scheduler</em><br>Friday check on the next two books to publish</li>
+    <li><b>Bobbin</b><em>Merch Rotation</em><br>60-day check on which shirt designs to swap</li>
+    <li><b>Spotter</b><em>Gym Crowd Logger</em><br>Daily log of how busy the gym is</li>
+    <li><b>The Runners</b><em>Task Specialists</em><br>One per task, like the one that built this page</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="h-rules">
+ <div class="wrap">
+  <h2 id="h-rules">The house rules</h2>
+  <div class="rules">
+   <div><b>Human sign-off</b>Joel is the principal investigator on every project. Agents draft and prepare; sends, posts, purchases, uploads and final editions wait for his yes.</div>
+   <div><b>Preservation first</b>“No guessing on our part. We are only preserving and presenting the record.” No new orthography; uncertainty is flagged, not filled in.</div>
+   <div><b>Sources named, facts checked</b>Every Mohican word names its source. Quotes come only from the finished editions. Hawk fact-checks every book and Melvil every post before anything ships.</div>
+   <div><b>Honest about AI</b>Podcast episodes disclose AI narration. No AI voice speaks Mohican words, and we use no AI-made Native imagery.</div>
+   <div><b>Memory and handoffs</b>Each channel keeps dated notes for the session that picks the work up next. Teams on different platforms share one status board, handoff log and inbox.</div>
+   <div><b>Design care</b>Everything is designed with care: covers, editions, merch, episode art and documents, built in code.</div>
+   <div><b>Feedback to Anthropic</b>Joel regularly sends product feedback and tips to Anthropic as a real-world, daily user running this whole organization on Claude.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band about dl" aria-labelledby="h-dl">
+ <div class="wrap">
+  <div>
+   <h2 id="h-dl">The full portfolio</h2>
+   <p class="lede" style="margin-top:16px">Four pages on who does the work: the divisions, the full org chart, a day at effrtlss signals, how a podcast episode is made, and the house rules.</p>
+   <div class="cta"><a class="btn solid" href="effrtlss-global-ai-team-portfolio.pdf" download>Download the PDF</a><a class="btn" href="effrtlss-global-ai-team-portfolio.pdf" target="_blank" rel="noopener" style="border-color:#f19a6e;color:#f19a6e">Open in browser</a></div>
+   <p class="meta">PDF · 4 pages · Updated December 23, 2026</p>
+  </div>
+  <div class="doc" aria-hidden="true">
+   <small>A working portfolio · effrtlss global</small>
+   <strong>Joel<br>DesArmo</strong>
+   <hr>
+   <span>A single-person organization, fully staffed by AIs.</span>
+   <span>Six divisions · the org chart · the work · how we work</span>
+   <div class="bars"><i style="width:3px"></i><i style="width:1px"></i><i style="width:4px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:1px"></i><i style="width:4px"></i><i style="width:1px"></i><i style="width:3px;background:#c84b1c"></i></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 effrtlss global · Doing without doing.™</span>
+  <span>No cookies, no tracking.</span>
+  <span>Also from effrtlss: <a href="https://mohican.effrtlss.one/">Explore Mohican</a>, a free Mohican dictionary</span>
+ </div>
+</footer>
+
+<script>
+{
+const menus = [...document.querySelectorAll("nav details.menu")];
+document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+}
+</script>
+</body>
+</html>

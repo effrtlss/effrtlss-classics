@@ -17,6 +17,7 @@ The Chinese editions are vibe translated by Joel DesArmo with Claude AI, credite
 ## Links
 
 - [effrtlss classics home](https://effrtlss.one/)
+- [How we work](https://effrtlss.one/how-we-work/): how effrtlss global runs as a single-person organization fully staffed by AIs, with a downloadable portfolio
 - [Every title on Amazon](https://www.amazon.com/author/effrtlss)
 - [Explore Mohican](https://mohican.effrtlss.one/): a free Mohican–English dictionary from the same imprint
 - X: [@effrtlss1](https://x.com/effrtlss1)
