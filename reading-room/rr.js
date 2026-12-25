@@ -284,7 +284,7 @@ async function openReader(id, partKey) {
   updateUI(); savePos(); prefetch();
   if (document.fonts && document.fonts.status !== "loaded") document.fonts.ready.then(() => relayout());
   const f = new URLSearchParams(location.search).get("fold"); // design check: a page held part-way through a curl
-  if (f) prepare(1).then(t => { if (t) curlAnim(t, 1).set(Math.max(0, Math.min(1, +f))); });
+  if (f) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => new Promise(r => setTimeout(r, 600))).then(() => prepare(1)).then(t => { if (t) curlAnim(t, 1).set(Math.max(0, Math.min(1, +f))); });
   if (first) {
     R.el.classList.remove("calm");
     if (!LS.get("seenTip")) { toast("Swipe, or tap the edges of the page to turn it"); LS.set("seenTip", 1); }

@@ -145,7 +145,7 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .pg-flow h1,.pg-flow h2,.pg-flow h3,.pg-flow .chap-kicker,.pg-flow .kicker,.pg-flow .chnum{break-after:avoid;-webkit-column-break-after:avoid}
 .pg-flow .chhead,.pg-flow .part{break-before:auto!important;page-break-before:auto!important}
 .pg-flow a{color:#8c2b27;text-decoration-thickness:1px;text-underline-offset:2px}
-.pg-flow .rr-off{color:inherit;text-decoration:none;cursor:default}
+.pg-flow .rr-off{color:inherit;text-decoration:none!important;border-bottom:0!important;background:none!important;cursor:default}
 .pg-flow .pg-end{display:block;height:0;overflow:hidden}
 .rr-cn .rr-body{font-family:"Literata","Noto Serif SC",Georgia,serif}
 .rr-cn .rr-body [lang|=zh]{font-family:"Noto Serif SC","Songti SC",serif}
