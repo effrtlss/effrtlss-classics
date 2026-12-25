@@ -339,6 +339,7 @@ function commit(t) {
 }
 let turning = null;
 async function turn(dir) {
+  $("#rd-note").hidden = true;
   if (turning) { turning.finish(); await turning.done; }
   if (dir > 0 ? !hasNext() : !hasPrev()) { nudge(dir); return; }
   const t = await prepare(dir); if (!t) return;
@@ -478,6 +479,38 @@ async function relayout() {
   showOnly(n); updateUI();
 }
 
+/* ---------- notes: a money note or a glossary entry opens in place ---------- */
+const NOTE_SEL = "aside, .mnote, .gl, .wh, .cy, .note, .fn, .footnote, li[id^=fn], .tl";
+async function noteOrJump(idx, part, frag, a) {
+  let el = null;
+  const cur = curNode();
+  if (R.seq[R.idx].id === part) el = cur.flow.querySelector(`[data-id="${CSS.escape(frag)}"]`);
+  else {
+    try {
+      const t = document.createElement("template");
+      t.innerHTML = await getText(`books/${R.m.id}/p/${part}.html`);
+      el = t.content.querySelector(`[id="${CSS.escape(frag)}"]`);
+    } catch {}
+  }
+  const box = el && el.closest(NOTE_SEL);
+  if (box && box.textContent.length < 1600) {
+    const c = box.cloneNode(true);
+    c.querySelectorAll("[id]").forEach(x => x.removeAttribute("id"));
+    c.querySelectorAll(".mn-back, .wback").forEach(x => x.replaceWith(...x.childNodes));
+    c.querySelectorAll("a[data-go]").forEach(x => x.replaceWith(...x.childNodes));
+    const n = $("#rd-note");
+    n.querySelector(".nb").innerHTML = "";
+    const wrap = document.createElement("div");
+    wrap.className = `bk-${R.m.id} rr-body${R.m.cn ? " rr-cn" : ""}`;
+    wrap.appendChild(c);
+    n.querySelector(".nb").appendChild(wrap);
+    n.querySelector(".nh").textContent = R.seq[idx].t;
+    n.hidden = false;
+    return;
+  }
+  jump(idx, 0, frag);
+}
+
 /* ---------- input ---------- */
 let drag = null;
 R.stage.addEventListener("pointerdown", e => {
@@ -524,7 +557,8 @@ async function endDrag(e) {
     // a tap
     if (e.type === "pointercancel") return;
     const dt = performance.now() - d.t;
-    if (dt > 600 || d.target.closest("a,button,input,[data-act]")) return;
+    if (dt > 600 || d.target.closest("a,button,input,[data-act],#rd-note")) return;
+    if (!$("#rd-note").hidden) { $("#rd-note").hidden = true; return; }
     if (String(getSelection && getSelection()).length) return;
     const r = R.sheet.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
     if (e.clientX < r.left || e.clientX > r.right) { turn(e.clientX < r.left ? -1 : 1); return; }
@@ -553,12 +587,14 @@ R.stage.addEventListener("pointerup", endDrag);
 R.stage.addEventListener("pointercancel", endDrag);
 
 R.el.addEventListener("click", e => {
+  if (!e.target.closest("#rd-note") && !$("#rd-note").hidden) { $("#rd-note").hidden = true; if (!e.target.closest("a")) return; }
   const a = e.target.closest("a[data-go]");
   if (a && R.open) {
     e.preventDefault();
     const [part, frag] = a.dataset.go.split("#");
     const idx = R.seq.findIndex(s => s.id === part);
-    if (idx >= 0) jump(idx, 0, frag || "");
+    if (idx < 0) return;
+    if (frag) noteOrJump(idx, part, frag, a); else jump(idx, 0, "");
     return;
   }
   const act = e.target.closest("[data-act]");
@@ -567,6 +603,7 @@ R.el.addEventListener("click", e => {
   if (k === "close" || k === "toc") { e.preventDefault(); location.hash = "#/b/" + R.m.id; }
   else if (k === "shelf") { e.preventDefault(); location.hash = "#/"; }
   else if (k === "next") { e.preventDefault(); turn(1); }
+  else if (k === "note-x") $("#rd-note").hidden = true;
   else if (k === "prev") turn(-1);
   else if (k === "prefs") { const p = $("#rd-pop"); p.hidden = !p.hidden; act.setAttribute("aria-expanded", String(!p.hidden)); }
 });

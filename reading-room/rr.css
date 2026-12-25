@@ -193,3 +193,11 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .rd-pop .hint{font-size:13px;color:var(--mute);margin:8px 0 0;line-height:1.4}
 .rd-toast{position:absolute;left:50%;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 70px);transform:translateX(-50%);z-index:9;background:var(--ink);color:var(--bg);font-size:14px;padding:9px 16px;border-radius:99px;pointer-events:none;opacity:0;transition:opacity .3s}
 .rd-toast.on{opacity:.92}
+
+/* notes that open in place */
+.rd-note{position:absolute;left:50%;bottom:calc(max(12px,env(safe-area-inset-bottom)) + 12px);transform:translateX(-50%);z-index:9;width:min(560px,calc(100vw - 24px));max-height:46vh;overflow:auto;background:#fbf8f2;color:#141414;border:1px solid #d9d0c1;border-radius:14px;box-shadow:0 24px 60px -18px rgb(0 0 0/.5);padding:16px 18px 14px;font-size:17px;line-height:1.5}
+.rd.night .rd-note{filter:invert(.9) hue-rotate(180deg)}
+.rd-note .nh{font-family:"Oswald",sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a8073;margin:0 34px 8px 0}
+.rd-note .nx{position:absolute;top:6px;right:6px;font-size:26px;line-height:1;color:#6a6156}
+.rd-note .rr-body>*{margin-top:0}
+.rd-note p:last-child{margin-bottom:0}
