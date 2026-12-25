@@ -60,3 +60,7 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 ## 2026-12-25: Footer trademark
 
 - The copyright line in the site footer now reads `effrtlss™` on `index.html`, `how-we-work/index.html` and `reading-room/index.html`. The mark is `™` only, and only in those footers.
+
+## 2026-12-25: @effrtlssglobal social links
+
+- Joel asked to add @effrtlssglobal (now on X, Instagram, Threads and Facebook). The About the imprint links on the home page get a second line for it, under the existing @effrtlss / @effrtlss1 line, which stays as it was. The same four addresses are added to the schema.org `sameAs` list (with @effrtlss1) and to `llms.txt`.
