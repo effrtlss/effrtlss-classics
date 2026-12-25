@@ -55,6 +55,7 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Later the same day: Joel found the page flip jarring, so Slide is the default turn again (Page flip stays in the Aa menu), and swiping no longer lets iPhone Safari bounce the whole screen.
 - Dao De Jing Second Edition sample added (front matter, chapters 1, 3, 8, 11 and 63, a taste of the Chengyu Index and Annotated Bibliography; about 12% of the book), from the epub Joel attached in chat. All nine books now open in the reading room.
 - Dao De Jing Second Edition's Buy button sells the 1st edition (the `ddj-1` entry in `links.js`) until `ddj-2` is set to live. The stand-in is the `STANDIN` table at the top of `reading-room/rr.js`.
+- Dao De Jing 1st edition Amazon link added to `links.js` (`ddj-1`), so its Buy buttons on the home page and in the reading room open the book itself.
 
 ## 2026-12-25: Footer trademark
 

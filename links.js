@@ -11,7 +11,7 @@
              Leave "" until you have it. A "live" book with no url links to the author page.
 */
 window.LINKS = {
-  "ddj-1": { status: "live",   url: "" },  // Dao De Jing, first edition (on sale now)
+  "ddj-1": { status: "live",   url: "https://www.amazon.com/dp/B0HQYG2VLK" },  // Dao De Jing, first edition (on sale now)
   "ddj-2": { status: "soon",   url: "" },  // Dao De Jing, Second Edition
   "lz-1":  { status: "live",   url: "https://www.amazon.com/dp/B0HVY9ZN6H" },  // Riding on Clouds, Vol I (Second Edition)
   "lz-2":  { status: "live",   url: "https://www.amazon.com/dp/B0HVY6KC8Q" },  // Riding on Clouds, Vol II (Second Edition)
