@@ -53,3 +53,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - One Buy button per book: the contents list and the in-between pages no longer repeat it; the reader's top bar has it, and the in-between and end pages bring that bar into view.
 - Page flip is the default turn. On wide screens the book lies open as two pages and the page flips across the spine, with the next page printed on its back. Slide stays in the Aa menu.
 - Later the same day: Joel found the page flip jarring, so Slide is the default turn again (Page flip stays in the Aa menu), and swiping no longer lets iPhone Safari bounce the whole screen.
+- Dao De Jing Second Edition sample added (front matter, chapters 1, 3, 8, 11 and 63, a taste of the Chengyu Index and Annotated Bibliography; about 12% of the book), from the epub Joel attached in chat. All nine books now open in the reading room.
