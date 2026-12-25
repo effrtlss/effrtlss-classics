@@ -172,6 +172,7 @@ nav a:hover{color:var(--ver)}
 .wuwei+p{text-align:center;color:#cfc6b8;font-style:italic;margin-top:10px}
 .links{display:grid;gap:10px;margin-top:22px;font-size:17px}
 .links span{color:#cfc6b8}
+.links:has(.lk){gap:16px}
 .links .lk{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 16px;align-items:baseline}
 .links .lk b{font-family:var(--disp);font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#cfc6b8}
 .links .lk span{display:flex;flex-wrap:wrap;gap:4px 18px}
