@@ -452,12 +452,17 @@ function setFold(leaf, P, C) {
   setClip(R.crease, polyCSS(V));
   R.crease.style.background = grad(n, M, [[0, "rgba(0,0,0,.20)"], [Math.max(10, depth * .25), "rgba(0,0,0,0)"]]);
   // the back of the page: the lifted part, mirrored across the fold line
+  // mirror across the fold, then squeeze toward the fold so the flap reads as a page
+  // curling over a roll rather than lying flat
   const d = {x: -n.y, y: n.x};
-  const a = 2 * d.x * d.x - 1, b = 2 * d.x * d.y, c = b, e = 2 * d.y * d.y - 1;
+  const r11 = 2 * d.x * d.x - 1, r12 = 2 * d.x * d.y, r22 = 2 * d.y * d.y - 1;
+  const k = 0.52, s11 = 1 - (1 - k) * n.x * n.x, s12 = -(1 - k) * n.x * n.y, s22 = 1 - (1 - k) * n.y * n.y;
+  const a = s11 * r11 + s12 * r12, b = s12 * r11 + s22 * r12, c = s11 * r12 + s12 * r22, e = s12 * r12 + s22 * r22;
   const tx = M.x - (a * M.x + c * M.y), ty = M.y - (b * M.x + e * M.y);
   R.flap.style.transform = `matrix(${a},${b},${c},${e},${tx},${ty})`;
   setClip(R.flap, polyCSS(L));
-  R.flap.style.backgroundImage = grad({x: -n.x, y: -n.y}, M, [[0, "rgba(0,0,0,.16)"], [Math.max(6, depth * .12), "rgba(255,255,255,.55)"], [Math.max(30, depth * .9), "rgba(255,255,255,.12)"], [Math.max(80, len / 2), "rgba(0,0,0,.10)"]]);
+  const far = Math.max(60, len / 2);
+  R.flap.style.backgroundImage = grad({x: -n.x, y: -n.y}, M, [[0, "rgba(0,0,0,.22)"], [Math.max(5, far * .06), "rgba(255,255,255,.65)"], [far * .35, "rgba(255,255,255,.25)"], [far * .8, "rgba(0,0,0,.06)"], [far, "rgba(0,0,0,.16)"]]);
 }
 
 /* ---------- jumping (contents, links, slider): no animation ---------- */

@@ -171,7 +171,7 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .pg-shade,.pg-crease{position:absolute;inset:0;pointer-events:none;z-index:4}
 .pg-crease{z-index:5}
 .flapwrap{position:absolute;inset:0;pointer-events:none;z-index:6;filter:drop-shadow(0 0 10px rgb(0 0 0/.28))}
-.flap{position:absolute;left:0;top:0;width:var(--sw);height:var(--sh);transform-origin:0 0;background-color:#efe9de}
+.flap{position:absolute;left:0;top:0;width:var(--sw);height:var(--sh);transform-origin:0 0;background-color:#ebe4d6}
 .slide-shadow{box-shadow:-18px 0 30px -18px rgb(0 0 0/.45)}
 
 /* night: the page is inverted, pictures are turned back */
