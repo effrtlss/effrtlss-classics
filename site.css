@@ -161,7 +161,7 @@ nav a:hover{color:var(--ver)}
 
 /* about */
 .about{background:var(--sumi);color:var(--ivory)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 @media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 .about a{color:#f19a6e}
 .about .lede{color:#d6cdbf}
