@@ -201,3 +201,4 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .rd-note .nx{position:absolute;top:6px;right:6px;font-size:26px;line-height:1;color:#6a6156}
 .rd-note .rr-body>*{margin-top:0}
 .rd-note p:last-child{margin-bottom:0}
+.pg-flow .rr-gap img.thumb{width:4.8em!important;height:auto!important;max-height:none!important}
