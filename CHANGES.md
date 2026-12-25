@@ -45,3 +45,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `noindex` on the page, and it is not in the menu, `sitemap.xml` or `llms.txt` until Joel approves it.
 - Buy buttons read `links.js`, so they update with the rest of the site.
 - Built by `build.py` in the project folder `effrtlss/reading-room/` from the finished epubs in Drive. The Dao De Jing Second Edition sample is still to come (its epub is over the Drive connector's 10 MB limit).
+
+## 2026-12-25: Reading room live and in the menu
+
+- Joel asked for a top-level menu button: "Reading room" is now in the header menu of `index.html`, `how-we-work/index.html` and the reading room itself. If `index.html` is copied from the artifact again, add this link back.
+- The reading room page is open to search engines now (no more noindex) and is in `sitemap.xml` and `llms.txt`.
+- One Buy button per book: the contents list and the in-between pages no longer repeat it; the reader's top bar has it, and the in-between and end pages bring that bar into view.
+- Page flip is the default turn. On wide screens the book lies open as two pages and the page flips across the spine, with the next page printed on its back. Slide stays in the Aa menu.

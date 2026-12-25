@@ -110,7 +110,7 @@ function tocRows(m, list, top) {
     const n = run.length, chs = run.every(e => /^ch\d/.test(e.id));
     const word = top ? (chs ? (n > 1 ? "chapters" : "chapter") : (n > 1 ? "parts" : "part")) : (n > 1 ? "passages" : "passage");
     html += run.map(e => `<li><div class="row lock">${LOCK_SVG}<span class="tt">${esc(e.t)}${e.k ? `<small>${e.k.length} passages</small>` : ""}</span></div></li>`).join("");
-    html += `<li class="run-li" style="border-top:0"><div class="run"><span>${n} ${word} in the full book</span>${buyBtn(m.id, "btn solid")}</div></li>`;
+    html += `<li class="run-li" style="border-top:0"><div class="run"><span>${n} ${word} in the full book</span></div></li>`;
     run = [];
   };
   for (const e of list) {
@@ -134,8 +134,8 @@ const R = {
   el: $("#reader"), sheet: $("#rd-sheet"), stage: $("#rd-stage"),
   m: null, seq: [], idx: 0, page: 0, nodes: [], cur: 0, size: null, busy: null, open: false
 };
-const prefs = Object.assign({turn: "slide", fs: 0, theme: "auto"}, LS.get("prefs", {}));
-const savePrefs = () => LS.set("prefs", prefs);
+const prefs = Object.assign({turn: "curl", fs: 0, theme: "auto"}, LS.get("prefs2", {}));
+const savePrefs = () => LS.set("prefs2", prefs);
 
 function applyTheme() {
   const night = prefs.theme === "night" || (prefs.theme === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
@@ -145,25 +145,32 @@ function computeSize() {
   const r = R.stage.getBoundingClientRect(), cs = getComputedStyle(R.stage);
   const W = Math.floor(r.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
   const H = Math.floor(r.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom));
-  let sw, sh;
-  if (W < 700) { sw = W; sh = H; }
-  else { sh = Math.min(H - 48, 1040); sw = Math.min(W - 180, Math.round(sh * 0.7), 760); sw = Math.max(sw, Math.min(W - 40, 480)); }
-  const px = sw < 430 ? 24 : sw < 640 ? 34 : 54, pt = 46, pb = 44;
-  const base = sw < 430 ? 17.5 : sw < 640 ? 18.5 : 19.5;
+  let sw, sh, px, base, spread = false;
+  if (W >= 980 && H >= 560) {
+    // a book lying open: two pages side by side
+    spread = true; sh = Math.min(H - 48, 940);
+    const pw = Math.min(Math.floor((W - 170) / 2), Math.round(sh * 0.68), 600);
+    sw = pw * 2; px = pw < 480 ? 38 : 48; base = 18.5;
+  } else if (W < 700) { sw = W; sh = H; px = sw < 430 ? 24 : 34; base = sw < 430 ? 17.5 : 18.5; }
+  else { sh = Math.min(H - 48, 1040); sw = Math.min(W - 180, Math.round(sh * 0.7), 760); sw = Math.max(sw, Math.min(W - 40, 480)); px = sw < 640 ? 34 : 54; base = sw < 640 ? 18.5 : 19.5; }
+  const pt = 46, pb = 44;
   const fs = Math.round(base * Math.pow(1.12, prefs.fs) * 10) / 10;
-  const cw = sw - 2 * px, ch = sh - pt - pb, gap = 2 * px;
+  const cw = (spread ? sw / 2 : sw) - 2 * px, ch = sh - pt - pb, gap = 2 * px;
+  R.el.classList.toggle("spread", spread);
   const s = R.el.style;
   s.setProperty("--sw", sw + "px"); s.setProperty("--sh", sh + "px");
   s.setProperty("--pad-x", px + "px"); s.setProperty("--pad-t", pt + "px"); s.setProperty("--pad-b", pb + "px");
   s.setProperty("--cw", cw + "px"); s.setProperty("--ch", ch + "px"); s.setProperty("--gap", gap + "px"); s.setProperty("--fs", fs + "px");
-  R.size = {sw, sh, cw, ch, gap, step: cw + gap};
+  s.setProperty("--clipw", (spread ? 2 * cw + gap : cw) + "px");
+  R.size = {sw, sh, cw, ch, gap, step: cw + gap, spread, n: spread ? 2 : 1};
 }
 
 function makeNode() {
   const n = document.createElement("div");
   n.className = "pg";
-  n.innerHTML = '<div class="pg-head"><span></span></div><div class="pg-clip"><div class="pg-flow"></div></div><div class="pg-foot"></div>';
-  n.flow = n.querySelector(".pg-flow"); n.head = n.querySelector(".pg-head span"); n.foot = n.querySelector(".pg-foot");
+  n.innerHTML = '<div class="pg-head"><span class="hl"></span><span class="hr"></span></div><div class="pg-clip"><div class="pg-flow"></div></div><div class="pg-foot"><span class="fl"></span><span class="fr"></span></div>';
+  n.flow = n.querySelector(".pg-flow"); n.head = n.querySelector(".hr"); n.headL = n.querySelector(".hl");
+  n.foot = n.querySelector(".fr"); n.footL = n.querySelector(".fl");
   n.part = null; n.count = 1; n.page = 0;
   return n;
 }
@@ -184,17 +191,17 @@ function buildSeq(m) {
 }
 function seqHTML(item) {
   const m = R.m, b = buy(m.id);
-  const bb = b.live ? `<a class="b" href="${esc(b.href)}" target="_blank" rel="noopener">${b.label}</a>` : `<span class="b off">${b.label}</span>`;
-  if (item.kind === "cover") return Promise.resolve(`<div class="rr-cover"><img src="${esc(m.cover)}" alt="Cover of ${esc(fullTitle(m))}"></div>`);
+  if (item.kind === "cover") return Promise.resolve(`<div class="rr-spacer"></div><div class="rr-cover"><img src="${esc(m.cover)}" alt="Cover of ${esc(fullTitle(m))}"></div>`);
   if (item.kind === "gap") {
     const s = item.skipped, show = s.slice(0, 6);
     return Promise.resolve(`<div class="rr-gap"><img class="thumb" src="${esc(m.thumb)}" alt=""><div class="k">Not in the free sample</div><h3>In the full book</h3>
-      <ul>${show.map(t => `<li>${esc(t)}</li>`).join("")}${s.length > show.length ? `<li>and ${s.length - show.length} more</li>` : ""}</ul>${bb}
+      <ul>${show.map(t => `<li>${esc(t)}</li>`).join("")}${s.length > show.length ? `<li>and ${s.length - show.length} more</li>` : ""}</ul>
+      <p class="bt">${b.live ? "These are in the full ebook: Buy is at the top of the page." : "These are in the full ebook, " + esc(b.label.toLowerCase()) + "."}</p>
       <a class="nx" href="#" data-act="next">Keep reading the sample: ${esc(item.next)} ›</a></div>`);
   }
   if (item.kind === "end") {
     return Promise.resolve(`<div class="rr-gap"><img class="thumb" src="${esc(m.thumb)}" alt=""><div class="k">End of the free sample</div><h3>${esc(m.title)}</h3>
-      <p style="margin:0 auto 1em;max-width:22em;color:#6a6156">Thank you for reading. ${item.skipped.length ? `The full ebook goes on with ${item.skipped.length} more ${item.skipped.length > 1 ? "parts" : "part"}.` : ""}</p>${bb}
+      <p style="margin:0 auto 1em;max-width:22em;color:#6a6156">Thank you for reading. ${item.skipped.length ? `The full ebook goes on with ${item.skipped.length} more ${item.skipped.length > 1 ? "parts" : "part"}.` : ""} ${b.live ? "Buy is at the top of the page." : esc(b.label) + "."}</p>
       <a class="nx" href="#/b/${m.id}" data-act="toc">‹ Contents</a><a class="nx" href="#/" data-act="shelf" style="margin-top:.4em">Back to the shelf</a></div>`);
   }
   return getText(`books/${m.id}/p/${item.id}.html`);
@@ -219,14 +226,18 @@ async function render(n, idx) {
   if (imgs.length) await Promise.race([Promise.all(imgs.map(i => new Promise(r => { i.onload = i.onerror = r; }))), new Promise(r => setTimeout(r, 4000))]);
   n.key = key; n.idx = idx; n.part = item.id;
   n.head.textContent = item.kind === "cover" ? "" : item.kind === "part" ? item.t : fullTitle(R.m);
+  n.headL.textContent = item.kind === "cover" ? "" : R.m.title;
   n.count = measure(n);
   return n;
 }
 function place(n, p) {
-  p = Math.max(0, Math.min(p, n.count - 1));
+  const k = R.size.n;
+  p = Math.max(0, Math.min(p, n.count - 1)); p -= p % k;
   n.page = p;
   n.flow.style.transform = `translate3d(${-p * R.size.step}px,0,0)`;
-  n.foot.textContent = R.seq[n.idx].kind === "part" ? `${p + 1} / ${n.count}` : "";
+  const isPart = R.seq[n.idx].kind === "part";
+  if (k === 2) { n.footL.textContent = isPart ? p + 1 : ""; n.foot.textContent = isPart && p + 2 <= n.count ? p + 2 : ""; }
+  else { n.footL.textContent = ""; n.foot.textContent = isPart ? `${p + 1} / ${n.count}` : ""; }
   return p;
 }
 const curNode = () => R.nodes[R.cur], othNode = () => R.nodes[1 - R.cur];
@@ -237,6 +248,7 @@ function resetNode(n) {
 function showOnly(n) {
   R.nodes.forEach(x => { resetNode(x); x.style.visibility = x === n ? "visible" : "hidden"; x.style.zIndex = x === n ? 2 : 1; });
   R.fx.forEach(x => x.style.display = "none");
+  if (R.back) { R.back.style.transform = ""; setClip(R.back, "none"); }
 }
 
 async function openReader(id, partKey) {
@@ -263,10 +275,14 @@ async function openReader(id, partKey) {
     R.flapwrap = Object.assign(document.createElement("div"), {className: "flapwrap"});
     R.flap = Object.assign(document.createElement("div"), {className: "flap"});
     R.flapwrap.appendChild(R.flap);
+    R.back = makeNode(); R.back.classList.add("back");
+    R.back.shine = Object.assign(document.createElement("div"), {className: "pg-shine"});
+    R.back.appendChild(R.back.shine);
+    R.flapwrap.appendChild(R.back);
     R.sheet.append(R.shade, R.crease, R.flapwrap);
     R.fx = [R.shade, R.crease, R.flapwrap];
   }
-  R.nodes.forEach(n => n.key = null);
+  R.nodes.forEach(n => n.key = null); R.back.key = null;
   computeSize();
   // where to start
   let idx = 0, frac = 0, anchor = "";
@@ -284,7 +300,7 @@ async function openReader(id, partKey) {
   updateUI(); savePos(); prefetch();
   if (document.fonts && document.fonts.status !== "loaded") document.fonts.ready.then(() => relayout());
   const f = new URLSearchParams(location.search).get("fold"); // design check: a page held part-way through a curl
-  if (f) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => new Promise(r => setTimeout(r, 600))).then(() => prepare(1)).then(t => { if (t) curlAnim(t, 1).set(Math.max(0, Math.min(1, +f))); });
+  if (f) (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => new Promise(r => setTimeout(r, 600))).then(() => prepare(f < 0 ? -1 : 1)).then(t => { if (t) curlAnim(t, f < 0 ? -1 : 1).set(Math.min(1, Math.abs(+f))); });
   if (first) {
     R.el.classList.remove("calm");
     if (!LS.get("seenTip")) { toast("Swipe, or tap the edges of the page to turn it"); LS.set("seenTip", 1); }
@@ -299,7 +315,8 @@ function pageOf(n, anchor) {
   const el = n.flow.querySelector(`[data-id="${CSS.escape(anchor)}"]`);
   if (!el) return 0;
   const x = el.getBoundingClientRect().left - n.flow.getBoundingClientRect().left;
-  return Math.max(0, Math.floor((x + 2) / R.size.step));
+  const p = Math.max(0, Math.floor((x + 2) / R.size.step));
+  return p - p % R.size.n;
 }
 function savePos() {
   const n = curNode(), it = R.seq[R.idx];
@@ -320,22 +337,27 @@ function updateUI() {
 }
 
 /* ---------- turning ---------- */
-function hasNext() { return R.page < curNode().count - 1 || R.idx < R.seq.length - 1; }
+function hasNext() { return R.page + R.size.n <= curNode().count - 1 || R.idx < R.seq.length - 1; }
 function hasPrev() { return R.page > 0 || R.idx > 0; }
 async function prepare(dir) {
   const c = curNode(), o = othNode();
   let idx = R.idx, page;
-  if (dir > 0) { if (R.page < c.count - 1) page = R.page + 1; else { idx++; page = 0; } }
-  else { if (R.page > 0) page = R.page - 1; else { idx--; page = Infinity; } }
+  const k = R.size.n;
+  if (dir > 0) { if (R.page + k <= c.count - 1) page = R.page + k; else { idx++; page = 0; } }
+  else { if (R.page > 0) page = R.page - k; else { idx--; page = Infinity; } }
   if (idx < 0 || idx >= R.seq.length) return null;
   if (idx === R.idx) { o.flow.className = c.flow.className; if (o.key !== c.key) await render(o, idx); }
   else await render(o, idx);
-  return {node: o, idx, page: place(o, page)};
+  page = place(o, page);
+  if (R.size.spread && prefs.turn === "curl") { await render(R.back, idx); place(R.back, page); }
+  return {node: o, idx, page};
 }
 function commit(t) {
   R.cur = 1 - R.cur; R.idx = t.idx; R.page = t.page;
   showOnly(curNode());
   updateUI(); savePos(); prefetch();
+  const k = R.seq[R.idx].kind;
+  if (k === "gap" || k === "end") R.el.classList.remove("calm"); // so the Buy button shows
 }
 let turning = null;
 async function turn(dir) {
@@ -388,33 +410,36 @@ function slideAnim(t, dir) {
     o.style.transform = `translate3d(${dir * W * (1 - p)}px,0,0)`;
   }, ease);
 }
-/* page curl: the page folds along a line, its back shows, and it turns over */
+/* page curl and page flip: the page folds along a line, its back shows, and it turns over.
+   On a phone it is one page; on a wide screen the book lies open and the page flips across the spine. */
+const geo = () => R.size.spread ? {spine: R.size.sw / 2, pw: R.size.sw / 2} : {spine: 0, pw: R.size.sw};
 function curlAnim(t, dir, corner) {
-  const c = curNode(), o = t.node, {sw, sh} = R.size;
-  const leaf = dir > 0 ? c : o, under = dir > 0 ? o : c;
+  const c = curNode(), o = t.node, {sw, sh, spread} = R.size;
+  const rev = !spread && dir < 0;                       // a phone turning back: the earlier page unfolds over this one
+  const leaf = spread || dir > 0 ? c : o, under = leaf === c ? o : c;
+  [c, o].forEach(resetNode);
   under.style.visibility = "visible"; under.style.zIndex = 1;
   leaf.style.visibility = "visible"; leaf.style.zIndex = 3; leaf.classList.add("leaf");
   R.fx.forEach(x => x.style.display = "block");
-  const C = corner || {x: sw, y: sh * 0.97};
-  const path = p => { // p = 0 flat (leaf covers) … 1 fully turned
-    const lift = Math.sin(Math.PI * p) * sh * 0.12 * (C.y > sh / 2 ? 1 : -1);
-    return {x: sw - p * 2 * sw, y: C.y - lift};
+  R.flap.style.display = spread ? "none" : "block";
+  R.back.style.display = spread ? "block" : "none";
+  const left = spread && dir < 0;                       // an open book turning back lifts the left page
+  const C = corner || {x: left ? 0 : sw, y: sh * 0.97};
+  const E = {x: spread ? (left ? sw : 0) : -sw, y: C.y};
+  const path = q => {
+    const lift = Math.sin(Math.PI * q) * sh * 0.12 * (C.y > sh / 2 ? 1 : -1);
+    return {x: C.x + (E.x - C.x) * q, y: C.y - lift};
   };
-  const a = animator(p => {
-    const q = dir > 0 ? p : 1 - p;
-    setFold(leaf, constrain(path(q), C), C);
-  }, easeIO);
-  a.leaf = leaf; a.C = C; a.path = path;
+  const a = animator(p => { const q = rev ? 1 - p : p; fold(leaf, constrain(path(q), C), C, dir); }, easeIO);
+  Object.assign(a, {leaf, C, E, rev, qOf: P => Math.max(0, Math.min(1, (P.x - C.x) / (E.x - C.x)))});
   return a;
 }
 function constrain(P, C) {
-  const {sw, sh} = R.size;
-  const S = {x: 0, y: C.y > sh / 2 ? sh : 0}; // spine corner on the dragged side
-  const dx = P.x - S.x, dy = P.y - S.y, d = Math.hypot(dx, dy);
-  if (d > sw) { P = {x: S.x + dx / d * sw, y: S.y + dy / d * sw}; }
-  const S2 = {x: 0, y: C.y > sh / 2 ? 0 : sh}, R2 = Math.hypot(sw, sh);
-  const ex = P.x - S2.x, ey = P.y - S2.y, e = Math.hypot(ex, ey);
-  if (e > R2) P = {x: S2.x + ex / e * R2, y: S2.y + ey / e * R2};
+  const {sh} = R.size, g = geo(), sy = C.y > sh / 2 ? sh : 0;
+  let dx = P.x - g.spine, dy = P.y - sy, d = Math.hypot(dx, dy);       // the page stays fixed at the spine
+  if (d > g.pw) P = {x: g.spine + dx / d * g.pw, y: sy + dy / d * g.pw};
+  const R2 = Math.hypot(g.pw, sh); dx = P.x - g.spine; dy = P.y - (sh - sy); d = Math.hypot(dx, dy);
+  if (d > R2) P = {x: g.spine + dx / d * R2, y: sh - sy + dy / d * R2};
   return P;
 }
 function clipHalf(poly, M, n, sign) {
@@ -427,7 +452,9 @@ function clipHalf(poly, M, n, sign) {
   }
   return out;
 }
+const rectOf = (x0, x1) => [{x: x0, y: 0}, {x: x1, y: 0}, {x: x1, y: R.size.sh}, {x: x0, y: R.size.sh}];
 const polyCSS = pts => pts.length < 3 ? "polygon(0 0,0 0,0 0)" : `polygon(${pts.map(p => `${p.x.toFixed(1)}px ${p.y.toFixed(1)}px`).join(",")})`;
+const pathCSS = polys => `path("${polys.filter(p => p.length > 2).map(p => "M" + p.map(q => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join(" L") + " Z").join(" ")}")`;
 function grad(dir, M, stops) {
   const {sw: W, sh: H} = R.size;
   const ang = Math.atan2(dir.x, -dir.y) * 180 / Math.PI;
@@ -437,32 +464,41 @@ function grad(dir, M, stops) {
   return `linear-gradient(${ang.toFixed(2)}deg,${stops.map(([o, c]) => `${c} ${(s0 + o).toFixed(1)}px`).join(",")})`;
 }
 function setClip(el, v) { el.style.clipPath = v; el.style.webkitClipPath = v; }
-function setFold(leaf, P, C) {
-  const {sw, sh} = R.size;
+function fold(leaf, P, C, dir) {
+  const {sw, spread} = R.size, h = sw / 2;
   const vx = P.x - C.x, vy = P.y - C.y, len = Math.hypot(vx, vy);
-  const rect = [{x: 0, y: 0}, {x: sw, y: 0}, {x: sw, y: sh}, {x: 0, y: sh}];
   if (len < 0.5) { setClip(leaf, "none"); R.fx.forEach(x => x.style.visibility = "hidden"); return; }
   R.fx.forEach(x => x.style.visibility = "visible");
   const n = {x: vx / len, y: vy / len}, M = {x: (P.x + C.x) / 2, y: (P.y + C.y) / 2};
-  const V = clipHalf(rect, M, n, 1), L = clipHalf(rect, M, n, -1);
-  setClip(leaf, polyCSS(V));
-  const depth = Math.min(len / 2, 140);
+  const leafR = !spread ? rectOf(0, sw) : dir > 0 ? rectOf(h, sw) : rectOf(0, h);
+  const V = clipHalf(leafR, M, n, 1), L = clipHalf(leafR, M, n, -1);
+  // the turning page keeps what has not lifted yet; on an open book the facing page stays too
+  setClip(leaf, spread ? pathCSS([dir > 0 ? rectOf(0, h) : rectOf(h, sw), V]) : polyCSS(V));
+  const depth = Math.min(len / 2, 140), far = Math.max(60, len / 2);
   setClip(R.shade, polyCSS(L));
   R.shade.style.background = grad({x: -n.x, y: -n.y}, M, [[0, "rgba(0,0,0,.38)"], [Math.max(18, depth * .7), "rgba(0,0,0,.10)"], [Math.max(40, depth * 1.4), "rgba(0,0,0,0)"]]);
   setClip(R.crease, polyCSS(V));
   R.crease.style.background = grad(n, M, [[0, "rgba(0,0,0,.20)"], [Math.max(10, depth * .25), "rgba(0,0,0,0)"]]);
-  // the back of the page: the lifted part, mirrored across the fold line
-  // mirror across the fold, then squeeze toward the fold so the flap reads as a page
-  // curling over a roll rather than lying flat
+  // mirror the lifted part across the fold, squeezed toward the fold so it reads as a page bending over
+  const q = Math.min(1, len / (spread ? sw : 2 * sw));
+  const k = spread ? 1 - 0.14 * Math.sin(Math.PI * q) : 0.52;
   const d = {x: -n.y, y: n.x};
   const r11 = 2 * d.x * d.x - 1, r12 = 2 * d.x * d.y, r22 = 2 * d.y * d.y - 1;
-  const k = 0.52, s11 = 1 - (1 - k) * n.x * n.x, s12 = -(1 - k) * n.x * n.y, s22 = 1 - (1 - k) * n.y * n.y;
+  const s11 = 1 - (1 - k) * n.x * n.x, s12 = -(1 - k) * n.x * n.y, s22 = 1 - (1 - k) * n.y * n.y;
   const a = s11 * r11 + s12 * r12, b = s12 * r11 + s22 * r12, c = s11 * r12 + s12 * r22, e = s12 * r12 + s22 * r22;
-  const tx = M.x - (a * M.x + c * M.y), ty = M.y - (b * M.x + e * M.y);
-  R.flap.style.transform = `matrix(${a},${b},${c},${e},${tx},${ty})`;
-  setClip(R.flap, polyCSS(L));
-  const far = Math.max(60, len / 2);
-  R.flap.style.backgroundImage = grad({x: -n.x, y: -n.y}, M, [[0, "rgba(0,0,0,.22)"], [Math.max(5, far * .06), "rgba(255,255,255,.65)"], [far * .35, "rgba(255,255,255,.25)"], [far * .8, "rgba(0,0,0,.06)"], [far, "rgba(0,0,0,.16)"]]);
+  if (!spread) {
+    const tx = M.x - (a * M.x + c * M.y), ty = M.y - (b * M.x + e * M.y);
+    R.flap.style.transform = `matrix(${a},${b},${c},${e},${tx},${ty})`;
+    setClip(R.flap, polyCSS(L));
+    R.flap.style.backgroundImage = grad({x: -n.x, y: -n.y}, M, [[0, "rgba(0,0,0,.22)"], [Math.max(5, far * .06), "rgba(255,255,255,.65)"], [far * .35, "rgba(255,255,255,.25)"], [far * .8, "rgba(0,0,0,.06)"], [far, "rgba(0,0,0,.16)"]]);
+  } else {
+    // the back of the turning page is the next page, printed the right way round
+    const B = R.back, mir = p => ({x: sw - p.x, y: p.y});
+    setClip(B, polyCSS(L.map(mir)));
+    const tx = M.x + a * (sw - M.x) - c * M.y, ty = M.y + b * (sw - M.x) - e * M.y;
+    B.style.transform = `matrix(${-a},${-b},${c},${e},${tx},${ty})`;
+    B.shine.style.background = grad({x: n.x, y: -n.y}, mir(M), [[0, "rgba(0,0,0,.22)"], [Math.max(6, far * .05), "rgba(255,255,255,.32)"], [far * .45, "rgba(255,255,255,0)"], [far, "rgba(0,0,0,.10)"]]);
+  }
 }
 
 /* ---------- jumping (contents, links, slider): no animation ---------- */
@@ -478,7 +514,7 @@ async function relayout() {
   if (!R.open) return;
   const n = curNode(), frac = n.count > 1 ? R.page / (n.count - 1) : 0;
   computeSize();
-  R.nodes.forEach(x => x.key = null);
+  R.nodes.forEach(x => x.key = null); R.back.key = null;
   await render(n, R.idx);
   R.page = place(n, Math.round(frac * (n.count - 1)));
   showOnly(n); updateUI();
@@ -532,26 +568,28 @@ R.stage.addEventListener("pointermove", e => {
     if (dir > 0 ? !hasNext() : !hasPrev()) { drag = null; return; }
     drag.on = true; drag.dir = dir;
     try { R.stage.setPointerCapture(e.pointerId); } catch {}
-    R.el.classList.add("calm"); $("#rd-pop").hidden = true;
+    R.el.classList.add("calm"); $("#rd-pop").hidden = true; $("#rd-note").hidden = true;
     if (turning) turning.finish();
     drag.ready = prepare(dir).then(t => {
       if (!drag || !t) return;
       drag.tgt = t;
-      const sr = R.sheet.getBoundingClientRect();
-      const corner = {x: R.size.sw, y: (drag.y - sr.top) < R.size.sh / 2 ? R.size.sh * 0.03 : R.size.sh * 0.97};
+      const sr = R.sheet.getBoundingClientRect(), {sw, sh, spread} = R.size;
+      const top = (drag.y - sr.top) < sh / 2;
+      const corner = {x: spread && dir < 0 ? 0 : sw, y: top ? sh * 0.03 : sh * 0.97};
       drag.anim = prefs.turn === "curl" ? curlAnim(t, dir, corner) : slideAnim(t, dir);
-      drag.sr = sr;
+      drag.follow = prefs.turn === "curl" && (dir > 0 || spread);  // the corner follows the finger
     });
   }
   if (drag.anim) {
     const {sw} = R.size;
-    let p = Math.max(0, Math.min(1, (drag.dir > 0 ? -dx : dx) / (sw * (prefs.turn === "curl" ? 1.3 : 1))));
-    if (prefs.turn === "curl" && drag.dir > 0) {
-      // the corner follows the finger
-      const P = constrain({x: e.clientX - drag.sr.left, y: e.clientY - drag.sr.top}, drag.anim.C);
-      drag.anim.set(p); setFold(drag.anim.leaf, P, drag.anim.C);
-      drag.p = Math.max(0, Math.min(1, (R.size.sw - P.x) / (2 * R.size.sw)));
-    } else { drag.anim.set(p); drag.p = p; }
+    if (drag.follow) {
+      const C = drag.anim.C, P = constrain({x: C.x + dx * 1.15, y: C.y + dy * 0.7}, C);
+      fold(drag.anim.leaf, P, C, drag.dir);
+      drag.p = drag.anim.qOf(P);
+    } else {
+      const p = Math.max(0, Math.min(1, (drag.dir > 0 ? -dx : dx) / (sw * (prefs.turn === "curl" ? 1.3 : 1))));
+      drag.anim.set(p); drag.p = p;
+    }
     drag.v = dx / Math.max(1, performance.now() - drag.t);
   }
 });
@@ -574,17 +612,9 @@ async function endDrag(e) {
   if (!d.anim) return;
   const p = d.p || 0, fast = Math.abs(d.v || 0) > 0.45 && Math.sign(d.v) === -d.dir;
   const go = p > 0.22 || fast;
-  if (prefs.turn === "curl") {
-    // finish along the standard path from wherever the page is
-    const a = curlAnim(d.tgt, d.dir, d.anim.C);
-    const q = d.dir > 0 ? p : 1 - p;
-    turning = a;
-    if (d.dir > 0) await a.run(q, go ? 1 : 0, reduced ? 1 : 520);
-    else await a.run(1 - q, go ? 1 : 0, reduced ? 1 : 520);
-  } else {
-    turning = d.anim;
-    await d.anim.run(p, go ? 1 : 0, reduced ? 1 : 340);
-  }
+  const a = prefs.turn === "curl" ? curlAnim(d.tgt, d.dir, d.anim.C) : d.anim;
+  turning = a;
+  await a.run(p, go ? 1 : 0, reduced ? 1 : prefs.turn === "curl" ? 560 : 340);
   turning = null;
   if (go) commit(d.tgt); else showOnly(curNode());
 }
@@ -635,7 +665,7 @@ $("#rd-range").addEventListener("change", e => {
 $("#rd-pop").addEventListener("click", e => {
   const b = e.target.closest("button[data-v]"); if (!b) return;
   const k = b.parentElement.dataset.pref, v = b.dataset.v;
-  if (k === "turn") { prefs.turn = v; toast(v === "curl" ? "Page curl: swipe slowly to watch the page fold" : "Slide: pages glide side to side"); }
+  if (k === "turn") { prefs.turn = v; toast(v === "curl" ? "Page flip: swipe slowly and the page follows your finger" : "Slide: pages glide side to side"); }
   if (k === "fs") { prefs.fs = v === "0" ? 0 : Math.max(-2, Math.min(4, prefs.fs + Number(v))); relayout(); }
   if (k === "theme") { prefs.theme = v; applyTheme(); }
   savePrefs(); syncPrefsUI();

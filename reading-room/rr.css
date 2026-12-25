@@ -133,11 +133,11 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .pg::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
  background:linear-gradient(90deg,rgb(0 0 0/.07),transparent 3.5%,transparent 97%,rgb(0 0 0/.03))}
 @media(max-width:699px){.pg{border-radius:0}.pg::before{background:none}}
-.pg-head{position:absolute;left:var(--pad-x);right:var(--pad-x);top:0;height:var(--pad-t);display:flex;align-items:center;justify-content:center;font-family:"Oswald",sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a8073;white-space:nowrap;overflow:hidden}
+.pg-head{position:absolute;left:var(--pad-x);right:var(--pad-x);top:0;height:var(--pad-t);display:flex;align-items:center;justify-content:center;gap:calc(2 * var(--pad-x));font-family:"Oswald",sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a8073;white-space:nowrap;overflow:hidden}
 .pg-head span{overflow:hidden;text-overflow:ellipsis}
-.pg-foot{position:absolute;left:var(--pad-x);right:var(--pad-x);bottom:0;height:var(--pad-b);display:flex;align-items:center;justify-content:center;font-family:"Oswald",sans-serif;font-size:12px;letter-spacing:.12em;color:#8a8073}
-.pg-clip{position:absolute;left:var(--pad-x);top:var(--pad-t);width:var(--cw);height:var(--ch);overflow:hidden}
-.pg-flow{height:var(--ch);width:var(--cw);column-width:var(--cw);column-gap:var(--gap);column-fill:auto;-webkit-column-fill:auto;
+.pg-foot{position:absolute;left:var(--pad-x);right:var(--pad-x);bottom:0;height:var(--pad-b);display:flex;align-items:center;justify-content:center;gap:calc(2 * var(--pad-x));font-family:"Oswald",sans-serif;font-size:12px;letter-spacing:.12em;color:#8a8073}
+.pg-clip{position:absolute;left:var(--pad-x);top:var(--pad-t);width:var(--clipw,var(--cw));height:var(--ch);overflow:hidden}
+.pg-flow{height:var(--ch);width:var(--clipw,var(--cw));column-width:var(--cw);column-gap:var(--gap);column-fill:auto;-webkit-column-fill:auto;
  font-size:var(--fs);line-height:1.5;orphans:2;widows:2;transform:translate3d(0,0,0);will-change:transform}
 .pg-flow>*{margin:0}
 .pg-flow img{max-width:100%!important;max-height:calc(var(--ch) - 3.2em)!important;width:auto!important;height:auto!important;margin-left:auto!important;margin-right:auto!important;display:block}
@@ -202,3 +202,17 @@ html.rr-open,html.rr-open body{overflow:hidden;height:100%;overscroll-behavior:n
 .rd-note .rr-body>*{margin-top:0}
 .rd-note p:last-child{margin-bottom:0}
 .pg-flow .rr-gap img.thumb{width:4.8em!important;height:auto!important;max-height:none!important}
+
+/* one page or two: running heads and page numbers */
+.pg-head .hl,.pg-foot .fl{display:none}
+.pg-head span{flex:1;text-align:center}
+.rd.spread .pg-head .hl,.rd.spread .pg-foot .fl{display:block}
+.rd.spread .pg-foot span{flex:1;text-align:center}
+.rr-spacer{display:none}
+.rd.spread .pg-flow .rr-spacer{display:block;height:var(--ch);break-after:column;-webkit-column-break-after:always}
+/* the open book: a soft gutter down the spine */
+.rd.spread .pg::before{background:linear-gradient(90deg,rgb(0 0 0/.07),transparent 2.5%,transparent 44%,rgb(0 0 0/.05) 47.5%,rgb(0 0 0/.16) 50%,rgb(0 0 0/.05) 52.5%,transparent 56%,transparent 97.5%,rgb(0 0 0/.05))}
+.rd.spread .pg{border-radius:4px}
+.flapwrap .pg.back{transform-origin:0 0;visibility:visible;z-index:auto}
+.pg.back .pg-shine{position:absolute;inset:0;z-index:3;pointer-events:none}
+.rr-gap .bt{margin:.2em auto .4em;max-width:22em;color:#6a6156;font-size:.92em}

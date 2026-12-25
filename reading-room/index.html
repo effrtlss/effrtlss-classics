@@ -5,8 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reading room · effrtlss classics</title>
 <meta name="description" content="The effrtlss classics reading room: open any book on the shelf and read its opening pages free, page by page, right in your browser.">
-<!-- Preview: kept out of search engines until Joel approves the reading room. -->
-<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://effrtlss.one/reading-room/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="effrtlss classics">
+<meta property="og:title" content="Reading room · effrtlss classics">
+<meta property="og:description" content="Open any effrtlss classic and read its opening pages free, page by page, right in your browser.">
+<meta property="og:url" content="https://effrtlss.one/reading-room/">
+<meta property="og:image" content="https://effrtlss.one/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@effrtlss1">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -15,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+SC:wght@500;700&display=swap">
 <link rel="stylesheet" href="/site.css?v=2026-12-15g">
-<link rel="stylesheet" href="rr.css?v=6">
+<link rel="stylesheet" href="rr.css?v=7">
 <script src="/links.js?v=2026-12-25"></script>
 </head>
 <body>
@@ -27,7 +35,7 @@
    effrtlss classics
   </a>
   <nav aria-label="Pages">
-   <details class="menu"><summary>Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
+   <details class="menu"><summary>Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="/reading-room/" aria-current="page">Reading room</a><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
   </nav>
  </div>
 </header>
@@ -89,8 +97,8 @@
  </div>
  <div class="rd-pop" id="rd-pop" hidden>
   <div class="grp"><h4>Page turn</h4>
-   <div class="seg" data-pref="turn"><button data-v="slide">Slide<small>gentle glide</small></button><button data-v="curl">Page curl<small>like paper</small></button></div>
-   <p class="hint">Try both: swipe slowly to feel the difference.</p></div>
+   <div class="seg" data-pref="turn"><button data-v="curl">Page flip<small>like paper</small></button><button data-v="slide">Slide<small>gentle glide</small></button></div>
+   <p class="hint">Swipe slowly and the page follows your finger.</p></div>
   <div class="grp"><h4>Text size</h4>
    <div class="seg" data-pref="fs"><button data-v="-1" class="a1" aria-label="Smaller text">A−</button><button data-v="0" aria-label="Default text size">Default</button><button data-v="1" class="a2" aria-label="Larger text">A+</button></div></div>
   <div class="grp"><h4>Page</h4>
@@ -100,7 +108,7 @@
  <div class="rd-toast" id="rd-toast"></div>
 </div>
 
-<script src="rr.js?v=5"></script>
+<script src="rr.js?v=6"></script>
 <script>
 {
 const menus = [...document.querySelectorAll("nav details.menu")];
