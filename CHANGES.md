@@ -27,3 +27,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `how-we-work/effrtlss-global-ai-team-portfolio.pdf`: a web copy of "Joel DesArmo - AI team portfolio - MASTER.pdf" (Dec 23, 2026) with the signature image taken out. Everything else is the same as the master.
 - `index.html`: "How we work" added to the About menu. If `index.html` is copied from the artifact again, add this link back.
 - `sitemap.xml` and `llms.txt` list the new page.
+
+## 2026-12-24: Reminiscences Second Edition on sale
+
+- `links.js`: `rem-2` is now live with its Amazon page, https://www.amazon.com/dp/B0HXNBCQJ8
+- `index.html`: the first edition row and cover are off the Money, Markets & Speculation page (as with Stockbridge). The schema.org data and the `<noscript>` summary point to the new Amazon page.
+- `llms.txt` and `sitemap.xml` updated to match.
