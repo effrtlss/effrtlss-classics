@@ -37,3 +37,11 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 ## 2026-12-25: Explore Mohican described as a language resource
 
 - Joel asked that Explore Mohican be called "a free Mohican language resource", not a dictionary. Changed in `index.html` (the `<noscript>` summary, the Native Voices card and the footer), the footer of `how-we-work/index.html`, and `llms.txt`. If `index.html` is copied from the artifact again, carry this wording over.
+
+## 2026-12-25: Reading room (preview, not linked yet)
+
+- New folder `reading-room/` (https://effrtlss.one/reading-room/): a shelf of the effrtlss classics; each book opens at its contents and reads page by page (slide or page-curl turns, text size, night mode, remembers your place in this browser).
+- Only the free sample of each book is published: front matter, one or two chapters (or passages), a short taste of the back matter, "About This Edition" and "Also in". Locked chapters appear only as titles in the contents; their text is in no file. No epub is in the repository.
+- `noindex` on the page, and it is not in the menu, `sitemap.xml` or `llms.txt` until Joel approves it.
+- Buy buttons read `links.js`, so they update with the rest of the site.
+- Built by `build.py` in the project folder `effrtlss/reading-room/` from the finished epubs in Drive. The Dao De Jing Second Edition sample is still to come (its epub is over the Drive connector's 10 MB limit).

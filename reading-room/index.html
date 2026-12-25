@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reading room · effrtlss classics</title>
+<meta name="description" content="The effrtlss classics reading room: open any book on the shelf and read its opening pages free, page by page, right in your browser.">
+<!-- Preview: kept out of search engines until Joel approves the reading room. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f4efe6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="/site.css?v=2026-12-15g">
+<link rel="stylesheet" href="rr.css?v=1">
+<script src="/links.js?v=2026-12-25"></script>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="mark" href="/" aria-label="effrtlss classics, home">
+   <svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>
+   effrtlss classics
+  </a>
+  <nav aria-label="Pages">
+   <details class="menu"><summary>Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- the shelf -->
+<div id="v-shelf">
+ <section class="band rr-head" aria-labelledby="h-rr">
+  <div class="wrap">
+   <div>
+    <div class="crumb"><a href="/">‹ effrtlss classics</a></div>
+    <h1 id="h-rr" style="margin-top:14px">Reading room</h1>
+    <p class="note2">Open any book on the shelf and start reading, free.</p>
+    <p class="lede">Every effrtlss classic is here. Tap a cover to open it at its contents: the front of the book, a chapter or two and a taste of the back are free to read right on this page. The rest is in the full ebook.</p>
+   </div>
+   <div class="seal" aria-hidden="true"><b>读书</b>dú shū · to read books</div>
+  </div>
+  <div class="wrap" style="display:block">
+   <div class="rr-how">
+    <div><b>Turn the pages</b>Swipe, tap the edge of the page, or use the arrow keys.</div>
+    <div><b>Pick up where you left off</b>This browser remembers your page in every book.</div>
+    <div><b>Keep the whole book</b>Each book has a Buy on Amazon button for the full ebook.</div>
+   </div>
+  </div>
+ </section>
+ <section class="band" style="padding-top:0" aria-label="The shelf">
+  <div class="wrap" id="shelf"><p class="lede">Loading the shelf…</p></div>
+ </section>
+</div>
+
+<!-- one book: cover and contents -->
+<section class="band bkv" id="v-book" hidden aria-live="polite"></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 effrtlss global · Doing without doing.™</span>
+  <span>No cookies, no tracking. Your place in each book is kept only in this browser.</span>
+  <span>Also from effrtlss: <a href="https://mohican.effrtlss.one/">Explore Mohican</a>, a free Mohican language resource</span>
+ </div>
+</footer>
+
+<!-- the reader -->
+<div class="rd" id="reader" hidden role="dialog" aria-modal="true" aria-label="Reader">
+ <div class="rd-bar rd-top">
+  <button class="rd-ib" data-act="close" aria-label="Close the book and show its contents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="rd-ib" data-act="toc" aria-label="Contents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+  <div class="rd-ttl"><b id="rd-title"></b><span id="rd-sub"></span></div>
+  <a class="rd-buy" id="rd-buy" href="#" target="_blank" rel="noopener">Buy</a>
+  <button class="rd-ib" data-act="prefs" aria-label="Page turn, text size and theme" aria-expanded="false"><span style="font-family:var(--serif);font-size:19px">A<span style="font-size:14px">a</span></span></button>
+ </div>
+ <div class="rd-stage" id="rd-stage">
+  <button class="rd-nav" data-act="prev" aria-label="Previous page" style="left:max(16px,calc(50% - var(--sw) / 2 - 76px))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="rd-sheet" id="rd-sheet" aria-live="polite"></div>
+  <button class="rd-nav" data-act="next" aria-label="Next page" style="right:max(16px,calc(50% - var(--sw) / 2 - 76px))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+ </div>
+ <div class="rd-bar rd-bot">
+  <div class="rd-prog"><input type="range" id="rd-range" min="0" max="1000" value="0" aria-label="Where you are in the sample"><span id="rd-where"></span></div>
+ </div>
+ <div class="rd-pop" id="rd-pop" hidden>
+  <div class="grp"><h4>Page turn</h4>
+   <div class="seg" data-pref="turn"><button data-v="slide">Slide<small>gentle glide</small></button><button data-v="curl">Page curl<small>like paper</small></button></div>
+   <p class="hint">Try both: swipe slowly to feel the difference.</p></div>
+  <div class="grp"><h4>Text size</h4>
+   <div class="seg" data-pref="fs"><button data-v="-1" class="a1" aria-label="Smaller text">A−</button><button data-v="0" aria-label="Default text size">Default</button><button data-v="1" class="a2" aria-label="Larger text">A+</button></div></div>
+  <div class="grp"><h4>Page</h4>
+   <div class="seg" data-pref="theme"><button data-v="auto">Auto</button><button data-v="paper">Paper</button><button data-v="night">Night</button></div></div>
+ </div>
+ <div class="rd-toast" id="rd-toast"></div>
+</div>
+
+<script src="rr.js?v=1"></script>
+<script>
+{
+const menus = [...document.querySelectorAll("nav details.menu")];
+document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+}
+</script>
+</body>
+</html>
