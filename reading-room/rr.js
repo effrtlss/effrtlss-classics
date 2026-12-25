@@ -107,7 +107,8 @@ function tocRows(m, list, top) {
   let html = "", run = [];
   const flush = () => {
     if (!run.length) return;
-    const n = run.length, word = top ? (m.cn ? (n > 1 ? "chapters" : "chapter") : (n > 1 ? "parts" : "part")) : (n > 1 ? "passages" : "passage");
+    const n = run.length, chs = run.every(e => /^ch\d/.test(e.id));
+    const word = top ? (chs ? (n > 1 ? "chapters" : "chapter") : (n > 1 ? "parts" : "part")) : (n > 1 ? "passages" : "passage");
     html += run.map(e => `<li><div class="row lock">${LOCK_SVG}<span class="tt">${esc(e.t)}${e.k ? `<small>${e.k.length} passages</small>` : ""}</span></div></li>`).join("");
     html += `<li class="run-li" style="border-top:0"><div class="run"><span>${n} ${word} in the full book</span>${buyBtn(m.id, "btn solid")}</div></li>`;
     run = [];
@@ -201,8 +202,10 @@ function seqHTML(item) {
 function stripIds(root) { root.querySelectorAll("[id]").forEach(e => { e.dataset.id = e.id; e.removeAttribute("id"); }); }
 function measure(n) {
   const end = n.flow.querySelector(".pg-end"); if (!end) return 1;
-  const x = end.getBoundingClientRect().left - n.flow.getBoundingClientRect().left;
-  return Math.max(1, Math.floor((x + 2) / R.size.step) + 1);
+  const er = end.getBoundingClientRect(), fr = n.flow.getBoundingClientRect();
+  const col = Math.floor((er.left - fr.left + 2) / R.size.step);
+  // an end marker alone at the top of a new column means that column is empty
+  return Math.max(1, col > 0 && er.top - fr.top < 2 ? col : col + 1);
 }
 async function render(n, idx) {
   const item = R.seq[idx];
@@ -280,6 +283,8 @@ async function openReader(id, partKey) {
   showOnly(n);
   updateUI(); savePos(); prefetch();
   if (document.fonts && document.fonts.status !== "loaded") document.fonts.ready.then(() => relayout());
+  const f = new URLSearchParams(location.search).get("fold"); // design check: a page held part-way through a curl
+  if (f) prepare(1).then(t => { if (t) curlAnim(t, 1).set(Math.max(0, Math.min(1, +f))); });
   if (first) {
     R.el.classList.remove("calm");
     if (!LS.get("seenTip")) { toast("Swipe, or tap the edges of the page to turn it"); LS.set("seenTip", 1); }
@@ -351,7 +356,7 @@ function nudge(dir) {
 const ease = t => 1 - Math.pow(1 - t, 3);
 const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 function animator(set, curve) {
-  let raf = 0, resolve, from = 0, to = 1, t0 = 0, dur = 1, now = 0;
+  let raf = 0, resolve, from = 0, to = 1, t0 = 0, dur = 1, now = 0, guard = 0;
   const a = {
     done: null,
     set(p) { now = p; set(p); },
@@ -361,12 +366,13 @@ function animator(set, curve) {
       const step = ts => {
         const k = Math.min(1, (ts - t0) / dur);
         a.set(from + (to - from) * curve(k));
-        if (k < 1) raf = requestAnimationFrame(step); else { raf = 0; resolve(); }
+        if (k < 1) raf = requestAnimationFrame(step); else { raf = 0; clearTimeout(guard); resolve(); }
       };
       raf = requestAnimationFrame(step);
+      clearTimeout(guard); guard = setTimeout(() => a.finish(), dur + 300); // if frames are paused (background tab)
       return a.done;
     },
-    finish() { if (raf) { cancelAnimationFrame(raf); raf = 0; a.set(to); resolve && resolve(); } },
+    finish() { clearTimeout(guard); if (raf) { cancelAnimationFrame(raf); raf = 0; a.set(to); resolve && resolve(); } },
     get now() { return now; }
   };
   return a;
