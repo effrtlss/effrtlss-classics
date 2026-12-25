@@ -349,7 +349,7 @@ async function prepare(dir) {
   if (idx === R.idx) { o.flow.className = c.flow.className; if (o.key !== c.key) await render(o, idx); }
   else await render(o, idx);
   page = place(o, page);
-  if (R.size.spread && prefs.turn === "curl") { await render(R.back, idx); place(R.back, page); }
+  if (R.size.spread && prefs.turn === "curl") { await render(R.back, idx); R.back.count = o.count; place(R.back, page); } // measured while hidden, so take the count from its twin
   return {node: o, idx, page};
 }
 function commit(t) {
