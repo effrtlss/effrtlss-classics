@@ -25,9 +25,13 @@ const getJSON = u => cache.get(u) || (cache.set(u, fetch(u).then(r => { if (!r.o
 const getText = u => cache.get(u) || (cache.set(u, fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.text(); })), cache.get(u));
 const manifest = id => getJSON(`books/${id}/manifest.json`);
 
+/* A new edition that isn't on Amazon yet sells the edition that is. */
+const STANDIN = {"ddj-2": {id: "ddj-1", ed: "1st edition"}};
 function buy(id) {
-  const L = window.LINKS || {}, x = L[id];
-  if (x && x.status === "live") return {href: x.url || window.AUTHOR_PAGE || "https://www.amazon.com/author/effrtlss", label: "Buy on Amazon", live: true};
+  const L = window.LINKS || {}, x = L[id], AUTH = window.AUTHOR_PAGE || "https://www.amazon.com/author/effrtlss";
+  if (x && x.status === "live") return {href: x.url || AUTH, label: "Buy on Amazon", live: true};
+  const s = STANDIN[id], y = s && L[s.id];
+  if (y && y.status === "live") return {href: y.url || AUTH, label: `Buy the ${s.ed} on Amazon`, live: true, ed: s.ed};
   if (x && x.status === "review") return {label: "In review at Amazon", live: false};
   return {label: "Coming soon to Amazon", live: false};
 }
@@ -196,12 +200,12 @@ function seqHTML(item) {
     const s = item.skipped, show = s.slice(0, 6);
     return Promise.resolve(`<div class="rr-gap"><img class="thumb" src="${esc(m.thumb)}" alt=""><div class="k">Not in the free sample</div><h3>In the full book</h3>
       <ul>${show.map(t => `<li>${esc(t)}</li>`).join("")}${s.length > show.length ? `<li>and ${s.length - show.length} more</li>` : ""}</ul>
-      <p class="bt">${b.live ? "These are in the full ebook: Buy is at the top of the page." : "These are in the full ebook, " + esc(b.label.toLowerCase()) + "."}</p>
+      <p class="bt">${b.ed ? `These are in the full ebook. This edition is coming soon; the ${esc(b.ed)} is on Amazon now: Buy is at the top of the page.` : b.live ? "These are in the full ebook: Buy is at the top of the page." : "These are in the full ebook, " + esc(b.label.toLowerCase()) + "."}</p>
       <a class="nx" href="#" data-act="next">Keep reading the sample: ${esc(item.next)} ›</a></div>`);
   }
   if (item.kind === "end") {
     return Promise.resolve(`<div class="rr-gap"><img class="thumb" src="${esc(m.thumb)}" alt=""><div class="k">End of the free sample</div><h3>${esc(m.title)}</h3>
-      <p style="margin:0 auto 1em;max-width:22em;color:#6a6156">Thank you for reading. ${item.skipped.length ? `The full ebook goes on with ${item.skipped.length} more ${item.skipped.length > 1 ? "parts" : "part"}.` : ""} ${b.live ? "Buy is at the top of the page." : esc(b.label) + "."}</p>
+      <p style="margin:0 auto 1em;max-width:22em;color:#6a6156">Thank you for reading. ${item.skipped.length ? `The full ebook goes on with ${item.skipped.length} more ${item.skipped.length > 1 ? "parts" : "part"}.` : ""} ${b.ed ? `This edition is coming soon; the ${esc(b.ed)} is on Amazon now: Buy is at the top of the page.` : b.live ? "Buy is at the top of the page." : esc(b.label) + "."}</p>
       <a class="nx" href="#/b/${m.id}" data-act="toc">‹ Contents</a><a class="nx" href="#/" data-act="shelf" style="margin-top:.4em">Back to the shelf</a></div>`);
   }
   return getText(`books/${m.id}/p/${item.id}.html`);
@@ -265,7 +269,7 @@ async function openReader(id, partKey) {
   applyTheme(); syncPrefsUI();
   $("#rd-title").textContent = m.title; $("#rd-sub").textContent = m.vol;
   const b = buy(id), bt = $("#rd-buy");
-  if (b.live) { bt.href = b.href; bt.textContent = "Buy"; bt.classList.remove("off"); bt.removeAttribute("aria-disabled"); bt.setAttribute("aria-label", "Buy on Amazon"); }
+  if (b.live) { bt.href = b.href; bt.textContent = "Buy"; bt.classList.remove("off"); bt.removeAttribute("aria-disabled"); bt.setAttribute("aria-label", b.label); }
   else { bt.removeAttribute("href"); bt.textContent = "Soon"; bt.classList.add("off"); bt.setAttribute("aria-disabled", "true"); bt.setAttribute("aria-label", b.label); }
   if (!R.nodes.length) {
     R.nodes = [makeNode(), makeNode()];
