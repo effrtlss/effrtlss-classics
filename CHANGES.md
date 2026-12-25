@@ -52,3 +52,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - The reading room page is open to search engines now (no more noindex) and is in `sitemap.xml` and `llms.txt`.
 - One Buy button per book: the contents list and the in-between pages no longer repeat it; the reader's top bar has it, and the in-between and end pages bring that bar into view.
 - Page flip is the default turn. On wide screens the book lies open as two pages and the page flips across the spine, with the next page printed on its back. Slide stays in the Aa menu.
+- Later the same day: Joel found the page flip jarring, so Slide is the default turn again (Page flip stays in the Aa menu), and swiping no longer lets iPhone Safari bounce the whole screen.

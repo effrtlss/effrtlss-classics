@@ -134,8 +134,8 @@ const R = {
   el: $("#reader"), sheet: $("#rd-sheet"), stage: $("#rd-stage"),
   m: null, seq: [], idx: 0, page: 0, nodes: [], cur: 0, size: null, busy: null, open: false
 };
-const prefs = Object.assign({turn: "curl", fs: 0, theme: "auto"}, LS.get("prefs2", {}));
-const savePrefs = () => LS.set("prefs2", prefs);
+const prefs = Object.assign({turn: "slide", fs: 0, theme: "auto"}, LS.get("prefs3", {}));
+const savePrefs = () => LS.set("prefs3", prefs);
 
 function applyTheme() {
   const night = prefs.theme === "night" || (prefs.theme === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
@@ -619,6 +619,8 @@ async function endDrag(e) {
   if (go) commit(d.tgt); else showOnly(curNode());
 }
 R.stage.addEventListener("pointerup", endDrag);
+// keep iPhone Safari from bouncing the whole screen while a page is swiped
+R.stage.addEventListener("touchmove", e => { if (e.touches.length === 1) e.preventDefault(); }, {passive: false});
 R.stage.addEventListener("pointercancel", endDrag);
 
 R.el.addEventListener("click", e => {
