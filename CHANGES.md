@@ -33,3 +33,7 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `links.js`: `rem-2` is now live with its Amazon page, https://www.amazon.com/dp/B0HXNBCQJ8
 - `index.html`: the first edition row and cover are off the Money, Markets & Speculation page (as with Stockbridge). The schema.org data and the `<noscript>` summary point to the new Amazon page.
 - `llms.txt` and `sitemap.xml` updated to match.
+
+## 2026-12-25: Explore Mohican described as a language resource
+
+- Joel asked that Explore Mohican be called "a free Mohican language resource", not a dictionary. Changed in `index.html` (the `<noscript>` summary, the Native Voices card and the footer), the footer of `how-we-work/index.html`, and `llms.txt`. If `index.html` is copied from the artifact again, carry this wording over.
