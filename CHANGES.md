@@ -87,3 +87,7 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - The lookup links to them: "Open its page" on every entry, "Full entry" on the chengyu of the week, and Copy link copies the page address. The lookup also opens straight to a search (`/chengyu/?q=心`) or a theme (`/chengyu/?theme=...`), which the pages use for their character and theme links.
 - Everything needed to rebuild is in `tools/chengyu/` (the chengyu master, the build and its inputs) with a README. One command rebuilds the data, the pages and the sitemap entries with plain Python 3, so the site can be rebuilt anywhere and moved to any static host.
 
+## 2026-12-27: The recipe
+
+- Joel asked for the site's recipe to be written down so it can be rebuilt anywhere. `REBUILD.md` at the top of the repository lists each section, what it is made from, how to rebuild it and how to move hosts (copy the files, repoint the Porkbun DNS). The reading room's build script now also lives here, in `tools/reading-room/`, beside `tools/chengyu/`.
+
