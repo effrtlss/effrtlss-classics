@@ -1,5 +1,7 @@
 # effrtlss.one: the recipe
 
+The site is called effrtlss ONE. effrtlss classics is the book imprint and the home page section.
+
 How every part of effrtlss.one is made, how to rebuild it, and how to move it to another host. The whole site is plain static files: no server code, no database, nothing that runs on a schedule. Anything that can serve files at the root of a domain can host it.
 
 Updated December 27, 2026.

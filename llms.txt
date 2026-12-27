@@ -1,4 +1,4 @@
-# effrtlss classics
+# effrtlss ONE
 
 > effrtlss classics takes great public-domain books and makes them into beautifully designed ebooks, with help built in wherever a modern reader needs it: glosses, notes that open where you are reading, maps, glossaries and a Who's Who. All titles are DRM-free and sold on Amazon.
 
@@ -16,7 +16,7 @@ The Chinese editions are vibe translated by Joel DesArmo with Claude AI, credite
 
 ## Links
 
-- [effrtlss classics home](https://effrtlss.one/)
+- [effrtlss ONE home](https://effrtlss.one/)
 - [Reading room](https://effrtlss.one/reading-room/): read the opening pages of every effrtlss classic free, page by page, in the browser
 - [Chengyu](https://effrtlss.one/chengyu/): every chengyu from the effrtlss classics, word by word, searchable in plain English, characters or pinyin, with a chengyu of the week
 - [How we work](https://effrtlss.one/how-we-work/): how effrtlss global runs as a single-person organization fully staffed by AIs, with a downloadable portfolio

@@ -47,7 +47,7 @@ let SHELF = [];
 async function showShelf() {
   closeReader(true);
   $("#v-book").hidden = true; $("#v-shelf").hidden = false;
-  document.title = "Reading room · effrtlss classics";
+  document.title = "Reading room · effrtlss ONE";
   if (!SHELF.length) {
     try { SHELF = await getJSON("books/shelf.json"); }
     catch { $("#shelf").innerHTML = '<p class="lede">The shelf could not be loaded. Please try again in a moment.</p>'; return; }
@@ -80,7 +80,7 @@ async function showBook(id) {
   try { m = await manifest(id); } catch { location.hash = "#/"; return; }
   $("#v-shelf").hidden = true;
   const v = $("#v-book"); v.hidden = false;
-  document.title = `${m.title} · Reading room · effrtlss classics`;
+  document.title = `${m.title} · Reading room · effrtlss ONE`;
   const pos = LS.get("pos:" + id);
   const pct = Math.round(m.pct || 0);
   const side = `<div class="bk-side">

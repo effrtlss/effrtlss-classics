@@ -81,7 +81,7 @@ def page(e, data, books, prev_e, next_e, nav, footer, related):
     themes = "".join(f'<a href="/chengyu/?theme={quote(t)}">{e_(t)}</a>' for t in e["th"])
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": z, "alternateName": py,
           "description": (en + (". " + e["m"] if mean_differs else "")).strip(), "inLanguage": "zh-Hans", "url": url(z),
-          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Explore Chengyu · effrtlss classics", "url": SITE + "/chengyu/"}}
+          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Explore Chengyu · effrtlss ONE", "url": SITE + "/chengyu/"}}
     def pn_card(x, cls, label, rel):
         if not x:
             return '<span></span>'
@@ -101,7 +101,7 @@ def page(e, data, books, prev_e, next_e, nav, footer, related):
 <link rel="canonical" href="{url(z)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="effrtlss classics">
+<meta property="og:site_name" content="effrtlss ONE">
 <meta property="og:title" content="{e_(z)} · {e_(py)}">
 <meta property="og:description" content="{e_(desc)}">
 <meta property="og:url" content="{url(z)}">
