@@ -82,9 +82,14 @@ def page(e, data, books, prev_e, next_e, nav, footer, related):
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": z, "alternateName": py,
           "description": (en + (". " + e["m"] if mean_differs else "")).strip(), "inLanguage": "zh-Hans", "url": url(z),
           "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Explore Chengyu · effrtlss classics", "url": SITE + "/chengyu/"}}
-    nav_pn = (f'<a class="lk" href="{url(prev_e["zh"], False)}" rel="prev">‹ <span lang="zh-Hans">{e_(prev_e["zh"])}</span></a>' if prev_e else "<span></span>") + \
-             f'<a class="lk" href="/chengyu/">All chengyu</a>' + \
-             (f'<a class="lk" href="{url(next_e["zh"], False)}" rel="next"><span lang="zh-Hans">{e_(next_e["zh"])}</span> ›</a>' if next_e else "<span></span>")
+    def pn_card(x, cls, label, rel):
+        if not x:
+            return '<span></span>'
+        return (f'<a class="pc {cls}" href="{url(x["zh"], False)}" rel="{rel}">'
+                f'<span class="pl">{label}</span><span class="pz" lang="zh-Hans">{e_(x["zh"])}</span>'
+                f'<span class="pp">{e_(x["py"])}</span><span class="pe">{e_(x.get("en") or x["m"])}</span></a>')
+    nav_pn = pn_card(prev_e, "pv", "‹ Previous", "prev") + pn_card(next_e, "nx", "Next ›", "next") + \
+             '<a class="lk all" href="/chengyu/">All chengyu</a>'
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>

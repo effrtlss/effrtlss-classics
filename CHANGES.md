@@ -1,5 +1,7 @@
 # Changes
 
+## 2026-12-27: chengyu pages show pinyin and English on Previous and Next.
+
 ## 2026-12-16: ready for search engines
 
 Joel asked for both sites to be set up so search engines can find them. Added on top of the copy of the effrtlss classics artifact:
