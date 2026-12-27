@@ -35,7 +35,7 @@ Explore Chengyu (Python 3, nothing to install):
 
 Reading room (needs beautifulsoup4 and pillow, and the unpacked epubs):
 
-    python3 tools/reading-room/build.py SRC reading-room/books
+    python3 tools/reading-room/build.py SRC reading-room/books covers
 
 ## Moving to another host
 
