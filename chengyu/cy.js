@@ -128,6 +128,7 @@ function il(e, big) {
   return `<div class="il${big ? " big" : ""}${k > 4 ? " long" : ""}" lang="zh-Hans">${cols}</div>`;
 }
 const natural = e => e.en || "";
+const pageUrl = (z, full) => (full ? "https://effrtlss.one" : SITE) + "/chengyu/" + encodeURIComponent([...z].filter(c => HAN.test(c)).join("")) + "/";
 const meanDiffers = e => e.m && e.m.replace(/[.:;]\s*$/, "") !== natural(e).replace(/[.:;]\s*$/, "");
 
 /* ---------------------------------------------------------- week card */
@@ -146,7 +147,7 @@ function showWeek() {
   $("#wk-story").textContent = s.y || "";
   $("#wk-src").innerHTML = `From <b>${esc(ref(s))}${s.st ? " · " + esc(s.st) : ""}</b> in <i>${esc(bookTitle(s.b))}</i>`;
   const r = readLink(s);
-  $("#wk-acts").innerHTML = `<button type="button" class="lk ac" data-show="${esc(e.zh)}">Full entry</button>` +
+  $("#wk-acts").innerHTML = `<a class="lk ac" href="${esc(pageUrl(e.zh))}"${EXT}>Full entry</a>` +
     (s.y && s.y.length > 220 ? `<button type="button" class="lk" data-more="wk-story">Whole story</button>` : "") +
     (r ? `<a class="lk" href="${esc(r.href)}"${EXT}>${esc(r.text)}</a>` : "");
 }
@@ -176,7 +177,7 @@ function card(e) {
     <h4>${e.src.length > 1 ? "Where it appears" : "Where it comes from"}</h4>${srcs}
     ${e.th.length ? `<h4>Themes</h4><div class="tags">${e.th.map(t => `<button type="button" data-theme="${esc(t)}">${esc(t)}</button>`).join("")}</div>` : ""}
     ${rel.length ? `<h4>Shares a character</h4><div class="rel">${rel.map(x => `<button type="button" data-show="${esc(x.zh)}"><span class="rz" lang="zh-Hans">${[...x.zh].map(c => cs.has(c) ? `<b>${esc(c)}</b>` : esc(c)).join("")}</span><span class="rp">${esc(x.py)}</span><span class="re">${esc(natural(x) || x.m)}</span></button>`).join("")}</div>` : ""}
-    <p class="acts"><button type="button" class="lk" data-copy="${esc(e.zh)}">Copy link</button></p></div>`;
+    <p class="acts"><a class="lk ac" href="${esc(pageUrl(e.zh))}"${EXT}>Open its page</a><button type="button" class="lk" data-copy="${esc(e.zh)}">Copy link</button></p></div>`;
 }
 
 /* ---------------------------------------------------------- find (like Explore Mohican's Phrases page) */
@@ -367,7 +368,7 @@ document.addEventListener("click", ev => {
   if (m) { const s = document.getElementById(m.dataset.more); s.classList.toggle("clamp"); m.textContent = s.classList.contains("clamp") ? "Whole story" : "Shorter"; return; }
   const cp = t.closest("[data-copy]");
   if (cp) {
-    const url = "https://effrtlss.one/chengyu/#/c/" + encodeURIComponent(cp.dataset.copy);
+    const url = pageUrl(cp.dataset.copy, true);
     navigator.clipboard.writeText(url).then(() => toast("Link copied"), () => toast(url));
   }
 });
@@ -379,6 +380,9 @@ document.addEventListener("change", e => { if (e.target.id === "pgsel") { st.pag
 $("#book").addEventListener("change", e => { st.book = e.target.value; st.page = 0; drawThemes(); drawBrowse(); });
 addEventListener("hashchange", route);
 function route() {
+  const qp = new URLSearchParams(location.search);
+  if (qp.get("q") && !location.hash) { const q = qp.get("q").slice(0, 120); $("#q").value = q; $("#qx").hidden = false; showFind(q); go($("#find-h")); }
+  if (qp.get("theme") && DATA.themes.some(t => t.t === qp.get("theme")) && !location.hash) { st.theme = qp.get("theme"); st.page = 0; drawThemes(); drawBrowse(); go($("#br-h")); }
   const m = location.hash.match(/^#\/c\/(.+)$/);
   if (!m) return;
   let z; try { z = decodeURIComponent(m[1]); } catch { return; }

@@ -1,0 +1,19528 @@
+{
+"boxes": {
+"ddj-2": [
+{
+"zh": "玄之又玄",
+"c": [
+"玄",
+"之",
+"又",
+"玄"
+],
+"p": [
+"xuán",
+"zhī",
+"yòu",
+"xuán"
+],
+"g": [
+"mysterious",
+"[it]",
+"again",
+"mysterious"
+],
+"en": "Mysterious upon mysterious",
+"sec": "1"
+},
+{
+"zh": "功成不居",
+"c": [
+"功",
+"成",
+"不",
+"居"
+],
+"p": [
+"gōng",
+"chéng",
+"bù",
+"jū"
+],
+"g": [
+"merit",
+"complete",
+"not",
+"dwell"
+],
+"en": "To accomplish something great and not claim the credit. It is high praise for a modest achiever.",
+"sec": "2"
+},
+{
+"zh": "无为而治",
+"c": [
+"无",
+"为",
+"而",
+"治"
+],
+"p": [
+"wú",
+"wéi",
+"ér",
+"zhì"
+],
+"g": [
+"no",
+"action",
+"and",
+"govern"
+],
+"en": "To govern by not interfering, letting things find their own order. It describes a light-handed style of leadership, in a state, a company or a family.",
+"sec": "3"
+},
+{
+"zh": "和光同尘",
+"c": [
+"和",
+"光",
+"同",
+"尘"
+],
+"p": [
+"hé",
+"guāng",
+"tóng",
+"chén"
+],
+"g": [
+"soften",
+"light",
+"join",
+"dust"
+],
+"en": "To soften one's brilliance and mingle with ordinary people; to be modest and not stand apart. It can also, more critically, mean going along with the crowd.",
+"sec": "4"
+},
+{
+"zh": "多言数穷",
+"c": [
+"多",
+"言",
+"数",
+"穷"
+],
+"p": [
+"duō",
+"yán",
+"shuò",
+"qióng"
+],
+"g": [
+"many",
+"words",
+"quickly",
+"exhausted"
+],
+"en": "The more you talk, the sooner you run out of things to say, or into trouble. A warning against talking too much.",
+"sec": "5"
+},
+{
+"zh": "用之不竭",
+"c": [
+"用",
+"之",
+"不",
+"竭"
+],
+"p": [
+"yòng",
+"zhī",
+"bù",
+"jié"
+],
+"g": [
+"use",
+"it",
+"not",
+"exhausted"
+],
+"en": "Inexhaustible; however much you use it, it never runs out. Often paired with 取之不尽, \"take from it without end.\"",
+"sec": "6"
+},
+{
+"zh": "天长地久",
+"c": [
+"天",
+"长",
+"地",
+"久"
+],
+"p": [
+"tiān",
+"cháng",
+"dì",
+"jiǔ"
+],
+"g": [
+"heaven",
+"long",
+"earth",
+"lasting"
+],
+"en": "As long as heaven and earth",
+"sec": "7"
+},
+{
+"zh": "上善若水",
+"c": [
+"上",
+"善",
+"若",
+"水"
+],
+"p": [
+"shàng",
+"shàn",
+"ruò",
+"shuǐ"
+],
+"g": [
+"highest",
+"good",
+"like",
+"water"
+],
+"en": "The highest goodness is like water",
+"sec": "8"
+},
+{
+"zh": "功成身退",
+"c": [
+"功",
+"成",
+"身",
+"退"
+],
+"p": [
+"gōng",
+"chéng",
+"shēn",
+"tuì"
+],
+"g": [
+"merit",
+"complete",
+"self",
+"withdraw"
+],
+"en": "To withdraw once your work is done, retiring at the height of success instead of clinging to position.",
+"sec": "9"
+},
+{
+"zh": "返璞归真",
+"c": [
+"返",
+"璞",
+"归",
+"真"
+],
+"p": [
+"fǎn",
+"pú",
+"guī",
+"zhēn"
+],
+"g": [
+"return",
+"uncarved jade",
+"return",
+"true"
+],
+"en": "To return to one's original simplicity and genuineness, shedding artifice and display.",
+"sec": "10"
+},
+{
+"zh": "虚位以待",
+"c": [
+"虚",
+"位",
+"以",
+"待"
+],
+"p": [
+"xū",
+"wèi",
+"yǐ",
+"dài"
+],
+"g": [
+"empty",
+"seat",
+"to",
+"await"
+],
+"en": "To keep a place open for the right person; to leave a space empty and wait for someone worthy to fill it.",
+"sec": "11"
+},
+{
+"zh": "目迷五色",
+"c": [
+"目",
+"迷",
+"五",
+"色"
+],
+"p": [
+"mù",
+"mí",
+"wǔ",
+"sè"
+],
+"g": [
+"eye",
+"lost",
+"five",
+"colors"
+],
+"en": "The eye dazzled by too many colors",
+"sec": "12"
+},
+{
+"zh": "宠辱不惊",
+"c": [
+"宠",
+"辱",
+"不",
+"惊"
+],
+"p": [
+"chǒng",
+"rǔ",
+"bù",
+"jīng"
+],
+"g": [
+"favor",
+"disgrace",
+"not",
+"alarmed"
+],
+"en": "Unmoved by favor or disgrace; calm and steady whether praised or criticized.",
+"sec": "13"
+},
+{
+"zh": "视而不见",
+"c": [
+"视",
+"而",
+"不",
+"见"
+],
+"p": [
+"shì",
+"ér",
+"bù",
+"jiàn"
+],
+"g": [
+"look",
+"yet",
+"not",
+"see"
+],
+"en": "To look but not see; to overlook something right in front of you, often deliberately.",
+"sec": "14"
+},
+{
+"zh": "虚怀若谷",
+"c": [
+"虚",
+"怀",
+"若",
+"谷"
+],
+"p": [
+"xū",
+"huái",
+"ruò",
+"gǔ"
+],
+"g": [
+"empty",
+"bosom",
+"like",
+"valley"
+],
+"en": "To have a mind as open as a valley",
+"sec": "15"
+},
+{
+"zh": "归根结底",
+"c": [
+"归",
+"根",
+"结",
+"底"
+],
+"p": [
+"guī",
+"gēn",
+"jié",
+"dǐ"
+],
+"g": [
+"return",
+"root",
+"tie",
+"bottom"
+],
+"en": "In the final analysis; when all is said and done; at root.",
+"sec": "16"
+},
+{
+"zh": "自然而然",
+"c": [
+"自",
+"然",
+"而",
+"然"
+],
+"p": [
+"zì",
+"rán",
+"ér",
+"rán"
+],
+"g": [
+"self",
+"so",
+"and",
+"so"
+],
+"en": "Naturally, of its own accord, without effort or forcing.",
+"sec": "17"
+},
+{
+"zh": "舍本逐末",
+"c": [
+"舍",
+"本",
+"逐",
+"末"
+],
+"p": [
+"shě",
+"běn",
+"zhú",
+"mò"
+],
+"g": [
+"abandon",
+"root",
+"chase",
+"branch tip"
+],
+"en": "To abandon the essential and pursue the trivial; to fix symptoms while ignoring causes.",
+"sec": "18"
+},
+{
+"zh": "见素抱朴",
+"c": [
+"见",
+"素",
+"抱",
+"朴"
+],
+"p": [
+"xiàn",
+"sù",
+"bào",
+"pǔ"
+],
+"g": [
+"show",
+"plain silk",
+"embrace",
+"uncarved wood"
+],
+"en": "To show one's plain nature and hold to simplicity; to live without pretense or ornament.",
+"sec": "19"
+},
+{
+"zh": "大智若愚",
+"c": [
+"大",
+"智",
+"若",
+"愚"
+],
+"p": [
+"dà",
+"zhì",
+"ruò",
+"yú"
+],
+"g": [
+"great",
+"wisdom",
+"seems",
+"foolish"
+],
+"en": "A truly wise person may appear foolish; real wisdom does not show off.",
+"sec": "20"
+},
+{
+"zh": "若隐若现",
+"c": [
+"若",
+"隐",
+"若",
+"现"
+],
+"p": [
+"ruò",
+"yǐn",
+"ruò",
+"xiàn"
+],
+"g": [
+"as if",
+"hidden",
+"as if",
+"visible"
+],
+"en": "Now hidden, now visible; faintly seen, half there and half not.",
+"sec": "21"
+},
+{
+"zh": "委曲求全",
+"c": [
+"委",
+"曲",
+"求",
+"全"
+],
+"p": [
+"wěi",
+"qū",
+"qiú",
+"quán"
+],
+"g": [
+"bend",
+"crooked",
+"seek",
+"whole"
+],
+"en": "To bend or compromise in order to preserve the whole; to accept a smaller loss for the sake of a larger good.",
+"sec": "22"
+},
+{
+"zh": "暴风骤雨",
+"c": [
+"暴",
+"风",
+"骤",
+"雨"
+],
+"p": [
+"bào",
+"fēng",
+"zhòu",
+"yǔ"
+],
+"g": [
+"violent",
+"wind",
+"sudden",
+"rain"
+],
+"en": "A violent storm; figuratively, a fierce but sudden upheaval, like a sharp scolding or a revolution.",
+"sec": "23"
+},
+{
+"zh": "自以为是",
+"c": [
+"自",
+"以",
+"为",
+"是"
+],
+"p": [
+"zì",
+"yǐ",
+"wéi",
+"shì"
+],
+"g": [
+"self",
+"consider",
+"as",
+"right"
+],
+"en": "To think oneself always right; opinionated, self-righteous, unwilling to listen.",
+"sec": "24"
+},
+{
+"zh": "道法自然",
+"c": [
+"道",
+"法",
+"自",
+"然"
+],
+"p": [
+"dào",
+"fǎ",
+"zì",
+"rán"
+],
+"g": [
+"way",
+"follow",
+"self",
+"so"
+],
+"en": "The Way follows what is natural; act in accordance with nature rather than against it.",
+"sec": "25"
+},
+{
+"zh": "轻举妄动",
+"c": [
+"轻",
+"举",
+"妄",
+"动"
+],
+"p": [
+"qīng",
+"jǔ",
+"wàng",
+"dòng"
+],
+"g": [
+"light",
+"raise",
+"rash",
+"move"
+],
+"en": "To act rashly and thoughtlessly; to make reckless moves.",
+"sec": "26"
+},
+{
+"zh": "人尽其才",
+"c": [
+"人",
+"尽",
+"其",
+"才"
+],
+"p": [
+"rén",
+"jìn",
+"qí",
+"cái"
+],
+"g": [
+"person",
+"fully use",
+"their",
+"talent"
+],
+"en": "Every person's talents are put to full use; no one is wasted.",
+"sec": "27"
+},
+{
+"zh": "知白守黑",
+"c": [
+"知",
+"白",
+"守",
+"黑"
+],
+"p": [
+"zhī",
+"bái",
+"shǒu",
+"hēi"
+],
+"g": [
+"know",
+"white",
+"keep",
+"black"
+],
+"en": "To know the bright and active side of things but keep to the humble and receptive one; to understand well but stay low-key.",
+"sec": "28"
+},
+{
+"zh": "去泰去甚",
+"c": [
+"去",
+"泰",
+"去",
+"甚"
+],
+"p": [
+"qù",
+"tài",
+"qù",
+"shèn"
+],
+"g": [
+"remove",
+"excess",
+"remove",
+"extreme"
+],
+"en": "To avoid extremes and excess; to act with moderation.",
+"sec": "29"
+},
+{
+"zh": "穷兵黩武",
+"c": [
+"穷",
+"兵",
+"黩",
+"武"
+],
+"p": [
+"qióng",
+"bīng",
+"dú",
+"wǔ"
+],
+"g": [
+"exhaust",
+"troops",
+"abuse",
+"military"
+],
+"en": "To use up all one's armed forces in endless war; to be recklessly warlike.",
+"sec": "30"
+},
+{
+"zh": "偃武修文",
+"c": [
+"偃",
+"武",
+"修",
+"文"
+],
+"p": [
+"yǎn",
+"wǔ",
+"xiū",
+"wén"
+],
+"g": [
+"lay down",
+"military",
+"cultivate",
+"civil"
+],
+"en": "To put away weapons and promote culture and learning; to turn from war to peace.",
+"sec": "31"
+},
+{
+"zh": "知止不殆",
+"c": [
+"知",
+"止",
+"不",
+"殆"
+],
+"p": [
+"zhī",
+"zhǐ",
+"bù",
+"dài"
+],
+"g": [
+"know",
+"stop",
+"not",
+"danger"
+],
+"en": "Knowing when to stop keeps you out of danger.",
+"sec": "32"
+},
+{
+"zh": "自知之明",
+"c": [
+"自",
+"知",
+"之",
+"明"
+],
+"p": [
+"zì",
+"zhī",
+"zhī",
+"míng"
+],
+"g": [
+"self",
+"know",
+"['s]",
+"clarity"
+],
+"en": "The wisdom of knowing oneself, especially one's own limits.",
+"sec": "33"
+},
+{
+"zh": "无远弗届",
+"c": [
+"无",
+"远",
+"弗",
+"届"
+],
+"p": [
+"wú",
+"yuǎn",
+"fú",
+"jiè"
+],
+"g": [
+"no",
+"far",
+"not",
+"reach"
+],
+"en": "No place is too far for it to reach; an influence that spreads everywhere.",
+"sec": "34"
+},
+{
+"zh": "淡泊明志",
+"c": [
+"淡",
+"泊",
+"明",
+"志"
+],
+"p": [
+"dàn",
+"bó",
+"míng",
+"zhì"
+],
+"g": [
+"plain",
+"modest",
+"clarify",
+"aim"
+],
+"en": "To live simply and without greed in order to keep one's purpose clear.",
+"sec": "35"
+},
+{
+"zh": "欲取姑予",
+"c": [
+"欲",
+"取",
+"姑",
+"予"
+],
+"p": [
+"yù",
+"qǔ",
+"gū",
+"yǔ"
+],
+"g": [
+"want",
+"take",
+"for now",
+"give"
+],
+"en": "To get something, first give something; to give in order to receive. Sometimes neutral or wise, sometimes a description of strategic baiting.",
+"sec": "36"
+},
+{
+"zh": "清静无为",
+"c": [
+"清",
+"静",
+"无",
+"为"
+],
+"p": [
+"qīng",
+"jìng",
+"wú",
+"wéi"
+],
+"g": [
+"clear",
+"still",
+"no",
+"action"
+],
+"en": "Pure, tranquil and free of forcing; a calm, simple way of living or governing.",
+"sec": "37"
+},
+{
+"zh": "华而不实",
+"c": [
+"华",
+"而",
+"不",
+"实"
+],
+"p": [
+"huá",
+"ér",
+"bù",
+"shí"
+],
+"g": [
+"flower",
+"yet",
+"not",
+"fruit"
+],
+"en": "Flowers but no fruit",
+"sec": "38"
+},
+{
+"zh": "孤家寡人",
+"c": [
+"孤",
+"家",
+"寡",
+"人"
+],
+"p": [
+"gū",
+"jiā",
+"guǎ",
+"rén"
+],
+"g": [
+"lone",
+"house",
+"few virtue",
+"person"
+],
+"en": "Originally the humble words a ruler used for himself; today, someone left all alone, cut off from friends and support.",
+"sec": "39"
+},
+{
+"zh": "物极必反",
+"c": [
+"物",
+"极",
+"必",
+"反"
+],
+"p": [
+"wù",
+"jí",
+"bì",
+"fǎn"
+],
+"g": [
+"things",
+"extreme",
+"surely",
+"reverse"
+],
+"en": "When things reach an extreme, they turn into their opposite.",
+"sec": "40"
+},
+{
+"zh": "大器晚成",
+"c": [
+"大",
+"器",
+"晚",
+"成"
+],
+"p": [
+"dà",
+"qì",
+"wǎn",
+"chéng"
+],
+"g": [
+"great",
+"vessel",
+"late",
+"complete"
+],
+"en": "Great talents mature late; a late bloomer. Used to encourage people whose success has not yet come.",
+"sec": "41"
+},
+{
+"zh": "负阴抱阳",
+"c": [
+"负",
+"阴",
+"抱",
+"阳"
+],
+"p": [
+"fù",
+"yīn",
+"bào",
+"yáng"
+],
+"g": [
+"carry",
+"yin",
+"embrace",
+"yang"
+],
+"en": "To carry yin and embrace yang",
+"sec": "42"
+},
+{
+"zh": "水滴石穿",
+"c": [
+"水",
+"滴",
+"石",
+"穿"
+],
+"p": [
+"shuǐ",
+"dī",
+"shí",
+"chuān"
+],
+"g": [
+"water",
+"drip",
+"stone",
+"pierce"
+],
+"en": "Dripping water wears through stone",
+"sec": "43"
+},
+{
+"zh": "知足常乐",
+"c": [
+"知",
+"足",
+"常",
+"乐"
+],
+"p": [
+"zhī",
+"zú",
+"cháng",
+"lè"
+],
+"g": [
+"know",
+"enough",
+"always",
+"happy"
+],
+"en": "Contentment brings lasting happiness; those who know when they have enough are always happy.",
+"sec": "44"
+},
+{
+"zh": "大巧若拙",
+"c": [
+"大",
+"巧",
+"若",
+"拙"
+],
+"p": [
+"dà",
+"qiǎo",
+"ruò",
+"zhuō"
+],
+"g": [
+"great",
+"skill",
+"seems",
+"clumsy"
+],
+"en": "The greatest skill looks clumsy; true mastery is so natural it seems artless.",
+"sec": "45"
+},
+{
+"zh": "欲壑难填",
+"c": [
+"欲",
+"壑",
+"难",
+"填"
+],
+"p": [
+"yù",
+"hè",
+"nán",
+"tián"
+],
+"g": [
+"desire",
+"ravine",
+"hard",
+"fill"
+],
+"en": "The valley of desire is hard to fill; greed is endless.",
+"sec": "46"
+},
+{
+"zh": "足不出户",
+"c": [
+"足",
+"不",
+"出",
+"户"
+],
+"p": [
+"zú",
+"bù",
+"chū",
+"hù"
+],
+"g": [
+"foot",
+"not",
+"leave",
+"door"
+],
+"en": "Not setting foot outside the door; staying at home.",
+"sec": "47"
+},
+{
+"zh": "庖丁解牛",
+"c": [
+"庖",
+"丁",
+"解",
+"牛"
+],
+"p": [
+"páo",
+"dīng",
+"jiě",
+"niú"
+],
+"g": [
+"cook",
+"Ding",
+"carve",
+"ox"
+],
+"en": "Effortless mastery that comes from deep understanding and long practice.",
+"sec": "48"
+},
+{
+"zh": "一视同仁",
+"c": [
+"一",
+"视",
+"同",
+"仁"
+],
+"p": [
+"yī",
+"shì",
+"tóng",
+"rén"
+],
+"g": [
+"one",
+"look",
+"same",
+"kindness"
+],
+"en": "To treat everyone equally, without favoritism.",
+"sec": "49"
+},
+{
+"zh": "出生入死",
+"c": [
+"出",
+"生",
+"入",
+"死"
+],
+"p": [
+"chū",
+"shēng",
+"rù",
+"sǐ"
+],
+"g": [
+"come out",
+"life",
+"enter",
+"death"
+],
+"en": "Today",
+"sec": "50"
+},
+{
+"zh": "春风化雨",
+"c": [
+"春",
+"风",
+"化",
+"雨"
+],
+"p": [
+"chūn",
+"fēng",
+"huà",
+"yǔ"
+],
+"g": [
+"spring",
+"wind",
+"transforming",
+"rain"
+],
+"en": "Gentle, nurturing teaching that helps others grow, like spring wind and rain.",
+"sec": "51"
+},
+{
+"zh": "见微知著",
+"c": [
+"见",
+"微",
+"知",
+"著"
+],
+"p": [
+"jiàn",
+"wēi",
+"zhī",
+"zhù"
+],
+"g": [
+"see",
+"small",
+"know",
+"obvious"
+],
+"en": "To see the small sign and know what it will become; to foresee great things from small clues.",
+"sec": "52"
+},
+{
+"zh": "酒池肉林",
+"c": [
+"酒",
+"池",
+"肉",
+"林"
+],
+"p": [
+"jiǔ",
+"chí",
+"ròu",
+"lín"
+],
+"g": [
+"wine",
+"pool",
+"meat",
+"forest"
+],
+"en": "A lake of wine and a forest of meat",
+"sec": "53"
+},
+{
+"zh": "修身齐家",
+"c": [
+"修",
+"身",
+"齐",
+"家"
+],
+"p": [
+"xiū",
+"shēn",
+"qí",
+"jiā"
+],
+"g": [
+"cultivate",
+"self",
+"order",
+"family"
+],
+"en": "Cultivate yourself and bring order to your family",
+"sec": "54"
+},
+{
+"zh": "赤子之心",
+"c": [
+"赤",
+"子",
+"之",
+"心"
+],
+"p": [
+"chì",
+"zǐ",
+"zhī",
+"xīn"
+],
+"g": [
+"red",
+"child",
+"['s]",
+"heart"
+],
+"en": "The heart of a newborn",
+"sec": "55"
+},
+{
+"zh": "大辩若讷",
+"c": [
+"大",
+"辩",
+"若",
+"讷"
+],
+"p": [
+"dà",
+"biàn",
+"ruò",
+"nè"
+],
+"g": [
+"great",
+"eloquence",
+"seems",
+"halting"
+],
+"en": "The truly eloquent seem slow of speech; real wisdom has no need to show off with words.",
+"sec": "56"
+},
+{
+"zh": "约法三章",
+"c": [
+"约",
+"法",
+"三",
+"章"
+],
+"p": [
+"yuē",
+"fǎ",
+"sān",
+"zhāng"
+],
+"g": [
+"agree",
+"law",
+"three",
+"articles"
+],
+"en": "To agree on a few simple rules; a short, clear set of terms.",
+"sec": "57"
+},
+{
+"zh": "塞翁失马",
+"c": [
+"塞",
+"翁",
+"失",
+"马"
+],
+"p": [
+"sài",
+"wēng",
+"shī",
+"mǎ"
+],
+"g": [
+"frontier",
+"old man",
+"lose",
+"horse"
+],
+"en": "The old man at the frontier lost his horse",
+"sec": "58"
+},
+{
+"zh": "根深蒂固",
+"c": [
+"根",
+"深",
+"蒂",
+"固"
+],
+"p": [
+"gēn",
+"shēn",
+"dì",
+"gù"
+],
+"g": [
+"root",
+"deep",
+"stem",
+"firm"
+],
+"en": "Deeply rooted and firmly established; hard to change or remove.",
+"sec": "59"
+},
+{
+"zh": "若烹小鲜",
+"c": [
+"若",
+"烹",
+"小",
+"鲜"
+],
+"p": [
+"ruò",
+"pēng",
+"xiǎo",
+"xiān"
+],
+"g": [
+"like",
+"cook",
+"small",
+"fish"
+],
+"en": "Govern as you would cook a small fish",
+"sec": "60"
+},
+{
+"zh": "礼贤下士",
+"c": [
+"礼",
+"贤",
+"下",
+"士"
+],
+"p": [
+"lǐ",
+"xián",
+"xià",
+"shì"
+],
+"g": [
+"honor",
+"worthy",
+"lower to",
+"scholar"
+],
+"en": "To treat capable people with respect and humility, even when far above them in rank.",
+"sec": "61"
+},
+{
+"zh": "浪子回头",
+"c": [
+"浪",
+"子",
+"回",
+"头"
+],
+"p": [
+"làng",
+"zǐ",
+"huí",
+"tóu"
+],
+"g": [
+"wandering",
+"son",
+"turn",
+"head"
+],
+"en": "The prodigal returns",
+"sec": "62"
+},
+{
+"zh": "以德报怨",
+"c": [
+"以",
+"德",
+"报",
+"怨"
+],
+"p": [
+"yǐ",
+"dé",
+"bào",
+"yuàn"
+],
+"g": [
+"with",
+"virtue",
+"repay",
+"resentment"
+],
+"en": "To repay a wrong with kindness; to meet hostility with goodness.",
+"sec": "63"
+},
+{
+"zh": "揠苗助长",
+"c": [
+"揠",
+"苗",
+"助",
+"长"
+],
+"p": [
+"yà",
+"miáo",
+"zhù",
+"zhǎng"
+],
+"g": [
+"pull up",
+"sprouts",
+"help",
+"grow"
+],
+"en": "To pull up seedlings to help them grow",
+"sec": "64"
+},
+{
+"zh": "机关算尽",
+"c": [
+"机",
+"关",
+"算",
+"尽"
+],
+"p": [
+"jī",
+"guān",
+"suàn",
+"jìn"
+],
+"g": [
+"scheme",
+"devices",
+"calculate",
+"exhaust"
+],
+"en": "To use every trick and scheme, usually only to be undone by one's own cleverness.",
+"sec": "65"
+},
+{
+"zh": "百川归海",
+"c": [
+"百",
+"川",
+"归",
+"海"
+],
+"p": [
+"bǎi",
+"chuān",
+"guī",
+"hǎi"
+],
+"g": [
+"hundred",
+"rivers",
+"return",
+"sea"
+],
+"en": "All rivers flow to the sea",
+"sec": "66"
+},
+{
+"zh": "克勤克俭",
+"c": [
+"克",
+"勤",
+"克",
+"俭"
+],
+"p": [
+"kè",
+"qín",
+"kè",
+"jiǎn"
+],
+"g": [
+"able",
+"diligent",
+"able",
+"thrifty"
+],
+"en": "Both hardworking and thrifty; diligent at work and frugal at home.",
+"sec": "67"
+},
+{
+"zh": "兵不血刃",
+"c": [
+"兵",
+"不",
+"血",
+"刃"
+],
+"p": [
+"bīng",
+"bù",
+"xuè",
+"rèn"
+],
+"g": [
+"weapons",
+"not",
+"blood",
+"blade"
+],
+"en": "To win without bloodying a blade",
+"sec": "68"
+},
+{
+"zh": "哀兵必胜",
+"c": [
+"哀",
+"兵",
+"必",
+"胜"
+],
+"p": [
+"āi",
+"bīng",
+"bì",
+"shèng"
+],
+"g": [
+"grieving",
+"army",
+"surely",
+"win"
+],
+"en": "An army fighting in grief and righteous anger will win; those fighting with their backs to the wall fight hardest.",
+"sec": "69"
+},
+{
+"zh": "被褐怀玉",
+"c": [
+"被",
+"褐",
+"怀",
+"玉"
+],
+"p": [
+"pī",
+"hè",
+"huái",
+"yù"
+],
+"g": [
+"wear",
+"coarse cloth",
+"hold",
+"jade"
+],
+"en": "Coarse clothes, jade within",
+"sec": "70"
+},
+{
+"zh": "不懂装懂",
+"c": [
+"不",
+"懂",
+"装",
+"懂"
+],
+"p": [
+"bù",
+"dǒng",
+"zhuāng",
+"dǒng"
+],
+"g": [
+"not",
+"understand",
+"pretend",
+"understand"
+],
+"en": "To pretend to understand what you don't.",
+"sec": "71"
+},
+{
+"zh": "官逼民反",
+"c": [
+"官",
+"逼",
+"民",
+"反"
+],
+"p": [
+"guān",
+"bī",
+"mín",
+"fǎn"
+],
+"g": [
+"officials",
+"force",
+"people",
+"rebel"
+],
+"en": "When officials oppress the people, the people are driven to revolt.",
+"sec": "72"
+},
+{
+"zh": "天网恢恢",
+"c": [
+"天",
+"网",
+"恢",
+"恢"
+],
+"p": [
+"tiān",
+"wǎng",
+"huī",
+"huī"
+],
+"g": [
+"heaven",
+"net",
+"vast",
+"vast"
+],
+"en": "Heaven's net is vast",
+"sec": "73"
+},
+{
+"zh": "草菅人命",
+"c": [
+"草",
+"菅",
+"人",
+"命"
+],
+"p": [
+"cǎo",
+"jiān",
+"rén",
+"mìng"
+],
+"g": [
+"grass",
+"reed",
+"human",
+"life"
+],
+"en": "To treat human life like weeds; to kill or let people die carelessly.",
+"sec": "74"
+},
+{
+"zh": "苛政猛于虎",
+"c": [
+"苛",
+"政",
+"猛",
+"于",
+"虎"
+],
+"p": [
+"kē",
+"zhèng",
+"měng",
+"yú",
+"hǔ"
+],
+"g": [
+"harsh",
+"government",
+"fiercer",
+"than",
+"tiger"
+],
+"en": "Harsh government is fiercer than a tiger.",
+"sec": "75"
+},
+{
+"zh": "齿亡舌存",
+"c": [
+"齿",
+"亡",
+"舌",
+"存"
+],
+"p": [
+"chǐ",
+"wáng",
+"shé",
+"cún"
+],
+"g": [
+"teeth",
+"gone",
+"tongue",
+"remain"
+],
+"en": "The teeth fall out, but the tongue remains",
+"sec": "76"
+},
+{
+"zh": "劫富济贫",
+"c": [
+"劫",
+"富",
+"济",
+"贫"
+],
+"p": [
+"jié",
+"fù",
+"jì",
+"pín"
+],
+"g": [
+"rob",
+"rich",
+"aid",
+"poor"
+],
+"en": "To take from the rich and give to the poor.",
+"sec": "77"
+},
+{
+"zh": "以柔克刚",
+"c": [
+"以",
+"柔",
+"克",
+"刚"
+],
+"p": [
+"yǐ",
+"róu",
+"kè",
+"gāng"
+],
+"g": [
+"with",
+"soft",
+"overcome",
+"hard"
+],
+"en": "To overcome hardness with softness; to defeat force with gentleness and flexibility.",
+"sec": "78"
+},
+{
+"zh": "冤冤相报",
+"c": [
+"冤",
+"冤",
+"相",
+"报"
+],
+"p": [
+"yuān",
+"yuān",
+"xiāng",
+"bào"
+],
+"g": [
+"grievance",
+"grievance",
+"mutual",
+"repay"
+],
+"en": "Revenge answered with revenge, without end.",
+"sec": "79"
+},
+{
+"zh": "鸡犬相闻",
+"c": [
+"鸡",
+"犬",
+"相",
+"闻"
+],
+"p": [
+"jī",
+"quǎn",
+"xiāng",
+"wén"
+],
+"g": [
+"chickens",
+"dogs",
+"mutual",
+"hear"
+],
+"en": "Roosters and dogs can be heard from one village to the next",
+"sec": "80"
+},
+{
+"zh": "良药苦口",
+"c": [
+"良",
+"药",
+"苦",
+"口"
+],
+"p": [
+"liáng",
+"yào",
+"kǔ",
+"kǒu"
+],
+"g": [
+"good",
+"medicine",
+"bitter",
+"mouth"
+],
+"en": "Good medicine tastes bitter",
+"sec": "81"
+}
+],
+"lz-1": [
+{
+"zh": "生生不息",
+"c": [
+"生",
+"生",
+"不",
+"息"
+],
+"p": [
+"shēng",
+"shēng",
+"bù",
+"xī"
+],
+"g": [
+"life",
+"life",
+"not",
+"cease"
+],
+"en": "Life giving birth to life without end",
+"sec": "1.1"
+},
+{
+"zh": "开天辟地",
+"c": [
+"开",
+"天",
+"辟",
+"地"
+],
+"p": [
+"kāi",
+"tiān",
+"pì",
+"dì"
+],
+"g": [
+"open",
+"heaven",
+"split",
+"earth"
+],
+"en": "Separating heaven from earth",
+"sec": "1.2"
+},
+{
+"zh": "各有所长",
+"c": [
+"各",
+"有",
+"所",
+"长"
+],
+"p": [
+"gè",
+"yǒu",
+"suǒ",
+"cháng"
+],
+"g": [
+"each",
+"have",
+"[what]",
+"strong"
+],
+"en": "Each has its own strengths",
+"sec": "1.3"
+},
+{
+"zh": "死生有命",
+"c": [
+"死",
+"生",
+"有",
+"命"
+],
+"p": [
+"sǐ",
+"shēng",
+"yǒu",
+"mìng"
+],
+"g": [
+"death",
+"life",
+"have",
+"fate"
+],
+"en": "Life and death are a matter of fate",
+"sec": "1.4"
+},
+{
+"zh": "千变万化",
+"c": [
+"千",
+"变",
+"万",
+"化"
+],
+"p": [
+"qiān",
+"biàn",
+"wàn",
+"huà"
+],
+"g": [
+"thousand",
+"changes",
+"ten thousand",
+"transformations"
+],
+"en": "A thousand changes and ten thousand transformations",
+"sec": "1.5"
+},
+{
+"zh": "叶落归根",
+"c": [
+"叶",
+"落",
+"归",
+"根"
+],
+"p": [
+"yè",
+"luò",
+"guī",
+"gēn"
+],
+"g": [
+"leaves",
+"fall",
+"return",
+"roots"
+],
+"en": "Fallen leaves return to the roots",
+"sec": "1.6"
+},
+{
+"zh": "赤子之心",
+"c": [
+"赤",
+"子",
+"之",
+"心"
+],
+"p": [
+"chì",
+"zǐ",
+"zhī",
+"xīn"
+],
+"g": [
+"red",
+"child",
+"['s]",
+"heart"
+],
+"en": "The heart of a newborn child",
+"sec": "1.7"
+},
+{
+"zh": "知足常乐",
+"c": [
+"知",
+"足",
+"常",
+"乐"
+],
+"p": [
+"zhī",
+"zú",
+"cháng",
+"lè"
+],
+"g": [
+"know",
+"enough",
+"always",
+"happy"
+],
+"en": "Be content with what you have and you will always be happy.",
+"sec": "1.8"
+},
+{
+"zh": "视死如归",
+"c": [
+"视",
+"死",
+"如",
+"归"
+],
+"p": [
+"shì",
+"sǐ",
+"rú",
+"guī"
+],
+"g": [
+"see",
+"death",
+"as",
+"returning home"
+],
+"en": "To look on death as going home",
+"sec": "1.9"
+},
+{
+"zh": "死而后已",
+"c": [
+"死",
+"而",
+"后",
+"已"
+],
+"p": [
+"sǐ",
+"ér",
+"hòu",
+"yǐ"
+],
+"g": [
+"die",
+"and",
+"after",
+"stop"
+],
+"en": "To keep going until death and only then stop",
+"sec": "1.10"
+},
+{
+"zh": "虚怀若谷",
+"c": [
+"虚",
+"怀",
+"若",
+"谷"
+],
+"p": [
+"xū",
+"huái",
+"ruò",
+"gǔ"
+],
+"g": [
+"empty",
+"heart",
+"like",
+"valley"
+],
+"en": "A mind as open and empty as a valley",
+"sec": "1.11"
+},
+{
+"zh": "潜移默化",
+"c": [
+"潜",
+"移",
+"默",
+"化"
+],
+"p": [
+"qián",
+"yí",
+"mò",
+"huà"
+],
+"g": [
+"hidden",
+"shift",
+"silent",
+"change"
+],
+"en": "Hidden shifts and silent changes",
+"sec": "1.12"
+},
+{
+"zh": "杞人忧天",
+"c": [
+"杞",
+"人",
+"忧",
+"天"
+],
+"p": [
+"qǐ",
+"rén",
+"yōu",
+"tiān"
+],
+"g": [
+"Qi",
+"person",
+"worries",
+"sky"
+],
+"en": "The man of Qi worries about the sky",
+"sec": "1.13"
+},
+{
+"zh": "身不由己",
+"c": [
+"身",
+"不",
+"由",
+"己"
+],
+"p": [
+"shēn",
+"bù",
+"yóu",
+"jǐ"
+],
+"g": [
+"body",
+"not",
+"follow",
+"self"
+],
+"en": "The body does not follow one’s own will",
+"sec": "1.14"
+},
+{
+"zh": "盗亦有道",
+"c": [
+"盗",
+"亦",
+"有",
+"道"
+],
+"p": [
+"dào",
+"yì",
+"yǒu",
+"dào"
+],
+"g": [
+"robbers",
+"also",
+"have",
+"way"
+],
+"en": "Even thieves have their Way",
+"sec": "1.15"
+},
+{
+"zh": "无为而治",
+"c": [
+"无",
+"为",
+"而",
+"治"
+],
+"p": [
+"wú",
+"wéi",
+"ér",
+"zhì"
+],
+"g": [
+"no",
+"doing",
+"and",
+"governed"
+],
+"en": "To govern by not-doing",
+"sec": "2.1"
+},
+{
+"zh": "餐风饮露",
+"c": [
+"餐",
+"风",
+"饮",
+"露"
+],
+"p": [
+"cān",
+"fēng",
+"yǐn",
+"lù"
+],
+"g": [
+"eat",
+"wind",
+"drink",
+"dew"
+],
+"en": "To eat the wind and drink the dew",
+"sec": "2.2"
+},
+{
+"zh": "乘风破浪",
+"c": [
+"乘",
+"风",
+"破",
+"浪"
+],
+"p": [
+"chéng",
+"fēng",
+"pò",
+"làng"
+],
+"g": [
+"ride",
+"wind",
+"break",
+"waves"
+],
+"en": "To ride the wind and break through the waves",
+"sec": "2.3"
+},
+{
+"zh": "全神贯注",
+"c": [
+"全",
+"神",
+"贯",
+"注"
+],
+"p": [
+"quán",
+"shén",
+"guàn",
+"zhù"
+],
+"g": [
+"whole",
+"spirit",
+"through",
+"pour"
+],
+"en": "The whole spirit poured into one thing",
+"sec": "2.4"
+},
+{
+"zh": "百步穿杨",
+"c": [
+"百",
+"步",
+"穿",
+"杨"
+],
+"p": [
+"bǎi",
+"bù",
+"chuān",
+"yáng"
+],
+"g": [
+"hundred",
+"paces",
+"pierce",
+"willow"
+],
+"en": "To hit a willow leaf from a hundred paces",
+"sec": "2.5"
+},
+{
+"zh": "金石为开",
+"c": [
+"金",
+"石",
+"为",
+"开"
+],
+"p": [
+"jīn",
+"shí",
+"wéi",
+"kāi"
+],
+"g": [
+"metal",
+"stone",
+"become",
+"open"
+],
+"en": "Even metal and stone will open",
+"sec": "2.6"
+},
+{
+"zh": "养虎遗患",
+"c": [
+"养",
+"虎",
+"遗",
+"患"
+],
+"p": [
+"yǎng",
+"hǔ",
+"yí",
+"huàn"
+],
+"g": [
+"raise",
+"tiger",
+"leave",
+"trouble"
+],
+"en": "To raise a tiger is to leave trouble for oneself",
+"sec": "2.7"
+},
+{
+"zh": "熟能生巧",
+"c": [
+"熟",
+"能",
+"生",
+"巧"
+],
+"p": [
+"shú",
+"néng",
+"shēng",
+"qiǎo"
+],
+"g": [
+"familiar",
+"can",
+"produce",
+"skill"
+],
+"en": "Familiarity breeds skill",
+"sec": "2.8"
+},
+{
+"zh": "随遇而安",
+"c": [
+"随",
+"遇",
+"而",
+"安"
+],
+"p": [
+"suí",
+"yù",
+"ér",
+"ān"
+],
+"g": [
+"follow",
+"meet",
+"and",
+"at ease"
+],
+"en": "To be at ease wherever one finds oneself",
+"sec": "2.9"
+},
+{
+"zh": "用志不分",
+"c": [
+"用",
+"志",
+"不",
+"分"
+],
+"p": [
+"yòng",
+"zhì",
+"bù",
+"fēn"
+],
+"g": [
+"use",
+"will",
+"not",
+"divided"
+],
+"en": "Using the will without dividing it",
+"sec": "2.10"
+},
+{
+"zh": "鸥鹭忘机",
+"c": [
+"鸥",
+"鹭",
+"忘",
+"机"
+],
+"p": [
+"ōu",
+"lù",
+"wàng",
+"jī"
+],
+"g": [
+"gulls",
+"egrets",
+"forget",
+"scheming"
+],
+"en": "To live with the gulls and egrets, free of any scheming heart",
+"sec": "2.11"
+},
+{
+"zh": "赴汤蹈火",
+"c": [
+"赴",
+"汤",
+"蹈",
+"火"
+],
+"p": [
+"fù",
+"tāng",
+"dǎo",
+"huǒ"
+],
+"g": [
+"rush into",
+"boiling water",
+"tread",
+"fire"
+],
+"en": "To rush into boiling water and tread on fire",
+"sec": "2.12"
+},
+{
+"zh": "高深莫测",
+"c": [
+"高",
+"深",
+"莫",
+"测"
+],
+"p": [
+"gāo",
+"shēn",
+"mò",
+"cè"
+],
+"g": [
+"high",
+"deep",
+"not",
+"measure"
+],
+"en": "So high and deep it cannot be measured",
+"sec": "2.13"
+},
+{
+"zh": "门庭若市",
+"c": [
+"门",
+"庭",
+"若",
+"市"
+],
+"p": [
+"mén",
+"tíng",
+"ruò",
+"shì"
+],
+"g": [
+"gate",
+"courtyard",
+"like",
+"market"
+],
+"en": "The gate and courtyard are as crowded as a marketplace",
+"sec": "2.14"
+},
+{
+"zh": "和光同尘",
+"c": [
+"和",
+"光",
+"同",
+"尘"
+],
+"p": [
+"hé",
+"guāng",
+"tóng",
+"chén"
+],
+"g": [
+"soften",
+"light",
+"share",
+"dust"
+],
+"en": "To soften one’s light and mingle with the dust",
+"sec": "2.15"
+},
+{
+"zh": "孤芳自赏",
+"c": [
+"孤",
+"芳",
+"自",
+"赏"
+],
+"p": [
+"gū",
+"fāng",
+"zì",
+"shǎng"
+],
+"g": [
+"lone",
+"fragrance",
+"self",
+"admire"
+],
+"en": "A solitary flower admiring its own fragrance",
+"sec": "2.16"
+},
+{
+"zh": "以柔克刚",
+"c": [
+"以",
+"柔",
+"克",
+"刚"
+],
+"p": [
+"yǐ",
+"róu",
+"kè",
+"gāng"
+],
+"g": [
+"by",
+"soft",
+"overcome",
+"hard"
+],
+"en": "To overcome the hard with the soft",
+"sec": "2.17"
+},
+{
+"zh": "以貌取人",
+"c": [
+"以",
+"貌",
+"取",
+"人"
+],
+"p": [
+"yǐ",
+"mào",
+"qǔ",
+"rén"
+],
+"g": [
+"by",
+"looks",
+"judge",
+"people"
+],
+"en": "To judge people by their looks.",
+"sec": "2.18"
+},
+{
+"zh": "百兽率舞",
+"c": [
+"百",
+"兽",
+"率",
+"舞"
+],
+"p": [
+"bǎi",
+"shòu",
+"shuài",
+"wǔ"
+],
+"g": [
+"hundred",
+"beasts",
+"together",
+"dance"
+],
+"en": "The hundred beasts dance together",
+"sec": "2.19"
+},
+{
+"zh": "换汤不换药",
+"c": [
+"换",
+"汤",
+"不",
+"换",
+"药"
+],
+"p": [
+"huàn",
+"tāng",
+"bù",
+"huàn",
+"yào"
+],
+"g": [
+"change",
+"broth",
+"not",
+"change",
+"medicine"
+],
+"en": "To change the broth but not the medicine",
+"sec": "2.20"
+},
+{
+"zh": "呆若木鸡",
+"c": [
+"呆",
+"若",
+"木",
+"鸡"
+],
+"p": [
+"dāi",
+"ruò",
+"mù",
+"jī"
+],
+"g": [
+"dumb",
+"as",
+"wooden",
+"cock"
+],
+"en": "As dumb as a wooden chicken",
+"sec": "2.21"
+},
+{
+"zh": "延颈举踵",
+"c": [
+"延",
+"颈",
+"举",
+"踵"
+],
+"p": [
+"yán",
+"jǐng",
+"jǔ",
+"zhǒng"
+],
+"g": [
+"stretch",
+"neck",
+"raise",
+"heels"
+],
+"en": "To stretch one’s neck and stand on tiptoe",
+"sec": "2.22"
+},
+{
+"zh": "琼楼玉宇",
+"c": [
+"琼",
+"楼",
+"玉",
+"宇"
+],
+"p": [
+"qióng",
+"lóu",
+"yù",
+"yǔ"
+],
+"g": [
+"jade",
+"towers",
+"jade",
+"palaces"
+],
+"en": "Towers of carnelian and palaces of jade",
+"sec": "3.1"
+},
+{
+"zh": "乐极生悲",
+"c": [
+"乐",
+"极",
+"生",
+"悲"
+],
+"p": [
+"lè",
+"jí",
+"shēng",
+"bēi"
+],
+"g": [
+"joy",
+"extreme",
+"produces",
+"sorrow"
+],
+"en": "Joy at its height gives way to sorrow",
+"sec": "3.2"
+},
+{
+"zh": "变幻莫测",
+"c": [
+"变",
+"幻",
+"莫",
+"测"
+],
+"p": [
+"biàn",
+"huàn",
+"mò",
+"cè"
+],
+"g": [
+"change",
+"illusion",
+"not",
+"predict"
+],
+"en": "Changing like an illusion, impossible to predict",
+"sec": "3.3"
+},
+{
+"zh": "朝思暮想",
+"c": [
+"朝",
+"思",
+"暮",
+"想"
+],
+"p": [
+"zhāo",
+"sī",
+"mù",
+"xiǎng"
+],
+"g": [
+"morning",
+"think",
+"evening",
+"long"
+],
+"en": "To think about something morning and night",
+"sec": "3.4"
+},
+{
+"zh": "井底之蛙",
+"c": [
+"井",
+"底",
+"之",
+"蛙"
+],
+"p": [
+"jǐng",
+"dǐ",
+"zhī",
+"wā"
+],
+"g": [
+"well",
+"bottom",
+"['s]",
+"frog"
+],
+"en": "A frog at the bottom of a well",
+"sec": "3.5"
+},
+{
+"zh": "南柯一梦",
+"c": [
+"南",
+"柯",
+"一",
+"梦"
+],
+"p": [
+"nán",
+"kē",
+"yī",
+"mèng"
+],
+"g": [
+"south",
+"branch",
+"one",
+"dream"
+],
+"en": "A dream of the Southern Branch",
+"sec": "3.6"
+},
+{
+"zh": "覆鹿寻蕉",
+"c": [
+"覆",
+"鹿",
+"寻",
+"蕉"
+],
+"p": [
+"fù",
+"lù",
+"xún",
+"jiāo"
+],
+"g": [
+"cover",
+"deer",
+"seek",
+"brushwood"
+],
+"en": "Hiding the deer and searching for the brushwood",
+"sec": "3.7"
+},
+{
+"zh": "难得糊涂",
+"c": [
+"难",
+"得",
+"糊",
+"涂"
+],
+"p": [
+"nán",
+"dé",
+"hú",
+"tú"
+],
+"g": [
+"hard",
+"achieve",
+"muddled",
+"headed"
+],
+"en": "It is hard to be muddled",
+"sec": "3.8"
+},
+{
+"zh": "颠倒黑白",
+"c": [
+"颠",
+"倒",
+"黑",
+"白"
+],
+"p": [
+"diān",
+"dǎo",
+"hēi",
+"bái"
+],
+"g": [
+"overturn",
+"upside down",
+"black",
+"white"
+],
+"en": "To turn black and white upside down",
+"sec": "3.9"
+},
+{
+"zh": "近乡情怯",
+"c": [
+"近",
+"乡",
+"情",
+"怯"
+],
+"p": [
+"jìn",
+"xiāng",
+"qíng",
+"qiè"
+],
+"g": [
+"near",
+"home",
+"feelings",
+"timid"
+],
+"en": "Nearing home, one grows timid",
+"sec": "3.10"
+},
+{
+"zh": "乐天知命",
+"c": [
+"乐",
+"天",
+"知",
+"命"
+],
+"p": [
+"lè",
+"tiān",
+"zhī",
+"mìng"
+],
+"g": [
+"rejoice",
+"heaven",
+"know",
+"fate"
+],
+"en": "To rejoice in heaven and know one’s fate",
+"sec": "4.1"
+},
+{
+"zh": "迫在眉睫",
+"c": [
+"迫",
+"在",
+"眉",
+"睫"
+],
+"p": [
+"pò",
+"zài",
+"méi",
+"jié"
+],
+"g": [
+"pressing",
+"at",
+"eyebrows",
+"eyelashes"
+],
+"en": "Pressing on one’s eyelashes",
+"sec": "4.2"
+},
+{
+"zh": "博学多才",
+"c": [
+"博",
+"学",
+"多",
+"才"
+],
+"p": [
+"bó",
+"xué",
+"duō",
+"cái"
+],
+"g": [
+"broad",
+"learning",
+"many",
+"talents"
+],
+"en": "Widely learned and multi-talented; erudite and accomplished.",
+"sec": "4.3"
+},
+{
+"zh": "取长补短",
+"c": [
+"取",
+"长",
+"补",
+"短"
+],
+"p": [
+"qǔ",
+"cháng",
+"bǔ",
+"duǎn"
+],
+"g": [
+"take",
+"long",
+"mend",
+"short"
+],
+"en": "To take from the long to make up for the short",
+"sec": "4.4"
+},
+{
+"zh": "得意忘言",
+"c": [
+"得",
+"意",
+"忘",
+"言"
+],
+"p": [
+"dé",
+"yì",
+"wàng",
+"yán"
+],
+"g": [
+"get",
+"meaning",
+"forget",
+"words"
+],
+"en": "Having grasped the meaning, forget the words",
+"sec": "4.5"
+},
+{
+"zh": "循序渐进",
+"c": [
+"循",
+"序",
+"渐",
+"进"
+],
+"p": [
+"xún",
+"xù",
+"jiàn",
+"jìn"
+],
+"g": [
+"follow",
+"order",
+"gradually",
+"advance"
+],
+"en": "To follow the proper order and advance step by step; to make steady, gradual progress.",
+"sec": "4.6"
+},
+{
+"zh": "走马观花",
+"c": [
+"走",
+"马",
+"观",
+"花"
+],
+"p": [
+"zǒu",
+"mǎ",
+"guān",
+"huā"
+],
+"g": [
+"galloping",
+"horse",
+"view",
+"flowers"
+],
+"en": "To look at flowers from a galloping horse",
+"sec": "4.7"
+},
+{
+"zh": "方寸已乱",
+"c": [
+"方",
+"寸",
+"已",
+"乱"
+],
+"p": [
+"fāng",
+"cùn",
+"yǐ",
+"luàn"
+],
+"g": [
+"square",
+"inch",
+"already",
+"disordered"
+],
+"en": "The square inch is in turmoil",
+"sec": "4.8"
+},
+{
+"zh": "习以为常",
+"c": [
+"习",
+"以",
+"为",
+"常"
+],
+"p": [
+"xí",
+"yǐ",
+"wéi",
+"cháng"
+],
+"g": [
+"practice",
+"take",
+"as",
+"constant"
+],
+"en": "To be so used to something that it seems normal; to take something for granted.",
+"sec": "4.9"
+},
+{
+"zh": "回光返照",
+"c": [
+"回",
+"光",
+"返",
+"照"
+],
+"p": [
+"huí",
+"guāng",
+"fǎn",
+"zhào"
+],
+"g": [
+"returning",
+"light",
+"reflected",
+"shine"
+],
+"en": "The last bright glow before sunset",
+"sec": "4.10"
+},
+{
+"zh": "各司其职",
+"c": [
+"各",
+"司",
+"其",
+"职"
+],
+"p": [
+"gè",
+"sī",
+"qí",
+"zhí"
+],
+"g": [
+"each",
+"manage",
+"his",
+"duty"
+],
+"en": "Each attends to his own duties; everyone does his own job.",
+"sec": "4.11"
+},
+{
+"zh": "深藏不露",
+"c": [
+"深",
+"藏",
+"不",
+"露"
+],
+"p": [
+"shēn",
+"cáng",
+"bù",
+"lù"
+],
+"g": [
+"deeply",
+"hidden",
+"not",
+"revealed"
+],
+"en": "Deeply hidden and never shown",
+"sec": "4.12"
+},
+{
+"zh": "强弩之末",
+"c": [
+"强",
+"弩",
+"之",
+"末"
+],
+"p": [
+"qiáng",
+"nǔ",
+"zhī",
+"mò"
+],
+"g": [
+"strong",
+"crossbow",
+"['s]",
+"end"
+],
+"en": "A spent force",
+"sec": "4.13"
+},
+{
+"zh": "微服私访",
+"c": [
+"微",
+"服",
+"私",
+"访"
+],
+"p": [
+"wēi",
+"fú",
+"sī",
+"fǎng"
+],
+"g": [
+"humble",
+"clothes",
+"private",
+"visit"
+],
+"en": "To travel incognito in plain clothes to find out how things really are; to make an undercover inspection.",
+"sec": "4.14"
+},
+{
+"zh": "心如止水",
+"c": [
+"心",
+"如",
+"止",
+"水"
+],
+"p": [
+"xīn",
+"rú",
+"zhǐ",
+"shuǐ"
+],
+"g": [
+"heart",
+"like",
+"still",
+"water"
+],
+"en": "A heart like still water",
+"sec": "4.15"
+}
+],
+"lz-2": [
+{
+"zh": "天外有天",
+"c": [
+"天",
+"外",
+"有",
+"天"
+],
+"p": [
+"tiān",
+"wài",
+"yǒu",
+"tiān"
+],
+"g": [
+"heaven",
+"beyond",
+"has",
+"heaven"
+],
+"en": "Beyond this heaven there is another heaven",
+"sec": "5.1"
+},
+{
+"zh": "女娲补天",
+"c": [
+"女",
+"娲",
+"补",
+"天"
+],
+"p": [
+"nǚ",
+"wā",
+"bǔ",
+"tiān"
+],
+"g": [
+"Nü",
+"Wa",
+"mends",
+"heaven"
+],
+"en": "Nüwa mending the sky",
+"sec": "5.2"
+},
+{
+"zh": "沧海桑田",
+"c": [
+"沧",
+"海",
+"桑",
+"田"
+],
+"p": [
+"cāng",
+"hǎi",
+"sāng",
+"tián"
+],
+"g": [
+"blue",
+"sea",
+"mulberry",
+"fields"
+],
+"en": "The blue sea becomes mulberry fields",
+"sec": "5.3"
+},
+{
+"zh": "朝生暮死",
+"c": [
+"朝",
+"生",
+"暮",
+"死"
+],
+"p": [
+"zhāo",
+"shēng",
+"mù",
+"sǐ"
+],
+"g": [
+"morning",
+"born",
+"evening",
+"die"
+],
+"en": "Born in the morning, dead by evening",
+"sec": "5.4"
+},
+{
+"zh": "南橘北枳",
+"c": [
+"南",
+"橘",
+"北",
+"枳"
+],
+"p": [
+"nán",
+"jú",
+"běi",
+"zhǐ"
+],
+"g": [
+"south",
+"orange",
+"north",
+"trifoliate orange"
+],
+"en": "An orange in the south, a bitter orange in the north",
+"sec": "5.5"
+},
+{
+"zh": "愚公移山",
+"c": [
+"愚",
+"公",
+"移",
+"山"
+],
+"p": [
+"yú",
+"gōng",
+"yí",
+"shān"
+],
+"g": [
+"Foolish",
+"Old",
+"moves",
+"mountains"
+],
+"en": "The Foolish Old Man moves the mountains",
+"sec": "5.6"
+},
+{
+"zh": "夸父逐日",
+"c": [
+"夸",
+"父",
+"逐",
+"日"
+],
+"p": [
+"kuā",
+"fù",
+"zhú",
+"rì"
+],
+"g": [
+"Kua",
+"Fu",
+"chases",
+"sun"
+],
+"en": "Kuafu chases the sun",
+"sec": "5.7"
+},
+{
+"zh": "千奇百怪",
+"c": [
+"千",
+"奇",
+"百",
+"怪"
+],
+"p": [
+"qiān",
+"qí",
+"bǎi",
+"guài"
+],
+"g": [
+"thousand",
+"strange",
+"hundred",
+"odd"
+],
+"en": "A thousand oddities and a hundred wonders",
+"sec": "5.8"
+},
+{
+"zh": "乐不思蜀",
+"c": [
+"乐",
+"不",
+"思",
+"蜀"
+],
+"p": [
+"lè",
+"bù",
+"sī",
+"shǔ"
+],
+"g": [
+"happy",
+"not",
+"think",
+"Shu"
+],
+"en": "So happy that one forgets home",
+"sec": "5.9"
+},
+{
+"zh": "入乡随俗",
+"c": [
+"入",
+"乡",
+"随",
+"俗"
+],
+"p": [
+"rù",
+"xiāng",
+"suí",
+"sú"
+],
+"g": [
+"enter",
+"village",
+"follow",
+"customs"
+],
+"en": "When you enter a village, follow its customs",
+"sec": "5.10"
+},
+{
+"zh": "不耻下问",
+"c": [
+"不",
+"耻",
+"下",
+"问"
+],
+"p": [
+"bù",
+"chǐ",
+"xià",
+"wèn"
+],
+"g": [
+"not",
+"ashamed",
+"below",
+"ask"
+],
+"en": "Not ashamed to ask those beneath one",
+"sec": "5.11"
+},
+{
+"zh": "千钧一发",
+"c": [
+"千",
+"钧",
+"一",
+"发"
+],
+"p": [
+"qiān",
+"jūn",
+"yī",
+"fà"
+],
+"g": [
+"thousand",
+"jun",
+"one",
+"hair"
+],
+"en": "Thirty thousand pounds hanging by a single hair",
+"sec": "5.12"
+},
+{
+"zh": "妙手回春",
+"c": [
+"妙",
+"手",
+"回",
+"春"
+],
+"p": [
+"miào",
+"shǒu",
+"huí",
+"chūn"
+],
+"g": [
+"wonderful",
+"hand",
+"returns",
+"spring"
+],
+"en": "Wonderful hands that bring back spring",
+"sec": "5.13"
+},
+{
+"zh": "出神入化",
+"c": [
+"出",
+"神",
+"入",
+"化"
+],
+"p": [
+"chū",
+"shén",
+"rù",
+"huà"
+],
+"g": [
+"beyond",
+"spirit",
+"into",
+"transformation"
+],
+"en": "So skillful as to pass into the realm of the divine; consummate, superb artistry.",
+"sec": "5.14"
+},
+{
+"zh": "余音绕梁",
+"c": [
+"余",
+"音",
+"绕",
+"梁"
+],
+"p": [
+"yú",
+"yīn",
+"rào",
+"liáng"
+],
+"g": [
+"lingering",
+"sound",
+"circles",
+"beams"
+],
+"en": "The lingering notes circle the rafters",
+"sec": "5.15"
+},
+{
+"zh": "高山流水",
+"c": [
+"高",
+"山",
+"流",
+"水"
+],
+"p": [
+"gāo",
+"shān",
+"liú",
+"shuǐ"
+],
+"g": [
+"high",
+"mountain",
+"flowing",
+"water"
+],
+"en": "High mountains and flowing water",
+"sec": "5.16"
+},
+{
+"zh": "巧夺天工",
+"c": [
+"巧",
+"夺",
+"天",
+"工"
+],
+"p": [
+"qiǎo",
+"duó",
+"tiān",
+"gōng"
+],
+"g": [
+"skill",
+"surpasses",
+"heaven",
+"work"
+],
+"en": "Workmanship so skillful it surpasses nature itself; superb craftsmanship.",
+"sec": "5.17"
+},
+{
+"zh": "目不转睛",
+"c": [
+"目",
+"不",
+"转",
+"睛"
+],
+"p": [
+"mù",
+"bù",
+"zhuǎn",
+"jīng"
+],
+"g": [
+"eyes",
+"not",
+"turn",
+"pupils"
+],
+"en": "Not moving one’s eyes",
+"sec": "5.18"
+},
+{
+"zh": "得心应手",
+"c": [
+"得",
+"心",
+"应",
+"手"
+],
+"p": [
+"dé",
+"xīn",
+"yìng",
+"shǒu"
+],
+"g": [
+"got",
+"heart",
+"answers",
+"hand"
+],
+"en": "What the heart conceives, the hand carries out",
+"sec": "5.19"
+},
+{
+"zh": "不共戴天",
+"c": [
+"不",
+"共",
+"戴",
+"天"
+],
+"p": [
+"bù",
+"gòng",
+"dài",
+"tiān"
+],
+"g": [
+"not",
+"together",
+"bear",
+"heaven"
+],
+"en": "Not to live under the same sky",
+"sec": "5.20"
+},
+{
+"zh": "削铁如泥",
+"c": [
+"削",
+"铁",
+"如",
+"泥"
+],
+"p": [
+"xuē",
+"tiě",
+"rú",
+"ní"
+],
+"g": [
+"cut",
+"iron",
+"like",
+"mud"
+],
+"en": "To cut iron like mud",
+"sec": "5.21"
+},
+{
+"zh": "听天由命",
+"c": [
+"听",
+"天",
+"由",
+"命"
+],
+"p": [
+"tīng",
+"tiān",
+"yóu",
+"mìng"
+],
+"g": [
+"listen",
+"heaven",
+"follow",
+"fate"
+],
+"en": "To listen to heaven and follow fate",
+"sec": "6.1"
+},
+{
+"zh": "安贫乐道",
+"c": [
+"安",
+"贫",
+"乐",
+"道"
+],
+"p": [
+"ān",
+"pín",
+"lè",
+"dào"
+],
+"g": [
+"content",
+"poverty",
+"enjoy",
+"Way"
+],
+"en": "Content in poverty and delighting in the Way",
+"sec": "6.2"
+},
+{
+"zh": "管鲍之交",
+"c": [
+"管",
+"鲍",
+"之",
+"交"
+],
+"p": [
+"guǎn",
+"bào",
+"zhī",
+"jiāo"
+],
+"g": [
+"Guan",
+"Bao",
+"['s]",
+"friendship"
+],
+"en": "The friendship of Guan Zhong and Bao Shuya",
+"sec": "6.3"
+},
+{
+"zh": "知人善任",
+"c": [
+"知",
+"人",
+"善",
+"任"
+],
+"p": [
+"zhī",
+"rén",
+"shàn",
+"rèn"
+],
+"g": [
+"know",
+"people",
+"good",
+"appoint"
+],
+"en": "To know people well and appoint them wisely; to put the right person in the right job.",
+"sec": "6.4"
+},
+{
+"zh": "作法自毙",
+"c": [
+"作",
+"法",
+"自",
+"毙"
+],
+"p": [
+"zuò",
+"fǎ",
+"zì",
+"bì"
+],
+"g": [
+"make",
+"law",
+"self",
+"die"
+],
+"en": "To die by the law one made oneself",
+"sec": "6.5"
+},
+{
+"zh": "命中注定",
+"c": [
+"命",
+"中",
+"注",
+"定"
+],
+"p": [
+"mìng",
+"zhōng",
+"zhù",
+"dìng"
+],
+"g": [
+"fate",
+"within",
+"recorded",
+"fixed"
+],
+"en": "Written in one’s fate; predestined; meant to be.",
+"sec": "6.6"
+},
+{
+"zh": "病入膏肓",
+"c": [
+"病",
+"入",
+"膏",
+"肓"
+],
+"p": [
+"bìng",
+"rù",
+"gāo",
+"huāng"
+],
+"g": [
+"illness",
+"enters",
+"heart fat",
+"diaphragm"
+],
+"en": "The illness has entered the vitals",
+"sec": "6.7"
+},
+{
+"zh": "富贵在天",
+"c": [
+"富",
+"贵",
+"在",
+"天"
+],
+"p": [
+"fù",
+"guì",
+"zài",
+"tiān"
+],
+"g": [
+"wealth",
+"rank",
+"lies in",
+"heaven"
+],
+"en": "Wealth and rank depend on heaven",
+"sec": "6.8"
+},
+{
+"zh": "处之泰然",
+"c": [
+"处",
+"之",
+"泰",
+"然"
+],
+"p": [
+"chǔ",
+"zhī",
+"tài",
+"rán"
+],
+"g": [
+"deal",
+"it",
+"calm",
+"[–]"
+],
+"en": "To take something calmly; to remain unperturbed.",
+"sec": "6.9"
+},
+{
+"zh": "形形色色",
+"c": [
+"形",
+"形",
+"色",
+"色"
+],
+"p": [
+"xíng",
+"xíng",
+"sè",
+"sè"
+],
+"g": [
+"shapes",
+"shapes",
+"colors",
+"colors"
+],
+"en": "Of every shape and color",
+"sec": "6.10"
+},
+{
+"zh": "功败垂成",
+"c": [
+"功",
+"败",
+"垂",
+"成"
+],
+"p": [
+"gōng",
+"bài",
+"chuí",
+"chéng"
+],
+"g": [
+"achievement",
+"fails",
+"nearly",
+"complete"
+],
+"en": "To fail on the verge of success; to fall at the last hurdle.",
+"sec": "6.11"
+},
+{
+"zh": "贪生怕死",
+"c": [
+"贪",
+"生",
+"怕",
+"死"
+],
+"p": [
+"tān",
+"shēng",
+"pà",
+"sǐ"
+],
+"g": [
+"crave",
+"life",
+"fear",
+"death"
+],
+"en": "Clinging to life and afraid of death; cowardly.",
+"sec": "6.12"
+},
+{
+"zh": "节哀顺变",
+"c": [
+"节",
+"哀",
+"顺",
+"变"
+],
+"p": [
+"jié",
+"āi",
+"shùn",
+"biàn"
+],
+"g": [
+"restrain",
+"grief",
+"accept",
+"change"
+],
+"en": "Restrain your grief and accept the change",
+"sec": "6.13"
+},
+{
+"zh": "时来运转",
+"c": [
+"时",
+"来",
+"运",
+"转"
+],
+"p": [
+"shí",
+"lái",
+"yùn",
+"zhuǎn"
+],
+"g": [
+"time",
+"comes",
+"luck",
+"turns"
+],
+"en": "When the time comes, luck turns",
+"sec": "6.14"
+},
+{
+"zh": "沽名钓誉",
+"c": [
+"沽",
+"名",
+"钓",
+"誉"
+],
+"p": [
+"gū",
+"míng",
+"diào",
+"yù"
+],
+"g": [
+"buy",
+"fame",
+"fish",
+"reputation"
+],
+"en": "To angle for fame and fish for praise",
+"sec": "7.1"
+},
+{
+"zh": "及时行乐",
+"c": [
+"及",
+"时",
+"行",
+"乐"
+],
+"p": [
+"jí",
+"shí",
+"xíng",
+"lè"
+],
+"g": [
+"in",
+"time",
+"seek",
+"pleasure"
+],
+"en": "To seize the day and enjoy life while one can.",
+"sec": "7.2"
+},
+{
+"zh": "殊途同归",
+"c": [
+"殊",
+"途",
+"同",
+"归"
+],
+"p": [
+"shū",
+"tú",
+"tóng",
+"guī"
+],
+"g": [
+"different",
+"roads",
+"same",
+"return"
+],
+"en": "Different roads lead to the same destination.",
+"sec": "7.3"
+},
+{
+"zh": "过犹不及",
+"c": [
+"过",
+"犹",
+"不",
+"及"
+],
+"p": [
+"guò",
+"yóu",
+"bù",
+"jí"
+],
+"g": [
+"exceeding",
+"like",
+"not",
+"reaching"
+],
+"en": "Going too far is as bad as not going far enough.",
+"sec": "7.4"
+},
+{
+"zh": "养生送死",
+"c": [
+"养",
+"生",
+"送",
+"死"
+],
+"p": [
+"yǎng",
+"shēng",
+"sòng",
+"sǐ"
+],
+"g": [
+"nourish",
+"living",
+"send off",
+"dead"
+],
+"en": "Caring for parents while they live and burying them when they die",
+"sec": "7.5"
+},
+{
+"zh": "随心所欲",
+"c": [
+"随",
+"心",
+"所",
+"欲"
+],
+"p": [
+"suí",
+"xīn",
+"suǒ",
+"yù"
+],
+"g": [
+"follow",
+"heart",
+"[what]",
+"desire"
+],
+"en": "To do as one pleases; to follow one’s heart’s desires.",
+"sec": "7.6"
+},
+{
+"zh": "醉生梦死",
+"c": [
+"醉",
+"生",
+"梦",
+"死"
+],
+"p": [
+"zuì",
+"shēng",
+"mèng",
+"sǐ"
+],
+"g": [
+"drunk",
+"live",
+"dream",
+"die"
+],
+"en": "To live as if drunk and die as if dreaming",
+"sec": "7.7"
+},
+{
+"zh": "挥金如土",
+"c": [
+"挥",
+"金",
+"如",
+"土"
+],
+"p": [
+"huī",
+"jīn",
+"rú",
+"tǔ"
+],
+"g": [
+"scatter",
+"gold",
+"like",
+"earth"
+],
+"en": "To throw money around like dirt; to spend lavishly.",
+"sec": "7.8"
+},
+{
+"zh": "生老病死",
+"c": [
+"生",
+"老",
+"病",
+"死"
+],
+"p": [
+"shēng",
+"lǎo",
+"bìng",
+"sǐ"
+],
+"g": [
+"birth",
+"old age",
+"sickness",
+"death"
+],
+"en": "Birth, old age, sickness and death",
+"sec": "7.9"
+},
+{
+"zh": "一毛不拔",
+"c": [
+"一",
+"毛",
+"不",
+"拔"
+],
+"p": [
+"yī",
+"máo",
+"bù",
+"bá"
+],
+"g": [
+"one",
+"hair",
+"not",
+"pluck"
+],
+"en": "Won’t pluck out a single hair",
+"sec": "7.10"
+},
+{
+"zh": "流芳百世",
+"c": [
+"流",
+"芳",
+"百",
+"世"
+],
+"p": [
+"liú",
+"fāng",
+"bǎi",
+"shì"
+],
+"g": [
+"flow",
+"fragrance",
+"hundred",
+"generations"
+],
+"en": "To leave a good name for a hundred generations; to be remembered with honor forever.",
+"sec": "7.11"
+},
+{
+"zh": "易如反掌",
+"c": [
+"易",
+"如",
+"反",
+"掌"
+],
+"p": [
+"yì",
+"rú",
+"fǎn",
+"zhǎng"
+],
+"g": [
+"easy",
+"as",
+"turning",
+"palm"
+],
+"en": "As easy as turning over one’s hand",
+"sec": "7.12"
+},
+{
+"zh": "过眼云烟",
+"c": [
+"过",
+"眼",
+"云",
+"烟"
+],
+"p": [
+"guò",
+"yǎn",
+"yún",
+"yān"
+],
+"g": [
+"passing",
+"eyes",
+"clouds",
+"smoke"
+],
+"en": "Clouds and smoke passing before the eyes",
+"sec": "7.13"
+},
+{
+"zh": "天下为公",
+"c": [
+"天",
+"下",
+"为",
+"公"
+],
+"p": [
+"tiān",
+"xià",
+"wéi",
+"gōng"
+],
+"g": [
+"heaven",
+"below",
+"is",
+"public"
+],
+"en": "The world belongs to all; public spirit, the common good.",
+"sec": "7.14"
+},
+{
+"zh": "野人献曝",
+"c": [
+"野",
+"人",
+"献",
+"曝"
+],
+"p": [
+"yě",
+"rén",
+"xiàn",
+"pù"
+],
+"g": [
+"rustic",
+"person",
+"offers",
+"sunshine"
+],
+"en": "The rustic offers the sunshine",
+"sec": "7.15"
+},
+{
+"zh": "名缰利锁",
+"c": [
+"名",
+"缰",
+"利",
+"锁"
+],
+"p": [
+"míng",
+"jiāng",
+"lì",
+"suǒ"
+],
+"g": [
+"fame",
+"reins",
+"profit",
+"locks"
+],
+"en": "The reins of fame and the shackles of profit",
+"sec": "7.16"
+},
+{
+"zh": "以退为进",
+"c": [
+"以",
+"退",
+"为",
+"进"
+],
+"p": [
+"yǐ",
+"tuì",
+"wéi",
+"jìn"
+],
+"g": [
+"use",
+"retreat",
+"as",
+"advance"
+],
+"en": "To advance by retreating; to gain ground by yielding.",
+"sec": "8.1"
+},
+{
+"zh": "如影随形",
+"c": [
+"如",
+"影",
+"随",
+"形"
+],
+"p": [
+"rú",
+"yǐng",
+"suí",
+"xíng"
+],
+"g": [
+"like",
+"shadow",
+"follow",
+"body"
+],
+"en": "Like a shadow following the body",
+"sec": "8.2"
+},
+{
+"zh": "本末倒置",
+"c": [
+"本",
+"末",
+"倒",
+"置"
+],
+"p": [
+"běn",
+"mò",
+"dào",
+"zhì"
+],
+"g": [
+"root",
+"branch",
+"upside down",
+"placed"
+],
+"en": "To turn root and branch upside down; to put the trivial before the essential.",
+"sec": "8.3"
+},
+{
+"zh": "百发百中",
+"c": [
+"百",
+"发",
+"百",
+"中"
+],
+"p": [
+"bǎi",
+"fā",
+"bǎi",
+"zhòng"
+],
+"g": [
+"hundred",
+"shots",
+"hundred",
+"hits"
+],
+"en": "A hundred shots, a hundred hits",
+"sec": "8.4"
+},
+{
+"zh": "以假乱真",
+"c": [
+"以",
+"假",
+"乱",
+"真"
+],
+"p": [
+"yǐ",
+"jiǎ",
+"luàn",
+"zhēn"
+],
+"g": [
+"with",
+"fake",
+"confuse",
+"real"
+],
+"en": "To pass off the fake as genuine; a copy so good it can be taken for the real thing.",
+"sec": "8.5"
+},
+{
+"zh": "洁身自好",
+"c": [
+"洁",
+"身",
+"自",
+"好"
+],
+"p": [
+"jié",
+"shēn",
+"zì",
+"hào"
+],
+"g": [
+"clean",
+"self",
+"self",
+"cherish"
+],
+"en": "To keep oneself clean and guard one’s integrity; to refuse to be compromised.",
+"sec": "8.6"
+},
+{
+"zh": "审时度势",
+"c": [
+"审",
+"时",
+"度",
+"势"
+],
+"p": [
+"shěn",
+"shí",
+"duó",
+"shì"
+],
+"g": [
+"examine",
+"times",
+"gauge",
+"situation"
+],
+"en": "To size up the times and weigh the situation before acting.",
+"sec": "8.7"
+},
+{
+"zh": "顾此失彼",
+"c": [
+"顾",
+"此",
+"失",
+"彼"
+],
+"p": [
+"gù",
+"cǐ",
+"shī",
+"bǐ"
+],
+"g": [
+"attend",
+"this",
+"lose",
+"that"
+],
+"en": "To attend to this and lose that; unable to look after everything at once.",
+"sec": "8.8"
+},
+{
+"zh": "察见渊鱼",
+"c": [
+"察",
+"见",
+"渊",
+"鱼"
+],
+"p": [
+"chá",
+"jiàn",
+"yuān",
+"yú"
+],
+"g": [
+"clearly",
+"see",
+"pool",
+"fish"
+],
+"en": "To see the fish in the depths of the pool",
+"sec": "8.9"
+},
+{
+"zh": "推诚相见",
+"c": [
+"推",
+"诚",
+"相",
+"见"
+],
+"p": [
+"tuī",
+"chéng",
+"xiāng",
+"jiàn"
+],
+"g": [
+"extend",
+"sincerity",
+"mutually",
+"meet"
+],
+"en": "To deal with others in complete sincerity; to be open and honest with people.",
+"sec": "8.10"
+},
+{
+"zh": "心照不宣",
+"c": [
+"心",
+"照",
+"不",
+"宣"
+],
+"p": [
+"xīn",
+"zhào",
+"bù",
+"xuān"
+],
+"g": [
+"hearts",
+"reflect",
+"not",
+"declare"
+],
+"en": "Understood by both hearts but never said aloud; a tacit understanding.",
+"sec": "8.11"
+},
+{
+"zh": "居安思危",
+"c": [
+"居",
+"安",
+"思",
+"危"
+],
+"p": [
+"jū",
+"ān",
+"sī",
+"wēi"
+],
+"g": [
+"dwell",
+"safety",
+"think",
+"danger"
+],
+"en": "In safety, think of danger; be prepared for trouble even when all is going well.",
+"sec": "8.12"
+},
+{
+"zh": "因祸得福",
+"c": [
+"因",
+"祸",
+"得",
+"福"
+],
+"p": [
+"yīn",
+"huò",
+"dé",
+"fú"
+],
+"g": [
+"through",
+"misfortune",
+"gain",
+"fortune"
+],
+"en": "To gain an advantage from a misfortune; a blessing in disguise.",
+"sec": "8.13"
+},
+{
+"zh": "东施效颦",
+"c": [
+"东",
+"施",
+"效",
+"颦"
+],
+"p": [
+"dōng",
+"shī",
+"xiào",
+"pín"
+],
+"g": [
+"Dong",
+"Shi",
+"imitate",
+"frown"
+],
+"en": "Dong Shi imitates Xi Shi’s frown",
+"sec": "8.14"
+},
+{
+"zh": "牝牡骊黄",
+"c": [
+"牝",
+"牡",
+"骊",
+"黄"
+],
+"p": [
+"pìn",
+"mǔ",
+"lí",
+"huáng"
+],
+"g": [
+"female",
+"male",
+"black",
+"yellow"
+],
+"en": "Mare or stallion, black or yellow",
+"sec": "8.15"
+},
+{
+"zh": "以身作则",
+"c": [
+"以",
+"身",
+"作",
+"则"
+],
+"p": [
+"yǐ",
+"shēn",
+"zuò",
+"zé"
+],
+"g": [
+"with",
+"self",
+"make",
+"standard"
+],
+"en": "To make oneself the standard; to lead by example.",
+"sec": "8.16"
+},
+{
+"zh": "树大招风",
+"c": [
+"树",
+"大",
+"招",
+"风"
+],
+"p": [
+"shù",
+"dà",
+"zhāo",
+"fēng"
+],
+"g": [
+"tree",
+"big",
+"attracts",
+"wind"
+],
+"en": "A tall tree catches the wind",
+"sec": "8.17"
+},
+{
+"zh": "怀璧其罪",
+"c": [
+"怀",
+"璧",
+"其",
+"罪"
+],
+"p": [
+"huái",
+"bì",
+"qí",
+"zuì"
+],
+"g": [
+"carry",
+"jade",
+"its",
+"crime"
+],
+"en": "To carry a treasure is itself the crime",
+"sec": "8.18"
+},
+{
+"zh": "飞来横祸",
+"c": [
+"飞",
+"来",
+"横",
+"祸"
+],
+"p": [
+"fēi",
+"lái",
+"hèng",
+"huò"
+],
+"g": [
+"flying",
+"come",
+"unexpected",
+"disaster"
+],
+"en": "A disaster out of the blue; sudden, undeserved misfortune.",
+"sec": "8.19"
+},
+{
+"zh": "嗟来之食",
+"c": [
+"嗟",
+"来",
+"之",
+"食"
+],
+"p": [
+"jiē",
+"lái",
+"zhī",
+"shí"
+],
+"g": [
+"hey",
+"come",
+"['s]",
+"food"
+],
+"en": "Food offered with contempt; charity given in a humiliating way.",
+"sec": "8.20"
+},
+{
+"zh": "意气用事",
+"c": [
+"意",
+"气",
+"用",
+"事"
+],
+"p": [
+"yì",
+"qì",
+"yòng",
+"shì"
+],
+"g": [
+"feeling",
+"spirit",
+"use",
+"affairs"
+],
+"en": "To act on impulse or wounded pride rather than reason.",
+"sec": "8.21"
+},
+{
+"zh": "歧路亡羊",
+"c": [
+"歧",
+"路",
+"亡",
+"羊"
+],
+"p": [
+"qí",
+"lù",
+"wáng",
+"yáng"
+],
+"g": [
+"fork",
+"road",
+"lose",
+"sheep"
+],
+"en": "The sheep is lost where the road forks too often",
+"sec": "8.22"
+},
+{
+"zh": "推己及人",
+"c": [
+"推",
+"己",
+"及",
+"人"
+],
+"p": [
+"tuī",
+"jǐ",
+"jí",
+"rén"
+],
+"g": [
+"extend",
+"self",
+"reach",
+"others"
+],
+"en": "To put oneself in another’s place; to treat others as one would wish to be treated.",
+"sec": "8.23"
+},
+{
+"zh": "自身难保",
+"c": [
+"自",
+"身",
+"难",
+"保"
+],
+"p": [
+"zì",
+"shēn",
+"nán",
+"bǎo"
+],
+"g": [
+"own",
+"self",
+"hard",
+"protect"
+],
+"en": "Unable even to protect oneself, let alone others.",
+"sec": "8.24"
+},
+{
+"zh": "得不偿失",
+"c": [
+"得",
+"不",
+"偿",
+"失"
+],
+"p": [
+"dé",
+"bù",
+"cháng",
+"shī"
+],
+"g": [
+"gain",
+"not",
+"repay",
+"loss"
+],
+"en": "The gain does not make up for the loss; not worth it.",
+"sec": "8.25"
+},
+{
+"zh": "弱肉强食",
+"c": [
+"弱",
+"肉",
+"强",
+"食"
+],
+"p": [
+"ruò",
+"ròu",
+"qiáng",
+"shí"
+],
+"g": [
+"weak",
+"meat",
+"strong",
+"eat"
+],
+"en": "The weak are meat for the strong",
+"sec": "8.26"
+},
+{
+"zh": "先入为主",
+"c": [
+"先",
+"入",
+"为",
+"主"
+],
+"p": [
+"xiān",
+"rù",
+"wéi",
+"zhǔ"
+],
+"g": [
+"first",
+"enter",
+"become",
+"master"
+],
+"en": "The first impression takes over",
+"sec": "8.27"
+},
+{
+"zh": "利令智昏",
+"c": [
+"利",
+"令",
+"智",
+"昏"
+],
+"p": [
+"lì",
+"lìng",
+"zhì",
+"hūn"
+],
+"g": [
+"profit",
+"makes",
+"wits",
+"dim"
+],
+"en": "The lure of profit makes one lose one’s head.",
+"sec": "8.28"
+}
+],
+"zz-1": [
+{
+"zh": "鹏程万里",
+"c": [
+"鹏",
+"程",
+"万",
+"里"
+],
+"p": [
+"péng",
+"chéng",
+"wàn",
+"lǐ"
+],
+"g": [
+"Peng",
+"journey",
+"ten thousand",
+"li"
+],
+"en": "Peng’s journey of ten thousand li",
+"sec": "1.1"
+},
+{
+"zh": "越俎代庖",
+"c": [
+"越",
+"俎",
+"代",
+"庖"
+],
+"p": [
+"yuè",
+"zǔ",
+"dài",
+"páo"
+],
+"g": [
+"cross over",
+"meat counter",
+"replace",
+"cook"
+],
+"en": "To cross over the meat counter and do the cook’s job",
+"sec": "1.2"
+},
+{
+"zh": "大相径庭",
+"c": [
+"大",
+"相",
+"径",
+"庭"
+],
+"p": [
+"dà",
+"xiāng",
+"jìng",
+"tíng"
+],
+"g": [
+"greatly",
+"mutually",
+"path",
+"courtyard"
+],
+"en": "As far apart as the path outside the gate and the courtyard inside",
+"sec": "1.3"
+},
+{
+"zh": "断发文身",
+"c": [
+"断",
+"发",
+"文",
+"身"
+],
+"p": [
+"duàn",
+"fà",
+"wén",
+"shēn"
+],
+"g": [
+"cut",
+"hair",
+"tattoo",
+"body"
+],
+"en": "Cutting the hair short and tattooing the body",
+"sec": "1.4"
+},
+{
+"zh": "物尽其用",
+"c": [
+"物",
+"尽",
+"其",
+"用"
+],
+"p": [
+"wù",
+"jìn",
+"qí",
+"yòng"
+],
+"g": [
+"things",
+"exhaust",
+"their",
+"use"
+],
+"en": "Let everything be used to the full",
+"sec": "1.5"
+},
+{
+"zh": "大而无当",
+"c": [
+"大",
+"而",
+"无",
+"当"
+],
+"p": [
+"dà",
+"ér",
+"wú",
+"dàng"
+],
+"g": [
+"big",
+"but",
+"no",
+"fit"
+],
+"en": "Big but of no use",
+"sec": "1.6"
+},
+{
+"zh": "心如死灰",
+"c": [
+"心",
+"如",
+"死",
+"灰"
+],
+"p": [
+"xīn",
+"rú",
+"sǐ",
+"huī"
+],
+"g": [
+"heart",
+"like",
+"dead",
+"ashes"
+],
+"en": "A heart like dead ashes",
+"sec": "2.1"
+},
+{
+"zh": "勾心斗角",
+"c": [
+"勾",
+"心",
+"斗",
+"角"
+],
+"p": [
+"gōu",
+"xīn",
+"dòu",
+"jiǎo"
+],
+"g": [
+"hook",
+"heart",
+"fight",
+"horn"
+],
+"en": "Hooking hearts and locking horns",
+"sec": "2.2"
+},
+{
+"zh": "疲于奔命",
+"c": [
+"疲",
+"于",
+"奔",
+"命"
+],
+"p": [
+"pí",
+"yú",
+"bēn",
+"mìng"
+],
+"g": [
+"tired",
+"by",
+"rushing",
+"orders"
+],
+"en": "Worn out by running errands",
+"sec": "2.3"
+},
+{
+"zh": "莫衷一是",
+"c": [
+"莫",
+"衷",
+"一",
+"是"
+],
+"p": [
+"mò",
+"zhōng",
+"yī",
+"shì"
+],
+"g": [
+"none",
+"settle",
+"one",
+"right"
+],
+"en": "No one can settle on what is right",
+"sec": "2.4"
+},
+{
+"zh": "白马非马",
+"c": [
+"白",
+"马",
+"非",
+"马"
+],
+"p": [
+"bái",
+"mǎ",
+"fēi",
+"mǎ"
+],
+"g": [
+"white",
+"horse",
+"not",
+"horse"
+],
+"en": "A white horse is not a horse",
+"sec": "2.5"
+},
+{
+"zh": "朝三暮四",
+"c": [
+"朝",
+"三",
+"暮",
+"四"
+],
+"p": [
+"zhāo",
+"sān",
+"mù",
+"sì"
+],
+"g": [
+"morning",
+"three",
+"evening",
+"four"
+],
+"en": "Three in the morning and four in the evening",
+"sec": "2.6"
+},
+{
+"zh": "高山流水",
+"c": [
+"高",
+"山",
+"流",
+"水"
+],
+"p": [
+"gāo",
+"shān",
+"liú",
+"shuǐ"
+],
+"g": [
+"high",
+"mountains",
+"flowing",
+"water"
+],
+"en": "High mountains and flowing water",
+"sec": "2.7"
+},
+{
+"zh": "明察秋毫",
+"c": [
+"明",
+"察",
+"秋",
+"毫"
+],
+"p": [
+"míng",
+"chá",
+"qiū",
+"háo"
+],
+"g": [
+"clearly",
+"examine",
+"autumn",
+"hair"
+],
+"en": "Seeing clearly enough to make out a hair of autumn down",
+"sec": "2.8"
+},
+{
+"zh": "大智若愚",
+"c": [
+"大",
+"智",
+"若",
+"愚"
+],
+"p": [
+"dà",
+"zhì",
+"ruò",
+"yú"
+],
+"g": [
+"great",
+"wisdom",
+"seems",
+"foolish"
+],
+"en": "Great wisdom looks like foolishness",
+"sec": "2.9"
+},
+{
+"zh": "后羿射日",
+"c": [
+"后",
+"羿",
+"射",
+"日"
+],
+"p": [
+"hòu",
+"yì",
+"shè",
+"rì"
+],
+"g": [
+"Hou",
+"Yi",
+"shoot",
+"suns"
+],
+"en": "Hou Yi shoots down the suns",
+"sec": "2.10"
+},
+{
+"zh": "沉鱼落雁",
+"c": [
+"沉",
+"鱼",
+"落",
+"雁"
+],
+"p": [
+"chén",
+"yú",
+"luò",
+"yàn"
+],
+"g": [
+"sink",
+"fish",
+"drop",
+"geese"
+],
+"en": "So beautiful that fish sink and wild geese fall from the sky",
+"sec": "2.11"
+},
+{
+"zh": "人生如梦",
+"c": [
+"人",
+"生",
+"如",
+"梦"
+],
+"p": [
+"rén",
+"shēng",
+"rú",
+"mèng"
+],
+"g": [
+"human",
+"life",
+"like",
+"dream"
+],
+"en": "Life is like a dream",
+"sec": "2.12"
+},
+{
+"zh": "各执一词",
+"c": [
+"各",
+"执",
+"一",
+"词"
+],
+"p": [
+"gè",
+"zhí",
+"yī",
+"cí"
+],
+"g": [
+"each",
+"hold",
+"one",
+"statement"
+],
+"en": "Each side sticks to its own story",
+"sec": "2.13"
+},
+{
+"zh": "形影不离",
+"c": [
+"形",
+"影",
+"不",
+"离"
+],
+"p": [
+"xíng",
+"yǐng",
+"bù",
+"lí"
+],
+"g": [
+"body",
+"shadow",
+"not",
+"part"
+],
+"en": "As inseparable as a body and its shadow",
+"sec": "2.14"
+},
+{
+"zh": "庄周梦蝶",
+"c": [
+"庄",
+"周",
+"梦",
+"蝶"
+],
+"p": [
+"zhuāng",
+"zhōu",
+"mèng",
+"dié"
+],
+"g": [
+"Zhuang",
+"Zhou",
+"dream",
+"butterfly"
+],
+"en": "Zhuang Zhou dreams of a butterfly",
+"sec": "2.15"
+},
+{
+"zh": "学海无涯",
+"c": [
+"学",
+"海",
+"无",
+"涯"
+],
+"p": [
+"xué",
+"hǎi",
+"wú",
+"yá"
+],
+"g": [
+"study",
+"sea",
+"no",
+"shore"
+],
+"en": "The sea of learning has no shore",
+"sec": "3.1"
+},
+{
+"zh": "游刃有余",
+"c": [
+"游",
+"刃",
+"有",
+"余"
+],
+"p": [
+"yóu",
+"rèn",
+"yǒu",
+"yú"
+],
+"g": [
+"roam",
+"blade",
+"have",
+"spare"
+],
+"en": "A roaming blade with room to spare",
+"sec": "3.2"
+},
+{
+"zh": "闲云野鹤",
+"c": [
+"闲",
+"云",
+"野",
+"鹤"
+],
+"p": [
+"xián",
+"yún",
+"yě",
+"hè"
+],
+"g": [
+"idle",
+"clouds",
+"wild",
+"cranes"
+],
+"en": "Drifting clouds and wild cranes",
+"sec": "3.3"
+},
+{
+"zh": "安时处顺",
+"c": [
+"安",
+"时",
+"处",
+"顺"
+],
+"p": [
+"ān",
+"shí",
+"chǔ",
+"shùn"
+],
+"g": [
+"rest",
+"time",
+"dwell",
+"flow"
+],
+"en": "Be at peace with the times and go along with the flow",
+"sec": "3.4"
+},
+{
+"zh": "薪火相传",
+"c": [
+"薪",
+"火",
+"相",
+"传"
+],
+"p": [
+"xīn",
+"huǒ",
+"xiāng",
+"chuán"
+],
+"g": [
+"firewood",
+"fire",
+"mutually",
+"pass on"
+],
+"en": "The fire passes from firewood to firewood",
+"sec": "3.5"
+},
+{
+"zh": "以火救火",
+"c": [
+"以",
+"火",
+"救",
+"火"
+],
+"p": [
+"yǐ",
+"huǒ",
+"jiù",
+"huǒ"
+],
+"g": [
+"with",
+"fire",
+"save",
+"fire"
+],
+"en": "Using fire to put out fire",
+"sec": "4.1"
+},
+{
+"zh": "师心自用",
+"c": [
+"师",
+"心",
+"自",
+"用"
+],
+"p": [
+"shī",
+"xīn",
+"zì",
+"yòng"
+],
+"g": [
+"teacher",
+"mind",
+"self",
+"use"
+],
+"en": "To take your own mind as your teacher and act on it alone",
+"sec": "4.2"
+},
+{
+"zh": "虚室生白",
+"c": [
+"虚",
+"室",
+"生",
+"白"
+],
+"p": [
+"xū",
+"shì",
+"shēng",
+"bái"
+],
+"g": [
+"empty",
+"room",
+"produce",
+"white"
+],
+"en": "The empty room fills with light",
+"sec": "4.3"
+},
+{
+"zh": "安之若命",
+"c": [
+"安",
+"之",
+"若",
+"命"
+],
+"p": [
+"ān",
+"zhī",
+"ruò",
+"mìng"
+],
+"g": [
+"rest",
+"it",
+"like",
+"fate"
+],
+"en": "Accept it as fate",
+"sec": "4.4"
+},
+{
+"zh": "溢美之辞",
+"c": [
+"溢",
+"美",
+"之",
+"辞"
+],
+"p": [
+"yì",
+"měi",
+"zhī",
+"cí"
+],
+"g": [
+"overflowing",
+"praise",
+"['s]",
+"words"
+],
+"en": "Words of praise that overflow the truth",
+"sec": "4.5"
+},
+{
+"zh": "螳臂当车",
+"c": [
+"螳",
+"臂",
+"当",
+"车"
+],
+"p": [
+"táng",
+"bì",
+"dāng",
+"chē"
+],
+"g": [
+"mantis",
+"arm",
+"block",
+"cart"
+],
+"en": "A mantis trying to stop a chariot with its arms",
+"sec": "4.6"
+},
+{
+"zh": "樗栎庸材",
+"c": [
+"樗",
+"栎",
+"庸",
+"材"
+],
+"p": [
+"chū",
+"lì",
+"yōng",
+"cái"
+],
+"g": [
+"tree of heaven",
+"oak",
+"ordinary",
+"timber"
+],
+"en": "As useless as the tree-of-heaven and the oak",
+"sec": "4.7"
+},
+{
+"zh": "全身远害",
+"c": [
+"全",
+"身",
+"远",
+"害"
+],
+"p": [
+"quán",
+"shēn",
+"yuǎn",
+"hài"
+],
+"g": [
+"whole",
+"body",
+"far",
+"harm"
+],
+"en": "To keep oneself whole by staying far from harm",
+"sec": "4.8"
+},
+{
+"zh": "支离破碎",
+"c": [
+"支",
+"离",
+"破",
+"碎"
+],
+"p": [
+"zhī",
+"lí",
+"pò",
+"suì"
+],
+"g": [
+"scattered",
+"apart",
+"broken",
+"smashed"
+],
+"en": "Scattered and broken to pieces",
+"sec": "4.9"
+},
+{
+"zh": "膏火自煎",
+"c": [
+"膏",
+"火",
+"自",
+"煎"
+],
+"p": [
+"gāo",
+"huǒ",
+"zì",
+"jiān"
+],
+"g": [
+"grease",
+"fire",
+"self",
+"burns"
+],
+"en": "The lamp oil burns itself up",
+"sec": "4.10"
+},
+{
+"zh": "肝胆楚越",
+"c": [
+"肝",
+"胆",
+"楚",
+"越"
+],
+"p": [
+"gān",
+"dǎn",
+"chǔ",
+"yuè"
+],
+"g": [
+"liver",
+"gall",
+"Chu",
+"Yue"
+],
+"en": "Liver and gall as far apart as Chu and Yue",
+"sec": "5.1"
+},
+{
+"zh": "放浪形骸",
+"c": [
+"放",
+"浪",
+"形",
+"骸"
+],
+"p": [
+"fàng",
+"làng",
+"xíng",
+"hái"
+],
+"g": [
+"let go",
+"wander",
+"form",
+"bones"
+],
+"en": "To roam free outside the body’s limits",
+"sec": "5.2"
+},
+{
+"zh": "一以贯之",
+"c": [
+"一",
+"以",
+"贯",
+"之"
+],
+"p": [
+"yī",
+"yǐ",
+"guàn",
+"zhī"
+],
+"g": [
+"one",
+"by",
+"thread",
+"it"
+],
+"en": "One thread runs through it all",
+"sec": "5.3"
+},
+{
+"zh": "若有所失",
+"c": [
+"若",
+"有",
+"所",
+"失"
+],
+"p": [
+"ruò",
+"yǒu",
+"suǒ",
+"shī"
+],
+"g": [
+"as if",
+"have",
+"[something]",
+"lost"
+],
+"en": "As if something were missing",
+"sec": "5.4"
+},
+{
+"zh": "德才兼备",
+"c": [
+"德",
+"才",
+"兼",
+"备"
+],
+"p": [
+"dé",
+"cái",
+"jiān",
+"bèi"
+],
+"g": [
+"virtue",
+"talent",
+"both",
+"complete"
+],
+"en": "Having both virtue and talent",
+"sec": "5.5"
+},
+{
+"zh": "一团和气",
+"c": [
+"一",
+"团",
+"和",
+"气"
+],
+"p": [
+"yī",
+"tuán",
+"hé",
+"qì"
+],
+"g": [
+"one",
+"mass",
+"gentle",
+"air"
+],
+"en": "All warmth and friendliness; a gentle, easygoing manner. It can also, more critically, mean keeping the peace at any price.",
+"sec": "5.6"
+},
+{
+"zh": "得意忘形",
+"c": [
+"得",
+"意",
+"忘",
+"形"
+],
+"p": [
+"dé",
+"yì",
+"wàng",
+"xíng"
+],
+"g": [
+"get",
+"wish",
+"forget",
+"form"
+],
+"en": "So pleased with yourself that you forget your manners",
+"sec": "5.7"
+},
+{
+"zh": "坚白同异",
+"c": [
+"坚",
+"白",
+"同",
+"异"
+],
+"p": [
+"jiān",
+"bái",
+"tóng",
+"yì"
+],
+"g": [
+"hard",
+"white",
+"same",
+"different"
+],
+"en": "Hardness and whiteness, sameness and difference",
+"sec": "5.8"
+},
+{
+"zh": "真知灼见",
+"c": [
+"真",
+"知",
+"灼",
+"见"
+],
+"p": [
+"zhēn",
+"zhī",
+"zhuó",
+"jiàn"
+],
+"g": [
+"true",
+"knowledge",
+"burning",
+"view"
+],
+"en": "True knowledge and brilliant insight",
+"sec": "6.1"
+},
+{
+"zh": "自得其乐",
+"c": [
+"自",
+"得",
+"其",
+"乐"
+],
+"p": [
+"zì",
+"dé",
+"qí",
+"lè"
+],
+"g": [
+"self",
+"get",
+"one's",
+"joy"
+],
+"en": "To find one’s own pleasure; to be content and happy in one’s own way, without needing anyone else.",
+"sec": "6.2"
+},
+{
+"zh": "相濡以沫",
+"c": [
+"相",
+"濡",
+"以",
+"沫"
+],
+"p": [
+"xiāng",
+"rú",
+"yǐ",
+"mò"
+],
+"g": [
+"each other",
+"moisten",
+"with",
+"spittle"
+],
+"en": "Wetting each other with spit",
+"sec": "6.3"
+},
+{
+"zh": "无始无终",
+"c": [
+"无",
+"始",
+"无",
+"终"
+],
+"p": [
+"wú",
+"shǐ",
+"wú",
+"zhōng"
+],
+"g": [
+"no",
+"beginning",
+"no",
+"end"
+],
+"en": "Without beginning and without end",
+"sec": "6.4"
+},
+{
+"zh": "鹤发童颜",
+"c": [
+"鹤",
+"发",
+"童",
+"颜"
+],
+"p": [
+"hè",
+"fà",
+"tóng",
+"yán"
+],
+"g": [
+"crane",
+"hair",
+"child",
+"face"
+],
+"en": "Crane-white hair and a child’s face",
+"sec": "6.5"
+},
+{
+"zh": "莫逆之交",
+"c": [
+"莫",
+"逆",
+"之",
+"交"
+],
+"p": [
+"mò",
+"nì",
+"zhī",
+"jiāo"
+],
+"g": [
+"none",
+"resist",
+"['s]",
+"friendship"
+],
+"en": "A friendship with no disagreement in the heart",
+"sec": "6.6"
+},
+{
+"zh": "附赘悬疣",
+"c": [
+"附",
+"赘",
+"悬",
+"疣"
+],
+"p": [
+"fù",
+"zhuì",
+"xuán",
+"yóu"
+],
+"g": [
+"attached",
+"lump",
+"hanging",
+"wart"
+],
+"en": "A growth stuck on and a wart hanging off",
+"sec": "6.7"
+},
+{
+"zh": "如梦初醒",
+"c": [
+"如",
+"梦",
+"初",
+"醒"
+],
+"p": [
+"rú",
+"mèng",
+"chū",
+"xǐng"
+],
+"g": [
+"as if",
+"dream",
+"just",
+"wake"
+],
+"en": "As if just waking from a dream",
+"sec": "6.8"
+},
+{
+"zh": "息黥补劓",
+"c": [
+"息",
+"黥",
+"补",
+"劓"
+],
+"p": [
+"xī",
+"qíng",
+"bǔ",
+"yì"
+],
+"g": [
+"heal",
+"tattoo",
+"mend",
+"cut nose"
+],
+"en": "To heal the tattoo and restore the nose",
+"sec": "6.9"
+},
+{
+"zh": "超然物外",
+"c": [
+"超",
+"然",
+"物",
+"外"
+],
+"p": [
+"chāo",
+"rán",
+"wù",
+"wài"
+],
+"g": [
+"beyond",
+"so",
+"things",
+"outside"
+],
+"en": "Above and beyond the world of things",
+"sec": "6.10"
+},
+{
+"zh": "天覆地载",
+"c": [
+"天",
+"覆",
+"地",
+"载"
+],
+"p": [
+"tiān",
+"fù",
+"dì",
+"zài"
+],
+"g": [
+"heaven",
+"cover",
+"earth",
+"carry"
+],
+"en": "Heaven covers everything and earth carries everything",
+"sec": "6.11"
+},
+{
+"zh": "呼牛呼马",
+"c": [
+"呼",
+"牛",
+"呼",
+"马"
+],
+"p": [
+"hū",
+"niú",
+"hū",
+"mǎ"
+],
+"g": [
+"call",
+"ox",
+"call",
+"horse"
+],
+"en": "Call me an ox or call me a horse",
+"sec": "7.1"
+},
+{
+"zh": "使蚊负山",
+"c": [
+"使",
+"蚊",
+"负",
+"山"
+],
+"p": [
+"shǐ",
+"wén",
+"fù",
+"shān"
+],
+"g": [
+"make",
+"mosquito",
+"carry",
+"mountain"
+],
+"en": "Making a mosquito carry a mountain",
+"sec": "7.2"
+},
+{
+"zh": "顺其自然",
+"c": [
+"顺",
+"其",
+"自",
+"然"
+],
+"p": [
+"shùn",
+"qí",
+"zì",
+"rán"
+],
+"g": [
+"follow",
+"its",
+"self",
+"so"
+],
+"en": "To let things take their natural course.",
+"sec": "7.3"
+},
+{
+"zh": "功盖天下",
+"c": [
+"功",
+"盖",
+"天",
+"下"
+],
+"p": [
+"gōng",
+"gài",
+"tiān",
+"xià"
+],
+"g": [
+"achievement",
+"covers",
+"heaven",
+"under"
+],
+"en": "Achievements that cover the whole world",
+"sec": "7.4"
+},
+{
+"zh": "死灰复燃",
+"c": [
+"死",
+"灰",
+"复",
+"燃"
+],
+"p": [
+"sǐ",
+"huī",
+"fù",
+"rán"
+],
+"g": [
+"dead",
+"ashes",
+"again",
+"burn"
+],
+"en": "Dead ashes catching fire again",
+"sec": "7.5"
+},
+{
+"zh": "虚与委蛇",
+"c": [
+"虚",
+"与",
+"委",
+"蛇"
+],
+"p": [
+"xū",
+"yǔ",
+"wēi",
+"yí"
+],
+"g": [
+"empty",
+"with",
+"twist",
+"turn"
+],
+"en": "To meet someone empty and winding",
+"sec": "7.6"
+},
+{
+"zh": "明镜高悬",
+"c": [
+"明",
+"镜",
+"高",
+"悬"
+],
+"p": [
+"míng",
+"jìng",
+"gāo",
+"xuán"
+],
+"g": [
+"bright",
+"mirror",
+"high",
+"hang"
+],
+"en": "A bright mirror hung high",
+"sec": "7.7"
+},
+{
+"zh": "七窍生烟",
+"c": [
+"七",
+"窍",
+"生",
+"烟"
+],
+"p": [
+"qī",
+"qiào",
+"shēng",
+"yān"
+],
+"g": [
+"seven",
+"holes",
+"produce",
+"smoke"
+],
+"en": "Smoke pouring from all seven openings",
+"sec": "7.8"
+}
+],
+"zz-2": [
+{
+"zh": "骈拇枝指",
+"c": [
+"骈",
+"拇",
+"枝",
+"指"
+],
+"p": [
+"pián",
+"mǔ",
+"zhī",
+"zhǐ"
+],
+"g": [
+"joined",
+"toe",
+"branching",
+"finger"
+],
+"en": "Joined toes and an extra finger",
+"sec": "8.1"
+},
+{
+"zh": "耳聪目明",
+"c": [
+"耳",
+"聪",
+"目",
+"明"
+],
+"p": [
+"ěr",
+"cōng",
+"mù",
+"míng"
+],
+"g": [
+"ear",
+"sharp",
+"eye",
+"bright"
+],
+"en": "Sharp of hearing and clear of sight",
+"sec": "8.2"
+},
+{
+"zh": "断鹤续凫",
+"c": [
+"断",
+"鹤",
+"续",
+"凫"
+],
+"p": [
+"duàn",
+"hè",
+"xù",
+"fú"
+],
+"g": [
+"cut",
+"crane",
+"lengthen",
+"duck"
+],
+"en": "To cut the crane’s legs and lengthen the duck’s",
+"sec": "8.3"
+},
+{
+"zh": "蒿目时艰",
+"c": [
+"蒿",
+"目",
+"时",
+"艰"
+],
+"p": [
+"hāo",
+"mù",
+"shí",
+"jiān"
+],
+"g": [
+"bleary",
+"eyes",
+"times",
+"hardship"
+],
+"en": "To look with anxious eyes at the hardships of the times",
+"sec": "8.4"
+},
+{
+"zh": "循规蹈矩",
+"c": [
+"循",
+"规",
+"蹈",
+"矩"
+],
+"p": [
+"xún",
+"guī",
+"dǎo",
+"jǔ"
+],
+"g": [
+"follow",
+"compass",
+"tread",
+"square"
+],
+"en": "To follow the compass and walk by the square",
+"sec": "8.5"
+},
+{
+"zh": "臧谷亡羊",
+"c": [
+"臧",
+"谷",
+"亡",
+"羊"
+],
+"p": [
+"zāng",
+"gǔ",
+"wáng",
+"yáng"
+],
+"g": [
+"Zang",
+"Gu",
+"lose",
+"sheep"
+],
+"en": "Zang and Gu both lose their sheep",
+"sec": "8.6"
+},
+{
+"zh": "殊途同归",
+"c": [
+"殊",
+"途",
+"同",
+"归"
+],
+"p": [
+"shū",
+"tú",
+"tóng",
+"guī"
+],
+"g": [
+"different",
+"road",
+"same",
+"return"
+],
+"en": "Different roads lead to the same place",
+"sec": "8.7"
+},
+{
+"zh": "邯郸学步",
+"c": [
+"邯",
+"郸",
+"学",
+"步"
+],
+"p": [
+"hán",
+"dān",
+"xué",
+"bù"
+],
+"g": [
+"Han",
+"Dan",
+"learn",
+"walking"
+],
+"en": "Learning to walk in Handan",
+"sec": "8.8"
+},
+{
+"zh": "伯乐相马",
+"c": [
+"伯",
+"乐",
+"相",
+"马"
+],
+"p": [
+"bó",
+"lè",
+"xiàng",
+"mǎ"
+],
+"g": [
+"Bo",
+"Le",
+"judges",
+"horses"
+],
+"en": "Bo Le judges horses",
+"sec": "9.1"
+},
+{
+"zh": "中规中矩",
+"c": [
+"中",
+"规",
+"中",
+"矩"
+],
+"p": [
+"zhòng",
+"guī",
+"zhòng",
+"jǔ"
+],
+"g": [
+"fit",
+"compass",
+"fit",
+"square"
+],
+"en": "To fit the compass and fit the square",
+"sec": "9.2"
+},
+{
+"zh": "安居乐业",
+"c": [
+"安",
+"居",
+"乐",
+"业"
+],
+"p": [
+"ān",
+"jū",
+"lè",
+"yè"
+],
+"g": [
+"peaceful",
+"dwelling",
+"happy",
+"work"
+],
+"en": "To live in peace and enjoy your work",
+"sec": "9.3"
+},
+{
+"zh": "返璞归真",
+"c": [
+"返",
+"璞",
+"归",
+"真"
+],
+"p": [
+"fǎn",
+"pú",
+"guī",
+"zhēn"
+],
+"g": [
+"return",
+"uncarved jade",
+"go back",
+"true"
+],
+"en": "To return to the uncarved jade and go back to what is true",
+"sec": "9.4"
+},
+{
+"zh": "繁文缛节",
+"c": [
+"繁",
+"文",
+"缛",
+"节"
+],
+"p": [
+"fán",
+"wén",
+"rù",
+"jié"
+],
+"g": [
+"complicated",
+"forms",
+"elaborate",
+"rules"
+],
+"en": "Complicated forms and elaborate rules",
+"sec": "9.5"
+},
+{
+"zh": "适得其反",
+"c": [
+"适",
+"得",
+"其",
+"反"
+],
+"p": [
+"shì",
+"dé",
+"qí",
+"fǎn"
+],
+"g": [
+"exactly",
+"get",
+"its",
+"opposite"
+],
+"en": "To get exactly the opposite",
+"sec": "9.6"
+},
+{
+"zh": "含哺鼓腹",
+"c": [
+"含",
+"哺",
+"鼓",
+"腹"
+],
+"p": [
+"hán",
+"bǔ",
+"gǔ",
+"fù"
+],
+"g": [
+"hold",
+"food",
+"drum",
+"belly"
+],
+"en": "To hold food in the mouth and drum on the belly",
+"sec": "9.7"
+},
+{
+"zh": "探囊取物",
+"c": [
+"探",
+"囊",
+"取",
+"物"
+],
+"p": [
+"tàn",
+"náng",
+"qǔ",
+"wù"
+],
+"g": [
+"reach into",
+"bag",
+"take",
+"thing"
+],
+"en": "To reach into a bag and take something out",
+"sec": "10.1"
+},
+{
+"zh": "鸡犬相闻",
+"c": [
+"鸡",
+"犬",
+"相",
+"闻"
+],
+"p": [
+"jī",
+"quǎn",
+"xiāng",
+"wén"
+],
+"g": [
+"chickens",
+"dogs",
+"each",
+"hear"
+],
+"en": "The roosters and dogs of neighboring villages can hear each other",
+"sec": "10.2"
+},
+{
+"zh": "盗亦有道",
+"c": [
+"盗",
+"亦",
+"有",
+"道"
+],
+"p": [
+"dào",
+"yì",
+"yǒu",
+"dào"
+],
+"g": [
+"robbers",
+"also",
+"have",
+"Way"
+],
+"en": "Even robbers have their Way",
+"sec": "10.3"
+},
+{
+"zh": "唇亡齿寒",
+"c": [
+"唇",
+"亡",
+"齿",
+"寒"
+],
+"p": [
+"chún",
+"wáng",
+"chǐ",
+"hán"
+],
+"g": [
+"lips",
+"gone",
+"teeth",
+"cold"
+],
+"en": "When the lips are gone, the teeth get cold",
+"sec": "10.4"
+},
+{
+"zh": "窃钩窃国",
+"c": [
+"窃",
+"钩",
+"窃",
+"国"
+],
+"p": [
+"qiè",
+"gōu",
+"qiè",
+"guó"
+],
+"g": [
+"steal",
+"buckle",
+"steal",
+"state"
+],
+"en": "Steal a belt buckle and be executed, steal a state and become a lord",
+"sec": "10.5"
+},
+{
+"zh": "绝圣弃智",
+"c": [
+"绝",
+"圣",
+"弃",
+"智"
+],
+"p": [
+"jué",
+"shèng",
+"qì",
+"zhì"
+],
+"g": [
+"cut off",
+"sageliness",
+"discard",
+"wisdom"
+],
+"en": "Cut off sageliness and throw away wisdom",
+"sec": "10.6"
+},
+{
+"zh": "大巧若拙",
+"c": [
+"大",
+"巧",
+"若",
+"拙"
+],
+"p": [
+"dà",
+"qiǎo",
+"ruò",
+"zhuō"
+],
+"g": [
+"great",
+"skill",
+"seems",
+"clumsy"
+],
+"en": "Great skill seems clumsy",
+"sec": "10.7"
+},
+{
+"zh": "结绳而治",
+"c": [
+"结",
+"绳",
+"而",
+"治"
+],
+"p": [
+"jié",
+"shéng",
+"ér",
+"zhì"
+],
+"g": [
+"knot",
+"cords",
+"and",
+"govern"
+],
+"en": "To govern by knotting cords",
+"sec": "10.8"
+},
+{
+"zh": "延颈举踵",
+"c": [
+"延",
+"颈",
+"举",
+"踵"
+],
+"p": [
+"yán",
+"jǐng",
+"jǔ",
+"zhǒng"
+],
+"g": [
+"stretch",
+"neck",
+"raise",
+"heel"
+],
+"en": "To crane the neck and stand on tiptoe",
+"sec": "10.9"
+},
+{
+"zh": "无为而治",
+"c": [
+"无",
+"为",
+"而",
+"治"
+],
+"p": [
+"wú",
+"wéi",
+"ér",
+"zhì"
+],
+"g": [
+"no",
+"action",
+"and",
+"order"
+],
+"en": "To govern by doing nothing",
+"sec": "11.1"
+},
+{
+"zh": "喜怒无常",
+"c": [
+"喜",
+"怒",
+"无",
+"常"
+],
+"p": [
+"xǐ",
+"nù",
+"wú",
+"cháng"
+],
+"g": [
+"joy",
+"anger",
+"no",
+"constancy"
+],
+"en": "Joy and anger without constancy",
+"sec": "11.2"
+},
+{
+"zh": "顶礼膜拜",
+"c": [
+"顶",
+"礼",
+"膜",
+"拜"
+],
+"p": [
+"dǐng",
+"lǐ",
+"mó",
+"bài"
+],
+"g": [
+"head",
+"bow",
+"hands",
+"worship"
+],
+"en": "To touch one’s head to the feet of a holy image and prostrate oneself",
+"sec": "11.3"
+},
+{
+"zh": "尸居龙见",
+"c": [
+"尸",
+"居",
+"龙",
+"见"
+],
+"p": [
+"shī",
+"jū",
+"lóng",
+"xiàn"
+],
+"g": [
+"corpse",
+"sits",
+"dragon",
+"appears"
+],
+"en": "To sit as still as a corpse and appear like a dragon",
+"sec": "11.4"
+},
+{
+"zh": "俯仰之间",
+"c": [
+"俯",
+"仰",
+"之",
+"间"
+],
+"p": [
+"fǔ",
+"yǎng",
+"zhī",
+"jiān"
+],
+"g": [
+"bow",
+"look up",
+"['s]",
+"between"
+],
+"en": "In the time it takes to look down and up",
+"sec": "11.5"
+},
+{
+"zh": "胼手胝足",
+"c": [
+"胼",
+"手",
+"胝",
+"足"
+],
+"p": [
+"pián",
+"shǒu",
+"zhī",
+"zú"
+],
+"g": [
+"calloused",
+"hands",
+"calloused",
+"feet"
+],
+"en": "Calloused hands and feet",
+"sec": "11.6"
+},
+{
+"zh": "始作俑者",
+"c": [
+"始",
+"作",
+"俑",
+"者"
+],
+"p": [
+"shǐ",
+"zuò",
+"yǒng",
+"zhě"
+],
+"g": [
+"first",
+"make",
+"tomb figures",
+"[one]"
+],
+"en": "The first person to make wooden figures for burial",
+"sec": "11.7"
+},
+{
+"zh": "洗心革面",
+"c": [
+"洗",
+"心",
+"革",
+"面"
+],
+"p": [
+"xǐ",
+"xīn",
+"gé",
+"miàn"
+],
+"g": [
+"wash",
+"heart",
+"change",
+"face"
+],
+"en": "To wash one’s heart and change one’s face",
+"sec": "11.8"
+},
+{
+"zh": "长生久视",
+"c": [
+"长",
+"生",
+"久",
+"视"
+],
+"p": [
+"cháng",
+"shēng",
+"jiǔ",
+"shì"
+],
+"g": [
+"long",
+"life",
+"lasting",
+"sight"
+],
+"en": "Long life and lasting vision",
+"sec": "11.9"
+},
+{
+"zh": "天长地久",
+"c": [
+"天",
+"长",
+"地",
+"久"
+],
+"p": [
+"tiān",
+"cháng",
+"dì",
+"jiǔ"
+],
+"g": [
+"heaven",
+"long",
+"earth",
+"lasting"
+],
+"en": "As long as heaven and as lasting as earth",
+"sec": "11.10"
+},
+{
+"zh": "欢呼雀跃",
+"c": [
+"欢",
+"呼",
+"雀",
+"跃"
+],
+"p": [
+"huān",
+"hū",
+"què",
+"yuè"
+],
+"g": [
+"cheer",
+"shout",
+"sparrow",
+"hop"
+],
+"en": "To cheer and hop like sparrows",
+"sec": "11.11"
+},
+{
+"zh": "治丝益棼",
+"c": [
+"治",
+"丝",
+"益",
+"棼"
+],
+"p": [
+"zhì",
+"sī",
+"yì",
+"fén"
+],
+"g": [
+"untangle",
+"silk",
+"more",
+"tangled"
+],
+"en": "Trying to untangle silk threads only tangles them more",
+"sec": "11.12"
+},
+{
+"zh": "叶落归根",
+"c": [
+"叶",
+"落",
+"归",
+"根"
+],
+"p": [
+"yè",
+"luò",
+"guī",
+"gēn"
+],
+"g": [
+"leaves",
+"fall",
+"return",
+"root"
+],
+"en": "Falling leaves return to the root",
+"sec": "11.13"
+},
+{
+"zh": "出类拔萃",
+"c": [
+"出",
+"类",
+"拔",
+"萃"
+],
+"p": [
+"chū",
+"lèi",
+"bá",
+"cuì"
+],
+"g": [
+"out of",
+"kind",
+"rise above",
+"group"
+],
+"en": "To stand out from one’s kind and rise above the crowd",
+"sec": "11.14"
+},
+{
+"zh": "如影随形",
+"c": [
+"如",
+"影",
+"随",
+"形"
+],
+"p": [
+"rú",
+"yǐng",
+"suí",
+"xíng"
+],
+"g": [
+"like",
+"shadow",
+"follows",
+"form"
+],
+"en": "Like a shadow following a body",
+"sec": "11.15"
+},
+{
+"zh": "天壤之别",
+"c": [
+"天",
+"壤",
+"之",
+"别"
+],
+"p": [
+"tiān",
+"rǎng",
+"zhī",
+"bié"
+],
+"g": [
+"heaven",
+"soil",
+"['s]",
+"difference"
+],
+"en": "The difference between heaven and earth",
+"sec": "11.16"
+},
+{
+"zh": "纲举目张",
+"c": [
+"纲",
+"举",
+"目",
+"张"
+],
+"p": [
+"gāng",
+"jǔ",
+"mù",
+"zhāng"
+],
+"g": [
+"rope",
+"lifted",
+"mesh",
+"opens"
+],
+"en": "Lift the main rope of a net and all its meshes open",
+"sec": "12.1"
+},
+{
+"zh": "视死如归",
+"c": [
+"视",
+"死",
+"如",
+"归"
+],
+"p": [
+"shì",
+"sǐ",
+"rú",
+"guī"
+],
+"g": [
+"see",
+"death",
+"as",
+"return home"
+],
+"en": "To look on death as going home",
+"sec": "12.2"
+},
+{
+"zh": "深不可测",
+"c": [
+"深",
+"不",
+"可",
+"测"
+],
+"p": [
+"shēn",
+"bù",
+"kě",
+"cè"
+],
+"g": [
+"deep",
+"not",
+"can",
+"measure"
+],
+"en": "So deep it cannot be measured",
+"sec": "12.3"
+},
+{
+"zh": "不期而然",
+"c": [
+"不",
+"期",
+"而",
+"然"
+],
+"p": [
+"bù",
+"qī",
+"ér",
+"rán"
+],
+"g": [
+"not",
+"expect",
+"yet",
+"so"
+],
+"en": "To happen without being expected or sought; to turn out a certain way of its own accord.",
+"sec": "12.4"
+},
+{
+"zh": "聪明睿智",
+"c": [
+"聪",
+"明",
+"睿",
+"智"
+],
+"p": [
+"cōng",
+"míng",
+"ruì",
+"zhì"
+],
+"g": [
+"keen eared",
+"clear eyed",
+"wise",
+"knowing"
+],
+"en": "Keen of ear and eye, wise and knowing",
+"sec": "12.5"
+},
+{
+"zh": "华封三祝",
+"c": [
+"华",
+"封",
+"三",
+"祝"
+],
+"p": [
+"huá",
+"fēng",
+"sān",
+"zhù"
+],
+"g": [
+"Hua",
+"border",
+"three",
+"blessings"
+],
+"en": "The three blessings of the border guard of Hua",
+"sec": "12.6"
+},
+{
+"zh": "赏罚分明",
+"c": [
+"赏",
+"罚",
+"分",
+"明"
+],
+"p": [
+"shǎng",
+"fá",
+"fēn",
+"míng"
+],
+"g": [
+"reward",
+"punish",
+"clearly",
+"distinct"
+],
+"en": "Rewards and punishments clearly distinguished",
+"sec": "12.7"
+},
+{
+"zh": "返本还原",
+"c": [
+"返",
+"本",
+"还",
+"原"
+],
+"p": [
+"fǎn",
+"běn",
+"huán",
+"yuán"
+],
+"g": [
+"return",
+"root",
+"go back",
+"source"
+],
+"en": "To return to the root and go back to the source",
+"sec": "12.8"
+},
+{
+"zh": "劳心焦思",
+"c": [
+"劳",
+"心",
+"焦",
+"思"
+],
+"p": [
+"láo",
+"xīn",
+"jiāo",
+"sī"
+],
+"g": [
+"tire",
+"heart",
+"burn",
+"thoughts"
+],
+"en": "To tire the heart and burn the thoughts",
+"sec": "12.9"
+},
+{
+"zh": "移风易俗",
+"c": [
+"移",
+"风",
+"易",
+"俗"
+],
+"p": [
+"yí",
+"fēng",
+"yì",
+"sú"
+],
+"g": [
+"move",
+"customs",
+"change",
+"habits"
+],
+"en": "To transform customs and habits",
+"sec": "12.10"
+},
+{
+"zh": "抱瓮灌园",
+"c": [
+"抱",
+"瓮",
+"灌",
+"园"
+],
+"p": [
+"bào",
+"wèng",
+"guàn",
+"yuán"
+],
+"g": [
+"hug",
+"jar",
+"water",
+"garden"
+],
+"en": "To carry water to the garden in a jar",
+"sec": "12.11"
+},
+{
+"zh": "宠辱不惊",
+"c": [
+"宠",
+"辱",
+"不",
+"惊"
+],
+"p": [
+"chǒng",
+"rǔ",
+"bù",
+"jīng"
+],
+"g": [
+"favor",
+"disgrace",
+"not",
+"startled"
+],
+"en": "Unmoved by favor or disgrace",
+"sec": "12.12"
+},
+{
+"zh": "怅然若失",
+"c": [
+"怅",
+"然",
+"若",
+"失"
+],
+"p": [
+"chàng",
+"rán",
+"ruò",
+"shī"
+],
+"g": [
+"forlorn",
+"[–]",
+"as if",
+"lost"
+],
+"en": "Forlorn, as if one had lost something",
+"sec": "12.13"
+},
+{
+"zh": "标枝野鹿",
+"c": [
+"标",
+"枝",
+"野",
+"鹿"
+],
+"p": [
+"biāo",
+"zhī",
+"yě",
+"lù"
+],
+"g": [
+"treetop",
+"branch",
+"wild",
+"deer"
+],
+"en": "Rulers like treetops and people like wild deer",
+"sec": "12.14"
+},
+{
+"zh": "阿谀奉承",
+"c": [
+"阿",
+"谀",
+"奉",
+"承"
+],
+"p": [
+"ē",
+"yú",
+"fèng",
+"chéng"
+],
+"g": [
+"flatter",
+"fawn",
+"serve",
+"please"
+],
+"en": "To fawn and flatter, to curry favor.",
+"sec": "12.15"
+},
+{
+"zh": "阳春白雪",
+"c": [
+"阳",
+"春",
+"白",
+"雪"
+],
+"p": [
+"yáng",
+"chūn",
+"bái",
+"xuě"
+],
+"g": [
+"sunny",
+"spring",
+"white",
+"snow"
+],
+"en": "“Sunny Spring” and “White Snow”",
+"sec": "12.16"
+},
+{
+"zh": "目迷五色",
+"c": [
+"目",
+"迷",
+"五",
+"色"
+],
+"p": [
+"mù",
+"mí",
+"wǔ",
+"sè"
+],
+"g": [
+"eyes",
+"dazzled",
+"five",
+"colors"
+],
+"en": "The eyes dazzled by the five colors",
+"sec": "12.17"
+},
+{
+"zh": "心如止水",
+"c": [
+"心",
+"如",
+"止",
+"水"
+],
+"p": [
+"xīn",
+"rú",
+"zhǐ",
+"shuǐ"
+],
+"g": [
+"heart",
+"like",
+"still",
+"water"
+],
+"en": "A heart like still water",
+"sec": "13.1"
+},
+{
+"zh": "清静无为",
+"c": [
+"清",
+"静",
+"无",
+"为"
+],
+"p": [
+"qīng",
+"jìng",
+"wú",
+"wéi"
+],
+"g": [
+"clear",
+"still",
+"no",
+"doing"
+],
+"en": "Clear, still and free of striving",
+"sec": "13.2"
+},
+{
+"zh": "怨天尤人",
+"c": [
+"怨",
+"天",
+"尤",
+"人"
+],
+"p": [
+"yuàn",
+"tiān",
+"yóu",
+"rén"
+],
+"g": [
+"resent",
+"heaven",
+"blame",
+"people"
+],
+"en": "To blame heaven and other people",
+"sec": "13.3"
+},
+{
+"zh": "垂拱而治",
+"c": [
+"垂",
+"拱",
+"而",
+"治"
+],
+"p": [
+"chuí",
+"gǒng",
+"ér",
+"zhì"
+],
+"g": [
+"let hang",
+"clasp hands",
+"and",
+"govern"
+],
+"en": "To govern with robes hanging and hands folded",
+"sec": "13.4"
+},
+{
+"zh": "舍本逐末",
+"c": [
+"舍",
+"本",
+"逐",
+"末"
+],
+"p": [
+"shě",
+"běn",
+"zhú",
+"mò"
+],
+"g": [
+"abandon",
+"root",
+"chase",
+"branches"
+],
+"en": "To abandon the root and chase the branches",
+"sec": "13.5"
+},
+{
+"zh": "先来后到",
+"c": [
+"先",
+"来",
+"后",
+"到"
+],
+"p": [
+"xiān",
+"lái",
+"hòu",
+"dào"
+],
+"g": [
+"first",
+"come",
+"after",
+"arrive"
+],
+"en": "First come, first served",
+"sec": "13.6"
+},
+{
+"zh": "天下太平",
+"c": [
+"天",
+"下",
+"太",
+"平"
+],
+"p": [
+"tiān",
+"xià",
+"tài",
+"píng"
+],
+"g": [
+"heaven",
+"under",
+"great",
+"peace"
+],
+"en": "Great peace throughout the world",
+"sec": "13.7"
+},
+{
+"zh": "循名责实",
+"c": [
+"循",
+"名",
+"责",
+"实"
+],
+"p": [
+"xún",
+"míng",
+"zé",
+"shí"
+],
+"g": [
+"follow",
+"name",
+"demand",
+"reality"
+],
+"en": "To follow the name and demand the reality",
+"sec": "13.8"
+},
+{
+"zh": "云行雨施",
+"c": [
+"云",
+"行",
+"雨",
+"施"
+],
+"p": [
+"yún",
+"xíng",
+"yǔ",
+"shī"
+],
+"g": [
+"clouds",
+"move",
+"rain",
+"spread"
+],
+"en": "The clouds drift and the rain falls",
+"sec": "13.9"
+},
+{
+"zh": "大公无私",
+"c": [
+"大",
+"公",
+"无",
+"私"
+],
+"p": [
+"dà",
+"gōng",
+"wú",
+"sī"
+],
+"g": [
+"great",
+"public",
+"no",
+"selfish"
+],
+"en": "Completely impartial and unselfish.",
+"sec": "13.10"
+},
+{
+"zh": "名副其实",
+"c": [
+"名",
+"副",
+"其",
+"实"
+],
+"p": [
+"míng",
+"fù",
+"qí",
+"shí"
+],
+"g": [
+"name",
+"fits",
+"its",
+"reality"
+],
+"en": "The name fits the reality",
+"sec": "13.11"
+},
+{
+"zh": "心猿意马",
+"c": [
+"心",
+"猿",
+"意",
+"马"
+],
+"p": [
+"xīn",
+"yuán",
+"yì",
+"mǎ"
+],
+"g": [
+"heart",
+"monkey",
+"mind",
+"horse"
+],
+"en": "A heart like a monkey and a mind like a horse",
+"sec": "13.12"
+},
+{
+"zh": "巨细无遗",
+"c": [
+"巨",
+"细",
+"无",
+"遗"
+],
+"p": [
+"jù",
+"xì",
+"wú",
+"yí"
+],
+"g": [
+"great",
+"small",
+"none",
+"omitted"
+],
+"en": "Nothing left out, great or small",
+"sec": "13.13"
+},
+{
+"zh": "言不尽意",
+"c": [
+"言",
+"不",
+"尽",
+"意"
+],
+"p": [
+"yán",
+"bù",
+"jìn",
+"yì"
+],
+"g": [
+"words",
+"not",
+"exhaust",
+"meaning"
+],
+"en": "Words cannot fully express meaning.",
+"sec": "13.14"
+},
+{
+"zh": "得心应手",
+"c": [
+"得",
+"心",
+"应",
+"手"
+],
+"p": [
+"dé",
+"xīn",
+"yìng",
+"shǒu"
+],
+"g": [
+"get",
+"heart",
+"answer",
+"hand"
+],
+"en": "What the heart wants, the hand does",
+"sec": "13.15"
+},
+{
+"zh": "天旋地转",
+"c": [
+"天",
+"旋",
+"地",
+"转"
+],
+"p": [
+"tiān",
+"xuán",
+"dì",
+"zhuàn"
+],
+"g": [
+"heaven",
+"spins",
+"earth",
+"turns"
+],
+"en": "Heaven spins and earth turns",
+"sec": "14.1"
+},
+{
+"zh": "南辕北辙",
+"c": [
+"南",
+"辕",
+"北",
+"辙"
+],
+"p": [
+"nán",
+"yuán",
+"běi",
+"zhé"
+],
+"g": [
+"south",
+"shafts",
+"north",
+"tracks"
+],
+"en": "Heading south with your cart while your wheel tracks run north",
+"sec": "14.2"
+},
+{
+"zh": "物我两忘",
+"c": [
+"物",
+"我",
+"两",
+"忘"
+],
+"p": [
+"wù",
+"wǒ",
+"liǎng",
+"wàng"
+],
+"g": [
+"things",
+"self",
+"both",
+"forget"
+],
+"en": "Forgetting both the world and oneself",
+"sec": "14.3"
+},
+{
+"zh": "雷霆万钧",
+"c": [
+"雷",
+"霆",
+"万",
+"钧"
+],
+"p": [
+"léi",
+"tíng",
+"wàn",
+"jūn"
+],
+"g": [
+"thunder",
+"lightning",
+"ten thousand",
+"weights"
+],
+"en": "The force of thunder and ten thousand weights",
+"sec": "14.4"
+},
+{
+"zh": "不主故常",
+"c": [
+"不",
+"主",
+"故",
+"常"
+],
+"p": [
+"bù",
+"zhǔ",
+"gù",
+"cháng"
+],
+"g": [
+"not",
+"hold",
+"old",
+"constant"
+],
+"en": "Not bound by old rules or fixed patterns",
+"sec": "14.5"
+},
+{
+"zh": "视而不见",
+"c": [
+"视",
+"而",
+"不",
+"见"
+],
+"p": [
+"shì",
+"ér",
+"bù",
+"jiàn"
+],
+"g": [
+"look",
+"and",
+"not",
+"see"
+],
+"en": "To look but not see",
+"sec": "14.6"
+},
+{
+"zh": "推舟于陆",
+"c": [
+"推",
+"舟",
+"于",
+"陆"
+],
+"p": [
+"tuī",
+"zhōu",
+"yú",
+"lù"
+],
+"g": [
+"push",
+"boat",
+"on",
+"land"
+],
+"en": "Pushing a boat on dry land",
+"sec": "14.7"
+},
+{
+"zh": "劳而无功",
+"c": [
+"劳",
+"而",
+"无",
+"功"
+],
+"p": [
+"láo",
+"ér",
+"wú",
+"gōng"
+],
+"g": [
+"toil",
+"and",
+"no",
+"result"
+],
+"en": "To work hard and achieve nothing.",
+"sec": "14.8"
+},
+{
+"zh": "东施效颦",
+"c": [
+"东",
+"施",
+"效",
+"颦"
+],
+"p": [
+"dōng",
+"shī",
+"xiào",
+"pín"
+],
+"g": [
+"Dong",
+"Shi",
+"imitates",
+"frown"
+],
+"en": "Dong Shi imitating Xi Shi’s frown",
+"sec": "14.9"
+},
+{
+"zh": "名过其实",
+"c": [
+"名",
+"过",
+"其",
+"实"
+],
+"p": [
+"míng",
+"guò",
+"qí",
+"shí"
+],
+"g": [
+"name",
+"exceed",
+"its",
+"reality"
+],
+"en": "A reputation greater than the reality",
+"sec": "14.10"
+},
+{
+"zh": "逍遥自在",
+"c": [
+"逍",
+"遥",
+"自",
+"在"
+],
+"p": [
+"xiāo",
+"yáo",
+"zì",
+"zài"
+],
+"g": [
+"free",
+"easy",
+"self",
+"at ease"
+],
+"en": "Free and easy, at ease and unconstrained.",
+"sec": "14.11"
+},
+{
+"zh": "播糠眯目",
+"c": [
+"播",
+"糠",
+"眯",
+"目"
+],
+"p": [
+"bō",
+"kāng",
+"mǐ",
+"mù"
+],
+"g": [
+"winnow",
+"chaff",
+"blind",
+"eyes"
+],
+"en": "Chaff from the winnowing blinds the eyes",
+"sec": "14.12"
+},
+{
+"zh": "目瞪口呆",
+"c": [
+"目",
+"瞪",
+"口",
+"呆"
+],
+"p": [
+"mù",
+"dèng",
+"kǒu",
+"dāi"
+],
+"g": [
+"eyes",
+"stare",
+"mouth",
+"dumb"
+],
+"en": "Eyes staring, mouth hanging open",
+"sec": "14.13"
+},
+{
+"zh": "坐立不安",
+"c": [
+"坐",
+"立",
+"不",
+"安"
+],
+"p": [
+"zuò",
+"lì",
+"bù",
+"ān"
+],
+"g": [
+"sitting",
+"standing",
+"not",
+"settled"
+],
+"en": "Unable to sit or stand still",
+"sec": "14.14"
+},
+{
+"zh": "本性难移",
+"c": [
+"本",
+"性",
+"难",
+"移"
+],
+"p": [
+"běn",
+"xìng",
+"nán",
+"yí"
+],
+"g": [
+"basic",
+"nature",
+"hard",
+"move"
+],
+"en": "One’s basic nature is hard to change.",
+"sec": "14.15"
+},
+{
+"zh": "潜移默化",
+"c": [
+"潜",
+"移",
+"默",
+"化"
+],
+"p": [
+"qián",
+"yí",
+"mò",
+"huà"
+],
+"g": [
+"hidden",
+"shift",
+"silent",
+"transform"
+],
+"en": "To change gradually and invisibly, without anyone noticing",
+"sec": "14.16"
+},
+{
+"zh": "吐故纳新",
+"c": [
+"吐",
+"故",
+"纳",
+"新"
+],
+"p": [
+"tǔ",
+"gù",
+"nà",
+"xīn"
+],
+"g": [
+"spit",
+"old",
+"take in",
+"new"
+],
+"en": "To breathe out the old and breathe in the new",
+"sec": "15.1"
+},
+{
+"zh": "刻意求工",
+"c": [
+"刻",
+"意",
+"求",
+"工"
+],
+"p": [
+"kè",
+"yì",
+"qiú",
+"gōng"
+],
+"g": [
+"carve",
+"will",
+"seek",
+"skill"
+],
+"en": "To take great pains to make something perfect.",
+"sec": "15.2"
+},
+{
+"zh": "恬淡寡欲",
+"c": [
+"恬",
+"淡",
+"寡",
+"欲"
+],
+"p": [
+"tián",
+"dàn",
+"guǎ",
+"yù"
+],
+"g": [
+"calm",
+"bland",
+"few",
+"desires"
+],
+"en": "Calm, content and with few desires.",
+"sec": "15.3"
+},
+{
+"zh": "迫不得已",
+"c": [
+"迫",
+"不",
+"得",
+"已"
+],
+"p": [
+"pò",
+"bù",
+"dé",
+"yǐ"
+],
+"g": [
+"pressed",
+"not",
+"can",
+"stop"
+],
+"en": "To be forced to act; to have no other choice.",
+"sec": "15.4"
+},
+{
+"zh": "喜怒哀乐",
+"c": [
+"喜",
+"怒",
+"哀",
+"乐"
+],
+"p": [
+"xǐ",
+"nù",
+"āi",
+"lè"
+],
+"g": [
+"delight",
+"anger",
+"sorrow",
+"joy"
+],
+"en": "Delight, anger, sorrow and joy",
+"sec": "15.5"
+},
+{
+"zh": "流水不腐户枢不蠹",
+"c": [
+"流",
+"水",
+"不",
+"腐",
+"户",
+"枢",
+"不",
+"蠹"
+],
+"p": [
+"liú",
+"shuǐ",
+"bù",
+"fǔ",
+"hù",
+"shū",
+"bù",
+"dù"
+],
+"g": [
+"flowing",
+"water",
+"not",
+"rot,",
+"door",
+"hinge",
+"not",
+"worm eaten"
+],
+"en": "Running water does not go stale and a door hinge is not eaten by worms",
+"sec": "15.6"
+},
+{
+"zh": "沽名钓誉",
+"c": [
+"沽",
+"名",
+"钓",
+"誉"
+],
+"p": [
+"gū",
+"míng",
+"diào",
+"yù"
+],
+"g": [
+"buy",
+"name",
+"fish",
+"praise"
+],
+"en": "To buy a name and fish for praise",
+"sec": "15.7"
+},
+{
+"zh": "缘木求鱼",
+"c": [
+"缘",
+"木",
+"求",
+"鱼"
+],
+"p": [
+"yuán",
+"mù",
+"qiú",
+"yú"
+],
+"g": [
+"climb",
+"tree",
+"seek",
+"fish"
+],
+"en": "To climb a tree to look for fish",
+"sec": "16.1"
+},
+{
+"zh": "风调雨顺",
+"c": [
+"风",
+"调",
+"雨",
+"顺"
+],
+"p": [
+"fēng",
+"tiáo",
+"yǔ",
+"shùn"
+],
+"g": [
+"wind",
+"tuned",
+"rain",
+"timely"
+],
+"en": "Wind and rain come at the right times",
+"sec": "16.2"
+},
+{
+"zh": "世风日下",
+"c": [
+"世",
+"风",
+"日",
+"下"
+],
+"p": [
+"shì",
+"fēng",
+"rì",
+"xià"
+],
+"g": [
+"world",
+"custom",
+"daily",
+"down"
+],
+"en": "The morals of the world are declining day by day.",
+"sec": "16.3"
+},
+{
+"zh": "独善其身",
+"c": [
+"独",
+"善",
+"其",
+"身"
+],
+"p": [
+"dú",
+"shàn",
+"qí",
+"shēn"
+],
+"g": [
+"alone",
+"improve",
+"one's",
+"self"
+],
+"en": "To take care of one’s own integrity alone, when one cannot help the world.",
+"sec": "16.4"
+},
+{
+"zh": "安分守己",
+"c": [
+"安",
+"分",
+"守",
+"己"
+],
+"p": [
+"ān",
+"fèn",
+"shǒu",
+"jǐ"
+],
+"g": [
+"content",
+"share",
+"keep",
+"self"
+],
+"en": "To be content with one’s lot and keep to one’s place; to behave oneself.",
+"sec": "16.5"
+},
+{
+"zh": "身外之物",
+"c": [
+"身",
+"外",
+"之",
+"物"
+],
+"p": [
+"shēn",
+"wài",
+"zhī",
+"wù"
+],
+"g": [
+"body",
+"outside",
+"['s]",
+"thing"
+],
+"en": "Things outside oneself",
+"sec": "16.6"
+},
+{
+"zh": "望洋兴叹",
+"c": [
+"望",
+"洋",
+"兴",
+"叹"
+],
+"p": [
+"wàng",
+"yáng",
+"xīng",
+"tàn"
+],
+"g": [
+"gaze up",
+"ocean",
+"raise",
+"sigh"
+],
+"en": "To gaze at the ocean and sigh",
+"sec": "17.1"
+},
+{
+"zh": "井底之蛙",
+"c": [
+"井",
+"底",
+"之",
+"蛙"
+],
+"p": [
+"jǐng",
+"dǐ",
+"zhī",
+"wā"
+],
+"g": [
+"well",
+"bottom",
+"['s]",
+"frog"
+],
+"en": "The frog at the bottom of the well",
+"sec": "17.2"
+},
+{
+"zh": "沧海一粟",
+"c": [
+"沧",
+"海",
+"一",
+"粟"
+],
+"p": [
+"cāng",
+"hǎi",
+"yī",
+"sù"
+],
+"g": [
+"blue",
+"sea",
+"one",
+"grain"
+],
+"en": "A single grain of millet in the vast sea",
+"sec": "17.3"
+},
+{
+"zh": "患得患失",
+"c": [
+"患",
+"得",
+"患",
+"失"
+],
+"p": [
+"huàn",
+"dé",
+"huàn",
+"shī"
+],
+"g": [
+"worry",
+"gain",
+"worry",
+"lose"
+],
+"en": "To worry about gain and worry about loss",
+"sec": "17.4"
+},
+{
+"zh": "微乎其微",
+"c": [
+"微",
+"乎",
+"其",
+"微"
+],
+"p": [
+"wēi",
+"hū",
+"qí",
+"wēi"
+],
+"g": [
+"tiny",
+"[–]",
+"its",
+"tiny"
+],
+"en": "Tiny, almost nothing",
+"sec": "17.5"
+},
+{
+"zh": "与世无争",
+"c": [
+"与",
+"世",
+"无",
+"争"
+],
+"p": [
+"yǔ",
+"shì",
+"wú",
+"zhēng"
+],
+"g": [
+"with",
+"world",
+"no",
+"compete"
+],
+"en": "To have no quarrel with the world",
+"sec": "17.6"
+},
+{
+"zh": "一视同仁",
+"c": [
+"一",
+"视",
+"同",
+"仁"
+],
+"p": [
+"yī",
+"shì",
+"tóng",
+"rén"
+],
+"g": [
+"one",
+"look",
+"same",
+"kindness"
+],
+"en": "To look on all alike with the same kindness",
+"sec": "17.7"
+},
+{
+"zh": "尺短寸长",
+"c": [
+"尺",
+"短",
+"寸",
+"长"
+],
+"p": [
+"chǐ",
+"duǎn",
+"cùn",
+"cháng"
+],
+"g": [
+"foot",
+"short",
+"inch",
+"long"
+],
+"en": "A foot can be too short and an inch can be long enough",
+"sec": "17.8"
+},
+{
+"zh": "周而复始",
+"c": [
+"周",
+"而",
+"复",
+"始"
+],
+"p": [
+"zhōu",
+"ér",
+"fù",
+"shǐ"
+],
+"g": [
+"circle",
+"and",
+"again",
+"begin"
+],
+"en": "To go around and start again",
+"sec": "17.9"
+},
+{
+"zh": "矫揉造作",
+"c": [
+"矫",
+"揉",
+"造",
+"作"
+],
+"p": [
+"jiǎo",
+"róu",
+"zào",
+"zuò"
+],
+"g": [
+"straighten",
+"bend",
+"make",
+"do"
+],
+"en": "To straighten what is bent and bend what is straight, to make and contrive",
+"sec": "17.10"
+},
+{
+"zh": "自叹不如",
+"c": [
+"自",
+"叹",
+"不",
+"如"
+],
+"p": [
+"zì",
+"tàn",
+"bù",
+"rú"
+],
+"g": [
+"self",
+"sigh",
+"not",
+"equal"
+],
+"en": "To sigh that one is not as good",
+"sec": "17.11"
+},
+{
+"zh": "临危不惧",
+"c": [
+"临",
+"危",
+"不",
+"惧"
+],
+"p": [
+"lín",
+"wēi",
+"bù",
+"jù"
+],
+"g": [
+"face",
+"danger",
+"not",
+"fear"
+],
+"en": "To face danger without fear",
+"sec": "17.12"
+},
+{
+"zh": "坐井观天",
+"c": [
+"坐",
+"井",
+"观",
+"天"
+],
+"p": [
+"zuò",
+"jǐng",
+"guān",
+"tiān"
+],
+"g": [
+"sit",
+"well",
+"look",
+"sky"
+],
+"en": "To sit in a well and look at the sky",
+"sec": "17.13"
+},
+{
+"zh": "以管窥天",
+"c": [
+"以",
+"管",
+"窥",
+"天"
+],
+"p": [
+"yǐ",
+"guǎn",
+"kuī",
+"tiān"
+],
+"g": [
+"with",
+"tube",
+"peep",
+"sky"
+],
+"en": "To look at the sky through a tube",
+"sec": "17.14"
+},
+{
+"zh": "曳尾涂中",
+"c": [
+"曳",
+"尾",
+"涂",
+"中"
+],
+"p": [
+"yè",
+"wěi",
+"tú",
+"zhōng"
+],
+"g": [
+"drag",
+"tail",
+"mud",
+"middle"
+],
+"en": "To drag one’s tail in the mud",
+"sec": "17.15"
+},
+{
+"zh": "以己度人",
+"c": [
+"以",
+"己",
+"度",
+"人"
+],
+"p": [
+"yǐ",
+"jǐ",
+"duó",
+"rén"
+],
+"g": [
+"by",
+"self",
+"measure",
+"others"
+],
+"en": "To judge others by oneself; to assume other people think and want what you do.",
+"sec": "17.16"
+},
+{
+"zh": "濠濮间想",
+"c": [
+"濠",
+"濮",
+"间",
+"想"
+],
+"p": [
+"háo",
+"pú",
+"jiān",
+"xiǎng"
+],
+"g": [
+"Hao",
+"Pu",
+"among",
+"thoughts"
+],
+"en": "Thoughts of the Hao and the Pu",
+"sec": "17.17"
+},
+{
+"zh": "锦衣玉食",
+"c": [
+"锦",
+"衣",
+"玉",
+"食"
+],
+"p": [
+"jǐn",
+"yī",
+"yù",
+"shí"
+],
+"g": [
+"brocade",
+"clothes",
+"jade",
+"food"
+],
+"en": "Brocade clothes and jade food",
+"sec": "18.1"
+},
+{
+"zh": "夜以继日",
+"c": [
+"夜",
+"以",
+"继",
+"日"
+],
+"p": [
+"yè",
+"yǐ",
+"jì",
+"rì"
+],
+"g": [
+"night",
+"to",
+"continue",
+"day"
+],
+"en": "Night following day",
+"sec": "18.2"
+},
+{
+"zh": "趋之若鹜",
+"c": [
+"趋",
+"之",
+"若",
+"鹜"
+],
+"p": [
+"qū",
+"zhī",
+"ruò",
+"wù"
+],
+"g": [
+"rush",
+"it",
+"like",
+"ducks"
+],
+"en": "To rush toward something like a flock of ducks",
+"sec": "18.3"
+},
+{
+"zh": "无中生有",
+"c": [
+"无",
+"中",
+"生",
+"有"
+],
+"p": [
+"wú",
+"zhōng",
+"shēng",
+"yǒu"
+],
+"g": [
+"nothing",
+"middle",
+"produce",
+"something"
+],
+"en": "To make something out of nothing; today usually to fabricate, to invent a false story.",
+"sec": "18.4"
+},
+{
+"zh": "鼓盆之戚",
+"c": [
+"鼓",
+"盆",
+"之",
+"戚"
+],
+"p": [
+"gǔ",
+"pén",
+"zhī",
+"qī"
+],
+"g": [
+"drum",
+"basin",
+"['s]",
+"sorrow"
+],
+"en": "The sorrow of drumming on a basin",
+"sec": "18.5"
+},
+{
+"zh": "死生有命",
+"c": [
+"死",
+"生",
+"有",
+"命"
+],
+"p": [
+"sǐ",
+"shēng",
+"yǒu",
+"mìng"
+],
+"g": [
+"death",
+"life",
+"have",
+"fate"
+],
+"en": "Life and death are a matter of fate",
+"sec": "18.6"
+},
+{
+"zh": "贪生怕死",
+"c": [
+"贪",
+"生",
+"怕",
+"死"
+],
+"p": [
+"tān",
+"shēng",
+"pà",
+"sǐ"
+],
+"g": [
+"greedy",
+"life",
+"fear",
+"death"
+],
+"en": "To cling to life and fear death",
+"sec": "18.7"
+},
+{
+"zh": "绠短汲深",
+"c": [
+"绠",
+"短",
+"汲",
+"深"
+],
+"p": [
+"gěng",
+"duǎn",
+"jí",
+"shēn"
+],
+"g": [
+"rope",
+"short",
+"draw",
+"deep"
+],
+"en": "A short rope for a deep well",
+"sec": "18.8"
+},
+{
+"zh": "事与愿违",
+"c": [
+"事",
+"与",
+"愿",
+"违"
+],
+"p": [
+"shì",
+"yǔ",
+"yuàn",
+"wéi"
+],
+"g": [
+"events",
+"and",
+"wishes",
+"contrary"
+],
+"en": "Things turn out the opposite of what one wished.",
+"sec": "18.9"
+},
+{
+"zh": "生寄死归",
+"c": [
+"生",
+"寄",
+"死",
+"归"
+],
+"p": [
+"shēng",
+"jì",
+"sǐ",
+"guī"
+],
+"g": [
+"life",
+"lodging",
+"death",
+"return"
+],
+"en": "Life is a lodging, death a return home",
+"sec": "18.10"
+},
+{
+"zh": "千变万化",
+"c": [
+"千",
+"变",
+"万",
+"化"
+],
+"p": [
+"qiān",
+"biàn",
+"wàn",
+"huà"
+],
+"g": [
+"thousand",
+"changes",
+"ten thousand",
+"transformations"
+],
+"en": "A thousand changes, ten thousand transformations",
+"sec": "18.11"
+},
+{
+"zh": "无可奈何",
+"c": [
+"无",
+"可",
+"奈",
+"何"
+],
+"p": [
+"wú",
+"kě",
+"nài",
+"hé"
+],
+"g": [
+"no",
+"can",
+"deal",
+"how"
+],
+"en": "Nothing can be done about it",
+"sec": "19.1"
+},
+{
+"zh": "精益求精",
+"c": [
+"精",
+"益",
+"求",
+"精"
+],
+"p": [
+"jīng",
+"yì",
+"qiú",
+"jīng"
+],
+"g": [
+"refined",
+"more",
+"seek",
+"refined"
+],
+"en": "To refine what is already refined",
+"sec": "19.2"
+},
+{
+"zh": "赴汤蹈火",
+"c": [
+"赴",
+"汤",
+"蹈",
+"火"
+],
+"p": [
+"fù",
+"tāng",
+"dǎo",
+"huǒ"
+],
+"g": [
+"go into",
+"boiling water",
+"tread",
+"fire"
+],
+"en": "To go through boiling water and tread on fire",
+"sec": "19.3"
+},
+{
+"zh": "虚舟飘瓦",
+"c": [
+"虚",
+"舟",
+"飘",
+"瓦"
+],
+"p": [
+"xū",
+"zhōu",
+"piāo",
+"wǎ"
+],
+"g": [
+"empty",
+"boat",
+"falling",
+"tile"
+],
+"en": "An empty boat and a falling tile",
+"sec": "19.4"
+},
+{
+"zh": "用志不分",
+"c": [
+"用",
+"志",
+"不",
+"分"
+],
+"p": [
+"yòng",
+"zhì",
+"bù",
+"fēn"
+],
+"g": [
+"use",
+"will",
+"not",
+"divided"
+],
+"en": "To keep one’s mind undivided",
+"sec": "19.5"
+},
+{
+"zh": "视险如夷",
+"c": [
+"视",
+"险",
+"如",
+"夷"
+],
+"p": [
+"shì",
+"xiǎn",
+"rú",
+"yí"
+],
+"g": [
+"see",
+"danger",
+"as",
+"level"
+],
+"en": "To look on danger as level ground",
+"sec": "19.6"
+},
+{
+"zh": "顾此失彼",
+"c": [
+"顾",
+"此",
+"失",
+"彼"
+],
+"p": [
+"gù",
+"cǐ",
+"shī",
+"bǐ"
+],
+"g": [
+"attend",
+"this",
+"lose",
+"that"
+],
+"en": "To attend to one thing and lose the other",
+"sec": "19.7"
+},
+{
+"zh": "过犹不及",
+"c": [
+"过",
+"犹",
+"不",
+"及"
+],
+"p": [
+"guò",
+"yóu",
+"bù",
+"jí"
+],
+"g": [
+"exceed",
+"like",
+"not",
+"reach"
+],
+"en": "Going too far is as bad as falling short.",
+"sec": "19.8"
+},
+{
+"zh": "苟且偷生",
+"c": [
+"苟",
+"且",
+"偷",
+"生"
+],
+"p": [
+"gǒu",
+"qiě",
+"tōu",
+"shēng"
+],
+"g": [
+"careless",
+"temporary",
+"steal",
+"life"
+],
+"en": "To drag out an ignoble existence",
+"sec": "19.9"
+},
+{
+"zh": "疑神疑鬼",
+"c": [
+"疑",
+"神",
+"疑",
+"鬼"
+],
+"p": [
+"yí",
+"shén",
+"yí",
+"guǐ"
+],
+"g": [
+"suspect",
+"spirits",
+"suspect",
+"ghosts"
+],
+"en": "To suspect spirits and ghosts",
+"sec": "19.10"
+},
+{
+"zh": "呆若木鸡",
+"c": [
+"呆",
+"若",
+"木",
+"鸡"
+],
+"p": [
+"dāi",
+"ruò",
+"mù",
+"jī"
+],
+"g": [
+"dull",
+"like",
+"wooden",
+"cock"
+],
+"en": "Dumb as a wooden chicken",
+"sec": "19.11"
+},
+{
+"zh": "习与性成",
+"c": [
+"习",
+"与",
+"性",
+"成"
+],
+"p": [
+"xí",
+"yǔ",
+"xìng",
+"chéng"
+],
+"g": [
+"habit",
+"with",
+"nature",
+"form"
+],
+"en": "Habit and nature grow together",
+"sec": "19.12"
+},
+{
+"zh": "鬼斧神工",
+"c": [
+"鬼",
+"斧",
+"神",
+"工"
+],
+"p": [
+"guǐ",
+"fǔ",
+"shén",
+"gōng"
+],
+"g": [
+"ghost",
+"axe",
+"spirit",
+"work"
+],
+"en": "The axe of a ghost, the work of a spirit",
+"sec": "19.13"
+},
+{
+"zh": "精疲力竭",
+"c": [
+"精",
+"疲",
+"力",
+"竭"
+],
+"p": [
+"jīng",
+"pí",
+"lì",
+"jié"
+],
+"g": [
+"energy",
+"weary",
+"strength",
+"exhausted"
+],
+"en": "Worn out in energy and strength",
+"sec": "19.14"
+},
+{
+"zh": "削足适履",
+"c": [
+"削",
+"足",
+"适",
+"履"
+],
+"p": [
+"xuē",
+"zú",
+"shì",
+"lǚ"
+],
+"g": [
+"cut",
+"feet",
+"fit",
+"shoes"
+],
+"en": "To cut the feet to fit the shoes",
+"sec": "19.15"
+},
+{
+"zh": "孤陋寡闻",
+"c": [
+"孤",
+"陋",
+"寡",
+"闻"
+],
+"p": [
+"gū",
+"lòu",
+"guǎ",
+"wén"
+],
+"g": [
+"alone",
+"narrow",
+"little",
+"heard"
+],
+"en": "Isolated, narrow and ill-informed",
+"sec": "19.16"
+},
+{
+"zh": "终其天年",
+"c": [
+"终",
+"其",
+"天",
+"年"
+],
+"p": [
+"zhōng",
+"qí",
+"tiān",
+"nián"
+],
+"g": [
+"finish",
+"its",
+"heaven",
+"years"
+],
+"en": "To live out the years heaven allots",
+"sec": "20.1"
+},
+{
+"zh": "与时俱进",
+"c": [
+"与",
+"时",
+"俱",
+"进"
+],
+"p": [
+"yǔ",
+"shí",
+"jù",
+"jìn"
+],
+"g": [
+"with",
+"times",
+"together",
+"advance"
+],
+"en": "To advance with the times",
+"sec": "20.2"
+},
+{
+"zh": "清心寡欲",
+"c": [
+"清",
+"心",
+"寡",
+"欲"
+],
+"p": [
+"qīng",
+"xīn",
+"guǎ",
+"yù"
+],
+"g": [
+"clear",
+"heart",
+"few",
+"desires"
+],
+"en": "A pure heart and few desires",
+"sec": "20.3"
+},
+{
+"zh": "虚怀若谷",
+"c": [
+"虚",
+"怀",
+"若",
+"谷"
+],
+"p": [
+"xū",
+"huái",
+"ruò",
+"gǔ"
+],
+"g": [
+"empty",
+"heart",
+"like",
+"valley"
+],
+"en": "With a mind as open as a valley",
+"sec": "20.4"
+},
+{
+"zh": "送往迎来",
+"c": [
+"送",
+"往",
+"迎",
+"来"
+],
+"p": [
+"sòng",
+"wǎng",
+"yíng",
+"lái"
+],
+"g": [
+"see off",
+"going",
+"welcome",
+"coming"
+],
+"en": "To see off those who leave and welcome those who arrive",
+"sec": "20.5"
+},
+{
+"zh": "直木先伐",
+"c": [
+"直",
+"木",
+"先",
+"伐"
+],
+"p": [
+"zhí",
+"mù",
+"xiān",
+"fá"
+],
+"g": [
+"straight",
+"tree",
+"first",
+"felled"
+],
+"en": "The straight tree is cut down first",
+"sec": "20.6"
+},
+{
+"zh": "君子之交",
+"c": [
+"君",
+"子",
+"之",
+"交"
+],
+"p": [
+"jūn",
+"zǐ",
+"zhī",
+"jiāo"
+],
+"g": [
+"noble",
+"person",
+"['s]",
+"friendship"
+],
+"en": "The friendship of noble people",
+"sec": "20.7"
+},
+{
+"zh": "听其自然",
+"c": [
+"听",
+"其",
+"自",
+"然"
+],
+"p": [
+"tīng",
+"qí",
+"zì",
+"rán"
+],
+"g": [
+"let",
+"its",
+"self",
+"so"
+],
+"en": "To let things take their natural course, without interfering.",
+"sec": "20.8"
+},
+{
+"zh": "生不逢时",
+"c": [
+"生",
+"不",
+"逢",
+"时"
+],
+"p": [
+"shēng",
+"bù",
+"féng",
+"shí"
+],
+"g": [
+"born",
+"not",
+"meet",
+"time"
+],
+"en": "Born at the wrong time",
+"sec": "20.9"
+},
+{
+"zh": "安之若素",
+"c": [
+"安",
+"之",
+"若",
+"素"
+],
+"p": [
+"ān",
+"zhī",
+"ruò",
+"sù"
+],
+"g": [
+"at ease",
+"it",
+"as",
+"usual"
+],
+"en": "To take something calmly, as if it were nothing unusual",
+"sec": "20.10"
+},
+{
+"zh": "天人合一",
+"c": [
+"天",
+"人",
+"合",
+"一"
+],
+"p": [
+"tiān",
+"rén",
+"hé",
+"yī"
+],
+"g": [
+"heaven",
+"human",
+"join",
+"one"
+],
+"en": "Heaven and humanity are one",
+"sec": "20.11"
+},
+{
+"zh": "螳螂捕蝉",
+"c": [
+"螳",
+"螂",
+"捕",
+"蝉"
+],
+"p": [
+"táng",
+"láng",
+"bǔ",
+"chán"
+],
+"g": [
+"mantis",
+"[–]",
+"catch",
+"cicada"
+],
+"en": "The mantis stalks the cicada (unaware of the oriole behind it)",
+"sec": "20.12"
+},
+{
+"zh": "孤芳自赏",
+"c": [
+"孤",
+"芳",
+"自",
+"赏"
+],
+"p": [
+"gū",
+"fāng",
+"zì",
+"shǎng"
+],
+"g": [
+"lone",
+"fragrance",
+"self",
+"admire"
+],
+"en": "A lone flower admiring its own fragrance",
+"sec": "20.13"
+},
+{
+"zh": "泥塑木雕",
+"c": [
+"泥",
+"塑",
+"木",
+"雕"
+],
+"p": [
+"ní",
+"sù",
+"mù",
+"diāo"
+],
+"g": [
+"clay",
+"modeled",
+"wood",
+"carved"
+],
+"en": "Modeled in clay, carved in wood",
+"sec": "21.1"
+},
+{
+"zh": "目击道存",
+"c": [
+"目",
+"击",
+"道",
+"存"
+],
+"p": [
+"mù",
+"jī",
+"dào",
+"cún"
+],
+"g": [
+"eyes",
+"strike",
+"Way",
+"present"
+],
+"en": "The moment the eyes meet, the Way is there",
+"sec": "21.2"
+},
+{
+"zh": "瞠乎其后",
+"c": [
+"瞠",
+"乎",
+"其",
+"后"
+],
+"p": [
+"chēng",
+"hū",
+"qí",
+"hòu"
+],
+"g": [
+"stare",
+"[–]",
+"his",
+"behind"
+],
+"en": "To stare from behind",
+"sec": "21.3"
+},
+{
+"zh": "交臂失之",
+"c": [
+"交",
+"臂",
+"失",
+"之"
+],
+"p": [
+"jiāo",
+"bì",
+"shī",
+"zhī"
+],
+"g": [
+"link",
+"arms",
+"lose",
+"it"
+],
+"en": "To lose something while arm in arm with it",
+"sec": "21.4"
+},
+{
+"zh": "日新月异",
+"c": [
+"日",
+"新",
+"月",
+"异"
+],
+"p": [
+"rì",
+"xīn",
+"yuè",
+"yì"
+],
+"g": [
+"day",
+"new",
+"month",
+"different"
+],
+"en": "New every day and different every month",
+"sec": "21.5"
+},
+{
+"zh": "视如粪土",
+"c": [
+"视",
+"如",
+"粪",
+"土"
+],
+"p": [
+"shì",
+"rú",
+"fèn",
+"tǔ"
+],
+"g": [
+"see",
+"as",
+"dung",
+"earth"
+],
+"en": "To regard as dung and dirt",
+"sec": "21.6"
+},
+{
+"zh": "天高地厚",
+"c": [
+"天",
+"高",
+"地",
+"厚"
+],
+"p": [
+"tiān",
+"gāo",
+"dì",
+"hòu"
+],
+"g": [
+"heaven",
+"high",
+"earth",
+"thick"
+],
+"en": "The height of heaven and the depth of earth",
+"sec": "21.7"
+},
+{
+"zh": "滥竽充数",
+"c": [
+"滥",
+"竽",
+"充",
+"数"
+],
+"p": [
+"làn",
+"yú",
+"chōng",
+"shù"
+],
+"g": [
+"indiscriminate",
+"pipe",
+"fill",
+"number"
+],
+"en": "To make up the numbers in the pipe orchestra",
+"sec": "21.8"
+},
+{
+"zh": "解衣般礴",
+"c": [
+"解",
+"衣",
+"般",
+"礴"
+],
+"p": [
+"jiě",
+"yī",
+"pán",
+"bó"
+],
+"g": [
+"loosen",
+"clothes",
+"sprawl",
+"[–]"
+],
+"en": "To loosen one’s robe and sit sprawled",
+"sec": "21.9"
+},
+{
+"zh": "功成身退",
+"c": [
+"功",
+"成",
+"身",
+"退"
+],
+"p": [
+"gōng",
+"chéng",
+"shēn",
+"tuì"
+],
+"g": [
+"merit",
+"achieved",
+"self",
+"withdraw"
+],
+"en": "When the work is done, withdraw",
+"sec": "21.10"
+},
+{
+"zh": "汗流浃背",
+"c": [
+"汗",
+"流",
+"浃",
+"背"
+],
+"p": [
+"hàn",
+"liú",
+"jiā",
+"bèi"
+],
+"g": [
+"sweat",
+"flow",
+"soak",
+"back"
+],
+"en": "Sweat soaking one’s back",
+"sec": "21.11"
+},
+{
+"zh": "泰然处之",
+"c": [
+"泰",
+"然",
+"处",
+"之"
+],
+"p": [
+"tài",
+"rán",
+"chǔ",
+"zhī"
+],
+"g": [
+"calm",
+"so",
+"handle",
+"it"
+],
+"en": "To take something calmly; to stay composed whatever happens.",
+"sec": "21.12"
+},
+{
+"zh": "生死存亡",
+"c": [
+"生",
+"死",
+"存",
+"亡"
+],
+"p": [
+"shēng",
+"sǐ",
+"cún",
+"wáng"
+],
+"g": [
+"life",
+"death",
+"survival",
+"ruin"
+],
+"en": "Life and death, survival and ruin",
+"sec": "21.13"
+},
+{
+"zh": "欲言又止",
+"c": [
+"欲",
+"言",
+"又",
+"止"
+],
+"p": [
+"yù",
+"yán",
+"yòu",
+"zhǐ"
+],
+"g": [
+"want",
+"speak",
+"again",
+"stop"
+],
+"en": "To start to speak and then stop",
+"sec": "22.1"
+},
+{
+"zh": "不言之教",
+"c": [
+"不",
+"言",
+"之",
+"教"
+],
+"p": [
+"bù",
+"yán",
+"zhī",
+"jiào"
+],
+"g": [
+"not",
+"speak",
+"['s]",
+"teaching"
+],
+"en": "Teaching without words",
+"sec": "22.2"
+},
+{
+"zh": "浑然一体",
+"c": [
+"浑",
+"然",
+"一",
+"体"
+],
+"p": [
+"hún",
+"rán",
+"yī",
+"tǐ"
+],
+"g": [
+"whole",
+"so",
+"one",
+"body"
+],
+"en": "Merged into one seamless whole, with no visible joins.",
+"sec": "22.3"
+},
+{
+"zh": "与世沉浮",
+"c": [
+"与",
+"世",
+"沉",
+"浮"
+],
+"p": [
+"yǔ",
+"shì",
+"chén",
+"fú"
+],
+"g": [
+"with",
+"world",
+"sink",
+"float"
+],
+"en": "To sink and float with the world",
+"sec": "22.4"
+},
+{
+"zh": "初生之犊",
+"c": [
+"初",
+"生",
+"之",
+"犊"
+],
+"p": [
+"chū",
+"shēng",
+"zhī",
+"dú"
+],
+"g": [
+"first",
+"born",
+"['s]",
+"calf"
+],
+"en": "A newborn calf",
+"sec": "22.5"
+},
+{
+"zh": "身不由己",
+"c": [
+"身",
+"不",
+"由",
+"己"
+],
+"p": [
+"shēn",
+"bù",
+"yóu",
+"jǐ"
+],
+"g": [
+"body",
+"not",
+"from",
+"self"
+],
+"en": "One’s body is not one’s own to command",
+"sec": "22.6"
+},
+{
+"zh": "澡身浴德",
+"c": [
+"澡",
+"身",
+"浴",
+"德"
+],
+"p": [
+"zǎo",
+"shēn",
+"yù",
+"dé"
+],
+"g": [
+"wash",
+"body",
+"bathe",
+"virtue"
+],
+"en": "To cleanse the body and bathe in virtue",
+"sec": "22.7"
+},
+{
+"zh": "人生朝露",
+"c": [
+"人",
+"生",
+"朝",
+"露"
+],
+"p": [
+"rén",
+"shēng",
+"zhāo",
+"lù"
+],
+"g": [
+"human",
+"life",
+"morning",
+"dew"
+],
+"en": "Human life is like the morning dew",
+"sec": "22.8"
+},
+{
+"zh": "白驹过隙",
+"c": [
+"白",
+"驹",
+"过",
+"隙"
+],
+"p": [
+"bái",
+"jū",
+"guò",
+"xì"
+],
+"g": [
+"white",
+"colt",
+"pass",
+"crack"
+],
+"en": "A white colt flashing past a crack",
+"sec": "22.9"
+},
+{
+"zh": "每况愈下",
+"c": [
+"每",
+"况",
+"愈",
+"下"
+],
+"p": [
+"měi",
+"kuàng",
+"yù",
+"xià"
+],
+"g": [
+"each",
+"situation",
+"more",
+"down"
+],
+"en": "To go from bad to worse, to steadily deteriorate.",
+"sec": "22.10"
+},
+{
+"zh": "无边无际",
+"c": [
+"无",
+"边",
+"无",
+"际"
+],
+"p": [
+"wú",
+"biān",
+"wú",
+"jì"
+],
+"g": [
+"no",
+"edge",
+"no",
+"boundary"
+],
+"en": "Without edge or boundary",
+"sec": "22.11"
+},
+{
+"zh": "无声无臭",
+"c": [
+"无",
+"声",
+"无",
+"臭"
+],
+"p": [
+"wú",
+"shēng",
+"wú",
+"xiù"
+],
+"g": [
+"no",
+"sound",
+"no",
+"smell"
+],
+"en": "Without sound or smell",
+"sec": "22.12"
+},
+{
+"zh": "一知半解",
+"c": [
+"一",
+"知",
+"半",
+"解"
+],
+"p": [
+"yī",
+"zhī",
+"bàn",
+"jiě"
+],
+"g": [
+"one",
+"know",
+"half",
+"understand"
+],
+"en": "To know a little and understand half",
+"sec": "22.13"
+},
+{
+"zh": "空空如也",
+"c": [
+"空",
+"空",
+"如",
+"也"
+],
+"p": [
+"kōng",
+"kōng",
+"rú",
+"yě"
+],
+"g": [
+"empty",
+"empty",
+"like",
+"[–]"
+],
+"en": "Completely empty",
+"sec": "22.14"
+},
+{
+"zh": "专心致志",
+"c": [
+"专",
+"心",
+"致",
+"志"
+],
+"p": [
+"zhuān",
+"xīn",
+"zhì",
+"zhì"
+],
+"g": [
+"single",
+"heart",
+"devote",
+"will"
+],
+"en": "With single-minded devotion",
+"sec": "22.15"
+},
+{
+"zh": "古往今来",
+"c": [
+"古",
+"往",
+"今",
+"来"
+],
+"p": [
+"gǔ",
+"wǎng",
+"jīn",
+"lái"
+],
+"g": [
+"past",
+"gone",
+"present",
+"come"
+],
+"en": "From ancient times to the present; throughout history.",
+"sec": "22.16"
+},
+{
+"zh": "外圆内方",
+"c": [
+"外",
+"圆",
+"内",
+"方"
+],
+"p": [
+"wài",
+"yuán",
+"nèi",
+"fāng"
+],
+"g": [
+"outside",
+"round",
+"inside",
+"square"
+],
+"en": "Round outside, square inside",
+"sec": "22.17"
+},
+{
+"zh": "乐极生悲",
+"c": [
+"乐",
+"极",
+"生",
+"悲"
+],
+"p": [
+"lè",
+"jí",
+"shēng",
+"bēi"
+],
+"g": [
+"joy",
+"extreme",
+"give birth",
+"sorrow"
+],
+"en": "When joy reaches its peak, sorrow is born",
+"sec": "22.18"
+}
+],
+"zz-3": [
+{
+"zh": "春华秋实",
+"c": [
+"春",
+"华",
+"秋",
+"实"
+],
+"p": [
+"chūn",
+"huá",
+"qiū",
+"shí"
+],
+"g": [
+"spring",
+"flowers",
+"autumn",
+"fruit"
+],
+"en": "Flowers in spring, fruit in autumn",
+"sec": "23.1"
+},
+{
+"zh": "数米而炊",
+"c": [
+"数",
+"米",
+"而",
+"炊"
+],
+"p": [
+"shǔ",
+"mǐ",
+"ér",
+"chuī"
+],
+"g": [
+"count",
+"rice",
+"and",
+"cook"
+],
+"en": "To count the grains before cooking",
+"sec": "23.2"
+},
+{
+"zh": "正襟危坐",
+"c": [
+"正",
+"襟",
+"危",
+"坐"
+],
+"p": [
+"zhèng",
+"jīn",
+"wēi",
+"zuò"
+],
+"g": [
+"straighten",
+"collar",
+"upright",
+"sit"
+],
+"en": "To straighten one’s robe and sit up straight",
+"sec": "23.3"
+},
+{
+"zh": "如丧考妣",
+"c": [
+"如",
+"丧",
+"考",
+"妣"
+],
+"p": [
+"rú",
+"sàng",
+"kǎo",
+"bǐ"
+],
+"g": [
+"like",
+"lost",
+"father",
+"mother"
+],
+"en": "As if one had lost one’s father and mother",
+"sec": "23.4"
+},
+{
+"zh": "冰解冻释",
+"c": [
+"冰",
+"解",
+"冻",
+"释"
+],
+"p": [
+"bīng",
+"jiě",
+"dòng",
+"shì"
+],
+"g": [
+"ice",
+"melts",
+"frost",
+"thaws"
+],
+"en": "The ice melts and the frost thaws",
+"sec": "23.5"
+},
+{
+"zh": "适可而止",
+"c": [
+"适",
+"可",
+"而",
+"止"
+],
+"p": [
+"shì",
+"kě",
+"ér",
+"zhǐ"
+],
+"g": [
+"fit",
+"acceptable",
+"and",
+"stop"
+],
+"en": "To stop when it is just right",
+"sec": "23.6"
+},
+{
+"zh": "有备无患",
+"c": [
+"有",
+"备",
+"无",
+"患"
+],
+"p": [
+"yǒu",
+"bèi",
+"wú",
+"huàn"
+],
+"g": [
+"have",
+"preparation",
+"no",
+"trouble"
+],
+"en": "Where there is preparation there is no disaster",
+"sec": "23.7"
+},
+{
+"zh": "众叛亲离",
+"c": [
+"众",
+"叛",
+"亲",
+"离"
+],
+"p": [
+"zhòng",
+"pàn",
+"qīn",
+"lí"
+],
+"g": [
+"crowd",
+"rebels",
+"kin",
+"leave"
+],
+"en": "The masses rebel and one’s own kin desert",
+"sec": "23.8"
+},
+{
+"zh": "无影无踪",
+"c": [
+"无",
+"影",
+"无",
+"踪"
+],
+"p": [
+"wú",
+"yǐng",
+"wú",
+"zōng"
+],
+"g": [
+"no",
+"shadow",
+"no",
+"trace"
+],
+"en": "Without a shadow or a trace",
+"sec": "23.9"
+},
+{
+"zh": "无以复加",
+"c": [
+"无",
+"以",
+"复",
+"加"
+],
+"p": [
+"wú",
+"yǐ",
+"fù",
+"jiā"
+],
+"g": [
+"no",
+"way",
+"again",
+"add"
+],
+"en": "Nothing can be added",
+"sec": "23.10"
+},
+{
+"zh": "颠倒是非",
+"c": [
+"颠",
+"倒",
+"是",
+"非"
+],
+"p": [
+"diān",
+"dǎo",
+"shì",
+"fēi"
+],
+"g": [
+"upend",
+"invert",
+"right",
+"wrong"
+],
+"en": "To turn right and wrong upside down",
+"sec": "23.11"
+},
+{
+"zh": "一诺千金",
+"c": [
+"一",
+"诺",
+"千",
+"金"
+],
+"p": [
+"yī",
+"nuò",
+"qiān",
+"jīn"
+],
+"g": [
+"one",
+"promise",
+"thousand",
+"gold"
+],
+"en": "A single promise is worth a thousand pieces of gold",
+"sec": "23.12"
+},
+{
+"zh": "荣华富贵",
+"c": [
+"荣",
+"华",
+"富",
+"贵"
+],
+"p": [
+"róng",
+"huá",
+"fù",
+"guì"
+],
+"g": [
+"glory",
+"splendor",
+"wealth",
+"rank"
+],
+"en": "Glory, splendor, wealth and rank",
+"sec": "23.13"
+},
+{
+"zh": "投其所好",
+"c": [
+"投",
+"其",
+"所",
+"好"
+],
+"p": [
+"tóu",
+"qí",
+"suǒ",
+"hào"
+],
+"g": [
+"cater",
+"his",
+"what",
+"likes"
+],
+"en": "To cater to someone’s tastes",
+"sec": "23.14"
+},
+{
+"zh": "心平气和",
+"c": [
+"心",
+"平",
+"气",
+"和"
+],
+"p": [
+"xīn",
+"píng",
+"qì",
+"hé"
+],
+"g": [
+"heart",
+"level",
+"breath",
+"harmonious"
+],
+"en": "With a calm heart and an even temper",
+"sec": "23.15"
+},
+{
+"zh": "空谷足音",
+"c": [
+"空",
+"谷",
+"足",
+"音"
+],
+"p": [
+"kōng",
+"gǔ",
+"zú",
+"yīn"
+],
+"g": [
+"empty",
+"valley",
+"foot",
+"sound"
+],
+"en": "Footsteps in an empty valley",
+"sec": "24.1"
+},
+{
+"zh": "止戈为武",
+"c": [
+"止",
+"戈",
+"为",
+"武"
+],
+"p": [
+"zhǐ",
+"gē",
+"wéi",
+"wǔ"
+],
+"g": [
+"stop",
+"halberd",
+"makes",
+"martial"
+],
+"en": "“Stopping the halberd” is what the character 武 “martial” means",
+"sec": "24.2"
+},
+{
+"zh": "害群之马",
+"c": [
+"害",
+"群",
+"之",
+"马"
+],
+"p": [
+"hài",
+"qún",
+"zhī",
+"mǎ"
+],
+"g": [
+"harm",
+"herd",
+"['s]",
+"horse"
+],
+"en": "The horse that harms the herd",
+"sec": "24.3"
+},
+{
+"zh": "怀才不遇",
+"c": [
+"怀",
+"才",
+"不",
+"遇"
+],
+"p": [
+"huái",
+"cái",
+"bù",
+"yù"
+],
+"g": [
+"hold",
+"talent",
+"not",
+"meet"
+],
+"en": "To have talent but never meet the chance to use it.",
+"sec": "24.4"
+},
+{
+"zh": "同声相应",
+"c": [
+"同",
+"声",
+"相",
+"应"
+],
+"p": [
+"tóng",
+"shēng",
+"xiāng",
+"yìng"
+],
+"g": [
+"same",
+"sound",
+"mutually",
+"answer"
+],
+"en": "Like sounds answer each other",
+"sec": "24.5"
+},
+{
+"zh": "运斤成风",
+"c": [
+"运",
+"斤",
+"成",
+"风"
+],
+"p": [
+"yùn",
+"jīn",
+"chéng",
+"fēng"
+],
+"g": [
+"swing",
+"axe",
+"make",
+"wind"
+],
+"en": "Swinging the axe so fast it makes a wind",
+"sec": "24.6"
+},
+{
+"zh": "管鲍之交",
+"c": [
+"管",
+"鲍",
+"之",
+"交"
+],
+"p": [
+"guǎn",
+"bào",
+"zhī",
+"jiāo"
+],
+"g": [
+"Guan",
+"Bao",
+"['s]",
+"friendship"
+],
+"en": "The friendship of Guan Zhong and Bao Shuya",
+"sec": "24.7"
+},
+{
+"zh": "恃才傲物",
+"c": [
+"恃",
+"才",
+"傲",
+"物"
+],
+"p": [
+"shì",
+"cái",
+"ào",
+"wù"
+],
+"g": [
+"rely",
+"talent",
+"scorn",
+"things"
+],
+"en": "To rely on one’s talents and look down on everyone",
+"sec": "24.8"
+},
+{
+"zh": "欺世盗名",
+"c": [
+"欺",
+"世",
+"盗",
+"名"
+],
+"p": [
+"qī",
+"shì",
+"dào",
+"míng"
+],
+"g": [
+"deceive",
+"world",
+"steal",
+"name"
+],
+"en": "To deceive the world and steal a reputation.",
+"sec": "24.9"
+},
+{
+"zh": "喙长三尺",
+"c": [
+"喙",
+"长",
+"三",
+"尺"
+],
+"p": [
+"huì",
+"cháng",
+"sān",
+"chǐ"
+],
+"g": [
+"beak",
+"long",
+"three",
+"feet"
+],
+"en": "A beak three feet long",
+"sec": "24.10"
+},
+{
+"zh": "海纳百川",
+"c": [
+"海",
+"纳",
+"百",
+"川"
+],
+"p": [
+"hǎi",
+"nà",
+"bǎi",
+"chuān"
+],
+"g": [
+"sea",
+"takes",
+"hundred",
+"rivers"
+],
+"en": "The sea takes in a hundred rivers",
+"sec": "24.11"
+},
+{
+"zh": "祸福相依",
+"c": [
+"祸",
+"福",
+"相",
+"依"
+],
+"p": [
+"huò",
+"fú",
+"xiāng",
+"yī"
+],
+"g": [
+"misfortune",
+"fortune",
+"mutually",
+"lean"
+],
+"en": "Misfortune and good fortune depend on each other",
+"sec": "24.12"
+},
+{
+"zh": "假仁假义",
+"c": [
+"假",
+"仁",
+"假",
+"义"
+],
+"p": [
+"jiǎ",
+"rén",
+"jiǎ",
+"yì"
+],
+"g": [
+"false",
+"kindness",
+"false",
+"righteousness"
+],
+"en": "Sham kindness and sham righteousness",
+"sec": "24.13"
+},
+{
+"zh": "沾沾自喜",
+"c": [
+"沾",
+"沾",
+"自",
+"喜"
+],
+"p": [
+"zhān",
+"zhān",
+"zì",
+"xǐ"
+],
+"g": [
+"smug",
+"smug",
+"self",
+"pleased"
+],
+"en": "Pleased with oneself; smug and self-satisfied.",
+"sec": "24.14"
+},
+{
+"zh": "卧薪尝胆",
+"c": [
+"卧",
+"薪",
+"尝",
+"胆"
+],
+"p": [
+"wò",
+"xīn",
+"cháng",
+"dǎn"
+],
+"g": [
+"lie",
+"brushwood",
+"taste",
+"gall"
+],
+"en": "To sleep on brushwood and taste gall",
+"sec": "24.15"
+},
+{
+"zh": "祸不单行",
+"c": [
+"祸",
+"不",
+"单",
+"行"
+],
+"p": [
+"huò",
+"bù",
+"dān",
+"xíng"
+],
+"g": [
+"disaster",
+"not",
+"alone",
+"walks"
+],
+"en": "Disasters never come singly",
+"sec": "24.16"
+},
+{
+"zh": "大彻大悟",
+"c": [
+"大",
+"彻",
+"大",
+"悟"
+],
+"p": [
+"dà",
+"chè",
+"dà",
+"wù"
+],
+"g": [
+"great",
+"penetration",
+"great",
+"awakening"
+],
+"en": "Complete enlightenment; to see through everything at last.",
+"sec": "24.17"
+},
+{
+"zh": "和光同尘",
+"c": [
+"和",
+"光",
+"同",
+"尘"
+],
+"p": [
+"hé",
+"guāng",
+"tóng",
+"chén"
+],
+"g": [
+"soften",
+"light",
+"share",
+"dust"
+],
+"en": "To soften one’s light and mingle with the dust",
+"sec": "25.1"
+},
+{
+"zh": "心旷神怡",
+"c": [
+"心",
+"旷",
+"神",
+"怡"
+],
+"p": [
+"xīn",
+"kuàng",
+"shén",
+"yí"
+],
+"g": [
+"heart",
+"open",
+"spirit",
+"glad"
+],
+"en": "The heart opens and the spirit is glad",
+"sec": "25.2"
+},
+{
+"zh": "与世推移",
+"c": [
+"与",
+"世",
+"推",
+"移"
+],
+"p": [
+"yǔ",
+"shì",
+"tuī",
+"yí"
+],
+"g": [
+"with",
+"world",
+"push",
+"move"
+],
+"en": "To move with the times; to adapt oneself to the world.",
+"sec": "25.3"
+},
+{
+"zh": "匹夫之勇",
+"c": [
+"匹",
+"夫",
+"之",
+"勇"
+],
+"p": [
+"pǐ",
+"fū",
+"zhī",
+"yǒng"
+],
+"g": [
+"common",
+"man",
+"['s]",
+"courage"
+],
+"en": "The courage of a common man",
+"sec": "25.4"
+},
+{
+"zh": "蛮触之争",
+"c": [
+"蛮",
+"触",
+"之",
+"争"
+],
+"p": [
+"mán",
+"chù",
+"zhī",
+"zhēng"
+],
+"g": [
+"Brute",
+"Touch",
+"['s]",
+"war"
+],
+"en": "The war of Brute and Touch",
+"sec": "25.5"
+},
+{
+"zh": "隐姓埋名",
+"c": [
+"隐",
+"姓",
+"埋",
+"名"
+],
+"p": [
+"yǐn",
+"xìng",
+"mái",
+"míng"
+],
+"g": [
+"hide",
+"surname",
+"bury",
+"name"
+],
+"en": "To hide one’s surname and bury one’s name",
+"sec": "25.6"
+},
+{
+"zh": "鲁莽灭裂",
+"c": [
+"鲁",
+"莽",
+"灭",
+"裂"
+],
+"p": [
+"lǔ",
+"mǎng",
+"miè",
+"liè"
+],
+"g": [
+"crude",
+"careless",
+"slapdash",
+"rash"
+],
+"en": "Crude, careless and slapdash",
+"sec": "25.7"
+},
+{
+"zh": "官逼民反",
+"c": [
+"官",
+"逼",
+"民",
+"反"
+],
+"p": [
+"guān",
+"bī",
+"mín",
+"fǎn"
+],
+"g": [
+"officials",
+"force",
+"people",
+"rebel"
+],
+"en": "Officials drive the people to rebel.",
+"sec": "25.8"
+},
+{
+"zh": "今是昨非",
+"c": [
+"今",
+"是",
+"昨",
+"非"
+],
+"p": [
+"jīn",
+"shì",
+"zuó",
+"fēi"
+],
+"g": [
+"today",
+"right",
+"yesterday",
+"wrong"
+],
+"en": "Today is right and yesterday was wrong",
+"sec": "25.9"
+},
+{
+"zh": "盖棺论定",
+"c": [
+"盖",
+"棺",
+"论",
+"定"
+],
+"p": [
+"gài",
+"guān",
+"lùn",
+"dìng"
+],
+"g": [
+"cover",
+"coffin",
+"judgment",
+"settled"
+],
+"en": "A person’s worth is settled only when the coffin lid is closed.",
+"sec": "25.10"
+},
+{
+"zh": "积土成山",
+"c": [
+"积",
+"土",
+"成",
+"山"
+],
+"p": [
+"jī",
+"tǔ",
+"chéng",
+"shān"
+],
+"g": [
+"pile",
+"earth",
+"make",
+"mountain"
+],
+"en": "Pile up earth and you make a mountain",
+"sec": "25.11"
+},
+{
+"zh": "物极必反",
+"c": [
+"物",
+"极",
+"必",
+"反"
+],
+"p": [
+"wù",
+"jí",
+"bì",
+"fǎn"
+],
+"g": [
+"thing",
+"extreme",
+"must",
+"reverse"
+],
+"en": "When things reach an extreme, they turn into their opposite.",
+"sec": "25.12"
+},
+{
+"zh": "鸡鸣狗吠",
+"c": [
+"鸡",
+"鸣",
+"狗",
+"吠"
+],
+"p": [
+"jī",
+"míng",
+"gǒu",
+"fèi"
+],
+"g": [
+"chickens",
+"crow",
+"dogs",
+"bark"
+],
+"en": "Cocks crowing and dogs barking",
+"sec": "25.13"
+},
+{
+"zh": "碧血丹心",
+"c": [
+"碧",
+"血",
+"丹",
+"心"
+],
+"p": [
+"bì",
+"xuè",
+"dān",
+"xīn"
+],
+"g": [
+"green",
+"blood",
+"red",
+"heart"
+],
+"en": "Green-jade blood and a red heart",
+"sec": "26.1"
+},
+{
+"zh": "涸辙之鲋",
+"c": [
+"涸",
+"辙",
+"之",
+"鲋"
+],
+"p": [
+"hé",
+"zhé",
+"zhī",
+"fù"
+],
+"g": [
+"dry",
+"rut",
+"['s]",
+"carp"
+],
+"en": "A carp in a dried-up rut",
+"sec": "26.2"
+},
+{
+"zh": "持之以恒",
+"c": [
+"持",
+"之",
+"以",
+"恒"
+],
+"p": [
+"chí",
+"zhī",
+"yǐ",
+"héng"
+],
+"g": [
+"hold",
+"it",
+"with",
+"constancy"
+],
+"en": "To keep at something with perseverance.",
+"sec": "26.3"
+},
+{
+"zh": "道貌岸然",
+"c": [
+"道",
+"貌",
+"岸",
+"然"
+],
+"p": [
+"dào",
+"mào",
+"àn",
+"rán"
+],
+"g": [
+"Way",
+"face",
+"lofty",
+"so"
+],
+"en": "Looking solemn and righteous",
+"sec": "26.4"
+},
+{
+"zh": "装腔作势",
+"c": [
+"装",
+"腔",
+"作",
+"势"
+],
+"p": [
+"zhuāng",
+"qiāng",
+"zuò",
+"shì"
+],
+"g": [
+"put on",
+"tone",
+"make",
+"posture"
+],
+"en": "To put on airs; to strike a pose.",
+"sec": "26.5"
+},
+{
+"zh": "千虑一失",
+"c": [
+"千",
+"虑",
+"一",
+"失"
+],
+"p": [
+"qiān",
+"lǜ",
+"yī",
+"shī"
+],
+"g": [
+"thousand",
+"thoughts",
+"one",
+"miss"
+],
+"en": "Even the wisest person, after a thousand plans, makes one mistake.",
+"sec": "26.6"
+},
+{
+"zh": "立锥之地",
+"c": [
+"立",
+"锥",
+"之",
+"地"
+],
+"p": [
+"lì",
+"zhuī",
+"zhī",
+"dì"
+],
+"g": [
+"stand",
+"awl",
+"['s]",
+"ground"
+],
+"en": "Ground enough to stand an awl on",
+"sec": "26.7"
+},
+{
+"zh": "厚古薄今",
+"c": [
+"厚",
+"古",
+"薄",
+"今"
+],
+"p": [
+"hòu",
+"gǔ",
+"bó",
+"jīn"
+],
+"g": [
+"esteem",
+"ancient",
+"slight",
+"present"
+],
+"en": "To praise the past and belittle the present.",
+"sec": "26.8"
+},
+{
+"zh": "妇姑勃谿",
+"c": [
+"妇",
+"姑",
+"勃",
+"谿"
+],
+"p": [
+"fù",
+"gū",
+"bó",
+"xī"
+],
+"g": [
+"wife",
+"mother in law",
+"quarrel",
+"squabble"
+],
+"en": "A wife and her mother-in-law squabbling",
+"sec": "26.9"
+},
+{
+"zh": "欣欣向荣",
+"c": [
+"欣",
+"欣",
+"向",
+"荣"
+],
+"p": [
+"xīn",
+"xīn",
+"xiàng",
+"róng"
+],
+"g": [
+"joyful",
+"joyful",
+"toward",
+"flourishing"
+],
+"en": "Flourishing and thriving.",
+"sec": "26.10"
+},
+{
+"zh": "哀毁骨立",
+"c": [
+"哀",
+"毁",
+"骨",
+"立"
+],
+"p": [
+"āi",
+"huǐ",
+"gǔ",
+"lì"
+],
+"g": [
+"grief",
+"wasting",
+"bones",
+"standing"
+],
+"en": "So wasted by grief in mourning that one is skin and bones.",
+"sec": "26.11"
+},
+{
+"zh": "得意忘言",
+"c": [
+"得",
+"意",
+"忘",
+"言"
+],
+"p": [
+"dé",
+"yì",
+"wàng",
+"yán"
+],
+"g": [
+"get",
+"meaning",
+"forget",
+"words"
+],
+"en": "Once you grasp the meaning, you can forget the words; to understand something beyond words.",
+"sec": "26.12"
+},
+{
+"zh": "党同伐异",
+"c": [
+"党",
+"同",
+"伐",
+"异"
+],
+"p": [
+"dǎng",
+"tóng",
+"fá",
+"yì"
+],
+"g": [
+"side",
+"same",
+"attack",
+"different"
+],
+"en": "To side with those who agree with you and attack those who don’t.",
+"sec": "27.1"
+},
+{
+"zh": "倚老卖老",
+"c": [
+"倚",
+"老",
+"卖",
+"老"
+],
+"p": [
+"yǐ",
+"lǎo",
+"mài",
+"lǎo"
+],
+"g": [
+"lean on",
+"age",
+"sell",
+"age"
+],
+"en": "To trade on one’s seniority; to put on airs because one is old.",
+"sec": "27.2"
+},
+{
+"zh": "循环无端",
+"c": [
+"循",
+"环",
+"无",
+"端"
+],
+"p": [
+"xún",
+"huán",
+"wú",
+"duān"
+],
+"g": [
+"circle",
+"ring",
+"no",
+"end"
+],
+"en": "Going round in a circle without end",
+"sec": "27.3"
+},
+{
+"zh": "心悦诚服",
+"c": [
+"心",
+"悦",
+"诚",
+"服"
+],
+"p": [
+"xīn",
+"yuè",
+"chéng",
+"fú"
+],
+"g": [
+"heart",
+"pleased",
+"sincerely",
+"submit"
+],
+"en": "To submit gladly and sincerely; to be won over heart and soul.",
+"sec": "27.4"
+},
+{
+"zh": "风木之悲",
+"c": [
+"风",
+"木",
+"之",
+"悲"
+],
+"p": [
+"fēng",
+"mù",
+"zhī",
+"bēi"
+],
+"g": [
+"wind",
+"tree",
+"['s]",
+"grief"
+],
+"en": "The grief of a child whose parents died before they could be cared for.",
+"sec": "27.5"
+},
+{
+"zh": "循序渐进",
+"c": [
+"循",
+"序",
+"渐",
+"进"
+],
+"p": [
+"xún",
+"xù",
+"jiàn",
+"jìn"
+],
+"g": [
+"follow",
+"order",
+"gradually",
+"advance"
+],
+"en": "To follow the proper order and advance step by step.",
+"sec": "27.6"
+},
+{
+"zh": "形影相随",
+"c": [
+"形",
+"影",
+"相",
+"随"
+],
+"p": [
+"xíng",
+"yǐng",
+"xiāng",
+"suí"
+],
+"g": [
+"body",
+"shadow",
+"mutually",
+"follow"
+],
+"en": "Inseparable as a body and its shadow.",
+"sec": "27.7"
+},
+{
+"zh": "趾高气扬",
+"c": [
+"趾",
+"高",
+"气",
+"扬"
+],
+"p": [
+"zhǐ",
+"gāo",
+"qì",
+"yáng"
+],
+"g": [
+"toes",
+"high",
+"spirit",
+"raised"
+],
+"en": "To strut about with one’s head held high",
+"sec": "27.8"
+},
+{
+"zh": "淡泊明志",
+"c": [
+"淡",
+"泊",
+"明",
+"志"
+],
+"p": [
+"dàn",
+"bó",
+"míng",
+"zhì"
+],
+"g": [
+"plain",
+"simple",
+"clarify",
+"will"
+],
+"en": "To live simply in order to keep one’s aims clear.",
+"sec": "28.1"
+},
+{
+"zh": "视如敝屣",
+"c": [
+"视",
+"如",
+"敝",
+"屣"
+],
+"p": [
+"shì",
+"rú",
+"bì",
+"xǐ"
+],
+"g": [
+"regard",
+"like",
+"worn",
+"sandals"
+],
+"en": "To regard something like a pair of worn-out sandals",
+"sec": "28.2"
+},
+{
+"zh": "自食其力",
+"c": [
+"自",
+"食",
+"其",
+"力"
+],
+"p": [
+"zì",
+"shí",
+"qí",
+"lì"
+],
+"g": [
+"self",
+"eat",
+"its",
+"strength"
+],
+"en": "To live by one’s own labor.",
+"sec": "28.3"
+},
+{
+"zh": "远走高飞",
+"c": [
+"远",
+"走",
+"高",
+"飞"
+],
+"p": [
+"yuǎn",
+"zǒu",
+"gāo",
+"fēi"
+],
+"g": [
+"far",
+"walk",
+"high",
+"fly"
+],
+"en": "To go far away; to get away and start a new life.",
+"sec": "28.4"
+},
+{
+"zh": "扶老携幼",
+"c": [
+"扶",
+"老",
+"携",
+"幼"
+],
+"p": [
+"fú",
+"lǎo",
+"xié",
+"yòu"
+],
+"g": [
+"support",
+"old",
+"lead",
+"young"
+],
+"en": "Helping the old and leading the young",
+"sec": "28.5"
+},
+{
+"zh": "黄袍加身",
+"c": [
+"黄",
+"袍",
+"加",
+"身"
+],
+"p": [
+"huáng",
+"páo",
+"jiā",
+"shēn"
+],
+"g": [
+"yellow",
+"robe",
+"put on",
+"body"
+],
+"en": "To have the imperial robe thrown over one’s shoulders",
+"sec": "28.6"
+},
+{
+"zh": "因小失大",
+"c": [
+"因",
+"小",
+"失",
+"大"
+],
+"p": [
+"yīn",
+"xiǎo",
+"shī",
+"dà"
+],
+"g": [
+"because",
+"small",
+"lose",
+"big"
+],
+"en": "To lose something big for the sake of something small.",
+"sec": "28.7"
+},
+{
+"zh": "随珠弹雀",
+"c": [
+"随",
+"珠",
+"弹",
+"雀"
+],
+"p": [
+"suí",
+"zhū",
+"tán",
+"què"
+],
+"g": [
+"Sui",
+"pearl",
+"shoot",
+"sparrow"
+],
+"en": "Shooting a sparrow with the Marquis of Sui’s pearl",
+"sec": "28.8"
+},
+{
+"zh": "人云亦云",
+"c": [
+"人",
+"云",
+"亦",
+"云"
+],
+"p": [
+"rén",
+"yún",
+"yì",
+"yún"
+],
+"g": [
+"others",
+"say",
+"also",
+"say"
+],
+"en": "To say what everyone else says; to follow others’ opinions without thinking.",
+"sec": "28.9"
+},
+{
+"zh": "无功受禄",
+"c": [
+"无",
+"功",
+"受",
+"禄"
+],
+"p": [
+"wú",
+"gōng",
+"shòu",
+"lù"
+],
+"g": [
+"no",
+"merit",
+"receive",
+"salary"
+],
+"en": "To accept a reward one has not earned.",
+"sec": "28.10"
+},
+{
+"zh": "瓮牖绳枢",
+"c": [
+"瓮",
+"牖",
+"绳",
+"枢"
+],
+"p": [
+"wèng",
+"yǒu",
+"shéng",
+"shū"
+],
+"g": [
+"jar",
+"window",
+"rope",
+"hinge"
+],
+"en": "Broken jars for windows and rope for door hinges",
+"sec": "28.11"
+},
+{
+"zh": "捉襟见肘",
+"c": [
+"捉",
+"襟",
+"见",
+"肘"
+],
+"p": [
+"zhuō",
+"jīn",
+"jiàn",
+"zhǒu"
+],
+"g": [
+"grasp",
+"lapel",
+"show",
+"elbow"
+],
+"en": "Pull the lapels together and the elbows show",
+"sec": "28.12"
+},
+{
+"zh": "知足常乐",
+"c": [
+"知",
+"足",
+"常",
+"乐"
+],
+"p": [
+"zhī",
+"zú",
+"cháng",
+"lè"
+],
+"g": [
+"know",
+"enough",
+"always",
+"happy"
+],
+"en": "Being content with what one has brings lasting happiness.",
+"sec": "28.13"
+},
+{
+"zh": "心存魏阙",
+"c": [
+"心",
+"存",
+"魏",
+"阙"
+],
+"p": [
+"xīn",
+"cún",
+"wèi",
+"què"
+],
+"g": [
+"heart",
+"keeps",
+"lofty",
+"towers"
+],
+"en": "The heart still dwells at the palace gates",
+"sec": "28.14"
+},
+{
+"zh": "岁寒松柏",
+"c": [
+"岁",
+"寒",
+"松",
+"柏"
+],
+"p": [
+"suì",
+"hán",
+"sōng",
+"bǎi"
+],
+"g": [
+"year",
+"cold",
+"pine",
+"cypress"
+],
+"en": "Pine and cypress in the cold of the year",
+"sec": "28.15"
+},
+{
+"zh": "洁身自好",
+"c": [
+"洁",
+"身",
+"自",
+"好"
+],
+"p": [
+"jié",
+"shēn",
+"zì",
+"hào"
+],
+"g": [
+"clean",
+"body",
+"self",
+"cherish"
+],
+"en": "To keep oneself clean; to stay out of anything that might sully one’s integrity.",
+"sec": "28.16"
+},
+{
+"zh": "宁死不屈",
+"c": [
+"宁",
+"死",
+"不",
+"屈"
+],
+"p": [
+"nìng",
+"sǐ",
+"bù",
+"qū"
+],
+"g": [
+"rather",
+"die",
+"not",
+"bend"
+],
+"en": "To die rather than give in.",
+"sec": "28.17"
+},
+{
+"zh": "不食周粟",
+"c": [
+"不",
+"食",
+"周",
+"粟"
+],
+"p": [
+"bù",
+"shí",
+"zhōu",
+"sù"
+],
+"g": [
+"not",
+"eat",
+"Zhou",
+"grain"
+],
+"en": "Refusing to eat the grain of Zhou",
+"sec": "28.18"
+},
+{
+"zh": "横行霸道",
+"c": [
+"横",
+"行",
+"霸",
+"道"
+],
+"p": [
+"héng",
+"xíng",
+"bà",
+"dào"
+],
+"g": [
+"crosswise",
+"walk",
+"tyrant",
+"way"
+],
+"en": "To run amok, bullying everyone in one’s way.",
+"sec": "29.1"
+},
+{
+"zh": "摇唇鼓舌",
+"c": [
+"摇",
+"唇",
+"鼓",
+"舌"
+],
+"p": [
+"yáo",
+"chún",
+"gǔ",
+"shé"
+],
+"g": [
+"wag",
+"lips",
+"drum",
+"tongue"
+],
+"en": "To wag one’s lips and drum one’s tongue",
+"sec": "29.2"
+},
+{
+"zh": "南面称孤",
+"c": [
+"南",
+"面",
+"称",
+"孤"
+],
+"p": [
+"nán",
+"miàn",
+"chēng",
+"gū"
+],
+"g": [
+"south",
+"face",
+"call",
+"orphan"
+],
+"en": "To face south and call oneself “the lonely one”",
+"sec": "29.3"
+},
+{
+"zh": "口蜜腹剑",
+"c": [
+"口",
+"蜜",
+"腹",
+"剑"
+],
+"p": [
+"kǒu",
+"mì",
+"fù",
+"jiàn"
+],
+"g": [
+"mouth",
+"honey",
+"belly",
+"sword"
+],
+"en": "Honey on the lips, a sword in the belly",
+"sec": "29.4"
+},
+{
+"zh": "男耕女织",
+"c": [
+"男",
+"耕",
+"女",
+"织"
+],
+"p": [
+"nán",
+"gēng",
+"nǚ",
+"zhī"
+],
+"g": [
+"men",
+"plough",
+"women",
+"weave"
+],
+"en": "Men plough and women weave",
+"sec": "29.5"
+},
+{
+"zh": "巧言令色",
+"c": [
+"巧",
+"言",
+"令",
+"色"
+],
+"p": [
+"qiǎo",
+"yán",
+"lìng",
+"sè"
+],
+"g": [
+"clever",
+"words",
+"pleasing",
+"face"
+],
+"en": "Clever words and an ingratiating face",
+"sec": "29.6"
+},
+{
+"zh": "名不副实",
+"c": [
+"名",
+"不",
+"副",
+"实"
+],
+"p": [
+"míng",
+"bù",
+"fù",
+"shí"
+],
+"g": [
+"name",
+"not",
+"match",
+"reality"
+],
+"en": "The name does not match the reality",
+"sec": "29.7"
+},
+{
+"zh": "尾生抱柱",
+"c": [
+"尾",
+"生",
+"抱",
+"柱"
+],
+"p": [
+"wěi",
+"shēng",
+"bào",
+"zhù"
+],
+"g": [
+"Wei",
+"Sheng",
+"hug",
+"pillar"
+],
+"en": "Wei Sheng clinging to the pillar",
+"sec": "29.8"
+},
+{
+"zh": "忠言逆耳",
+"c": [
+"忠",
+"言",
+"逆",
+"耳"
+],
+"p": [
+"zhōng",
+"yán",
+"nì",
+"ěr"
+],
+"g": [
+"loyal",
+"words",
+"against",
+"ear"
+],
+"en": "Loyal words grate on the ear",
+"sec": "29.9"
+},
+{
+"zh": "笑口常开",
+"c": [
+"笑",
+"口",
+"常",
+"开"
+],
+"p": [
+"xiào",
+"kǒu",
+"cháng",
+"kāi"
+],
+"g": [
+"laughing",
+"mouth",
+"always",
+"open"
+],
+"en": "Always laughing; cheerful and good-humored.",
+"sec": "29.10"
+},
+{
+"zh": "无病自灸",
+"c": [
+"无",
+"病",
+"自",
+"灸"
+],
+"p": [
+"wú",
+"bìng",
+"zì",
+"jiǔ"
+],
+"g": [
+"no",
+"illness",
+"self",
+"moxa"
+],
+"en": "To give oneself moxibustion without being ill",
+"sec": "29.11"
+},
+{
+"zh": "成王败寇",
+"c": [
+"成",
+"王",
+"败",
+"寇"
+],
+"p": [
+"chéng",
+"wáng",
+"bài",
+"kòu"
+],
+"g": [
+"succeed",
+"king",
+"fail",
+"bandit"
+],
+"en": "The winner becomes king and the loser a bandit",
+"sec": "29.12"
+},
+{
+"zh": "长幼有序",
+"c": [
+"长",
+"幼",
+"有",
+"序"
+],
+"p": [
+"zhǎng",
+"yòu",
+"yǒu",
+"xù"
+],
+"g": [
+"elder",
+"young",
+"have",
+"sequence"
+],
+"en": "There is a proper order between elders and juniors.",
+"sec": "29.13"
+},
+{
+"zh": "随机应变",
+"c": [
+"随",
+"机",
+"应",
+"变"
+],
+"p": [
+"suí",
+"jī",
+"yìng",
+"biàn"
+],
+"g": [
+"follow",
+"occasion",
+"respond",
+"change"
+],
+"en": "To adapt to circumstances as they change.",
+"sec": "29.14"
+},
+{
+"zh": "贪得无厌",
+"c": [
+"贪",
+"得",
+"无",
+"厌"
+],
+"p": [
+"tān",
+"dé",
+"wú",
+"yàn"
+],
+"g": [
+"greedy",
+"gain",
+"no",
+"satiety"
+],
+"en": "Insatiably greedy.",
+"sec": "29.15"
+},
+{
+"zh": "声色犬马",
+"c": [
+"声",
+"色",
+"犬",
+"马"
+],
+"p": [
+"shēng",
+"sè",
+"quǎn",
+"mǎ"
+],
+"g": [
+"music",
+"women",
+"dogs",
+"horses"
+],
+"en": "Music, women, dogs and horses",
+"sec": "29.16"
+},
+{
+"zh": "怀璧其罪",
+"c": [
+"怀",
+"璧",
+"其",
+"罪"
+],
+"p": [
+"huái",
+"bì",
+"qí",
+"zuì"
+],
+"g": [
+"carry",
+"jade",
+"its",
+"crime"
+],
+"en": "His crime is the jade he carries",
+"sec": "29.17"
+},
+{
+"zh": "玩物丧志",
+"c": [
+"玩",
+"物",
+"丧",
+"志"
+],
+"p": [
+"wán",
+"wù",
+"sàng",
+"zhì"
+],
+"g": [
+"play",
+"things",
+"lose",
+"will"
+],
+"en": "To trifle with things and lose one’s purpose",
+"sec": "30.1"
+},
+{
+"zh": "当仁不让",
+"c": [
+"当",
+"仁",
+"不",
+"让"
+],
+"p": [
+"dāng",
+"rén",
+"bù",
+"ràng"
+],
+"g": [
+"facing",
+"humaneness",
+"not",
+"yield"
+],
+"en": "Facing what is right, not to yield to anyone",
+"sec": "30.2"
+},
+{
+"zh": "入乡随俗",
+"c": [
+"入",
+"乡",
+"随",
+"俗"
+],
+"p": [
+"rù",
+"xiāng",
+"suí",
+"sú"
+],
+"g": [
+"enter",
+"village",
+"follow",
+"custom"
+],
+"en": "When you enter a village, follow its customs",
+"sec": "30.3"
+},
+{
+"zh": "后发制人",
+"c": [
+"后",
+"发",
+"制",
+"人"
+],
+"p": [
+"hòu",
+"fā",
+"zhì",
+"rén"
+],
+"g": [
+"after",
+"start",
+"control",
+"others"
+],
+"en": "To strike second and win",
+"sec": "30.4"
+},
+{
+"zh": "所向披靡",
+"c": [
+"所",
+"向",
+"披",
+"靡"
+],
+"p": [
+"suǒ",
+"xiàng",
+"pī",
+"mǐ"
+],
+"g": [
+"where",
+"faces",
+"scatter",
+"fall"
+],
+"en": "Wherever it goes, everything falls flat before it",
+"sec": "30.5"
+},
+{
+"zh": "天下归心",
+"c": [
+"天",
+"下",
+"归",
+"心"
+],
+"p": [
+"tiān",
+"xià",
+"guī",
+"xīn"
+],
+"g": [
+"heaven",
+"below",
+"return",
+"heart"
+],
+"en": "The whole world gives its heart",
+"sec": "30.6"
+},
+{
+"zh": "斗鸡走狗",
+"c": [
+"斗",
+"鸡",
+"走",
+"狗"
+],
+"p": [
+"dòu",
+"jī",
+"zǒu",
+"gǒu"
+],
+"g": [
+"fight",
+"cocks",
+"race",
+"dogs"
+],
+"en": "Cockfighting and dog racing",
+"sec": "30.7"
+},
+{
+"zh": "弦歌不辍",
+"c": [
+"弦",
+"歌",
+"不",
+"辍"
+],
+"p": [
+"xián",
+"gē",
+"bù",
+"chuò"
+],
+"g": [
+"strum",
+"sing",
+"not",
+"stop"
+],
+"en": "Playing and singing without stopping",
+"sec": "31.1"
+},
+{
+"zh": "仁至义尽",
+"c": [
+"仁",
+"至",
+"义",
+"尽"
+],
+"p": [
+"rén",
+"zhì",
+"yì",
+"jìn"
+],
+"g": [
+"humaneness",
+"utmost",
+"duty",
+"exhausted"
+],
+"en": "Humaneness and duty carried as far as they can go",
+"sec": "31.2"
+},
+{
+"zh": "不耻下问",
+"c": [
+"不",
+"耻",
+"下",
+"问"
+],
+"p": [
+"bù",
+"chǐ",
+"xià",
+"wèn"
+],
+"g": [
+"not",
+"ashamed",
+"below",
+"ask"
+],
+"en": "Not ashamed to ask those beneath one.",
+"sec": "31.3"
+},
+{
+"zh": "各司其职",
+"c": [
+"各",
+"司",
+"其",
+"职"
+],
+"p": [
+"gè",
+"sī",
+"qí",
+"zhí"
+],
+"g": [
+"each",
+"manage",
+"its",
+"duty"
+],
+"en": "Each person does his own job.",
+"sec": "31.4"
+},
+{
+"zh": "刚愎自用",
+"c": [
+"刚",
+"愎",
+"自",
+"用"
+],
+"p": [
+"gāng",
+"bì",
+"zì",
+"yòng"
+],
+"g": [
+"hard",
+"stubborn",
+"self",
+"use"
+],
+"en": "Headstrong and self-willed; refusing all advice.",
+"sec": "31.5"
+},
+{
+"zh": "畏影恶迹",
+"c": [
+"畏",
+"影",
+"恶",
+"迹"
+],
+"p": [
+"wèi",
+"yǐng",
+"wù",
+"jì"
+],
+"g": [
+"fear",
+"shadow",
+"hate",
+"footprints"
+],
+"en": "Afraid of one’s own shadow and footprints",
+"sec": "31.6"
+},
+{
+"zh": "强颜欢笑",
+"c": [
+"强",
+"颜",
+"欢",
+"笑"
+],
+"p": [
+"qiǎng",
+"yán",
+"huān",
+"xiào"
+],
+"g": [
+"force",
+"face",
+"joyful",
+"laugh"
+],
+"en": "To force a smile; to put on a cheerful face while one is sad.",
+"sec": "31.7"
+},
+{
+"zh": "千载难逢",
+"c": [
+"千",
+"载",
+"难",
+"逢"
+],
+"p": [
+"qiān",
+"zǎi",
+"nán",
+"féng"
+],
+"g": [
+"thousand",
+"years",
+"hard",
+"meet"
+],
+"en": "Hard to meet with once in a thousand years",
+"sec": "31.8"
+},
+{
+"zh": "礼贤下士",
+"c": [
+"礼",
+"贤",
+"下",
+"士"
+],
+"p": [
+"lǐ",
+"xián",
+"xià",
+"shì"
+],
+"g": [
+"courtesy",
+"worthy",
+"humble",
+"scholar"
+],
+"en": "To treat worthy men with courtesy and humble oneself before scholars.",
+"sec": "31.9"
+},
+{
+"zh": "受宠若惊",
+"c": [
+"受",
+"宠",
+"若",
+"惊"
+],
+"p": [
+"shòu",
+"chǒng",
+"ruò",
+"jīng"
+],
+"g": [
+"receive",
+"favor",
+"as if",
+"alarmed"
+],
+"en": "To be overwhelmed by an unexpected favor.",
+"sec": "32.1"
+},
+{
+"zh": "门庭若市",
+"c": [
+"门",
+"庭",
+"若",
+"市"
+],
+"p": [
+"mén",
+"tíng",
+"ruò",
+"shì"
+],
+"g": [
+"gate",
+"courtyard",
+"like",
+"market"
+],
+"en": "The door and courtyard crowded like a market",
+"sec": "32.2"
+},
+{
+"zh": "饮水思源",
+"c": [
+"饮",
+"水",
+"思",
+"源"
+],
+"p": [
+"yǐn",
+"shuǐ",
+"sī",
+"yuán"
+],
+"g": [
+"drink",
+"water",
+"think of",
+"source"
+],
+"en": "When you drink water, think of its source",
+"sec": "32.3"
+},
+{
+"zh": "知易行难",
+"c": [
+"知",
+"易",
+"行",
+"难"
+],
+"p": [
+"zhī",
+"yì",
+"xíng",
+"nán"
+],
+"g": [
+"know",
+"easy",
+"do",
+"hard"
+],
+"en": "Knowing is easy; doing is hard.",
+"sec": "32.4"
+},
+{
+"zh": "屠龙之技",
+"c": [
+"屠",
+"龙",
+"之",
+"技"
+],
+"p": [
+"tú",
+"lóng",
+"zhī",
+"jì"
+],
+"g": [
+"butcher",
+"dragon",
+"'s",
+"skill"
+],
+"en": "The art of butchering dragons",
+"sec": "32.5"
+},
+{
+"zh": "固执己见",
+"c": [
+"固",
+"执",
+"己",
+"见"
+],
+"p": [
+"gù",
+"zhí",
+"jǐ",
+"jiàn"
+],
+"g": [
+"firmly",
+"hold",
+"own",
+"view"
+],
+"en": "To cling stubbornly to one’s own opinion.",
+"sec": "32.6"
+},
+{
+"zh": "鸡毛蒜皮",
+"c": [
+"鸡",
+"毛",
+"蒜",
+"皮"
+],
+"p": [
+"jī",
+"máo",
+"suàn",
+"pí"
+],
+"g": [
+"chicken",
+"feathers",
+"garlic",
+"skins"
+],
+"en": "Chicken feathers and garlic skins",
+"sec": "32.7"
+},
+{
+"zh": "吮痈舐痔",
+"c": [
+"吮",
+"痈",
+"舐",
+"痔"
+],
+"p": [
+"shǔn",
+"yōng",
+"shì",
+"zhì"
+],
+"g": [
+"suck",
+"abscess",
+"lick",
+"hemorrhoids"
+],
+"en": "To suck abscesses and lick hemorrhoids",
+"sec": "32.8"
+},
+{
+"zh": "华而不实",
+"c": [
+"华",
+"而",
+"不",
+"实"
+],
+"p": [
+"huá",
+"ér",
+"bù",
+"shí"
+],
+"g": [
+"flower",
+"but",
+"not",
+"fruit"
+],
+"en": "Flowering but bearing no fruit",
+"sec": "32.9"
+},
+{
+"zh": "自作自受",
+"c": [
+"自",
+"作",
+"自",
+"受"
+],
+"p": [
+"zì",
+"zuò",
+"zì",
+"shòu"
+],
+"g": [
+"self",
+"do",
+"self",
+"receive"
+],
+"en": "To suffer the consequences of one’s own actions.",
+"sec": "32.10"
+},
+{
+"zh": "人心叵测",
+"c": [
+"人",
+"心",
+"叵",
+"测"
+],
+"p": [
+"rén",
+"xīn",
+"pǒ",
+"cè"
+],
+"g": [
+"human",
+"heart",
+"cannot",
+"fathom"
+],
+"en": "The human heart is unfathomable",
+"sec": "32.11"
+},
+{
+"zh": "毕恭毕敬",
+"c": [
+"毕",
+"恭",
+"毕",
+"敬"
+],
+"p": [
+"bì",
+"gōng",
+"bì",
+"jìng"
+],
+"g": [
+"wholly",
+"reverent",
+"wholly",
+"respectful"
+],
+"en": "Utterly respectful and deferential.",
+"sec": "32.12"
+},
+{
+"zh": "自以为是",
+"c": [
+"自",
+"以",
+"为",
+"是"
+],
+"p": [
+"zì",
+"yǐ",
+"wéi",
+"shì"
+],
+"g": [
+"self",
+"take",
+"as",
+"right"
+],
+"en": "To consider oneself always right; self-righteous.",
+"sec": "32.13"
+},
+{
+"zh": "探骊得珠",
+"c": [
+"探",
+"骊",
+"得",
+"珠"
+],
+"p": [
+"tàn",
+"lí",
+"dé",
+"zhū"
+],
+"g": [
+"reach",
+"black dragon",
+"get",
+"pearl"
+],
+"en": "To reach under the black dragon and get its pearl",
+"sec": "32.14"
+},
+{
+"zh": "后悔莫及",
+"c": [
+"后",
+"悔",
+"莫",
+"及"
+],
+"p": [
+"hòu",
+"huǐ",
+"mò",
+"jí"
+],
+"g": [
+"later",
+"regret",
+"not",
+"reach"
+],
+"en": "Too late for regrets.",
+"sec": "32.15"
+},
+{
+"zh": "幕天席地",
+"c": [
+"幕",
+"天",
+"席",
+"地"
+],
+"p": [
+"mù",
+"tiān",
+"xí",
+"dì"
+],
+"g": [
+"tent",
+"heaven",
+"mat",
+"earth"
+],
+"en": "To take the sky for a tent and the earth for a mat",
+"sec": "32.16"
+},
+{
+"zh": "无所不在",
+"c": [
+"无",
+"所",
+"不",
+"在"
+],
+"p": [
+"wú",
+"suǒ",
+"bù",
+"zài"
+],
+"g": [
+"no",
+"where",
+"not",
+"present"
+],
+"en": "Present everywhere; omnipresent.",
+"sec": "33.1"
+},
+{
+"zh": "名正言顺",
+"c": [
+"名",
+"正",
+"言",
+"顺"
+],
+"p": [
+"míng",
+"zhèng",
+"yán",
+"shùn"
+],
+"g": [
+"name",
+"correct",
+"speech",
+"smooth"
+],
+"en": "When names are correct, speech flows",
+"sec": "33.2"
+},
+{
+"zh": "博古通今",
+"c": [
+"博",
+"古",
+"通",
+"今"
+],
+"p": [
+"bó",
+"gǔ",
+"tōng",
+"jīn"
+],
+"g": [
+"broad",
+"ancient",
+"through",
+"present"
+],
+"en": "Versed in both ancient and modern learning.",
+"sec": "33.3"
+},
+{
+"zh": "内圣外王",
+"c": [
+"内",
+"圣",
+"外",
+"王"
+],
+"p": [
+"nèi",
+"shèng",
+"wài",
+"wáng"
+],
+"g": [
+"inner",
+"sage",
+"outer",
+"king"
+],
+"en": "A sage within and a king without",
+"sec": "33.4"
+},
+{
+"zh": "摩顶放踵",
+"c": [
+"摩",
+"顶",
+"放",
+"踵"
+],
+"p": [
+"mó",
+"dǐng",
+"fàng",
+"zhǒng"
+],
+"g": [
+"rub",
+"crown",
+"reach",
+"heels"
+],
+"en": "To wear oneself out from head to heel for others",
+"sec": "33.5"
+},
+{
+"zh": "节衣缩食",
+"c": [
+"节",
+"衣",
+"缩",
+"食"
+],
+"p": [
+"jié",
+"yī",
+"suō",
+"shí"
+],
+"g": [
+"economize",
+"clothes",
+"reduce",
+"food"
+],
+"en": "To save on food and clothing; to live frugally.",
+"sec": "33.6"
+},
+{
+"zh": "栉风沐雨",
+"c": [
+"栉",
+"风",
+"沐",
+"雨"
+],
+"p": [
+"zhì",
+"fēng",
+"mù",
+"yǔ"
+],
+"g": [
+"comb",
+"wind",
+"wash",
+"rain"
+],
+"en": "Combed by the wind and washed by the rain",
+"sec": "33.7"
+},
+{
+"zh": "同室操戈",
+"c": [
+"同",
+"室",
+"操",
+"戈"
+],
+"p": [
+"tóng",
+"shì",
+"cāo",
+"gē"
+],
+"g": [
+"same",
+"room",
+"take up",
+"spear"
+],
+"en": "To take up spears in one’s own house",
+"sec": "33.8"
+},
+{
+"zh": "自讨苦吃",
+"c": [
+"自",
+"讨",
+"苦",
+"吃"
+],
+"p": [
+"zì",
+"tǎo",
+"kǔ",
+"chī"
+],
+"g": [
+"self",
+"ask",
+"bitterness",
+"eat"
+],
+"en": "To ask for trouble; to bring hardship on oneself.",
+"sec": "33.9"
+},
+{
+"zh": "强聒不舍",
+"c": [
+"强",
+"聒",
+"不",
+"舍"
+],
+"p": [
+"qiǎng",
+"guō",
+"bù",
+"shě"
+],
+"g": [
+"forcibly",
+"clamor",
+"not",
+"stop"
+],
+"en": "To keep talking at people whether they want to listen or not.",
+"sec": "33.10"
+},
+{
+"zh": "先人后己",
+"c": [
+"先",
+"人",
+"后",
+"己"
+],
+"p": [
+"xiān",
+"rén",
+"hòu",
+"jǐ"
+],
+"g": [
+"first",
+"others",
+"after",
+"self"
+],
+"en": "To put others before oneself.",
+"sec": "33.11"
+},
+{
+"zh": "包罗万象",
+"c": [
+"包",
+"罗",
+"万",
+"象"
+],
+"p": [
+"bāo",
+"luó",
+"wàn",
+"xiàng"
+],
+"g": [
+"embrace",
+"net",
+"ten thousand",
+"images"
+],
+"en": "To embrace everything; all-inclusive.",
+"sec": "33.12"
+},
+{
+"zh": "随波逐流",
+"c": [
+"随",
+"波",
+"逐",
+"流"
+],
+"p": [
+"suí",
+"bō",
+"zhú",
+"liú"
+],
+"g": [
+"follow",
+"waves",
+"chase",
+"current"
+],
+"en": "To drift with the current; to go along with whatever happens.",
+"sec": "33.13"
+},
+{
+"zh": "略知一二",
+"c": [
+"略",
+"知",
+"一",
+"二"
+],
+"p": [
+"lüè",
+"zhī",
+"yī",
+"èr"
+],
+"g": [
+"slightly",
+"know",
+"one",
+"two"
+],
+"en": "To know a little about something.",
+"sec": "33.14"
+},
+{
+"zh": "上善若水",
+"c": [
+"上",
+"善",
+"若",
+"水"
+],
+"p": [
+"shàng",
+"shàn",
+"ruò",
+"shuǐ"
+],
+"g": [
+"highest",
+"good",
+"like",
+"water"
+],
+"en": "The highest good is like water, which benefits all things and does not contend.",
+"sec": "33.15"
+},
+{
+"zh": "知雄守雌",
+"c": [
+"知",
+"雄",
+"守",
+"雌"
+],
+"p": [
+"zhī",
+"xióng",
+"shǒu",
+"cí"
+],
+"g": [
+"know",
+"male",
+"keep",
+"female"
+],
+"en": "To know strength but hold to softness; to be strong but keep a low profile.",
+"sec": "33.16"
+},
+{
+"zh": "汪洋恣肆",
+"c": [
+"汪",
+"洋",
+"恣",
+"肆"
+],
+"p": [
+"wāng",
+"yáng",
+"zì",
+"sì"
+],
+"g": [
+"vast",
+"ocean",
+"unrestrained",
+"free"
+],
+"en": "Vast as the ocean and unrestrained",
+"sec": "33.17"
+},
+{
+"zh": "学富五车",
+"c": [
+"学",
+"富",
+"五",
+"车"
+],
+"p": [
+"xué",
+"fù",
+"wǔ",
+"chē"
+],
+"g": [
+"learning",
+"rich",
+"five",
+"carts"
+],
+"en": "Learning that fills five carts",
+"sec": "33.18"
+},
+{
+"zh": "强词夺理",
+"c": [
+"强",
+"词",
+"夺",
+"理"
+],
+"p": [
+"qiǎng",
+"cí",
+"duó",
+"lǐ"
+],
+"g": [
+"force",
+"words",
+"seize",
+"reason"
+],
+"en": "To argue speciously; to twist words to win an argument.",
+"sec": "33.19"
+},
+{
+"zh": "心服口服",
+"c": [
+"心",
+"服",
+"口",
+"服"
+],
+"p": [
+"xīn",
+"fú",
+"kǒu",
+"fú"
+],
+"g": [
+"heart",
+"convinced",
+"mouth",
+"convinced"
+],
+"en": "Convinced in heart and in word",
+"sec": "33.20"
+},
+{
+"zh": "本末倒置",
+"c": [
+"本",
+"末",
+"倒",
+"置"
+],
+"p": [
+"běn",
+"mò",
+"dào",
+"zhì"
+],
+"g": [
+"root",
+"branch",
+"upside down",
+"placed"
+],
+"en": "To put the branch before the root",
+"sec": "33.21"
+}
+],
+"kz-1": [
+{
+"zh": "不亦乐乎",
+"c": [
+"不",
+"亦",
+"乐",
+"乎"
+],
+"p": [
+"bù",
+"yì",
+"lè",
+"hū"
+],
+"g": [
+"not",
+"also",
+"joyful",
+"[?]"
+],
+"en": "Isn’t it a joy?",
+"sec": "1.1"
+},
+{
+"zh": "犯上作乱",
+"c": [
+"犯",
+"上",
+"作",
+"乱"
+],
+"p": [
+"fàn",
+"shàng",
+"zuò",
+"luàn"
+],
+"g": [
+"defy",
+"superiors",
+"make",
+"disorder"
+],
+"en": "Defy your superiors and stir up disorder",
+"sec": "1.2"
+},
+{
+"zh": "三省吾身",
+"c": [
+"三",
+"省",
+"吾",
+"身"
+],
+"p": [
+"sān",
+"xǐng",
+"wú",
+"shēn"
+],
+"g": [
+"three",
+"examine",
+"my",
+"self"
+],
+"en": "Examine myself three times a day",
+"sec": "1.3"
+},
+{
+"zh": "言而有信",
+"c": [
+"言",
+"而",
+"有",
+"信"
+],
+"p": [
+"yán",
+"ér",
+"yǒu",
+"xìn"
+],
+"g": [
+"speak",
+"and",
+"have",
+"trust"
+],
+"en": "Keep your word",
+"sec": "1.4"
+},
+{
+"zh": "慎终追远",
+"c": [
+"慎",
+"终",
+"追",
+"远"
+],
+"p": [
+"shèn",
+"zhōng",
+"zhuī",
+"yuǎn"
+],
+"g": [
+"careful",
+"end",
+"pursue",
+"distant"
+],
+"en": "Honor the end and remember the distant",
+"sec": "1.5"
+},
+{
+"zh": "以德服人",
+"c": [
+"以",
+"德",
+"服",
+"人"
+],
+"p": [
+"yǐ",
+"dé",
+"fú",
+"rén"
+],
+"g": [
+"with",
+"virtue",
+"win",
+"people"
+],
+"en": "Win people over by virtue",
+"sec": "1.6"
+},
+{
+"zh": "和衷共济",
+"c": [
+"和",
+"衷",
+"共",
+"济"
+],
+"p": [
+"hé",
+"zhōng",
+"gòng",
+"jì"
+],
+"g": [
+"harmonious",
+"heart",
+"together",
+"cross"
+],
+"en": "To be of one heart and cross the river together",
+"sec": "1.7"
+},
+{
+"zh": "粗茶淡饭",
+"c": [
+"粗",
+"茶",
+"淡",
+"饭"
+],
+"p": [
+"cū",
+"chá",
+"dàn",
+"fàn"
+],
+"g": [
+"coarse",
+"tea",
+"plain",
+"rice"
+],
+"en": "Coarse tea and plain rice",
+"sec": "1.8"
+},
+{
+"zh": "切磋琢磨",
+"c": [
+"切",
+"磋",
+"琢",
+"磨"
+],
+"p": [
+"qiē",
+"cuō",
+"zhuó",
+"mó"
+],
+"g": [
+"cut",
+"file",
+"carve",
+"polish"
+],
+"en": "Cut, file, carve and polish",
+"sec": "1.9"
+},
+{
+"zh": "众星拱月",
+"c": [
+"众",
+"星",
+"拱",
+"月"
+],
+"p": [
+"zhòng",
+"xīng",
+"gǒng",
+"yuè"
+],
+"g": [
+"many",
+"stars",
+"bow toward",
+"moon"
+],
+"en": "All the stars around the moon",
+"sec": "2.1"
+},
+{
+"zh": "从心所欲",
+"c": [
+"从",
+"心",
+"所",
+"欲"
+],
+"p": [
+"cóng",
+"xīn",
+"suǒ",
+"yù"
+],
+"g": [
+"follow",
+"heart",
+"what",
+"desire"
+],
+"en": "To follow your heart’s desires; today often to do just as you please.",
+"sec": "2.2"
+},
+{
+"zh": "晨昏定省",
+"c": [
+"晨",
+"昏",
+"定",
+"省"
+],
+"p": [
+"chén",
+"hūn",
+"dìng",
+"xǐng"
+],
+"g": [
+"morning",
+"evening",
+"settle",
+"inquire"
+],
+"en": "Settle your parents at night, greet them in the morning",
+"sec": "2.3"
+},
+{
+"zh": "犬马之养",
+"c": [
+"犬",
+"马",
+"之",
+"养"
+],
+"p": [
+"quǎn",
+"mǎ",
+"zhī",
+"yǎng"
+],
+"g": [
+"dogs",
+"horses",
+"['s]",
+"feeding"
+],
+"en": "The care given to dogs and horses",
+"sec": "2.4"
+},
+{
+"zh": "知人之明",
+"c": [
+"知",
+"人",
+"之",
+"明"
+],
+"p": [
+"zhī",
+"rén",
+"zhī",
+"míng"
+],
+"g": [
+"know",
+"people",
+"['s]",
+"clarity"
+],
+"en": "The clear eye that knows people",
+"sec": "2.5"
+},
+{
+"zh": "温故知新",
+"c": [
+"温",
+"故",
+"知",
+"新"
+],
+"p": [
+"wēn",
+"gù",
+"zhī",
+"xīn"
+],
+"g": [
+"warm",
+"old",
+"know",
+"new"
+],
+"en": "Review the old to learn the new.",
+"sec": "2.6"
+},
+{
+"zh": "周而不比",
+"c": [
+"周",
+"而",
+"不",
+"比"
+],
+"p": [
+"zhōu",
+"ér",
+"bù",
+"bì"
+],
+"g": [
+"inclusive",
+"and",
+"not",
+"partisan"
+],
+"en": "Friendly with all, partial to none",
+"sec": "2.7"
+},
+{
+"zh": "多闻阙疑",
+"c": [
+"多",
+"闻",
+"阙",
+"疑"
+],
+"p": [
+"duō",
+"wén",
+"quē",
+"yí"
+],
+"g": [
+"much",
+"hear",
+"leave out",
+"doubt"
+],
+"en": "Hear much and set aside what is doubtful",
+"sec": "2.8"
+},
+{
+"zh": "举直错枉",
+"c": [
+"举",
+"直",
+"错",
+"枉"
+],
+"p": [
+"jǔ",
+"zhí",
+"cuò",
+"wǎng"
+],
+"g": [
+"raise",
+"straight",
+"set aside",
+"crooked"
+],
+"en": "Promote the upright and set aside the crooked",
+"sec": "2.9"
+},
+{
+"zh": "兄友弟恭",
+"c": [
+"兄",
+"友",
+"弟",
+"恭"
+],
+"p": [
+"xiōng",
+"yǒu",
+"dì",
+"gōng"
+],
+"g": [
+"elder brother",
+"friendly",
+"younger brother",
+"respectful"
+],
+"en": "The older brother kind, the younger respectful",
+"sec": "2.10"
+},
+{
+"zh": "见义勇为",
+"c": [
+"见",
+"义",
+"勇",
+"为"
+],
+"p": [
+"jiàn",
+"yì",
+"yǒng",
+"wéi"
+],
+"g": [
+"see",
+"right",
+"bravely",
+"act"
+],
+"en": "To see what is right and do it bravely",
+"sec": "2.11"
+},
+{
+"zh": "忍无可忍",
+"c": [
+"忍",
+"无",
+"可",
+"忍"
+],
+"p": [
+"rěn",
+"wú",
+"kě",
+"rěn"
+],
+"g": [
+"endure",
+"not",
+"can",
+"endure"
+],
+"en": "To have endured past all endurance",
+"sec": "3.1"
+},
+{
+"zh": "追本溯源",
+"c": [
+"追",
+"本",
+"溯",
+"源"
+],
+"p": [
+"zhuī",
+"běn",
+"sù",
+"yuán"
+],
+"g": [
+"pursue",
+"root",
+"trace",
+"source"
+],
+"en": "To pursue the root and trace the source",
+"sec": "3.2"
+},
+{
+"zh": "泰山北斗",
+"c": [
+"泰",
+"山",
+"北",
+"斗"
+],
+"p": [
+"tài",
+"shān",
+"běi",
+"dǒu"
+],
+"g": [
+"tai",
+"mountain",
+"northern",
+"dipper"
+],
+"en": "Mount Tai and the Northern Dipper",
+"sec": "3.3"
+},
+{
+"zh": "彬彬有礼",
+"c": [
+"彬",
+"彬",
+"有",
+"礼"
+],
+"p": [
+"bīn",
+"bīn",
+"yǒu",
+"lǐ"
+],
+"g": [
+"refined",
+"refined",
+"have",
+"courtesy"
+],
+"en": "Refined and courteous",
+"sec": "3.4"
+},
+{
+"zh": "了如指掌",
+"c": [
+"了",
+"如",
+"指",
+"掌"
+],
+"p": [
+"liǎo",
+"rú",
+"zhǐ",
+"zhǎng"
+],
+"g": [
+"clear",
+"like",
+"point at",
+"palm"
+],
+"en": "As clear as pointing to your own palm",
+"sec": "3.5"
+},
+{
+"zh": "诚心诚意",
+"c": [
+"诚",
+"心",
+"诚",
+"意"
+],
+"p": [
+"chéng",
+"xīn",
+"chéng",
+"yì"
+],
+"g": [
+"sincere",
+"heart",
+"sincere",
+"intent"
+],
+"en": "With complete sincerity; wholeheartedly and in good faith.",
+"sec": "3.6"
+},
+{
+"zh": "入乡问俗",
+"c": [
+"入",
+"乡",
+"问",
+"俗"
+],
+"p": [
+"rù",
+"xiāng",
+"wèn",
+"sú"
+],
+"g": [
+"enter",
+"village",
+"ask",
+"customs"
+],
+"en": "On entering a place, ask about its customs",
+"sec": "3.7"
+},
+{
+"zh": "爱礼存羊",
+"c": [
+"爱",
+"礼",
+"存",
+"羊"
+],
+"p": [
+"ài",
+"lǐ",
+"cún",
+"yáng"
+],
+"g": [
+"love",
+"ritual",
+"keep",
+"sheep"
+],
+"en": "Keep the sheep for love of the ritual",
+"sec": "3.8"
+},
+{
+"zh": "既往不咎",
+"c": [
+"既",
+"往",
+"不",
+"咎"
+],
+"p": [
+"jì",
+"wǎng",
+"bù",
+"jiù"
+],
+"g": [
+"already",
+"past",
+"not",
+"blame"
+],
+"en": "Not to blame what is past",
+"sec": "3.9"
+},
+{
+"zh": "小器易盈",
+"c": [
+"小",
+"器",
+"易",
+"盈"
+],
+"p": [
+"xiǎo",
+"qì",
+"yì",
+"yíng"
+],
+"g": [
+"small",
+"vessel",
+"easy",
+"fill"
+],
+"en": "A small vessel is soon full",
+"sec": "3.10"
+},
+{
+"zh": "暮鼓晨钟",
+"c": [
+"暮",
+"鼓",
+"晨",
+"钟"
+],
+"p": [
+"mù",
+"gǔ",
+"chén",
+"zhōng"
+],
+"g": [
+"evening",
+"drum",
+"morning",
+"bell"
+],
+"en": "The evening drum and morning bell",
+"sec": "3.11"
+},
+{
+"zh": "尽善尽美",
+"c": [
+"尽",
+"善",
+"尽",
+"美"
+],
+"p": [
+"jìn",
+"shàn",
+"jìn",
+"měi"
+],
+"g": [
+"fully",
+"good",
+"fully",
+"beautiful"
+],
+"en": "Perfectly good and perfectly beautiful",
+"sec": "3.12"
+},
+{
+"zh": "择邻而居",
+"c": [
+"择",
+"邻",
+"而",
+"居"
+],
+"p": [
+"zé",
+"lín",
+"ér",
+"jū"
+],
+"g": [
+"choose",
+"neighbor",
+"then",
+"dwell"
+],
+"en": "To pick one’s neighbors before picking a home",
+"sec": "4.1"
+},
+{
+"zh": "爱憎分明",
+"c": [
+"爱",
+"憎",
+"分",
+"明"
+],
+"p": [
+"ài",
+"zēng",
+"fēn",
+"míng"
+],
+"g": [
+"love",
+"hate",
+"divide",
+"clear"
+],
+"en": "Clear about what one loves and what one hates",
+"sec": "4.2"
+},
+{
+"zh": "颠沛流离",
+"c": [
+"颠",
+"沛",
+"流",
+"离"
+],
+"p": [
+"diān",
+"pèi",
+"liú",
+"lí"
+],
+"g": [
+"topple",
+"fall",
+"drift",
+"apart"
+],
+"en": "Falling and drifting from place to place",
+"sec": "4.3"
+},
+{
+"zh": "力不从心",
+"c": [
+"力",
+"不",
+"从",
+"心"
+],
+"p": [
+"lì",
+"bù",
+"cóng",
+"xīn"
+],
+"g": [
+"strength",
+"not",
+"follow",
+"heart"
+],
+"en": "Strength that cannot keep up with the heart",
+"sec": "4.4"
+},
+{
+"zh": "朝闻夕死",
+"c": [
+"朝",
+"闻",
+"夕",
+"死"
+],
+"p": [
+"zhāo",
+"wén",
+"xī",
+"sǐ"
+],
+"g": [
+"morning",
+"hear",
+"evening",
+"die"
+],
+"en": "To hear in the morning and die content at evening",
+"sec": "4.5"
+},
+{
+"zh": "安土重迁",
+"c": [
+"安",
+"土",
+"重",
+"迁"
+],
+"p": [
+"ān",
+"tǔ",
+"zhòng",
+"qiān"
+],
+"g": [
+"settle",
+"soil",
+"weigh",
+"moving"
+],
+"en": "Content on one’s own soil and slow to move",
+"sec": "4.6"
+},
+{
+"zh": "实至名归",
+"c": [
+"实",
+"至",
+"名",
+"归"
+],
+"p": [
+"shí",
+"zhì",
+"míng",
+"guī"
+],
+"g": [
+"substance",
+"arrive",
+"name",
+"come home"
+],
+"en": "When the real merit is there, the reputation follows.",
+"sec": "4.7"
+},
+{
+"zh": "心领神会",
+"c": [
+"心",
+"领",
+"神",
+"会"
+],
+"p": [
+"xīn",
+"lǐng",
+"shén",
+"huì"
+],
+"g": [
+"heart",
+"receive",
+"spirit",
+"meet"
+],
+"en": "To grasp with heart and mind",
+"sec": "4.8"
+},
+{
+"zh": "见贤思齐",
+"c": [
+"见",
+"贤",
+"思",
+"齐"
+],
+"p": [
+"jiàn",
+"xián",
+"sī",
+"qí"
+],
+"g": [
+"see",
+"worthy",
+"think",
+"equal"
+],
+"en": "On seeing someone excellent, to aim at being their equal.",
+"sec": "4.9"
+},
+{
+"zh": "任劳任怨",
+"c": [
+"任",
+"劳",
+"任",
+"怨"
+],
+"p": [
+"rèn",
+"láo",
+"rèn",
+"yuàn"
+],
+"g": [
+"bear",
+"toil",
+"bear",
+"blame"
+],
+"en": "To shoulder both the work and the complaints",
+"sec": "4.10"
+},
+{
+"zh": "悲喜交集",
+"c": [
+"悲",
+"喜",
+"交",
+"集"
+],
+"p": [
+"bēi",
+"xǐ",
+"jiāo",
+"jí"
+],
+"g": [
+"sorrow",
+"joy",
+"cross",
+"gather"
+],
+"en": "Sorrow and joy mingled together; to feel happy and sad at the same time.",
+"sec": "4.11"
+},
+{
+"zh": "讷言敏行",
+"c": [
+"讷",
+"言",
+"敏",
+"行"
+],
+"p": [
+"nè",
+"yán",
+"mǐn",
+"xíng"
+],
+"g": [
+"slow",
+"speech",
+"quick",
+"action"
+],
+"en": "Careful in speech and prompt in action.",
+"sec": "4.12"
+},
+{
+"zh": "志同道合",
+"c": [
+"志",
+"同",
+"道",
+"合"
+],
+"p": [
+"zhì",
+"tóng",
+"dào",
+"hé"
+],
+"g": [
+"aim",
+"same",
+"way",
+"join"
+],
+"en": "Sharing the same aims and following the same path",
+"sec": "4.13"
+},
+{
+"zh": "无妄之灾",
+"c": [
+"无",
+"妄",
+"之",
+"灾"
+],
+"p": [
+"wú",
+"wàng",
+"zhī",
+"zāi"
+],
+"g": [
+"no",
+"fault",
+"['s]",
+"disaster"
+],
+"en": "A disaster one has done nothing to deserve; undeserved trouble that falls out of the blue.",
+"sec": "5.1"
+},
+{
+"zh": "瑚琏之器",
+"c": [
+"瑚",
+"琏",
+"之",
+"器"
+],
+"p": [
+"hú",
+"liǎn",
+"zhī",
+"qì"
+],
+"g": [
+"grain vessel",
+"grain vessel",
+"['s]",
+"vessel"
+],
+"en": "A vessel as fine as the temple’s grain bowls",
+"sec": "5.2"
+},
+{
+"zh": "伶牙俐齿",
+"c": [
+"伶",
+"牙",
+"俐",
+"齿"
+],
+"p": [
+"líng",
+"yá",
+"lì",
+"chǐ"
+],
+"g": [
+"clever",
+"tooth",
+"sharp",
+"tooth"
+],
+"en": "Clever teeth and sharp tongue",
+"sec": "5.3"
+},
+{
+"zh": "有勇无谋",
+"c": [
+"有",
+"勇",
+"无",
+"谋"
+],
+"p": [
+"yǒu",
+"yǒng",
+"wú",
+"móu"
+],
+"g": [
+"have",
+"courage",
+"no",
+"plan"
+],
+"en": "Brave but without judgment; full of courage and short on sense.",
+"sec": "5.4"
+},
+{
+"zh": "量才录用",
+"c": [
+"量",
+"才",
+"录",
+"用"
+],
+"p": [
+"liàng",
+"cái",
+"lù",
+"yòng"
+],
+"g": [
+"measure",
+"talent",
+"record",
+"use"
+],
+"en": "To size up people’s abilities and employ them accordingly.",
+"sec": "5.5"
+},
+{
+"zh": "闻一知十",
+"c": [
+"闻",
+"一",
+"知",
+"十"
+],
+"p": [
+"wén",
+"yī",
+"zhī",
+"shí"
+],
+"g": [
+"hear",
+"one",
+"know",
+"ten"
+],
+"en": "To hear one thing and understand ten",
+"sec": "5.6"
+},
+{
+"zh": "朽木难雕",
+"c": [
+"朽",
+"木",
+"难",
+"雕"
+],
+"p": [
+"xiǔ",
+"mù",
+"nán",
+"diāo"
+],
+"g": [
+"rotten",
+"wood",
+"hard",
+"carve"
+],
+"en": "Rotten wood is hard to carve",
+"sec": "5.7"
+},
+{
+"zh": "无欲则刚",
+"c": [
+"无",
+"欲",
+"则",
+"刚"
+],
+"p": [
+"wú",
+"yù",
+"zé",
+"gāng"
+],
+"g": [
+"lack",
+"desire",
+"then",
+"unbending"
+],
+"en": "Free of cravings, one stands unbending.",
+"sec": "5.8"
+},
+{
+"zh": "敏而好学",
+"c": [
+"敏",
+"而",
+"好",
+"学"
+],
+"p": [
+"mǐn",
+"ér",
+"hào",
+"xué"
+],
+"g": [
+"quick",
+"and",
+"love",
+"learning"
+],
+"en": "Quick-witted and still eager to learn.",
+"sec": "5.9"
+},
+{
+"zh": "相敬如宾",
+"c": [
+"相",
+"敬",
+"如",
+"宾"
+],
+"p": [
+"xiāng",
+"jìng",
+"rú",
+"bīn"
+],
+"g": [
+"each other",
+"respect",
+"like",
+"guest"
+],
+"en": "To treat each other with the respect shown to guests",
+"sec": "5.10"
+},
+{
+"zh": "三思而行",
+"c": [
+"三",
+"思",
+"而",
+"行"
+],
+"p": [
+"sān",
+"sī",
+"ér",
+"xíng"
+],
+"g": [
+"three",
+"think",
+"and",
+"act"
+],
+"en": "Think carefully, again and again, before you act.",
+"sec": "5.11"
+},
+{
+"zh": "愚不可及",
+"c": [
+"愚",
+"不",
+"可",
+"及"
+],
+"p": [
+"yú",
+"bù",
+"kě",
+"jí"
+],
+"g": [
+"foolish",
+"not",
+"can",
+"reach"
+],
+"en": "Originally, a “foolishness” no one can equal; today, hopelessly stupid.",
+"sec": "5.12"
+},
+{
+"zh": "不念旧恶",
+"c": [
+"不",
+"念",
+"旧",
+"恶"
+],
+"p": [
+"bù",
+"niàn",
+"jiù",
+"è"
+],
+"g": [
+"not",
+"dwell on",
+"old",
+"wrong"
+],
+"en": "To let bygones be bygones.",
+"sec": "5.13"
+},
+{
+"zh": "安老怀少",
+"c": [
+"安",
+"老",
+"怀",
+"少"
+],
+"p": [
+"ān",
+"lǎo",
+"huái",
+"shào"
+],
+"g": [
+"settle",
+"old",
+"cherish",
+"young"
+],
+"en": "To give the old peace and the young care",
+"sec": "5.14"
+},
+{
+"zh": "闭门思过",
+"c": [
+"闭",
+"门",
+"思",
+"过"
+],
+"p": [
+"bì",
+"mén",
+"sī",
+"guò"
+],
+"g": [
+"shut",
+"gate",
+"ponder",
+"faults"
+],
+"en": "To shut the door and reflect on one’s mistakes.",
+"sec": "5.15"
+},
+{
+"zh": "以简驭繁",
+"c": [
+"以",
+"简",
+"驭",
+"繁"
+],
+"p": [
+"yǐ",
+"jiǎn",
+"yù",
+"fán"
+],
+"g": [
+"take",
+"simple",
+"steer",
+"complex"
+],
+"en": "To manage a complicated matter with a few simple, clear principles.",
+"sec": "6.1"
+},
+{
+"zh": "迁怒于人",
+"c": [
+"迁",
+"怒",
+"于",
+"人"
+],
+"p": [
+"qiān",
+"nù",
+"yú",
+"rén"
+],
+"g": [
+"shift",
+"anger",
+"onto",
+"others"
+],
+"en": "To take one’s anger out on someone who had nothing to do with it.",
+"sec": "6.2"
+},
+{
+"zh": "雪中送炭",
+"c": [
+"雪",
+"中",
+"送",
+"炭"
+],
+"p": [
+"xuě",
+"zhōng",
+"sòng",
+"tàn"
+],
+"g": [
+"snow",
+"midst",
+"send",
+"charcoal"
+],
+"en": "To send charcoal in the snow",
+"sec": "6.3"
+},
+{
+"zh": "犁牛骍角",
+"c": [
+"犁",
+"牛",
+"骍",
+"角"
+],
+"p": [
+"lí",
+"niú",
+"xīng",
+"jiǎo"
+],
+"g": [
+"plough",
+"ox",
+"red",
+"horns"
+],
+"en": "The calf of a plough ox with a red coat and fine horns",
+"sec": "6.4"
+},
+{
+"zh": "始终如一",
+"c": [
+"始",
+"终",
+"如",
+"一"
+],
+"p": [
+"shǐ",
+"zhōng",
+"rú",
+"yī"
+],
+"g": [
+"start",
+"end",
+"like",
+"one"
+],
+"en": "To remain the same from beginning to end.",
+"sec": "6.5"
+},
+{
+"zh": "各有千秋",
+"c": [
+"各",
+"有",
+"千",
+"秋"
+],
+"p": [
+"gè",
+"yǒu",
+"qiān",
+"qiū"
+],
+"g": [
+"each",
+"have",
+"thousand",
+"autumns"
+],
+"en": "Each has its own lasting merits, with no clear winner.",
+"sec": "6.6"
+},
+{
+"zh": "生离死别",
+"c": [
+"生",
+"离",
+"死",
+"别"
+],
+"p": [
+"shēng",
+"lí",
+"sǐ",
+"bié"
+],
+"g": [
+"living",
+"part",
+"dying",
+"separate"
+],
+"en": "To part for good, whether by distance or by death.",
+"sec": "6.7"
+},
+{
+"zh": "箪食瓢饮",
+"c": [
+"箪",
+"食",
+"瓢",
+"饮"
+],
+"p": [
+"dān",
+"sì",
+"piáo",
+"yǐn"
+],
+"g": [
+"basket",
+"food",
+"gourd",
+"drink"
+],
+"en": "A basket of rice and a gourd of water",
+"sec": "6.8"
+},
+{
+"zh": "画地自限",
+"c": [
+"画",
+"地",
+"自",
+"限"
+],
+"p": [
+"huà",
+"dì",
+"zì",
+"xiàn"
+],
+"g": [
+"draw",
+"ground",
+"self",
+"limit"
+],
+"en": "To draw a line around oneself",
+"sec": "6.9"
+},
+{
+"zh": "光明磊落",
+"c": [
+"光",
+"明",
+"磊",
+"落"
+],
+"p": [
+"guāng",
+"míng",
+"lěi",
+"luò"
+],
+"g": [
+"bright",
+"clear",
+"heaped stones",
+"scattered"
+],
+"en": "Open and above-board",
+"sec": "6.10"
+},
+{
+"zh": "巧舌如簧",
+"c": [
+"巧",
+"舌",
+"如",
+"簧"
+],
+"p": [
+"qiǎo",
+"shé",
+"rú",
+"huáng"
+],
+"g": [
+"skilled",
+"tongue",
+"like",
+"reed organ"
+],
+"en": "To talk glibly and persuasively, as smoothly as a reed organ plays.",
+"sec": "6.11"
+},
+{
+"zh": "文质彬彬",
+"c": [
+"文",
+"质",
+"彬",
+"彬"
+],
+"p": [
+"wén",
+"zhì",
+"bīn",
+"bīn"
+],
+"g": [
+"style",
+"substance",
+"balanced",
+"balanced"
+],
+"en": "Refined and well-mannered, with polish and substance in balance.",
+"sec": "6.12"
+},
+{
+"zh": "乐此不疲",
+"c": [
+"乐",
+"此",
+"不",
+"疲"
+],
+"p": [
+"lè",
+"cǐ",
+"bù",
+"pí"
+],
+"g": [
+"delight",
+"this",
+"not",
+"tire"
+],
+"en": "To enjoy something so much that one never tires of it.",
+"sec": "6.13"
+},
+{
+"zh": "敬而远之",
+"c": [
+"敬",
+"而",
+"远",
+"之"
+],
+"p": [
+"jìng",
+"ér",
+"yuǎn",
+"zhī"
+],
+"g": [
+"revere",
+"and",
+"distance",
+"it"
+],
+"en": "To keep a respectful distance from someone or something.",
+"sec": "6.14"
+},
+{
+"zh": "乐山乐水",
+"c": [
+"乐",
+"山",
+"乐",
+"水"
+],
+"p": [
+"yào",
+"shān",
+"yào",
+"shuǐ"
+],
+"g": [
+"delight",
+"mountain",
+"delight",
+"water"
+],
+"en": "Delighting in mountains, delighting in water",
+"sec": "6.15"
+},
+{
+"zh": "名存实亡",
+"c": [
+"名",
+"存",
+"实",
+"亡"
+],
+"p": [
+"míng",
+"cún",
+"shí",
+"wáng"
+],
+"g": [
+"name",
+"remains",
+"reality",
+"lost"
+],
+"en": "To keep the name and lose the substance",
+"sec": "6.16"
+},
+{
+"zh": "舍己救人",
+"c": [
+"舍",
+"己",
+"救",
+"人"
+],
+"p": [
+"shě",
+"jǐ",
+"jiù",
+"rén"
+],
+"g": [
+"give up",
+"self",
+"rescue",
+"others"
+],
+"en": "To give up one’s own interest, or one’s own life, to save others.",
+"sec": "6.17"
+},
+{
+"zh": "博文约礼",
+"c": [
+"博",
+"文",
+"约",
+"礼"
+],
+"p": [
+"bó",
+"wén",
+"yuē",
+"lǐ"
+],
+"g": [
+"broad",
+"culture",
+"bind",
+"ritual"
+],
+"en": "To learn widely in the writings and to bind oneself to ritual.",
+"sec": "6.18"
+},
+{
+"zh": "指天誓日",
+"c": [
+"指",
+"天",
+"誓",
+"日"
+],
+"p": [
+"zhǐ",
+"tiān",
+"shì",
+"rì"
+],
+"g": [
+"point",
+"Heaven",
+"swear",
+"sun"
+],
+"en": "To swear a solemn oath, calling Heaven and the sun to witness.",
+"sec": "6.19"
+},
+{
+"zh": "中庸之道",
+"c": [
+"中",
+"庸",
+"之",
+"道"
+],
+"p": [
+"zhōng",
+"yōng",
+"zhī",
+"dào"
+],
+"g": [
+"balance",
+"constancy",
+"'s",
+"way"
+],
+"en": "The way of the Mean",
+"sec": "6.20"
+},
+{
+"zh": "能近取譬",
+"c": [
+"能",
+"近",
+"取",
+"譬"
+],
+"p": [
+"néng",
+"jìn",
+"qǔ",
+"pì"
+],
+"g": [
+"can",
+"near",
+"take",
+"analogy"
+],
+"en": "To understand others by taking an example from what is close at hand, which is one’s own wishes.",
+"sec": "6.21"
+},
+{
+"zh": "述而不作",
+"c": [
+"述",
+"而",
+"不",
+"作"
+],
+"p": [
+"shù",
+"ér",
+"bù",
+"zuò"
+],
+"g": [
+"transmit",
+"and",
+"not",
+"create"
+],
+"en": "To hand down the old without inventing something new of one’s own; the modest stance of a scholar who transmits.",
+"sec": "7.1"
+},
+{
+"zh": "学而不厌",
+"c": [
+"学",
+"而",
+"不",
+"厌"
+],
+"p": [
+"xué",
+"ér",
+"bù",
+"yàn"
+],
+"g": [
+"learn",
+"and",
+"not",
+"tire"
+],
+"en": "To study with an appetite that never runs out.",
+"sec": "7.2"
+},
+{
+"zh": "梦寐以求",
+"c": [
+"梦",
+"寐",
+"以",
+"求"
+],
+"p": [
+"mèng",
+"mèi",
+"yǐ",
+"qiú"
+],
+"g": [
+"dream",
+"sleep",
+"thereby",
+"seek"
+],
+"en": "To long for something so much that one seeks it even in sleep.",
+"sec": "7.3"
+},
+{
+"zh": "德艺双馨",
+"c": [
+"德",
+"艺",
+"双",
+"馨"
+],
+"p": [
+"dé",
+"yì",
+"shuāng",
+"xīn"
+],
+"g": [
+"virtue",
+"art",
+"both",
+"fragrant"
+],
+"en": "To be admired for both one’s moral character and one’s art.",
+"sec": "7.4"
+},
+{
+"zh": "举一反三",
+"c": [
+"举",
+"一",
+"反",
+"三"
+],
+"p": [
+"jǔ",
+"yī",
+"fǎn",
+"sān"
+],
+"g": [
+"raise",
+"one",
+"return",
+"three"
+],
+"en": "To work out many cases from being shown one.",
+"sec": "7.5"
+},
+{
+"zh": "食不甘味",
+"c": [
+"食",
+"不",
+"甘",
+"味"
+],
+"p": [
+"shí",
+"bù",
+"gān",
+"wèi"
+],
+"g": [
+"eat",
+"not",
+"sweet",
+"taste"
+],
+"en": "To be so worried or sad that even food tastes of nothing.",
+"sec": "7.6"
+},
+{
+"zh": "暴虎冯河",
+"c": [
+"暴",
+"虎",
+"冯",
+"河"
+],
+"p": [
+"bào",
+"hǔ",
+"píng",
+"hé"
+],
+"g": [
+"bare hand",
+"tiger",
+"wade",
+"river"
+],
+"en": "To act with reckless courage, without thought for danger or for the means.",
+"sec": "7.7"
+},
+{
+"zh": "执鞭随镫",
+"c": [
+"执",
+"鞭",
+"随",
+"镫"
+],
+"p": [
+"zhí",
+"biān",
+"suí",
+"dèng"
+],
+"g": [
+"hold",
+"whip",
+"follow",
+"stirrup"
+],
+"en": "To hold the whip and walk by the stirrup",
+"sec": "7.8"
+},
+{
+"zh": "不知肉味",
+"c": [
+"不",
+"知",
+"肉",
+"味"
+],
+"p": [
+"bù",
+"zhī",
+"ròu",
+"wèi"
+],
+"g": [
+"not",
+"know",
+"meat",
+"taste"
+],
+"en": "To be so absorbed in something, usually music or study, that one forgets food.",
+"sec": "7.9"
+},
+{
+"zh": "求仁得仁",
+"c": [
+"求",
+"仁",
+"得",
+"仁"
+],
+"p": [
+"qiú",
+"rén",
+"dé",
+"rén"
+],
+"g": [
+"seek",
+"humaneness",
+"gain",
+"humaneness"
+],
+"en": "To get exactly what one set out to find, with nothing to regret, even at a cost.",
+"sec": "7.10"
+},
+{
+"zh": "曲肱而枕",
+"c": [
+"曲",
+"肱",
+"而",
+"枕"
+],
+"p": [
+"qū",
+"gōng",
+"ér",
+"zhěn"
+],
+"g": [
+"bend",
+"arm",
+"and",
+"pillow"
+],
+"en": "To live in simple poverty and still be content.",
+"sec": "7.11"
+},
+{
+"zh": "韦编三绝",
+"c": [
+"韦",
+"编",
+"三",
+"绝"
+],
+"p": [
+"wéi",
+"biān",
+"sān",
+"jué"
+],
+"g": [
+"leather",
+"binding",
+"three",
+"break"
+],
+"en": "To read a book so many times that the binding wears through; great diligence in study.",
+"sec": "7.12"
+},
+{
+"zh": "发愤忘食",
+"c": [
+"发",
+"愤",
+"忘",
+"食"
+],
+"p": [
+"fā",
+"fèn",
+"wàng",
+"shí"
+],
+"g": [
+"rouse",
+"zeal",
+"forget",
+"food"
+],
+"en": "To be so eager in one’s pursuit that one forgets to eat.",
+"sec": "7.13"
+},
+{
+"zh": "择善而从",
+"c": [
+"择",
+"善",
+"而",
+"从"
+],
+"p": [
+"zé",
+"shàn",
+"ér",
+"cóng"
+],
+"g": [
+"choose",
+"good",
+"and",
+"follow"
+],
+"en": "To pick out what is good and follow it.",
+"sec": "7.14"
+},
+{
+"zh": "言无不尽",
+"c": [
+"言",
+"无",
+"不",
+"尽"
+],
+"p": [
+"yán",
+"wú",
+"bù",
+"jìn"
+],
+"g": [
+"speak",
+"none",
+"not",
+"exhaust"
+],
+"en": "To say everything one has to say, holding nothing back.",
+"sec": "7.15"
+},
+{
+"zh": "虚张声势",
+"c": [
+"虚",
+"张",
+"声",
+"势"
+],
+"p": [
+"xū",
+"zhāng",
+"shēng",
+"shì"
+],
+"g": [
+"empty",
+"spread",
+"voice",
+"force"
+],
+"en": "To make an empty show of strength; to bluff.",
+"sec": "7.16"
+},
+{
+"zh": "见多识广",
+"c": [
+"见",
+"多",
+"识",
+"广"
+],
+"p": [
+"jiàn",
+"duō",
+"shí",
+"guǎng"
+],
+"g": [
+"see",
+"much",
+"know",
+"wide"
+],
+"en": "To have seen much and to know widely.",
+"sec": "7.17"
+},
+{
+"zh": "来者不拒",
+"c": [
+"来",
+"者",
+"不",
+"拒"
+],
+"p": [
+"lái",
+"zhě",
+"bù",
+"jù"
+],
+"g": [
+"come",
+"[one]",
+"not",
+"refuse"
+],
+"en": "To turn no one away; to take in whatever or whoever comes.",
+"sec": "7.18"
+},
+{
+"zh": "闻过则喜",
+"c": [
+"闻",
+"过",
+"则",
+"喜"
+],
+"p": [
+"wén",
+"guò",
+"zé",
+"xǐ"
+],
+"g": [
+"hear",
+"fault",
+"then",
+"glad"
+],
+"en": "To be glad when told of one’s faults, because one can then correct them.",
+"sec": "7.19"
+},
+{
+"zh": "诲人不倦",
+"c": [
+"诲",
+"人",
+"不",
+"倦"
+],
+"p": [
+"huì",
+"rén",
+"bù",
+"juàn"
+],
+"g": [
+"teach",
+"people",
+"not",
+"weary"
+],
+"en": "To teach tirelessly, with patience that does not wear out.",
+"sec": "7.20"
+},
+{
+"zh": "问心无愧",
+"c": [
+"问",
+"心",
+"无",
+"愧"
+],
+"p": [
+"wèn",
+"xīn",
+"wú",
+"kuì"
+],
+"g": [
+"ask",
+"heart",
+"without",
+"shame"
+],
+"en": "To find, on asking one’s own heart, that there is nothing to be ashamed of.",
+"sec": "7.21"
+},
+{
+"zh": "襟怀坦白",
+"c": [
+"襟",
+"怀",
+"坦",
+"白"
+],
+"p": [
+"jīn",
+"huái",
+"tǎn",
+"bái"
+],
+"g": [
+"lapel",
+"bosom",
+"level",
+"plain"
+],
+"en": "Open-hearted and frank; having nothing to hide.",
+"sec": "7.22"
+},
+{
+"zh": "推贤让能",
+"c": [
+"推",
+"贤",
+"让",
+"能"
+],
+"p": [
+"tuī",
+"xián",
+"ràng",
+"néng"
+],
+"g": [
+"promote",
+"worthy",
+"yield",
+"able"
+],
+"en": "To put forward the worthy and give way to the able",
+"sec": "8.1"
+},
+{
+"zh": "谨小慎微",
+"c": [
+"谨",
+"小",
+"慎",
+"微"
+],
+"p": [
+"jǐn",
+"xiǎo",
+"shèn",
+"wēi"
+],
+"g": [
+"careful",
+"small",
+"cautious",
+"tiny"
+],
+"en": "Overcautious about every small thing; timid and fussy.",
+"sec": "8.2"
+},
+{
+"zh": "如履薄冰",
+"c": [
+"如",
+"履",
+"薄",
+"冰"
+],
+"p": [
+"rú",
+"lǚ",
+"báo",
+"bīng"
+],
+"g": [
+"as",
+"tread",
+"thin",
+"ice"
+],
+"en": "To proceed with the greatest caution, as if walking on thin ice; to be in a risky situation where one wrong step could bring disaster.",
+"sec": "8.3"
+},
+{
+"zh": "轻重缓急",
+"c": [
+"轻",
+"重",
+"缓",
+"急"
+],
+"p": [
+"qīng",
+"zhòng",
+"huǎn",
+"jí"
+],
+"g": [
+"light",
+"heavy",
+"slow",
+"urgent"
+],
+"en": "To weigh what matters more and what less, what is urgent and what can wait; a sense of priorities.",
+"sec": "8.4"
+},
+{
+"zh": "深藏若虚",
+"c": [
+"深",
+"藏",
+"若",
+"虚"
+],
+"p": [
+"shēn",
+"cáng",
+"ruò",
+"xū"
+],
+"g": [
+"deep",
+"hide",
+"like",
+"empty"
+],
+"en": "To hide one’s real talent or wealth so well that one seems to have nothing; to keep one’s gifts out of sight.",
+"sec": "8.5"
+},
+{
+"zh": "任重道远",
+"c": [
+"任",
+"重",
+"道",
+"远"
+],
+"p": [
+"rèn",
+"zhòng",
+"dào",
+"yuǎn"
+],
+"g": [
+"burden",
+"heavy",
+"road",
+"far"
+],
+"en": "The burden is heavy and the road is long; a great responsibility that will take a long time to fulfill.",
+"sec": "8.6"
+},
+{
+"zh": "按部就班",
+"c": [
+"按",
+"部",
+"就",
+"班"
+],
+"p": [
+"àn",
+"bù",
+"jiù",
+"bān"
+],
+"g": [
+"follow",
+"section",
+"go to",
+"rank"
+],
+"en": "To do things step by step, in the proper order; sometimes, to follow a routine without originality.",
+"sec": "8.7"
+},
+{
+"zh": "家喻户晓",
+"c": [
+"家",
+"喻",
+"户",
+"晓"
+],
+"p": [
+"jiā",
+"yù",
+"hù",
+"xiǎo"
+],
+"g": [
+"family",
+"tell",
+"household",
+"know"
+],
+"en": "Known in every household; known to everyone.",
+"sec": "8.8"
+},
+{
+"zh": "嫉恶如仇",
+"c": [
+"嫉",
+"恶",
+"如",
+"仇"
+],
+"p": [
+"jí",
+"è",
+"rú",
+"chóu"
+],
+"g": [
+"hate",
+"evil",
+"like",
+"enemy"
+],
+"en": "To hate wrongdoing as if it were a personal enemy; to be uncompromising about evil.",
+"sec": "8.9"
+},
+{
+"zh": "不求闻达",
+"c": [
+"不",
+"求",
+"闻",
+"达"
+],
+"p": [
+"bù",
+"qiú",
+"wén",
+"dá"
+],
+"g": [
+"not",
+"seek",
+"fame",
+"advancement"
+],
+"en": "To seek neither fame nor advancement; to be content with a quiet life.",
+"sec": "8.10"
+},
+{
+"zh": "守死善道",
+"c": [
+"守",
+"死",
+"善",
+"道"
+],
+"p": [
+"shǒu",
+"sǐ",
+"shàn",
+"dào"
+],
+"g": [
+"hold",
+"death",
+"perfect",
+"Way"
+],
+"en": "To hold firmly to what is right, even at the cost of one’s life.",
+"sec": "8.11"
+},
+{
+"zh": "洋洋盈耳",
+"c": [
+"洋",
+"洋",
+"盈",
+"耳"
+],
+"p": [
+"yáng",
+"yáng",
+"yíng",
+"ěr"
+],
+"g": [
+"vast",
+"vast",
+"fill",
+"ear"
+],
+"en": "Rich and full sound that seems to fill the ear; used of music and fine speech.",
+"sec": "8.12"
+},
+{
+"zh": "唯恐不及",
+"c": [
+"唯",
+"恐",
+"不",
+"及"
+],
+"p": [
+"wéi",
+"kǒng",
+"bù",
+"jí"
+],
+"g": [
+"only",
+"fear",
+"not",
+"catch up"
+],
+"en": "To be afraid of falling short or being too late; to be anxiously eager.",
+"sec": "8.13"
+},
+{
+"zh": "无可名状",
+"c": [
+"无",
+"可",
+"名",
+"状"
+],
+"p": [
+"wú",
+"kě",
+"míng",
+"zhuàng"
+],
+"g": [
+"none",
+"can",
+"name",
+"shape"
+],
+"en": "Impossible to describe or put a name to; indescribable.",
+"sec": "8.14"
+},
+{
+"zh": "人才难得",
+"c": [
+"人",
+"才",
+"难",
+"得"
+],
+"p": [
+"rén",
+"cái",
+"nán",
+"dé"
+],
+"g": [
+"person",
+"talent",
+"hard",
+"get"
+],
+"en": "Talented people are hard to find, so they should be valued.",
+"sec": "8.15"
+},
+{
+"zh": "恶衣菲食",
+"c": [
+"恶",
+"衣",
+"菲",
+"食"
+],
+"p": [
+"è",
+"yī",
+"fěi",
+"shí"
+],
+"g": [
+"poor",
+"clothes",
+"meager",
+"food"
+],
+"en": "Poor clothes and simple food; a frugal way of life.",
+"sec": "8.16"
+},
+{
+"zh": "义利之辨",
+"c": [
+"义",
+"利",
+"之",
+"辨"
+],
+"p": [
+"yì",
+"lì",
+"zhī",
+"biàn"
+],
+"g": [
+"rightness",
+"profit",
+"['s]",
+"distinction"
+],
+"en": "The distinction between what is right and what is merely profitable; the question of whether an act is done from duty or for gain.",
+"sec": "9.1"
+},
+{
+"zh": "博学多闻",
+"c": [
+"博",
+"学",
+"多",
+"闻"
+],
+"p": [
+"bó",
+"xué",
+"duō",
+"wén"
+],
+"g": [
+"broad",
+"learning",
+"much",
+"heard"
+],
+"en": "Widely learned and well informed.",
+"sec": "9.2"
+},
+{
+"zh": "因时制宜",
+"c": [
+"因",
+"时",
+"制",
+"宜"
+],
+"p": [
+"yīn",
+"shí",
+"zhì",
+"yí"
+],
+"g": [
+"follow",
+"time",
+"make",
+"fitting"
+],
+"en": "To adapt one’s measures to the times and circumstances.",
+"sec": "9.3"
+},
+{
+"zh": "一意孤行",
+"c": [
+"一",
+"意",
+"孤",
+"行"
+],
+"p": [
+"yī",
+"yì",
+"gū",
+"xíng"
+],
+"g": [
+"one",
+"intent",
+"alone",
+"act"
+],
+"en": "To insist on going one’s own way, ignoring all advice.",
+"sec": "9.4"
+},
+{
+"zh": "斯文扫地",
+"c": [
+"斯",
+"文",
+"扫",
+"地"
+],
+"p": [
+"sī",
+"wén",
+"sǎo",
+"dì"
+],
+"g": [
+"this",
+"culture",
+"sweep",
+"ground"
+],
+"en": "Culture, learning and the dignity of scholars have been trampled in the dust; used of a disgrace to the learned world.",
+"sec": "9.5"
+},
+{
+"zh": "多才多艺",
+"c": [
+"多",
+"才",
+"多",
+"艺"
+],
+"p": [
+"duō",
+"cái",
+"duō",
+"yì"
+],
+"g": [
+"many",
+"talents",
+"many",
+"arts"
+],
+"en": "Talented and skilled in many arts.",
+"sec": "9.6"
+},
+{
+"zh": "倾囊相授",
+"c": [
+"倾",
+"囊",
+"相",
+"授"
+],
+"p": [
+"qīng",
+"náng",
+"xiāng",
+"shòu"
+],
+"g": [
+"tip out",
+"bag",
+"toward",
+"impart"
+],
+"en": "To pour out everything one knows in teaching someone else, holding nothing back.",
+"sec": "9.7"
+},
+{
+"zh": "时运不济",
+"c": [
+"时",
+"运",
+"不",
+"济"
+],
+"p": [
+"shí",
+"yùn",
+"bù",
+"jì"
+],
+"g": [
+"time",
+"fortune",
+"not",
+"succeed"
+],
+"en": "Out of luck with the times; things will not go one’s way, however able one is.",
+"sec": "9.8"
+},
+{
+"zh": "肃然起敬",
+"c": [
+"肃",
+"然",
+"起",
+"敬"
+],
+"p": [
+"sù",
+"rán",
+"qǐ",
+"jìng"
+],
+"g": [
+"solemn",
+"[–]",
+"rise",
+"respect"
+],
+"en": "To be filled with sudden solemn respect; to feel one’s esteem rise for someone.",
+"sec": "9.9"
+},
+{
+"zh": "循循善诱",
+"c": [
+"循",
+"循",
+"善",
+"诱"
+],
+"p": [
+"xún",
+"xún",
+"shàn",
+"yòu"
+],
+"g": [
+"orderly",
+"orderly",
+"good",
+"lead"
+],
+"en": "To lead people on patiently, step by step, with skill; the way of a good teacher.",
+"sec": "9.10"
+},
+{
+"zh": "自欺欺人",
+"c": [
+"自",
+"欺",
+"欺",
+"人"
+],
+"p": [
+"zì",
+"qī",
+"qī",
+"rén"
+],
+"g": [
+"self",
+"deceive",
+"deceive",
+"others"
+],
+"en": "To deceive oneself and deceive others as well; to put up a false front one half believes in oneself.",
+"sec": "9.11"
+},
+{
+"zh": "待价而沽",
+"c": [
+"待",
+"价",
+"而",
+"沽"
+],
+"p": [
+"dài",
+"jià",
+"ér",
+"gū"
+],
+"g": [
+"await",
+"price",
+"and",
+"sell"
+],
+"en": "To wait for a good offer before selling; of a person of talent, to wait for a worthy position before serving.",
+"sec": "9.12"
+},
+{
+"zh": "各得其所",
+"c": [
+"各",
+"得",
+"其",
+"所"
+],
+"p": [
+"gè",
+"dé",
+"qí",
+"suǒ"
+],
+"g": [
+"each",
+"get",
+"their",
+"place"
+],
+"en": "Everyone and everything finds the place that suits it.",
+"sec": "9.13"
+},
+{
+"zh": "恪尽职守",
+"c": [
+"恪",
+"尽",
+"职",
+"守"
+],
+"p": [
+"kè",
+"jìn",
+"zhí",
+"shǒu"
+],
+"g": [
+"reverent",
+"exhaust",
+"duty",
+"keep"
+],
+"en": "To do one’s duties with the greatest care and conscientiousness.",
+"sec": "9.14"
+},
+{
+"zh": "逝者如斯",
+"c": [
+"逝",
+"者",
+"如",
+"斯"
+],
+"p": [
+"shì",
+"zhě",
+"rú",
+"sī"
+],
+"g": [
+"passing",
+"one",
+"like",
+"this"
+],
+"en": "Time passes like flowing water and does not come back; used as a sigh over the passing of time.",
+"sec": "9.15"
+},
+{
+"zh": "功亏一篑",
+"c": [
+"功",
+"亏",
+"一",
+"篑"
+],
+"p": [
+"gōng",
+"kuī",
+"yī",
+"kuì"
+],
+"g": [
+"merit",
+"fall short",
+"one",
+"basket"
+],
+"en": "To fail at the very last step for want of one more effort; a work almost done and then lost.",
+"sec": "9.16"
+},
+{
+"zh": "孜孜不倦",
+"c": [
+"孜",
+"孜",
+"不",
+"倦"
+],
+"p": [
+"zī",
+"zī",
+"bù",
+"juàn"
+],
+"g": [
+"diligent",
+"diligent",
+"not",
+"weary"
+],
+"en": "Working at something diligently and tirelessly, without growing weary.",
+"sec": "9.17"
+},
+{
+"zh": "后生可畏",
+"c": [
+"后",
+"生",
+"可",
+"畏"
+],
+"p": [
+"hòu",
+"shēng",
+"kě",
+"wèi"
+],
+"g": [
+"after",
+"born",
+"can",
+"be feared"
+],
+"en": "The young are to be held in awe, because they may go on to surpass their elders.",
+"sec": "9.18"
+},
+{
+"zh": "知过必改",
+"c": [
+"知",
+"过",
+"必",
+"改"
+],
+"p": [
+"zhī",
+"guò",
+"bì",
+"gǎi"
+],
+"g": [
+"know",
+"fault",
+"must",
+"change"
+],
+"en": "Whoever knows he has made an error must correct it.",
+"sec": "9.19"
+},
+{
+"zh": "志不可夺",
+"c": [
+"志",
+"不",
+"可",
+"夺"
+],
+"p": [
+"zhì",
+"bù",
+"kě",
+"duó"
+],
+"g": [
+"will",
+"not",
+"can",
+"be seized"
+],
+"en": "A firm will cannot be taken away by any force.",
+"sec": "9.20"
+},
+{
+"zh": "不忮不求",
+"c": [
+"不",
+"忮",
+"不",
+"求"
+],
+"p": [
+"bù",
+"zhì",
+"bù",
+"qiú"
+],
+"g": [
+"not",
+"harm",
+"not",
+"covet"
+],
+"en": "Neither envying and harming others nor greedily seeking gain; to be free of spite and greed.",
+"sec": "9.21"
+},
+{
+"zh": "疾风劲草",
+"c": [
+"疾",
+"风",
+"劲",
+"草"
+],
+"p": [
+"jí",
+"fēng",
+"jìng",
+"cǎo"
+],
+"g": [
+"violent",
+"wind",
+"strong",
+"grass"
+],
+"en": "A person’s firmness and loyalty are seen in times of trial, as strong grass is known when the wind blows hard.",
+"sec": "9.22"
+},
+{
+"zh": "智者不惑",
+"c": [
+"智",
+"者",
+"不",
+"惑"
+],
+"p": [
+"zhì",
+"zhě",
+"bù",
+"huò"
+],
+"g": [
+"wise",
+"one",
+"not",
+"confused"
+],
+"en": "A wise person is not led astray by confusion or doubt.",
+"sec": "9.23"
+},
+{
+"zh": "通权达变",
+"c": [
+"通",
+"权",
+"达",
+"变"
+],
+"p": [
+"tōng",
+"quán",
+"dá",
+"biàn"
+],
+"g": [
+"pass through",
+"weigh",
+"reach",
+"change"
+],
+"en": "To weigh circumstances and adapt to change, without being rigid.",
+"sec": "9.24"
+},
+{
+"zh": "谦谦君子",
+"c": [
+"谦",
+"谦",
+"君",
+"子"
+],
+"p": [
+"qiān",
+"qiān",
+"jūn",
+"zǐ"
+],
+"g": [
+"modest",
+"modest",
+"noble",
+"person"
+],
+"en": "A modest, unassuming gentleman; a person of quiet courtesy.",
+"sec": "10.1"
+},
+{
+"zh": "侃侃而谈",
+"c": [
+"侃",
+"侃",
+"而",
+"谈"
+],
+"p": [
+"kǎn",
+"kǎn",
+"ér",
+"tán"
+],
+"g": [
+"frank",
+"frank",
+"and",
+"talk"
+],
+"en": "To speak with confidence and ease, calmly and without hesitation.",
+"sec": "10.2"
+},
+{
+"zh": "宾至如归",
+"c": [
+"宾",
+"至",
+"如",
+"归"
+],
+"p": [
+"bīn",
+"zhì",
+"rú",
+"guī"
+],
+"g": [
+"guest",
+"arrive",
+"as",
+"return"
+],
+"en": "Guests feel as comfortable as if they had come home",
+"sec": "10.3"
+},
+{
+"zh": "鞠躬尽瘁",
+"c": [
+"鞠",
+"躬",
+"尽",
+"瘁"
+],
+"p": [
+"jū",
+"gōng",
+"jìn",
+"cuì"
+],
+"g": [
+"bend",
+"body",
+"exhaust",
+"toil"
+],
+"en": "To give oneself completely to a duty, to the point of exhaustion.",
+"sec": "10.4"
+},
+{
+"zh": "屏气凝神",
+"c": [
+"屏",
+"气",
+"凝",
+"神"
+],
+"p": [
+"bǐng",
+"qì",
+"níng",
+"shén"
+],
+"g": [
+"hold back",
+"breath",
+"settle",
+"spirit"
+],
+"en": "To hold one’s breath and fix one’s whole attention.",
+"sec": "10.5"
+},
+{
+"zh": "小心翼翼",
+"c": [
+"小",
+"心",
+"翼",
+"翼"
+],
+"p": [
+"xiǎo",
+"xīn",
+"yì",
+"yì"
+],
+"g": [
+"small",
+"heart",
+"careful",
+"careful"
+],
+"en": "With the greatest care and caution, as if afraid of the slightest slip.",
+"sec": "10.6"
+},
+{
+"zh": "衣冠楚楚",
+"c": [
+"衣",
+"冠",
+"楚",
+"楚"
+],
+"p": [
+"yī",
+"guān",
+"chǔ",
+"chǔ"
+],
+"g": [
+"clothes",
+"cap",
+"neat",
+"neat"
+],
+"en": "Neatly and properly dressed, with everything in its place.",
+"sec": "10.7"
+},
+{
+"zh": "守身如玉",
+"c": [
+"守",
+"身",
+"如",
+"玉"
+],
+"p": [
+"shǒu",
+"shēn",
+"rú",
+"yù"
+],
+"g": [
+"guard",
+"body",
+"like",
+"jade"
+],
+"en": "To keep oneself pure and spotless, as one would keep a piece of jade.",
+"sec": "10.8"
+},
+{
+"zh": "斋戒沐浴",
+"c": [
+"斋",
+"戒",
+"沐",
+"浴"
+],
+"p": [
+"zhāi",
+"jiè",
+"mù",
+"yù"
+],
+"g": [
+"fast",
+"abstain",
+"wash hair",
+"bathe"
+],
+"en": "To fast and bathe before a solemn rite; today also to prepare oneself very carefully, often with a smile.",
+"sec": "10.9"
+},
+{
+"zh": "食不厌精脍不厌细",
+"c": [
+"食",
+"不",
+"厌",
+"精",
+"脍",
+"不",
+"厌",
+"细"
+],
+"p": [
+"shí",
+"bù",
+"yàn",
+"jīng",
+"kuài",
+"bù",
+"yàn",
+"xì"
+],
+"g": [
+"grain",
+"not",
+"tire",
+"fine,",
+"minced meat",
+"not",
+"tire",
+"thin"
+],
+"en": "Never tired of rice finely polished or meat finely sliced",
+"sec": "10.10"
+},
+{
+"zh": "病从口入",
+"c": [
+"病",
+"从",
+"口",
+"入"
+],
+"p": [
+"bìng",
+"cóng",
+"kǒu",
+"rù"
+],
+"g": [
+"illness",
+"from",
+"mouth",
+"enter"
+],
+"en": "Illness comes in through the mouth",
+"sec": "10.11"
+},
+{
+"zh": "规行矩步",
+"c": [
+"规",
+"行",
+"矩",
+"步"
+],
+"p": [
+"guī",
+"xíng",
+"jǔ",
+"bù"
+],
+"g": [
+"compass",
+"walk",
+"square",
+"step"
+],
+"en": "To walk by the compass and step by the square",
+"sec": "10.12"
+},
+{
+"zh": "一丝不苟",
+"c": [
+"一",
+"丝",
+"不",
+"苟"
+],
+"p": [
+"yī",
+"sī",
+"bù",
+"gǒu"
+],
+"g": [
+"one",
+"thread",
+"not",
+"careless"
+],
+"en": "To be careful in every detail, not letting even a single thread go wrong.",
+"sec": "10.13"
+},
+{
+"zh": "敬谢不敏",
+"c": [
+"敬",
+"谢",
+"不",
+"敏"
+],
+"p": [
+"jìng",
+"xiè",
+"bù",
+"mǐn"
+],
+"g": [
+"respectfully",
+"decline",
+"not",
+"quick"
+],
+"en": "To decline politely, saying one is not up to the task.",
+"sec": "10.14"
+},
+{
+"zh": "以人为本",
+"c": [
+"以",
+"人",
+"为",
+"本"
+],
+"p": [
+"yǐ",
+"rén",
+"wéi",
+"běn"
+],
+"g": [
+"take",
+"people",
+"as",
+"root"
+],
+"en": "To put people first; people are the foundation of everything.",
+"sec": "10.15"
+},
+{
+"zh": "感恩戴德",
+"c": [
+"感",
+"恩",
+"戴",
+"德"
+],
+"p": [
+"gǎn",
+"ēn",
+"dài",
+"dé"
+],
+"g": [
+"feel",
+"kindness",
+"bear",
+"virtue"
+],
+"en": "To be deeply grateful for a kindness received.",
+"sec": "10.16"
+},
+{
+"zh": "闻风而动",
+"c": [
+"闻",
+"风",
+"而",
+"动"
+],
+"p": [
+"wén",
+"fēng",
+"ér",
+"dòng"
+],
+"g": [
+"hear",
+"wind",
+"and",
+"move"
+],
+"en": "To act at once on hearing the news, without waiting.",
+"sec": "10.17"
+},
+{
+"zh": "生死之交",
+"c": [
+"生",
+"死",
+"之",
+"交"
+],
+"p": [
+"shēng",
+"sǐ",
+"zhī",
+"jiāo"
+],
+"g": [
+"life",
+"death",
+"[–]",
+"friendship"
+],
+"en": "A friend one would trust with life and death; a very close friend.",
+"sec": "10.18"
+},
+{
+"zh": "迅雷不及掩耳",
+"c": [
+"迅",
+"雷",
+"不",
+"及",
+"掩",
+"耳"
+],
+"p": [
+"xùn",
+"léi",
+"bù",
+"jí",
+"yǎn",
+"ěr"
+],
+"g": [
+"swift",
+"thunder",
+"not",
+"reach",
+"cover",
+"ear"
+],
+"en": "So sudden that there is no time to react, as a thunderclap leaves no time to cover one’s ears.",
+"sec": "10.19"
+},
+{
+"zh": "目不斜视",
+"c": [
+"目",
+"不",
+"斜",
+"视"
+],
+"p": [
+"mù",
+"bù",
+"xié",
+"shì"
+],
+"g": [
+"eye",
+"not",
+"slant",
+"look"
+],
+"en": "To look straight ahead and not glance sideways; to be upright and focused.",
+"sec": "10.20"
+},
+{
+"zh": "见机而作",
+"c": [
+"见",
+"机",
+"而",
+"作"
+],
+"p": [
+"jiàn",
+"jī",
+"ér",
+"zuò"
+],
+"g": [
+"see",
+"sign",
+"and",
+"act"
+],
+"en": "To act at the right moment, as soon as the first signs are clear.",
+"sec": "10.21"
+}
+]
+},
+"themes": {
+"ddj-2": {
+"Wisdom and Foolishness": [
+"大辩若讷",
+"大智若愚",
+"归根结底",
+"见微知著",
+"轻举妄动",
+"去泰去甚",
+"舍本逐末",
+"视而不见",
+"玄之又玄",
+"揠苗助长",
+"知止不殆",
+"自知之明"
+],
+"Learning and Teaching": [
+"春风化雨"
+],
+"Effort, Skill and the Arts": [
+"大巧若拙",
+"大器晚成",
+"克勤克俭",
+"庖丁解牛",
+"水滴石穿"
+],
+"Humility and Pride": [
+"大巧若拙",
+"大智若愚",
+"功成不居",
+"功成身退",
+"和光同尘",
+"礼贤下士",
+"被褐怀玉",
+"上善若水",
+"委曲求全",
+"虚怀若谷",
+"知白守黑",
+"自以为是",
+"自知之明"
+],
+"Words and Silence": [
+"大辩若讷",
+"多言数穷",
+"良药苦口"
+],
+"Friends, Family and Loyalty": [
+"孤家寡人",
+"天长地久",
+"修身齐家",
+"以德报怨",
+"一视同仁"
+],
+"Power, Rulers and Government": [
+"草菅人命",
+"功成身退",
+"官逼民反",
+"孤家寡人",
+"劫富济贫",
+"鸡犬相闻",
+"苛政猛于虎",
+"礼贤下士",
+"人尽其才",
+"若烹小鲜",
+"天网恢恢",
+"无为而治",
+"无远弗届",
+"修身齐家",
+"虚位以待",
+"偃武修文",
+"一视同仁",
+"约法三章"
+],
+"War and Conflict": [
+"哀兵必胜",
+"兵不血刃",
+"出生入死",
+"穷兵黩武",
+"偃武修文",
+"以柔克刚",
+"冤冤相报",
+"欲取姑予"
+],
+"Fortune and Misfortune": [
+"塞翁失马"
+],
+"Life, Death and Fate": [
+"天长地久"
+],
+"Nature and the Way": [
+"百川归海",
+"暴风骤雨",
+"齿亡舌存",
+"道法自然",
+"负阴抱阳",
+"清静无为",
+"若隐若现",
+"上善若水",
+"无为而治",
+"无远弗届",
+"以柔克刚",
+"用之不竭",
+"知白守黑",
+"自然而然"
+],
+"Calm, Freedom and Simplicity": [
+"宠辱不惊",
+"淡泊明志",
+"返璞归真",
+"和光同尘",
+"清静无为",
+"见素抱朴",
+"足不出户"
+],
+"Desire, Wealth and Contentment": [
+"酒池肉林",
+"克勤克俭",
+"目迷五色",
+"欲壑难填",
+"知足常乐"
+],
+"Change and Timing": [
+"暴风骤雨",
+"根深蒂固",
+"浪子回头",
+"物极必反"
+],
+"Deception and Sincerity": [
+"不懂装懂",
+"赤子之心",
+"华而不实",
+"机关算尽"
+],
+"Usefulness and Uselessness": [
+"人尽其才",
+"虚位以待"
+]
+},
+"lz-1": {
+"Wisdom and Foolishness": [
+"盗亦有道",
+"高深莫测",
+"井底之蛙",
+"难得糊涂",
+"养虎遗患",
+"以貌取人"
+],
+"Learning and Teaching": [
+"博学多才",
+"潜移默化",
+"取长补短",
+"熟能生巧",
+"循序渐进",
+"走马观花"
+],
+"Effort, Skill and the Arts": [
+"百步穿杨",
+"百兽率舞",
+"乘风破浪",
+"琼楼玉宇",
+"全神贯注",
+"熟能生巧",
+"死而后已",
+"用志不分"
+],
+"Humility and Pride": [
+"孤芳自赏",
+"和光同尘",
+"深藏不露",
+"虚怀若谷"
+],
+"Words and Silence": [
+"得意忘言"
+],
+"Power, Rulers and Government": [
+"百兽率舞",
+"各司其职",
+"微服私访",
+"无为而治"
+],
+"War and Conflict": [
+"强弩之末",
+"养虎遗患",
+"以柔克刚"
+],
+"Fortune and Misfortune": [
+"覆鹿寻蕉",
+"乐极生悲",
+"门庭若市"
+],
+"Life, Death and Fate": [
+"覆鹿寻蕉",
+"回光返照",
+"乐天知命",
+"南柯一梦",
+"身不由己",
+"视死如归",
+"死生有命",
+"叶落归根"
+],
+"Nature and the Way": [
+"开天辟地",
+"生生不息",
+"无为而治",
+"叶落归根",
+"以柔克刚"
+],
+"Calm, Freedom and Simplicity": [
+"餐风饮露",
+"和光同尘",
+"乐天知命",
+"鸥鹭忘机",
+"随遇而安",
+"心如止水"
+],
+"Desire, Wealth and Contentment": [
+"南柯一梦",
+"知足常乐"
+],
+"Change and Timing": [
+"变幻莫测",
+"换汤不换药",
+"开天辟地",
+"迫在眉睫",
+"千变万化",
+"强弩之末",
+"习以为常"
+],
+"Deception and Sincerity": [
+"赤子之心",
+"颠倒黑白",
+"金石为开"
+],
+"Emotions and States of Mind": [
+"呆若木鸡",
+"方寸已乱",
+"赴汤蹈火",
+"近乡情怯",
+"乐极生悲",
+"杞人忧天",
+"延颈举踵",
+"朝思暮想"
+],
+"Usefulness and Uselessness": [
+"各有所长"
+]
+},
+"lz-2": {
+"Wisdom and Foolishness": [
+"本末倒置",
+"察见渊鱼",
+"得不偿失",
+"顾此失彼",
+"过犹不及",
+"居安思危",
+"牝牡骊黄",
+"歧路亡羊",
+"审时度势",
+"殊途同归",
+"先入为主",
+"作法自毙"
+],
+"Learning and Teaching": [
+"不耻下问",
+"东施效颦",
+"歧路亡羊",
+"以身作则"
+],
+"Effort, Skill and the Arts": [
+"百发百中",
+"出神入化",
+"得心应手",
+"高山流水",
+"夸父逐日",
+"妙手回春",
+"女娲补天",
+"巧夺天工",
+"易如反掌",
+"愚公移山",
+"余音绕梁"
+],
+"Humility and Pride": [
+"不耻下问",
+"嗟来之食",
+"天外有天",
+"野人献曝"
+],
+"Words and Silence": [
+"心照不宣"
+],
+"Friends, Family and Loyalty": [
+"高山流水",
+"管鲍之交",
+"节哀顺变",
+"如影随形",
+"推诚相见",
+"推己及人",
+"养生送死"
+],
+"Power, Rulers and Government": [
+"天下为公",
+"知人善任"
+],
+"War and Conflict": [
+"不共戴天",
+"弱肉强食",
+"削铁如泥",
+"以退为进"
+],
+"Fortune and Misfortune": [
+"飞来横祸",
+"功败垂成",
+"千钧一发",
+"时来运转",
+"树大招风",
+"因祸得福",
+"自身难保"
+],
+"Life, Death and Fate": [
+"病入膏肓",
+"富贵在天",
+"节哀顺变",
+"及时行乐",
+"流芳百世",
+"命中注定",
+"生老病死",
+"贪生怕死",
+"听天由命",
+"养生送死",
+"朝生暮死"
+],
+"Nature and the Way": [
+"千奇百怪",
+"形形色色"
+],
+"Calm, Freedom and Simplicity": [
+"安贫乐道",
+"处之泰然",
+"随心所欲"
+],
+"Desire, Wealth and Contentment": [
+"安贫乐道",
+"富贵在天",
+"怀璧其罪",
+"挥金如土",
+"乐不思蜀",
+"利令智昏",
+"名缰利锁",
+"一毛不拔",
+"醉生梦死"
+],
+"Change and Timing": [
+"沧海桑田",
+"过眼云烟",
+"南橘北枳",
+"入乡随俗",
+"审时度势"
+],
+"Deception and Sincerity": [
+"沽名钓誉",
+"洁身自好",
+"推诚相见",
+"以假乱真"
+],
+"Emotions and States of Mind": [
+"目不转睛",
+"意气用事"
+],
+"Usefulness and Uselessness": [
+"怀璧其罪",
+"树大招风"
+]
+},
+"zz-1": {
+"Wisdom and Foolishness": [
+"沉鱼落雁",
+"大而无当",
+"大相径庭",
+"大智若愚",
+"明察秋毫",
+"明镜高悬",
+"莫衷一是",
+"如梦初醒",
+"虚室生白",
+"以火救火",
+"一以贯之",
+"真知灼见"
+],
+"Learning and Teaching": [
+"薪火相传",
+"学海无涯",
+"一以贯之"
+],
+"Effort, Skill and the Arts": [
+"沉鱼落雁",
+"德才兼备",
+"高山流水",
+"后羿射日",
+"鹏程万里",
+"疲于奔命",
+"使蚊负山",
+"游刃有余"
+],
+"Humility and Pride": [
+"樗栎庸材",
+"大智若愚",
+"得意忘形",
+"师心自用",
+"螳臂当车"
+],
+"Words and Silence": [
+"白马非马",
+"各执一词",
+"坚白同异",
+"莫衷一是",
+"溢美之辞",
+"支离破碎"
+],
+"Friends, Family and Loyalty": [
+"肝胆楚越",
+"高山流水",
+"莫逆之交",
+"相濡以沫",
+"形影不离",
+"一团和气"
+],
+"Power, Rulers and Government": [
+"断发文身",
+"功盖天下",
+"明镜高悬",
+"使蚊负山",
+"天覆地载",
+"越俎代庖"
+],
+"War and Conflict": [
+"各执一词",
+"勾心斗角"
+],
+"Fortune and Misfortune": [
+"鹏程万里"
+],
+"Life, Death and Fate": [
+"安时处顺",
+"安之若命",
+"鹤发童颜",
+"全身远害",
+"人生如梦",
+"无始无终",
+"庄周梦蝶"
+],
+"Nature and the Way": [
+"后羿射日",
+"顺其自然",
+"天覆地载",
+"无始无终",
+"庄周梦蝶"
+],
+"Calm, Freedom and Simplicity": [
+"安时处顺",
+"安之若命",
+"超然物外",
+"放浪形骸",
+"呼牛呼马",
+"全身远害",
+"闲云野鹤",
+"虚室生白",
+"自得其乐"
+],
+"Change and Timing": [
+"死灰复燃",
+"息黥补劓"
+],
+"Deception and Sincerity": [
+"勾心斗角",
+"虚与委蛇",
+"朝三暮四"
+],
+"Emotions and States of Mind": [
+"疲于奔命",
+"七窍生烟",
+"若有所失",
+"心如死灰",
+"一团和气",
+"自得其乐"
+],
+"Usefulness and Uselessness": [
+"樗栎庸材",
+"大而无当",
+"附赘悬疣",
+"膏火自煎",
+"物尽其用"
+]
+},
+"zz-2": {
+"Wisdom and Foolishness": [
+"播糠眯目",
+"尺短寸长",
+"聪明睿智",
+"盗亦有道",
+"耳聪目明",
+"纲举目张",
+"顾此失彼",
+"过犹不及",
+"井底之蛙",
+"绝圣弃智",
+"目击道存",
+"南辕北辙",
+"舍本逐末",
+"适得其反",
+"视而不见",
+"始作俑者",
+"殊途同归",
+"螳螂捕蝉",
+"天壤之别",
+"外圆内方",
+"削足适履",
+"以管窥天",
+"以己度人",
+"缘木求鱼",
+"臧谷亡羊",
+"治丝益棼",
+"坐井观天"
+],
+"Learning and Teaching": [
+"不言之教",
+"东施效颦",
+"孤陋寡闻",
+"邯郸学步",
+"空空如也",
+"潜移默化",
+"习与性成",
+"一知半解",
+"澡身浴德",
+"专心致志"
+],
+"Effort, Skill and the Arts": [
+"伯乐相马",
+"瞠乎其后",
+"出类拔萃",
+"大巧若拙",
+"得心应手",
+"鬼斧神工",
+"浑然一体",
+"解衣般礴",
+"精益求精",
+"巨细无遗",
+"刻意求工",
+"劳而无功",
+"流水不腐，户枢不蠹",
+"胼手胝足",
+"探囊取物",
+"推舟于陆",
+"阳春白雪",
+"夜以继日",
+"用志不分",
+"中规中矩",
+"专心致志"
+],
+"Humility and Pride": [
+"大巧若拙",
+"顶礼膜拜",
+"绠短汲深",
+"功成身退",
+"孤芳自赏",
+"名过其实",
+"望洋兴叹",
+"虚怀若谷",
+"自叹不如"
+],
+"Words and Silence": [
+"不言之教",
+"目击道存",
+"言不尽意",
+"欲言又止"
+],
+"Friends, Family and Loyalty": [
+"唇亡齿寒",
+"鼓盆之戚",
+"君子之交",
+"如影随形",
+"送往迎来",
+"天长地久",
+"先来后到",
+"一视同仁"
+],
+"Power, Rulers and Government": [
+"安居乐业",
+"标枝野鹿",
+"伯乐相马",
+"垂拱而治",
+"大公无私",
+"独善其身",
+"繁文缛节",
+"功成身退",
+"含哺鼓腹",
+"蒿目时艰",
+"结绳而治",
+"鸡犬相闻",
+"窃钩窃国",
+"赏罚分明",
+"世风日下",
+"天下太平",
+"无为而治",
+"循规蹈矩",
+"循名责实",
+"移风易俗",
+"一视同仁",
+"云行雨施"
+],
+"War and Conflict": [
+"唇亡齿寒",
+"雷霆万钧"
+],
+"Fortune and Misfortune": [
+"不期而然",
+"风调雨顺",
+"华封三祝",
+"乐极生悲",
+"生不逢时",
+"事与愿违"
+],
+"Life, Death and Fate": [
+"白驹过隙",
+"长生久视",
+"苟且偷生",
+"鼓盆之戚",
+"人生朝露",
+"身不由己",
+"生寄死归",
+"生死存亡",
+"视死如归",
+"死生有命",
+"贪生怕死",
+"天长地久",
+"叶落归根",
+"终其天年"
+],
+"Nature and the Way": [
+"沧海一粟",
+"断鹤续凫",
+"返本还原",
+"濠濮间想",
+"浑然一体",
+"绝圣弃智",
+"流水不腐，户枢不蠹",
+"清静无为",
+"深不可测",
+"天高地厚",
+"天人合一",
+"听其自然",
+"微乎其微",
+"无边无际",
+"无声无臭",
+"无为而治",
+"物我两忘",
+"叶落归根",
+"云行雨施"
+],
+"Calm, Freedom and Simplicity": [
+"安分守己",
+"安之若素",
+"抱瓮灌园",
+"标枝野鹿",
+"宠辱不惊",
+"独善其身",
+"返本还原",
+"返璞归真",
+"濠濮间想",
+"解衣般礴",
+"清静无为",
+"清心寡欲",
+"尸居龙见",
+"泰然处之",
+"恬淡寡欲",
+"物我两忘",
+"逍遥自在",
+"心如止水",
+"虚舟飘瓦",
+"曳尾涂中",
+"与世无争"
+],
+"Desire, Wealth and Contentment": [
+"患得患失",
+"锦衣玉食",
+"目迷五色",
+"清心寡欲",
+"趋之若鹜",
+"身外之物",
+"视如粪土",
+"恬淡寡欲"
+],
+"Change and Timing": [
+"白驹过隙",
+"本性难移",
+"不期而然",
+"不主故常",
+"初生之犊",
+"俯仰之间",
+"古往今来",
+"交臂失之",
+"每况愈下",
+"千变万化",
+"日新月异",
+"生不逢时",
+"世风日下",
+"天旋地转",
+"听其自然",
+"吐故纳新",
+"推舟于陆",
+"洗心革面",
+"移风易俗",
+"与世沉浮",
+"与时俱进",
+"周而复始"
+],
+"Deception and Sincerity": [
+"阿谀奉承",
+"沽名钓誉",
+"矫揉造作",
+"滥竽充数",
+"名副其实",
+"无中生有"
+],
+"Emotions and States of Mind": [
+"怅然若失",
+"初生之犊",
+"呆若木鸡",
+"赴汤蹈火",
+"汗流浃背",
+"蒿目时艰",
+"患得患失",
+"欢呼雀跃",
+"精疲力竭",
+"劳心焦思",
+"乐极生悲",
+"临危不惧",
+"目瞪口呆",
+"泥塑木雕",
+"迫不得已",
+"视险如夷",
+"泰然处之",
+"无可奈何",
+"喜怒哀乐",
+"喜怒无常",
+"心猿意马",
+"延颈举踵",
+"疑神疑鬼",
+"怨天尤人",
+"坐立不安"
+],
+"Usefulness and Uselessness": [
+"尺短寸长",
+"骈拇枝指",
+"直木先伐"
+]
+},
+"zz-3": {
+"Wisdom and Foolishness": [
+"本末倒置",
+"冰解冻释",
+"大彻大悟",
+"鸡毛蒜皮",
+"今是昨非",
+"千虑一失",
+"适可而止",
+"随珠弹雀",
+"畏影恶迹",
+"无病自灸",
+"因小失大",
+"有备无患",
+"知易行难",
+"自讨苦吃"
+],
+"Learning and Teaching": [
+"博古通今",
+"不耻下问",
+"略知一二",
+"弦歌不辍",
+"学富五车",
+"循序渐进"
+],
+"Effort, Skill and the Arts": [
+"持之以恒",
+"当仁不让",
+"积土成山",
+"鲁莽灭裂",
+"摩顶放踵",
+"汪洋恣肆",
+"卧薪尝胆",
+"运斤成风",
+"栉风沐雨",
+"自食其力"
+],
+"Humility and Pride": [
+"毕恭毕敬",
+"不耻下问",
+"刚愎自用",
+"固执己见",
+"海纳百川",
+"和光同尘",
+"礼贤下士",
+"上善若水",
+"恃才傲物",
+"先人后己",
+"倚老卖老",
+"沾沾自喜",
+"趾高气扬",
+"知雄守雌",
+"自以为是"
+],
+"Words and Silence": [
+"得意忘言",
+"喙长三尺",
+"强词夺理",
+"强聒不舍",
+"巧言令色",
+"人云亦云",
+"探骊得珠",
+"汪洋恣肆",
+"摇唇鼓舌",
+"忠言逆耳"
+],
+"Friends, Family and Loyalty": [
+"哀毁骨立",
+"碧血丹心",
+"不食周粟",
+"风木之悲",
+"妇姑勃谿",
+"扶老携幼",
+"管鲍之交",
+"害群之马",
+"空谷足音",
+"仁至义尽",
+"岁寒松柏",
+"同声相应",
+"同室操戈",
+"形影相随",
+"饮水思源",
+"一诺千金",
+"长幼有序",
+"众叛亲离"
+],
+"Power, Rulers and Government": [
+"成王败寇",
+"党同伐异",
+"各司其职",
+"官逼民反",
+"横行霸道",
+"黄袍加身",
+"鸡鸣狗吠",
+"礼贤下士",
+"名正言顺",
+"男耕女织",
+"南面称孤",
+"内圣外王",
+"天下归心",
+"心存魏阙",
+"众叛亲离"
+],
+"War and Conflict": [
+"后发制人",
+"蛮触之争",
+"宁死不屈",
+"匹夫之勇",
+"所向披靡",
+"同室操戈",
+"止戈为武"
+],
+"Fortune and Misfortune": [
+"涸辙之鲋",
+"怀才不遇",
+"祸不单行",
+"祸福相依",
+"门庭若市",
+"自作自受"
+],
+"Life, Death and Fate": [
+"盖棺论定"
+],
+"Nature and the Way": [
+"包罗万象",
+"上善若水",
+"无所不在",
+"欣欣向荣",
+"循环无端",
+"知雄守雌"
+],
+"Calm, Freedom and Simplicity": [
+"淡泊明志",
+"和光同尘",
+"幕天席地",
+"心平气和",
+"隐姓埋名",
+"远走高飞"
+],
+"Desire, Wealth and Contentment": [
+"斗鸡走狗",
+"怀璧其罪",
+"节衣缩食",
+"立锥之地",
+"荣华富贵",
+"声色犬马",
+"视如敝屣",
+"数米而炊",
+"贪得无厌",
+"玩物丧志",
+"瓮牖绳枢",
+"无功受禄",
+"知足常乐",
+"捉襟见肘"
+],
+"Change and Timing": [
+"春华秋实",
+"厚古薄今",
+"今是昨非",
+"千载难逢",
+"入乡随俗",
+"随波逐流",
+"随机应变",
+"物极必反",
+"无以复加",
+"无影无踪",
+"欣欣向荣",
+"循环无端",
+"与世推移"
+],
+"Deception and Sincerity": [
+"道貌岸然",
+"颠倒是非",
+"华而不实",
+"假仁假义",
+"洁身自好",
+"口蜜腹剑",
+"名不副实",
+"巧言令色",
+"欺世盗名",
+"人心叵测",
+"吮痈舐痔",
+"投其所好",
+"尾生抱柱",
+"心服口服",
+"心悦诚服",
+"一诺千金",
+"装腔作势"
+],
+"Emotions and States of Mind": [
+"后悔莫及",
+"强颜欢笑",
+"如丧考妣",
+"受宠若惊",
+"笑口常开",
+"心旷神怡",
+"心平气和",
+"正襟危坐"
+],
+"Usefulness and Uselessness": [
+"怀璧其罪",
+"怀才不遇",
+"随珠弹雀",
+"屠龙之技"
+]
+},
+"kz-1": {
+"Wisdom and Foolishness": [
+"暴虎冯河",
+"博学多闻",
+"各有千秋",
+"见多识广",
+"见机而作",
+"举一反三",
+"了如指掌",
+"能近取譬",
+"轻重缓急",
+"三思而行",
+"深藏若虚",
+"守死善道",
+"泰山北斗",
+"通权达变",
+"闻一知十",
+"心领神会",
+"循循善诱",
+"乐山乐水",
+"以简驭繁",
+"义利之辨",
+"因时制宜",
+"一意孤行",
+"有勇无谋",
+"愚不可及",
+"择善而从",
+"知人之明",
+"智者不惑",
+"中庸之道"
+],
+"Learning and Teaching": [
+"闭门思过",
+"博文约礼",
+"博学多闻",
+"多才多艺",
+"多闻阙疑",
+"发愤忘食",
+"后生可畏",
+"画地自限",
+"诲人不倦",
+"见多识广",
+"见贤思齐",
+"家喻户晓",
+"举一反三",
+"来者不拒",
+"乐此不疲",
+"了如指掌",
+"敏而好学",
+"暮鼓晨钟",
+"切磋琢磨",
+"倾囊相授",
+"三省吾身",
+"述而不作",
+"斯文扫地",
+"泰山北斗",
+"韦编三绝",
+"唯恐不及",
+"闻过则喜",
+"温故知新",
+"闻一知十",
+"文质彬彬",
+"心领神会",
+"朽木难雕",
+"学而不厌",
+"循循善诱",
+"择邻而居",
+"择善而从",
+"朝闻夕死",
+"知过必改",
+"追本溯源",
+"孜孜不倦"
+],
+"Effort, Skill and the Arts": [
+"按部就班",
+"不知肉味",
+"德艺双馨",
+"多才多艺",
+"功亏一篑",
+"规行矩步",
+"瑚琏之器",
+"尽善尽美",
+"恪尽职守",
+"量才录用",
+"力不从心",
+"犁牛骍角",
+"切磋琢磨",
+"人才难得",
+"任劳任怨",
+"任重道远",
+"实至名归",
+"韦编三绝",
+"洋洋盈耳",
+"一丝不苟",
+"志不可夺",
+"孜孜不倦"
+],
+"Humility and Pride": [
+"闭门思过",
+"不求闻达",
+"画地自限",
+"见贤思齐",
+"敬谢不敏",
+"敏而好学",
+"谦谦君子",
+"三省吾身",
+"深藏若虚",
+"实至名归",
+"述而不作",
+"肃然起敬",
+"推贤让能",
+"闻过则喜",
+"无欲则刚",
+"小器易盈",
+"一意孤行",
+"志不可夺",
+"知过必改"
+],
+"Words and Silence": [
+"多闻阙疑",
+"家喻户晓",
+"侃侃而谈",
+"伶牙俐齿",
+"讷言敏行",
+"巧舌如簧",
+"无可名状",
+"言无不尽",
+"指天誓日"
+],
+"Friends, Family and Loyalty": [
+"安老怀少",
+"彬彬有礼",
+"宾至如归",
+"不念旧恶",
+"晨昏定省",
+"感恩戴德",
+"和衷共济",
+"既往不咎",
+"来者不拒",
+"犁牛骍角",
+"能近取譬",
+"倾囊相授",
+"犬马之养",
+"任劳任怨",
+"入乡问俗",
+"舍己救人",
+"生离死别",
+"生死之交",
+"慎终追远",
+"相敬如宾",
+"兄友弟恭",
+"雪中送炭",
+"择邻而居",
+"执鞭随镫",
+"志同道合",
+"周而不比"
+],
+"Power, Rulers and Government": [
+"安老怀少",
+"待价而沽",
+"犯上作乱",
+"各得其所",
+"和衷共济",
+"既往不咎",
+"鞠躬尽瘁",
+"举直错枉",
+"恪尽职守",
+"量才录用",
+"名存实亡",
+"人才难得",
+"推贤让能",
+"以德服人",
+"以简驭繁",
+"以人为本",
+"执鞭随镫",
+"知人之明",
+"众星拱月",
+"周而不比"
+],
+"War and Conflict": [
+"暴虎冯河",
+"嫉恶如仇",
+"虚张声势",
+"有勇无谋"
+],
+"Fortune and Misfortune": [
+"病从口入",
+"颠沛流离",
+"功亏一篑",
+"疾风劲草",
+"如履薄冰",
+"时运不济",
+"无妄之灾"
+],
+"Life, Death and Fate": [
+"从心所欲",
+"任重道远",
+"生离死别",
+"慎终追远",
+"逝者如斯",
+"守死善道",
+"朝闻夕死"
+],
+"Nature and the Way": [
+"乐山乐水"
+],
+"Calm, Freedom and Simplicity": [
+"安土重迁",
+"不忮不求",
+"从心所欲",
+"粗茶淡饭",
+"箪食瓢饮",
+"恶衣菲食",
+"襟怀坦白",
+"曲肱而枕"
+],
+"Desire, Wealth and Contentment": [
+"不求闻达",
+"不忮不求",
+"箪食瓢饮",
+"恶衣菲食",
+"求仁得仁",
+"曲肱而枕",
+"食不厌精，脍不厌细",
+"无欲则刚",
+"小器易盈",
+"义利之辨"
+],
+"Change and Timing": [
+"爱礼存羊",
+"按部就班",
+"安土重迁",
+"待价而沽",
+"后生可畏",
+"见机而作",
+"暮鼓晨钟",
+"轻重缓急",
+"入乡问俗",
+"时运不济",
+"逝者如斯",
+"通权达变",
+"闻风而动",
+"迅雷不及掩耳",
+"因时制宜"
+],
+"Deception and Sincerity": [
+"爱憎分明",
+"诚心诚意",
+"光明磊落",
+"襟怀坦白",
+"名存实亡",
+"巧舌如簧",
+"守身如玉",
+"问心无愧",
+"虚张声势",
+"言而有信",
+"言无不尽",
+"衣冠楚楚",
+"指天誓日",
+"自欺欺人"
+],
+"Emotions and States of Mind": [
+"爱憎分明",
+"悲喜交集",
+"屏气凝神",
+"不念旧恶",
+"不亦乐乎",
+"不知肉味",
+"发愤忘食",
+"感恩戴德",
+"见义勇为",
+"嫉恶如仇",
+"疾风劲草",
+"敬而远之",
+"谨小慎微",
+"乐此不疲",
+"力不从心",
+"梦寐以求",
+"目不斜视",
+"迁怒于人",
+"求仁得仁",
+"忍无可忍",
+"如履薄冰",
+"食不甘味",
+"始终如一",
+"斯文扫地",
+"肃然起敬",
+"唯恐不及",
+"问心无愧",
+"无可名状",
+"小心翼翼",
+"斋戒沐浴",
+"智者不惑",
+"自欺欺人"
+],
+"Usefulness and Uselessness": [
+"各得其所"
+]
+}
+},
+"order": [
+"Wisdom and Foolishness",
+"Learning and Teaching",
+"Effort, Skill and the Arts",
+"Humility and Pride",
+"Words and Silence",
+"Friends, Family and Loyalty",
+"Power, Rulers and Government",
+"War and Conflict",
+"Fortune and Misfortune",
+"Life, Death and Fate",
+"Nature and the Way",
+"Calm, Freedom and Simplicity",
+"Desire, Wealth and Contentment",
+"Change and Timing",
+"Deception and Sincerity",
+"Usefulness and Uselessness",
+"Emotions and States of Mind"
+]
+}

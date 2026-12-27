@@ -80,3 +80,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - On phones (620px and narrower) the header is now the wordmark and one Menu button; the links open below it. Button and script on all four pages; styles at the end of `site.css` (`.mbtn`, `header.open`). Pages now load `site.css?v=2026-12-27a`.
 - Added to `sitemap.xml` and `llms.txt`.
 - Later the same day, Joel: the menu link is now "Explore Chengyu", with "Explore Mohican" right after it (below it in the phone menu), on all four pages.
+
+## 2026-12-27: A page for every chengyu
+
+- Joel's yes: each of the 728 chengyu now has its own page at `chengyu/<characters>/` (for example https://effrtlss.one/chengyu/鹏程万里/), with its own title and description, the interlinear block, translation, meaning, examples, the story from each book, reading-room and Amazon links, themes, shares-a-character links, previous/next in pinyin order, and schema.org `DefinedTerm` data. All are in `sitemap.xml` between the `<!-- chengyu pages -->` markers.
+- The lookup links to them: "Open its page" on every entry, "Full entry" on the chengyu of the week, and Copy link copies the page address. The lookup also opens straight to a search (`/chengyu/?q=心`) or a theme (`/chengyu/?theme=...`), which the pages use for their character and theme links.
+- Everything needed to rebuild is in `tools/chengyu/` (the chengyu master, the build and its inputs) with a README. One command rebuilds the data, the pages and the sitemap entries with plain Python 3, so the site can be rebuilt anywhere and moved to any static host.
+
