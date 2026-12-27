@@ -69,3 +69,13 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - The About the imprint text column is a little wider than the 为无为 column on wide screens (1.4 to 1), so the Listen row fits on one line.
 - @effrtlss Facebook added to the @effrtlss row: https://www.facebook.com/effrtlss, the Page link in Joel's Facebook Page settings (his screenshot, Dec 25). LinkedIn is still to come.
 - Joel (relayed from the signals channel) asked for the rows in the order Read, Listen, effrtlss, effrtlssglobal, with the two social labels as just "effrtlss" and "effrtlssglobal" (no @).
+
+## 2026-12-27: Chengyu page and the phone Menu button
+
+- New folder `chengyu/` (https://effrtlss.one/chengyu/), Joel's yes on Dec 27: all 728 chengyu from the effrtlss classics (from the rolling chengyu master), each shown like the books' chengyu boxes (characters, pinyin, word gloss, then a natural translation), with its meaning, example, story, source and a link into the reading room or to Amazon.
+- Explore Chengyu: search in plain English, characters or pinyin (tone marks, tone numbers, none, or first letters), with results grouped like the Explore Mohican Phrases page (Same idea, Every word, Some of your words, Related words). Browse by the 17 themes of "Find a Chengyu by Meaning", by book, in pinyin order, with A to Z and page jumps.
+- Chengyu of the week: changes by itself every Monday (America/Chicago), leaning on festivals and seasons; no weekly updates needed.
+- `chengyu/chengyu.json` is built by `build.py` in the project folder `effrtlss/chengyu/` from the chengyu master plus lines taken from the finished epubs (interlinear lines, translations, themes; no chapter text). Re-run it when the master grows (Kongzi Vol II and III). A `tone` field in the master will show on each entry once it is there.
+- "Chengyu" added to the header menu on `index.html`, `how-we-work/index.html` and `reading-room/index.html`. If `index.html` is copied from the artifact again, add it back.
+- On phones (620px and narrower) the header is now the wordmark and one Menu button; the links open below it. Button and script on all four pages; styles at the end of `site.css` (`.mbtn`, `header.open`). Pages now load `site.css?v=2026-12-27a`.
+- Added to `sitemap.xml` and `llms.txt`.

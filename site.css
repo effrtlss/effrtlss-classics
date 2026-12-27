@@ -269,3 +269,14 @@ nav .menu:last-child .panel{left:auto;right:-14px}
 #v-mohican-history .chead .fan,#v-markets-money .chead .fan{padding:48px 0}
 #v-mohican-history .chead .fan img,#v-markets-money .chead .fan img{width:clamp(128px,16vw,200px)}
 #v-mohican-history .chead .fan::before,#v-markets-money .chead .fan::before{width:auto;height:100%}
+
+/* site menu on phones: the wordmark and one Menu button; the links open below */
+.mbtn{display:none}
+@media(max-width:620px){
+ header .wrap{flex-wrap:wrap}
+ .mbtn{display:inline-flex;align-items:center;margin-left:auto;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 16px var(--disp);letter-spacing:.03em;cursor:pointer}
+ header nav#sitenav{display:none}
+ header.open nav#sitenav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;overflow:visible;padding:4px 0 8px}
+ header.open nav#sitenav>a,header.open nav#sitenav .menu>summary{border-top:1px solid var(--line);width:100%;font-size:18px}
+ header.open nav#sitenav .panel{position:static;box-shadow:none;border:0;background:none;min-width:0;max-width:none;padding:0 0 6px 14px}
+}
