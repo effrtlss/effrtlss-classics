@@ -30,13 +30,13 @@ def il_block(e):
     k, cols = 0, []
     for ch in e["zh"]:
         if not HAN.match(ch):
-            cols.append(f'<span class="ic p" aria-hidden="true"><b>{e_(ch)}</b></span>')
+            cols.append(f'<span class="ic p" aria-hidden="true"><b>{e_(ch)}</b></span><span class="lb" aria-hidden="true"></span>')
             continue
         p = L["p"][k] if k < len(L["p"]) else ""
         g = L["g"][k] if k < len(L["g"]) else ""
         k += 1
         cols.append(f'<a class="ic" href="/chengyu/?q={quote(ch)}" title="Every chengyu with {e_(ch)}"><b>{e_(ch)}</b>'
-                    f'<i>{e_(p.rstrip(",，"))}</i><em>{e_(g)}</em></a>')
+                    f'<i>{e_(p.rstrip(",，"))}</i><em>{e_(g.rstrip(",，"))}</em></a>')
     return f'<div class="il big{" long" if k > 4 else ""}" lang="zh-Hans">{"".join(cols)}</div>'
 
 

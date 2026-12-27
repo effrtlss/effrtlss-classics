@@ -121,9 +121,9 @@ function il(e, big) {
   const L = e.il || {c: [...e.zh], p: e.py.split(/\s+/), g: []};
   let k = 0;
   const cols = [...e.zh].map(ch => {
-    if (!HAN.test(ch)) return `<span class="ic p" aria-hidden="true"><b>${esc(ch)}</b></span>`;
+    if (!HAN.test(ch)) return `<span class="ic p" aria-hidden="true"><b>${esc(ch)}</b></span><span class="lb" aria-hidden="true"></span>`;
     const i = k++, p = L.p[i] || "", g = L.g[i] || "";
-    return `<button type="button" class="ic" data-char="${esc(ch)}" aria-label="${esc(ch)} ${esc(p)}, ${esc(g)}: find every chengyu with it"><b>${esc(ch)}</b><i>${esc(p.replace(/[,，]$/, ""))}</i><em>${esc(g)}</em></button>`;
+    return `<button type="button" class="ic" data-char="${esc(ch)}" aria-label="${esc(ch)} ${esc(p)}, ${esc(g)}: find every chengyu with it"><b>${esc(ch)}</b><i>${esc(p.replace(/[,，]$/, ""))}</i><em>${esc(g.replace(/[,，]$/, ""))}</em></button>`;
   }).join("");
   return `<div class="il${big ? " big" : ""}${k > 4 ? " long" : ""}" lang="zh-Hans">${cols}</div>`;
 }
