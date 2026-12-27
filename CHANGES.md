@@ -1,5 +1,7 @@
 # Changes
 
+## 2026-12-27: the Collections menu is now Classics Collections.
+
 ## 2026-12-27: the site is now called effrtlss ONE (header, tab titles, site name for search and sharing). effrtlss classics stays the name of the books and the home page section.
 
 ## 2026-12-27: chengyu pages show pinyin and English on Previous and Next.
