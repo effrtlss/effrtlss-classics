@@ -272,7 +272,7 @@ nav .menu:last-child .panel{left:auto;right:-14px}
 
 /* site menu on phones: the wordmark and one Menu button; the links open below */
 .mbtn{display:none}
-@media(max-width:620px){
+@media(max-width:720px){
  header .wrap{flex-wrap:wrap}
  .mbtn{display:inline-flex;align-items:center;margin-left:auto;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 16px var(--disp);letter-spacing:.03em;cursor:pointer}
  header nav#sitenav{display:none}
