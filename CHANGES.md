@@ -79,3 +79,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - "Chengyu" added to the header menu on `index.html`, `how-we-work/index.html` and `reading-room/index.html`. If `index.html` is copied from the artifact again, add it back.
 - On phones (620px and narrower) the header is now the wordmark and one Menu button; the links open below it. Button and script on all four pages; styles at the end of `site.css` (`.mbtn`, `header.open`). Pages now load `site.css?v=2026-12-27a`.
 - Added to `sitemap.xml` and `llms.txt`.
+- Later the same day, Joel: the menu link is now "Explore Chengyu", with "Explore Mohican" right after it (below it in the phone menu), on all four pages.
