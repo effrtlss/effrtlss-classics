@@ -147,6 +147,7 @@ function showWeek() {
   $("#wk-story").textContent = s.y || "";
   $("#wk-src").innerHTML = `From <b>${esc(ref(s))}${s.st ? " · " + esc(s.st) : ""}</b> in <i>${esc(bookTitle(s.b))}</i>`;
   const r = readLink(s);
+  $("#wk-tools").innerHTML = window.CYX ? CYX.tools(e.zh, e.py) : "";
   $("#wk-acts").innerHTML = `<a class="lk ac" href="${esc(pageUrl(e.zh))}"${EXT}>Full entry</a>` +
     (s.y && s.y.length > 220 ? `<button type="button" class="lk" data-more="wk-story">Whole story</button>` : "") +
     (r ? `<a class="lk" href="${esc(r.href)}"${EXT}>${esc(r.text)}</a>` : "");
@@ -156,7 +157,7 @@ function showWeek() {
 function row(e, hl, id) {
   const open = st.open.has(id + e.zh);
   const z = hl ? esc(e.zh).replace(new RegExp(`[${hl.replace(/[\]\\^-]/g, "")}]`, "g"), m => `<mark>${m}</mark>`) : esc(e.zh);
-  return `<li><button type="button" class="row" data-row="${esc(id + e.zh)}" data-zh="${esc(e.zh)}" aria-expanded="${open}"><span class="z" lang="zh-Hans">${z}</span><span class="t"><b>${esc(e.py)}</b><span>${esc(natural(e) || e.m)}</span></span><svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${open ? card(e) : ""}</li>`;
+  return `<li><button type="button" class="row" data-row="${esc(id + e.zh)}" data-zh="${esc(e.zh)}" aria-expanded="${open}"><span class="z" lang="zh-Hans">${z}</span><span class="t"><b>${esc(e.py)}${window.CYX && CYX.isSaved(e.zh) ? '<span class="star" aria-label="saved">★</span>' : ""}</b><span>${esc(natural(e) || e.m)}</span></span><svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${open ? card(e) : ""}</li>`;
 }
 function card(e) {
   const srcs = e.src.map(s => {
@@ -170,6 +171,7 @@ function card(e) {
   const rel = DATA.entries.map(x => ({x, n: x === e ? 0 : new Set([...x.zh].filter(c => cs.has(c))).size})).filter(r => r.n)
     .sort((p, q) => q.n - p.n).slice(0, 8).map(r => r.x);
   return `<div class="card">${il(e)}
+    ${window.CYX ? `<div class="tools">${CYX.tools(e.zh, e.py)}</div>` : ""}
     <p class="en">${esc(natural(e))}</p>
     ${meanDiffers(e) ? `<p class="mean">${esc(e.m)}</p>` : ""}
     ${e.tone ? `<p class="tone"><b>Tone</b> ${esc(TONE[e.tone.toLowerCase()] || e.tone)}</p>` : ""}
@@ -273,11 +275,12 @@ function showFind(q, opened) {
 function drawFind() {
   const o = $("#out");
   if (!lastQ) { o.innerHTML = ""; return; }
-  if (!groups.length) { o.innerHTML = `<p class="none">No chengyu here says “${esc(lastQ)}”. Try fewer or simpler words, one character, or pinyin without tones.</p>`; return; }
+  if (!groups.length) { o.innerHTML = `<p class="res-h" id="res-h">No chengyu for “${esc(lastQ)}”</p><p class="none">Try fewer or simpler words, one character, or pinyin without tones. You can also browse by meaning below.</p>`; return; }
+  const total = new Set(groups.flatMap(g => g.rows.map(e => e.zh))).size;
   const eng = groups.filter(g => g.k !== "g0");
   const key = groups.map((g, i) => `<a href="#g-${i}" data-jump="g-${i}">${g.rows.length} ${g.k === "g1" ? (g.t === "Says it" ? "that say it" : g.t === "Same idea" ? "with the same idea" : "with every word") : g.k === "g2" ? "with some words" : g.k === "g3" ? "through related words" : (g.t === "By pinyin" ? "by pinyin" : "with the characters")}</a>`).join(" · ");
   const lead = eng.length && !groups.some(g => g.k === "g1") && groups.every(g => g.k !== "g0") ? `<p class="none">No chengyu has every word of “${esc(lastQ)}”. These come close.</p>` : "";
-  o.innerHTML = lead + `<p class="key">Found: ${key}</p>` + groups.map((g, i) => {
+  o.innerHTML = `<p class="res-h" id="res-h">${total} chengyu for “${esc(lastQ)}”</p>` + lead + `<p class="key">Found: ${key}</p>` + groups.map((g, i) => {
     const rows = g.all ? g.rows : g.rows.slice(0, SHOW);
     return `<section class="grp ${g.k}" id="g-${i}"><h3>${esc(g.t)}<small>${g.rows.length}</small></h3>${g.n ? `<p class="gn">${esc(g.n)}</p>` : ""}
       <ol class="list">${rows.map(e => row(e, g.hl, "f")).join("")}</ol>
@@ -372,7 +375,17 @@ document.addEventListener("click", ev => {
     navigator.clipboard.writeText(url).then(() => toast("Link copied"), () => toast(url));
   }
 });
-$("#sform").addEventListener("submit", e => { e.preventDefault(); search($("#q").value); $("#q").blur(); });
+// Explore: run the search, let the phone keyboard close, then bring the results into view and mark them
+$("#sform").addEventListener("submit", e => {
+  e.preventDefault();
+  const btn = $("#sform .go"); btn.classList.add("busy"); btn.textContent = "Exploring…";
+  search($("#q").value); $("#q").blur();
+  setTimeout(() => {
+    btn.classList.remove("busy"); btn.textContent = "Explore";
+    const h = $("#res-h"); if (!h) return;
+    go(h); h.classList.remove("flash"); void h.offsetWidth; h.classList.add("flash");
+  }, 260);
+});
 let tq;
 $("#q").addEventListener("input", e => { $("#qx").hidden = !e.target.value; clearTimeout(tq); tq = setTimeout(() => showFind(e.target.value), 250); });
 $("#qx").addEventListener("click", () => { search(""); $("#q").focus(); });
@@ -383,11 +396,38 @@ function route() {
   const qp = new URLSearchParams(location.search);
   if (qp.get("q") && !location.hash) { const q = qp.get("q").slice(0, 120); $("#q").value = q; $("#qx").hidden = false; showFind(q); go($("#find-h")); }
   if (qp.get("theme") && DATA.themes.some(t => t.t === qp.get("theme")) && !location.hash) { st.theme = qp.get("theme"); st.page = 0; drawThemes(); drawBrowse(); go($("#br-h")); }
+  if (location.hash === "#mine") { showMine(); go($("#mine")); return; }
   const m = location.hash.match(/^#\/c\/(.+)$/);
   if (!m) return;
   let z; try { z = decodeURIComponent(m[1]); } catch { return; }
   if (BY.has(z)) { $("#q").value = z; $("#qx").hidden = false; showFind(z, z); go($("#find-h")); }
 }
+
+/* ---------------------------------------------------------- saved chengyu: the strip under the search, and the list */
+const CARDS = (window.CYX ? CYX.base : "/chengyu/") + "cards/";   // previews set the base to "./"
+function drawMine() {
+  const el = $("#mine"); if (!el || !window.CYX) return;
+  const n = CYX.saved().filter(z => BY.has(z)).length;
+  el.innerHTML = `<p class="mine-h"><b>My chengyu</b> <span>${n ? `${n} saved` : "Tap ☆ Save on any chengyu to keep it here. Your list stays on this device."}</span></p>
+    <p class="mine-acts"><a class="lk solid" href="${esc(CARDS)}${n ? "#saved" : ""}">Flash cards</a>` +
+    (n ? `<button type="button" class="lk" data-mine="show">Show my list</button><button type="button" class="lk" data-skritter>Copy for Skritter</button>` : "") + `</p>`;
+}
+function showMine() {
+  const list = CYX.saved().map(z => BY.get(z)).filter(Boolean);
+  $("#out").innerHTML = list.length ? `<section class="grp"><h3>My chengyu<small>${list.length}</small></h3><ol class="list">${list.map(e => row(e, "", "s:")).join("")}</ol>
+    <p class="acts"><a class="lk solid" href="${esc(CARDS)}#saved">Study them as flash cards</a><button type="button" class="lk" data-skritter>Copy for Skritter</button></p>
+    <p class="note">Tap ★ Saved on a chengyu to take it off the list. Copy for Skritter copies the list, one per line, to paste into a Skritter custom list.</p></section>`
+    : `<p class="note">My chengyu is empty. Tap ☆ Save on any chengyu to add it.</p>`;
+}
+addEventListener("cy-saved", () => {
+  drawMine();
+  document.querySelectorAll(".row[data-zh]").forEach(r => {
+    const b = r.querySelector(".t b"), on = CYX.isSaved(r.dataset.zh), had = b.querySelector(".star");
+    if (on && !had) b.insertAdjacentHTML("beforeend", '<span class="star" aria-label="saved">★</span>');
+    if (!on && had) had.remove();
+  });
+});
+document.addEventListener("click", ev => { const m = ev.target.closest("[data-mine]"); if (m) { showMine(); go($("#out")); } });
 
 /* ---------------------------------------------------------- start */
 fetch("chengyu.json?v=" + (document.documentElement.dataset.v || "1")).then(r => r.json()).then(d => {
@@ -399,7 +439,7 @@ fetch("chengyu.json?v=" + (document.documentElement.dataset.v || "1")).then(r =>
   $("#find-lede").textContent = `Say what you mean in plain English, or type characters or pinyin. All ${d.count} chengyu from ${d.books.length} effrtlss classics, word by word.`;
   $("#tries").innerHTML = "Try: " + TRIES.map(t => `<button type="button" data-try="${esc(t)}"${HAN.test(t) ? ' lang="zh-Hans"' : ""}>${esc(t)}</button>`).join("");
   $("#book").innerHTML = `<option value="all">All books</option>` + d.books.map(b => `<option value="${esc(b.id)}">${esc(b.t + (b.id.startsWith("ddj") ? "" : ", " + b.v.replace("Volume", "Vol.")))}</option>`).join("");
-  showWeek(); drawThemes(); drawBrowse(); route();
+  showWeek(); drawThemes(); drawBrowse(); drawMine(); route();
   window.CY = {weekPick, todayN, dn, ymd, find};
 }).catch(err => { $("#wk-when").textContent = "The chengyu could not load. Please try again in a moment."; console.error(err); });
 })();

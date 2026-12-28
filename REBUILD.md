@@ -4,7 +4,7 @@ The site is called effrtlss ONE. effrtlss classics is the book imprint and the h
 
 How every part of effrtlss.one is made, how to rebuild it, and how to move it to another host. The whole site is plain static files: no server code, no database, nothing that runs on a schedule. Anything that can serve files at the root of a domain can host it.
 
-Updated December 27, 2026.
+Updated December 28, 2026.
 
 ## What is where
 
@@ -15,6 +15,9 @@ Updated December 27, 2026.
 | Reading room | `/reading-room/` | Finished epubs (Google Drive, "effrtlss classics - finished ebooks") | `tools/reading-room/` (see its README) |
 | How we work | `/how-we-work/` | `how-we-work/index.html` and the portfolio PDF | Page is hand-edited. The PDF is a web copy of the AI team portfolio master, without the signature. |
 | Explore Chengyu | `/chengyu/` and `/chengyu/<characters>/` | `tools/chengyu/chengyu_master.json` plus lines from the finished epubs | `tools/chengyu/` (see its README): one command |
+| Chengyu tools: Listen, Write it, Save | every chengyu page, the lookup and the weekly chengyu | `chengyu/cyx.js`, `chengyu/audio/`, `chengyu/strokes/`, `chengyu/vendor/` | See "Chengyu voice, strokes and flash cards" below |
+| Chengyu flash cards | `/chengyu/cards/` | `chengyu/cards/index.html`, `chengyu/cards/cards.js`, `chengyu/chengyu.json` | Hand-edited. Progress is kept in each visitor's browser. |
+| Chengyu credits | `/chengyu/credits/` | `chengyu/credits/index.html` | Hand-edited; linked from the one-line chengyu footer. |
 | Search engines | `sitemap.xml`, `robots.txt`, `llms.txt` | Hand-edited; the chengyu pages are added to `sitemap.xml` by the chengyu build | |
 | Explore Mohican | mohican.effrtlss.one | A separate repository, `effrtlss/explore-mahican-site` | Its own repository |
 
@@ -49,3 +52,25 @@ Reading room (needs beautifulsoup4 and pillow, and the unpacked epubs):
 6. Explore Mohican has its own `mohican` CNAME at Porkbun, pointing at `effrtlss.github.io`; move it the same way if that site moves too.
 
 Nothing in the pages depends on GitHub: links are site-relative (`/chengyu/...`), and the chengyu of the week is worked out in each visitor's browser from the date.
+
+## Chengyu voice, strokes and flash cards
+
+All three are plain files too. Nothing calls a service while a visitor uses the site.
+
+- **Listen** plays `chengyu/audio/<characters>.mp3`, one recording per chengyu (728 files, about 8 MB). They were made once with ElevenLabs, voice "Jenny" (voice id `VwnQHodRyUyS7HFKSDK7`), model `eleven_multilingual_v2`, in December 2026 (about 5,700 credits).
+- **Write it** draws stroke order with Hanzi Writer 3.7.3 (MIT, `chengyu/vendor/hanzi-writer.min.js`, licence beside it). The stroke data is in `chengyu/strokes/<character>.json`, from Make Me a Hanzi through hanzi-writer-data 2.0.1 (Arphic Public License, `chengyu/strokes/ARPHICPL.TXT`; keep it with the files). 骍 has no data, and the panel says so.
+- **Save, Copy for Skritter and flash cards** keep everything in the visitor's browser (localStorage keys `cy-saved`, `cy-srs-v1` and a few `cy-` settings). The flash cards use FSRS with the same default weights as Explore Mohican. Visitors can save their progress to a file and load it on another device.
+
+To redo the stroke files (after adding chengyu):
+
+    npm pack hanzi-writer-data@2.0.1    # in a scratch folder, then unpack the .tgz
+    python3 tools/chengyu/strokes.py <scratch>/package chengyu/strokes
+
+To record a new chengyu or redo one, use `tools/chengyu/audio/` (see its README). Each chengyu was read as its characters followed by a one-second pause, 30 to a recording, then cut into clips at the start times that ElevenLabs' free transcription gives. 35 chengyu with a reading that the voice gets wrong were read from a respelling instead (the `say` field in `tools/chengyu/audio/plan.json`, for example 虚与委蛇 read as 虚与威移). The respellings only change what the voice was given; nothing on the pages shows them.
+
+When the audio, strokes or scripts change, raise the `?v=` number on `cyx.js`, `cy.js` or `cy.css` in `chengyu/index.html` and run the chengyu build, so every page asks for the new file.
+
+Site menu: "Explore Chengyu" is a dropdown (Look up a chengyu, My chengyu, Flash cards). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html` and `chengyu/cards/index.html` (and the credits page); the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
+
+"My chengyu" is the visitor's saved list. It shows in a box at the top of Explore Chengyu (also reached at `/chengyu/#mine`) and is the "My chengyu" flash card deck.
+

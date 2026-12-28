@@ -97,3 +97,14 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 
 - Joel asked for the site's recipe to be written down so it can be rebuilt anywhere. `REBUILD.md` at the top of the repository lists each section, what it is made from, how to rebuild it and how to move hosts (copy the files, repoint the Porkbun DNS). The reading room's build script now also lives here, in `tools/reading-room/`, beside `tools/chengyu/`.
 
+## 2026-12-28: Voice, Write it, My chengyu and flash cards
+
+- Joel chose all three (Dec 27) and said "Put it live" after four preview rounds (Dec 28).
+- Listen: Jenny (ElevenLabs) reads every one of the 728 chengyu, from one small mp3 each in `chengyu/audio/`. 35 readings were given to the voice as respellings so it says the book's reading.
+- Write it: each character's strokes play once, then the box takes your writing (Hanzi Writer with Make Me a Hanzi data). Finishing a chengyu shows it whole and plays it once.
+- Save and My chengyu: a list kept in the visitor's browser, a box at the top of Explore Chengyu, and Copy for Skritter (one per line).
+- Flash cards at `/chengyu/cards/`, ported from Explore Mohican's FSRS cards: three directions, decks by theme, book or My chengyu, stats, save and load progress.
+- Explore search: tapping Explore scrolls to a result count and marks it.
+- Chengyu footer cut to one line with a Credits link (`/chengyu/credits/`). Menu: Explore Chengyu became a dropdown on every page.
+- Phones: bold text uses the loaded font weight, and text size adjustment is off, so iOS no longer enlarges some lines.
+

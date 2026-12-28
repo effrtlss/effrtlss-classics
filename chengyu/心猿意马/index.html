@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+SC:wght@500;700&display=swap">
 <link rel="stylesheet" href="/site.css?v=2026-12-27b">
-<link rel="stylesheet" href="/chengyu/cy.css?v=9">
+<link rel="stylesheet" href="/chengyu/cy.css?v=14">
 <script src="/links.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "心猿意马", "alternateName": "xīn yuán yì mǎ", "description": "A heart like a monkey and a mind like a horse. A heart like a monkey and a mind like a horse: restless and unable to concentrate.", "inLanguage": "zh-Hans", "url": "https://effrtlss.one/chengyu/%E5%BF%83%E7%8C%BF%E6%84%8F%E9%A9%AC/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Explore Chengyu · effrtlss ONE", "url": "https://effrtlss.one/chengyu/"}}</script>
 </head>
@@ -37,16 +37,17 @@
   </a>
   <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="sitenav">Menu</button>
   <nav aria-label="Pages" id="sitenav">
-   <details class="menu"><summary>Classics Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="/reading-room/">Reading room</a><a href="/chengyu/" aria-current="page">Explore Chengyu</a><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
+   <details class="menu"><summary>Classics Collections</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a></div></details><a href="/reading-room/">Reading room</a><details class="menu cur"><summary>Explore Chengyu</summary><div class="panel"><a href="/chengyu/">Look up a chengyu</a><a href="/chengyu/#mine">My chengyu</a><a href="/chengyu/cards/">Flash cards</a></div></details><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
   </nav>
  </div>
 </header>
 <main>
  <article class="band one" lang="en">
   <div class="wrap">
-   <p class="crumb"><a href="/chengyu/">‹ Explore Chengyu</a></p>
+   <p class="crumb"><a href="/chengyu/">‹ Explore Chengyu</a> · <a href="/chengyu/#mine">My chengyu</a> · <a href="/chengyu/cards/">Flash cards</a></p>
    <h1 class="sr">心猿意马 (xīn yuán yì mǎ)</h1>
    <div class="il big" lang="zh-Hans"><a class="ic" href="/chengyu/?q=%E5%BF%83" title="Every chengyu with 心"><b>心</b><i>xīn</i><em>heart</em></a><a class="ic" href="/chengyu/?q=%E7%8C%BF" title="Every chengyu with 猿"><b>猿</b><i>yuán</i><em>monkey</em></a><a class="ic" href="/chengyu/?q=%E6%84%8F" title="Every chengyu with 意"><b>意</b><i>yì</i><em>mind</em></a><a class="ic" href="/chengyu/?q=%E9%A9%AC" title="Every chengyu with 马"><b>马</b><i>mǎ</i><em>horse</em></a></div>
+   <div class="tools"><span class="cyt"><button type="button" class="lk say" data-say="心猿意马" aria-label="Listen to 心猿意马"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>Listen</button><button type="button" class="lk" data-write="心猿意马" data-py="xīn yuán yì mǎ">✎ Write it</button><button type="button" class="lk save" data-save="心猿意马" aria-pressed="false">☆ Save</button></span></div>
    <p class="en one-en">A heart like a monkey and a mind like a horse</p>
    <p class="mean">A heart like a monkey and a mind like a horse: restless and unable to concentrate.</p>
    
@@ -64,9 +65,7 @@
 </main>
 <footer>
  <div class="wrap">
-  <span>© 2026 effrtlss™ global · Doing without doing.™</span>
-  <span>A new <a href="/chengyu/">chengyu of the week</a> every Monday.</span>
-  <span>Also from effrtlss: <a href="https://mohican.effrtlss.one/">Explore Mohican</a>, a free Mohican language resource</span>
+  <span>© 2026 effrtlss™ global · Doing without doing.™ · <a class="credits-l" href="/chengyu/credits/">Credits</a></span>
  </div>
 </footer>
 <script>
@@ -80,6 +79,7 @@ document.querySelectorAll(".buy[data-book]").forEach(el => {
 });
 }
 </script>
+<script src="/chengyu/cyx.js?v=4"></script>
 <script>
 {
 const menus = [...document.querySelectorAll("nav details.menu")];

@@ -40,6 +40,16 @@ def il_block(e):
     return f'<div class="il big{" long" if k > 4 else ""}" lang="zh-Hans">{"".join(cols)}</div>'
 
 
+def tools(e):
+    """Listen, Write it and Save, the same buttons cyx.js draws on the lookup page."""
+    z, s = e["zh"], slug(e["zh"])
+    return ('<div class="tools"><span class="cyt">'
+            f'<button type="button" class="lk say" data-say="{e_(s)}" aria-label="Listen to {e_(z)}"><svg viewBox="0 0 24 24" aria-hidden="true">'
+            '<path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>Listen</button>'
+            f'<button type="button" class="lk" data-write="{e_(z)}" data-py="{e_(e["py"])}">✎ Write it</button>'
+            f'<button type="button" class="lk save" data-save="{e_(z)}" aria-pressed="false">☆ Save</button></span></div>')
+
+
 def ref(s):
     return f'{s["bk"]} {s["s"]}'
 
@@ -125,9 +135,10 @@ def page(e, data, books, prev_e, next_e, nav, footer, related):
 <main>
  <article class="band one" lang="en">
   <div class="wrap">
-   <p class="crumb"><a href="/chengyu/">‹ Explore Chengyu</a></p>
+   <p class="crumb"><a href="/chengyu/">‹ Explore Chengyu</a> · <a href="/chengyu/#mine">My chengyu</a> · <a href="/chengyu/cards/">Flash cards</a></p>
    <h1 class="sr">{e_(z)} ({e_(py)})</h1>
    {il_block(e)}
+   {tools(e)}
    <p class="en one-en">{e_(en)}</p>
    {f'<p class="mean">{e_(e["m"])}</p>' if mean_differs else ""}
    {f'<p class="tone"><b>Tone</b> {e_(TONE.get(e["tone"].lower(), e["tone"]))}</p>' if e.get("tone") else ""}
@@ -152,6 +163,7 @@ document.querySelectorAll(".buy[data-book]").forEach(el => {{
 }});
 }}
 </script>
+<script src="/chengyu/cyx.js?v={e_(data["cyxv"])}"></script>
 {data["menuscript"]}
 </body>
 </html>
@@ -173,7 +185,8 @@ def write(repo, data):
         menuscript = idx[a:idx.index("</script>", menus) + 9] + "\n" + menuscript
     sitecss = re.search(r'href="(/site\.css[^"]*)"', idx).group(1)
     cyv = re.search(r'cy\.css\?v=([\w-]+)', idx).group(1)
-    d = {"sitecss": sitecss, "cyv": cyv, "menuscript": menuscript}
+    cyxv = re.search(r'cyx\.js\?v=([\w-]+)', idx).group(1)
+    d = {"sitecss": sitecss, "cyv": cyv, "cyxv": cyxv, "menuscript": menuscript}
     books = {b["id"]: b for b in data["books"]}
     order = sorted(data["entries"], key=lambda e: (re.sub(r"[^a-z]", "", plain(e["py"])), e["zh"]))
     keep = set()
