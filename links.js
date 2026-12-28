@@ -12,7 +12,7 @@
 */
 window.LINKS = {
   "ddj-1": { status: "live",   url: "https://www.amazon.com/dp/B0HQYG2VLK" },  // Dao De Jing, first edition (on sale now)
-  "ddj-2": { status: "soon",   url: "" },  // Dao De Jing, Second Edition
+  "ddj-2": { status: "live",   url: "https://www.amazon.com/dp/B0HXZWH6H9" },  // Dao De Jing, Second Edition
   "lz-1":  { status: "live",   url: "https://www.amazon.com/dp/B0HVY9ZN6H" },  // Riding on Clouds, Vol I (Second Edition)
   "lz-2":  { status: "live",   url: "https://www.amazon.com/dp/B0HVY6KC8Q" },  // Riding on Clouds, Vol II (Second Edition)
   "zz-1":  { status: "soon",   url: "" },  // Unpolished Jade, Vol I
@@ -22,6 +22,7 @@ window.LINKS = {
   "kz-2":  { status: "soon",   url: "" },  // Carved and Polished, Vol II
   "kz-3":  { status: "soon",   url: "" },  // Carved and Polished, Vol III
   "rem-2": { status: "live",   url: "https://www.amazon.com/dp/B0HXNBCQJ8" },  // Reminiscences of a Stock Operator (Annotated), 2nd ed.
+  "obs":   { status: "live",   url: "https://www.amazon.com/dp/B0HY13MT75" },
   "sb":    { status: "live",   url: "https://www.amazon.com/dp/B0HX4HL3CH" },  // Muh-he-ka-ne-ok: A History of the Stockbridge Nation (Annotated), Second Edition
   "sb-1":  { status: "live",   url: "https://www.amazon.com/dp/B0GRP9VL59" },  // Muh-he-ka-ne-ok, first edition (no longer listed on the site)
   "rem-1": { status: "live",   url: "https://www.amazon.com/dp/B093NH9KFZ" }   // Reminiscences of a Stock Operator, first edition (no longer listed on the site)
