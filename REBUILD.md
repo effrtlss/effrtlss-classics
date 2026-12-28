@@ -17,6 +17,7 @@ Updated December 28, 2026.
 | Explore Chengyu | `/chengyu/` and `/chengyu/<characters>/` | `tools/chengyu/chengyu_master.json` plus lines from the finished epubs | `tools/chengyu/` (see its README): one command |
 | Chengyu tools: Listen, Write it, Save | every chengyu page, the lookup and the weekly chengyu | `chengyu/cyx.js`, `chengyu/audio/`, `chengyu/strokes/`, `chengyu/vendor/` | See "Chengyu voice, strokes and flash cards" below |
 | Chengyu flash cards | `/chengyu/cards/` | `chengyu/cards/index.html`, `chengyu/cards/cards.js`, `chengyu/chengyu.json` | Hand-edited. Progress is kept in each visitor's browser. |
+| Write chengyu | `/chengyu/write/` | `chengyu/write/index.html`, `chengyu/write/write.js` | Hand-edited. Opens on the chengyu of the week; `?c=<characters>` opens another. Its calendar block is a copy of the one in `chengyu/cy.js`: change both together. |
 | Chengyu credits | `/chengyu/credits/` | `chengyu/credits/index.html` | Hand-edited; linked from the one-line chengyu footer. |
 | Search engines | `sitemap.xml`, `robots.txt`, `llms.txt` | Hand-edited; the chengyu pages are added to `sitemap.xml` by the chengyu build | |
 | Explore Mohican | mohican.effrtlss.one | A separate repository, `effrtlss/explore-mahican-site` | Its own repository |
@@ -70,7 +71,7 @@ To record a new chengyu or redo one, use `tools/chengyu/audio/` (see its README)
 
 When the audio, strokes or scripts change, raise the `?v=` number on `cyx.js`, `cy.js` or `cy.css` in `chengyu/index.html` and run the chengyu build, so every page asks for the new file.
 
-Site menu: "Explore Chengyu" is a dropdown (Look up a chengyu, My chengyu, Flash cards). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html` and `chengyu/cards/index.html` (and the credits page); the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
+Site menu: "Explore Chengyu" is a dropdown with three items, in Joel's words: Find chengyu (`/chengyu/`), Write chengyu (`/chengyu/write/`) and Chengyu flashcards (`/chengyu/cards/`). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html`, `chengyu/cards/index.html`, `chengyu/credits/index.html` and `chengyu/write/index.html`; the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
 
-"My chengyu" is the visitor's saved list. It shows in a box at the top of Explore Chengyu (also reached at `/chengyu/#mine`) and is the "My chengyu" flash card deck.
+"My chengyu" is the visitor's saved list. It is not in the menu: it shows in a box at the top of Find chengyu (also at `/chengyu/#mine`), as the "My chengyu" flash card deck, and as choices on Write chengyu.
 

@@ -108,3 +108,8 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Chengyu footer cut to one line with a Credits link (`/chengyu/credits/`). Menu: Explore Chengyu became a dropdown on every page.
 - Phones: bold text uses the loaded font weight, and text size adjustment is off, so iOS no longer enlarges some lines.
 
+## 2026-12-28: Menu in Joel's words, and Write chengyu
+
+- Joel set the Explore Chengyu menu to three items: Find chengyu, Write chengyu, Chengyu flashcards. My chengyu left the menu and stays in the box at the top of Find chengyu and in the flash card decks.
+- New page `/chengyu/write/`: Write it set into the page, opening on the chengyu of the week, with This week, My chengyu and a search to pick another.
+

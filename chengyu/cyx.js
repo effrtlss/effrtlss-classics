@@ -74,12 +74,13 @@ function panel(title) {
 function close() {
   if (!open) return;
   if (open.writer && open.writer.cancelQuiz) try { open.writer.cancelQuiz(); } catch {}
+  if (open.inline) { open.gen = -1; open = null; return; }   // a writer set into a page stays on the page
   open.w.remove(); open.gen = -1;
   document.documentElement.classList.remove("wr-open");
   if (open.back && open.back.focus) open.back.focus();
   open = null;
 }
-addEventListener("keydown", ev => { if (ev.key === "Escape" && open) close(); });
+addEventListener("keydown", ev => { if (ev.key === "Escape" && open && !open.inline) close(); });
 
 /* ------------------------------------------------ write it */
 let hwLoad = null;
@@ -100,9 +101,16 @@ function css(n) {
   const t = document.createElement("span"); t.style.color = `var(${n})`; t.style.display = "none"; document.body.appendChild(t);
   const c = getComputedStyle(t).color; t.remove(); return /^(rgb|#)/.test(c) ? c : "";
 }
-function writeIt(z, py) {
+// host: an element on the page to write in (the Write chengyu page); without it, Write it opens as a panel
+function inline(host) {
+  close();
+  const body = document.createElement("div"); body.className = "wr-inline"; host.replaceChildren(body);
+  open = {w: null, back: null, body, inline: true};
+  return open;
+}
+function writeIt(z, py, host) {
   const chars = [...z].filter(c => HAN.test(c)), pys = (py || "").split(/\s+/).filter(p => /[a-zA-Züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(p));
-  const d = panel(`Write it: ${z}`);
+  const d = host ? inline(host) : panel(`Write it: ${z}`);
   d.body.innerHTML = `<div class="wr-chars" role="group" aria-label="Characters">${chars.map((c, i) =>
       `<button type="button" class="wr-c" data-wc="${i}" aria-pressed="${i === 0}"><b lang="zh-Hans">${esc(c)}</b><i>${esc((pys[i] || "").replace(/[,，]$/, ""))}</i></button>`).join("")}</div>
     <div class="wr-fin" hidden></div>
@@ -148,7 +156,7 @@ function writeIt(z, py) {
     const f = d.body.querySelector(".wr-fin"); f.hidden = false;
     f.innerHTML = `<p class="wr-fin-zh" lang="zh-Hans">${chars.map((c, i) => `<span><b>${esc(c)}</b><i>${esc((pys[i] || "").replace(/[,，]$/, ""))}</i></span>`).join("")}</p>`;
     msg(`You wrote <b lang="zh-Hans">${esc(z)}</b>, ${n ? `with ${n} ${n === 1 ? "slip" : "slips"} in all` : "with no slips"}.`);
-    d.body.querySelector(".wr-acts").innerHTML = `<button type="button" class="lk say" data-say="${esc(slug(z))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>Listen</button><button type="button" class="lk ac" data-wa="again">Write it again</button><button type="button" class="lk" data-wa="close">Done</button>`;
+    d.body.querySelector(".wr-acts").innerHTML = `<button type="button" class="lk say" data-say="${esc(slug(z))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>Listen</button><button type="button" class="lk ac" data-wa="again">Write it again</button>${d.inline ? `<button type="button" class="lk" data-wa="pick">Write another</button>` : `<button type="button" class="lk" data-wa="close">Done</button>`}`;
     const say = d.body.querySelector(".wr-acts [data-say]"); if (say) play(say);
   }
   function reset() {
@@ -192,6 +200,7 @@ function writeIt(z, py) {
     if (a.dataset.wa === "watch" && d.writer) watchThenWrite(++d.gen);
     if (a.dataset.wa === "again") reset();
     if (a.dataset.wa === "close") close();
+    if (a.dataset.wa === "pick") dispatchEvent(new CustomEvent("cy-write-pick"));
   });
   show(0);
 }
