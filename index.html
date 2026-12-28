@@ -431,7 +431,7 @@ document.getElementById("ccards").innerHTML = COLLS.map(c => {
 document.getElementById("shelf").innerHTML = COLLS.flatMap(c => c.series.flatMap(s => s.vols.filter(v => v.cover).map(v =>
  `<a href="#${c.page}"><img src="${v.cover}" alt="" loading="lazy">${esc(s.title)}<br>${esc(v.t.split(" · ")[0])}</a>`))).join("");
 
-document.getElementById("herofan").innerHTML = ["covers/lz1.jpg","covers/ddj.jpg","covers/rem.jpg","covers/zz1.jpg","covers/kz1.jpg"].map(u => `<img src="${u}" alt="">`).join("");
+document.getElementById("herofan").innerHTML = ["covers/lz1.jpg","covers/ddj.jpg","covers/rem.jpg","covers/zz1.jpg","covers/kz1.jpg","covers/obs.svg"].map(u => `<img src="${u}" alt="">`).join("");
 
 const menus = [...document.querySelectorAll("nav .menu")];
 const hov = matchMedia("(hover:hover) and (pointer:fine)");
