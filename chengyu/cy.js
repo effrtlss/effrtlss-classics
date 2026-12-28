@@ -123,7 +123,7 @@ function il(e, big) {
   const cols = [...e.zh].map(ch => {
     if (!HAN.test(ch)) return `<span class="ic p" aria-hidden="true"><b>${esc(ch)}</b></span><span class="lb" aria-hidden="true"></span>`;
     const i = k++, p = L.p[i] || "", g = L.g[i] || "";
-    return `<button type="button" class="ic" data-char="${esc(ch)}" aria-label="${esc(ch)} ${esc(p)}, ${esc(g)}: find every chengyu with it"><b>${esc(ch)}</b><i>${esc(p.replace(/[,，]$/, ""))}</i><em>${esc(g.replace(/[,，]$/, ""))}</em></button>`;
+    return `<button type="button" class="ic" data-char="${esc(ch)}" data-part="${esc(ch)}" aria-label="${esc(ch)} ${esc(p)}, ${esc(g)}: see how it is built"><b>${esc(ch)}</b><i>${esc(p.replace(/[,，]$/, ""))}</i><em>${esc(g.replace(/[,，]$/, ""))}</em></button>`;
   }).join("");
   return `<div class="il${big ? " big" : ""}${k > 4 ? " long" : ""}" lang="zh-Hans">${cols}</div>`;
 }

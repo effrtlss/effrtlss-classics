@@ -112,7 +112,7 @@ function il(e) {
   const cols = [...e.zh].map(ch => {
     if (!HAN.test(ch)) return `<span class="ic p" aria-hidden="true"><b>${esc(ch)}</b></span><span class="lb" aria-hidden="true"></span>`;
     const i = k++;
-    return `<span class="ic"><b>${esc(ch)}</b><i>${esc((L.p[i] || "").replace(/[,，]$/, ""))}</i><em>${esc((L.g[i] || "").replace(/[,，]$/, ""))}</em></span>`;
+    return `<span class="ic" data-part="${esc(ch)}" role="button" tabindex="0"><b>${esc(ch)}</b><i>${esc((L.p[i] || "").replace(/[,，]$/, ""))}</i><em>${esc((L.g[i] || "").replace(/[,，]$/, ""))}</em></span>`;
   }).join("");
   return `<div class="il big fc-il${k > 4 ? " long" : ""}" lang="zh-Hans">${cols}</div>`;
 }
@@ -143,6 +143,7 @@ function doneSum() {
 function renderCard(q) {
   renderSetup(q);
   const e = prac.card, box = $("card");
+  box.dataset.zh = e ? e.zh : "";
   $("studyDeck").textContent = `${deckTitle(prac.src)} · ${DIRS[prac.dir]}`;
   if (!e && prac.src === "saved" && !q.total) {
     box.innerHTML = `<p class="fc-tag">My chengyu is empty</p><p>Tap <b>☆ Save</b> on any chengyu in Explore Chengyu or on its page, and it shows up here.</p>
@@ -167,7 +168,7 @@ function renderCard(q) {
     // say the English once: the meaning when it only adds to the short English, otherwise both
     const more = meanDiffers(e) && !m.toLowerCase().startsWith(en.replace(/[.:;]\s*$/, "").toLowerCase()) ? m : "";
     const lead = meanDiffers(e) && !more ? m : en;
-    html += (prac.dir === "en" ? `<p class="fc-en q">${esc(en)}</p>` : "") + `<a class="fc-link" href="${esc(pageUrl(e.zh))}"${EXT} aria-label="Open the page for ${esc(e.zh)}">${il(e)}</a>` +
+    html += (prac.dir === "en" ? `<p class="fc-en q">${esc(en)}</p>` : "") + il(e) + `<p class="pp-tip">Tap a character to see its parts.</p>` +
       `<div class="fc-ans">${prac.dir === "en" ? "" : `<p class="fc-en">${esc(lead)}</p>`}${more ? `<p class="fc-mean">${esc(more)}</p>` : ""}
       <div class="tools">${window.CYX ? CYX.tools(e.zh, e.py) : ""}<a class="lk" href="${esc(pageUrl(e.zh))}"${EXT}>Full entry ›</a></div>
     </div>

@@ -35,7 +35,7 @@ def il_block(e):
         p = L["p"][k] if k < len(L["p"]) else ""
         g = L["g"][k] if k < len(L["g"]) else ""
         k += 1
-        cols.append(f'<a class="ic" href="/chengyu/?q={quote(ch)}" title="Every chengyu with {e_(ch)}"><b>{e_(ch)}</b>'
+        cols.append(f'<a class="ic" href="/chengyu/?q={quote(ch)}" data-part="{e_(ch)}" title="See how {e_(ch)} is built"><b>{e_(ch)}</b>'
                     f'<i>{e_(p.rstrip(",，"))}</i><em>{e_(g.rstrip(",，"))}</em></a>')
     return f'<div class="il big{" long" if k > 4 else ""}" lang="zh-Hans">{"".join(cols)}</div>'
 
@@ -133,11 +133,12 @@ def page(e, data, books, prev_e, next_e, nav, footer, related):
 <body>
 {nav}
 <main>
- <article class="band one" lang="en">
+ <article class="band one" lang="en" data-zh="{e_(e["zh"])}">
   <div class="wrap">
    <p class="crumb"><a href="/chengyu/">‹ Explore Chengyu</a> · <a href="/chengyu/#mine">My chengyu</a> · <a href="/chengyu/cards/">Flash cards</a></p>
    <h1 class="sr">{e_(z)} ({e_(py)})</h1>
    {il_block(e)}
+   <p class="pp-tip">Tap a character to see the parts it is built from.</p>
    {tools(e)}
    <p class="en one-en">{e_(en)}</p>
    {f'<p class="mean">{e_(e["m"])}</p>' if mean_differs else ""}

@@ -113,3 +113,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Joel set the Explore Chengyu menu to three items: Find chengyu, Write chengyu, Chengyu flashcards. My chengyu left the menu and stays in the box at the top of Find chengyu and in the flash card decks.
 - New page `/chengyu/write/`: Write it set into the page, opening on the chengyu of the week, with This week, My chengyu and a search to pick another.
 
+## 2026-12-28: Character parts
+
+- Joel said yes to showing how characters are built, then "Make it live please".
+- Tap any character (the chengyu of the week, the lookup's word-by-word lines, every chengyu page, a flashcard's answer side, Write chengyu) to see its parts drawn in colour, what each part means, which part gives the meaning and which the sound where the data says so, and other chengyu with each part. Tappable characters have a dotted underline and a hint line.
+- Data: Make Me a Hanzi's dictionary (LGPL), cut to `chengyu/parts.json` by `tools/chengyu/parts.py`; credit on `/chengyu/credits/`.
+

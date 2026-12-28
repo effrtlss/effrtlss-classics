@@ -205,6 +205,59 @@ function writeIt(z, py, host) {
   show(0);
 }
 
+/* ------------------------------------------------ parts: how a character is built (Make Me a Hanzi's dictionary, nothing guessed) */
+let partsData = null;
+const loadParts = () => partsData || (partsData = fetch(BASE + "parts.json?v=1").then(r => r.json()));
+const SITE = document.documentElement.dataset.site || "";
+const pageOf = z => (SITE ? SITE + "/chengyu/" : BASE) + encodeURIComponent(z) + "/";
+const IDS = /[\u2ff0-\u2fff]/g;
+const pieces = k => [...k.replace(IDS, "")].filter(x => x !== "？");
+let pp = null;
+function closeParts() { if (!pp) return; pp.remove(); pp = null; if (!open || open.inline) document.documentElement.classList.remove("wr-open"); }
+function partsOf(c, from) {
+  closeParts();
+  const here = (from && from.closest("[data-zh]") && from.closest("[data-zh]").dataset.zh) || document.documentElement.dataset.zh || "";
+  pp = document.createElement("div");
+  pp.className = "wr cyparts"; pp.setAttribute("role", "dialog"); pp.setAttribute("aria-modal", "true"); pp.setAttribute("aria-label", `How ${c} is built`);
+  pp.innerHTML = `<div class="wr-box"><div class="wr-top"><p class="wr-h">How ${esc(c)} is built</p><button type="button" class="wr-x" aria-label="Close">×</button></div><div class="pp-body"><p class="wr-msg">Loading…</p></div></div>`;
+  pp.addEventListener("click", ev => { if (ev.target === pp || ev.target.closest(".wr-x")) closeParts(); });
+  document.body.appendChild(pp); document.documentElement.classList.add("wr-open");
+  pp.querySelector(".wr-x").focus();
+  const me = pp;
+  Promise.all([loadParts(), strokeData(c).catch(() => null)]).then(([P, g]) => {
+    if (pp !== me) return;
+    const r = P.c[c], body = me.querySelector(".pp-body");
+    if (!r) { body.innerHTML = `<p class="wr-msg">There are no parts on record for ${esc(c)} yet.</p>`; return; }
+    const ks = r.k || [], m = r.m || [], et = r.e || {};
+    // the character, each part in its own colour
+    const glyph = g ? `<svg class="pp-glyph" viewBox="0 0 1024 1024" aria-hidden="true"><g transform="translate(0,900) scale(1,-1)">${g.strokes.map((d, i) => `<path class="${m[i] >= 0 && ks.length ? "pc" + Math.min(m[i], 2) : "pcx"}" d="${d}"/>`).join("")}</g></svg>` : `<p class="pp-big" lang="zh-Hans">${esc(c)}</p>`;
+    const role = k => et.t === "pictophonetic" ? (et.s && pieces(k).includes(et.s) ? "meaning" : et.f && pieces(k).includes(et.f) ? "sound" : "") : "";
+    const partRow = (k, i) => {
+      const ps = pieces(k); if (!ps.length) return "";
+      const info = ps.map(x => P.k[x] || {});
+      return `<li class="pc${Math.min(i, 2)}"><b lang="zh-Hans">${esc(ps.join(""))}</b><span>${ps.map((x, j) => `${info[j].p ? `<i>${esc(info[j].p.split(", ")[0])}</i> ` : ""}${esc(info[j].d || "")}`).filter(t => t.trim()).join(" · ") || "&nbsp;"}</span>${role(k) ? `<small>gives the ${role(k)}</small>` : ""}</li>`;
+    };
+    let h = `<div class="pp-top">${glyph}<div><p class="pp-c"><b lang="zh-Hans">${esc(c)}</b> <i>${esc(r.p)}</i></p><p class="pp-d">${esc(r.d)}</p></div></div>`;
+    if (ks.length) {
+      h += `<p class="pp-eq" lang="zh-Hans">${ks.map((k, i) => `<span class="pc${Math.min(i, 2)}">${esc(pieces(k).join("") || "?")}</span>`).join(" + ")} = <b>${esc(c)}</b></p><ul class="pp-parts">${ks.map(partRow).join("")}</ul>`;
+    } else h += `<p class="pp-note">${esc(c)} is a single form. Make Me a Hanzi does not split it into parts.</p>`;
+    if (et.t === "pictophonetic" && (et.s || et.f)) h += `<p class="pp-note">${et.s ? `<b lang="zh-Hans">${esc(et.s)}</b>${et.h ? ` (${esc(et.h)})` : ""} gives the meaning` : ""}${et.s && et.f ? " and " : ""}${et.f ? `<b lang="zh-Hans">${esc(et.f)}</b> gives the sound` : ""}.</p>`;
+    else if (et.h) h += `<p class="pp-note">${et.t === "pictographic" ? "A picture" : "Built from ideas"}: ${esc(et.h.replace(/\u00a0/g, " "))}.</p>`;
+    // other chengyu on the site with each part
+    const seen = new Set([here]);
+    const more = ks.flatMap(pieces).filter((x, i, a) => a.indexOf(x) === i).map(x => {
+      const list = (P.x[x] || []).filter(z => !seen.has(z));
+      if (!list.length) return "";
+      return `<div class="pp-more"><p><b lang="zh-Hans">${esc(x)}</b> is also in</p><p class="pp-chips">${list.slice(0, 10).map(z => `<a href="${esc(pageOf(z))}" lang="zh-Hans">${[...z].map(ch => (P.c[ch] && (P.c[ch].k || []).some(k => pieces(k).includes(x))) ? `<b>${esc(ch)}</b>` : esc(ch)).join("")}</a>`).join("")}${list.length > 10 ? `<span>and ${list.length - 10} more</span>` : ""}</p></div>`;
+    }).join("");
+    h += more;
+    h += `<p class="pp-foot"><a href="${esc((SITE ? SITE + "/chengyu/" : BASE) + "?q=" + encodeURIComponent(c))}">Every chengyu with ${esc(c)} ›</a></p>
+      <p class="wr-credit">Parts and notes from <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a> (<a href="${esc(BASE)}parts/LGPL" target="_blank" rel="noopener">LGPL</a>).</p>`;
+    body.innerHTML = h;
+  }).catch(() => { if (pp === me) me.querySelector(".pp-body").innerHTML = `<p class="wr-msg">The parts could not load just now.</p>`; });
+}
+addEventListener("keydown", ev => { if (ev.key === "Escape" && pp) closeParts(); if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches && ev.target.matches("span[data-part]")) { ev.preventDefault(); partsOf(ev.target.dataset.part, ev.target); } });
+
 /* ------------------------------------------------ the shared buttons */
 function tools(z, py, opts = {}) {
   const s = slug(z);
@@ -219,6 +272,7 @@ document.addEventListener("click", ev => {
   const w = t.closest("[data-write]"); if (w) { ev.preventDefault(); ev.stopPropagation(); writeIt(w.dataset.write, w.dataset.py); return; }
   const v = t.closest("[data-save]"); if (v) { ev.preventDefault(); ev.stopPropagation(); toggleSave(v.dataset.save); return; }
   const k = t.closest("[data-skritter]"); if (k) { ev.preventDefault(); copySkritter(); return; }
+  const pt = t.closest("[data-part]"); if (pt) { ev.preventDefault(); ev.stopPropagation(); partsOf(pt.dataset.part, pt); return; }
 }, true);
 
 /* ------------------------------------------------ toast (pages that have none get one) */
@@ -230,6 +284,6 @@ function toast(m, ms = 2400) {
 
 const paintAll = () => document.querySelectorAll("[data-save]").forEach(paintSave);
 addEventListener("storage", ev => { if (ev.key === SKEY) { try { saved = JSON.parse(ev.newValue || "[]"); } catch { saved = []; } paintAll(); dispatchEvent(new CustomEvent("cy-saved")); } });
-window.CYX = {tools, slug, saved: () => saved.slice(), isSaved, toggleSave, copySkritter, writeIt, base: BASE, canSave: () => canSave, toast, paintAll};
+window.CYX = {partsOf, tools, slug, saved: () => saved.slice(), isSaved, toggleSave, copySkritter, writeIt, base: BASE, canSave: () => canSave, toast, paintAll};
 if (document.readyState !== "loading") paintAll(); else document.addEventListener("DOMContentLoaded", paintAll);
 })();

@@ -18,6 +18,7 @@ Updated December 28, 2026.
 | Chengyu tools: Listen, Write it, Save | every chengyu page, the lookup and the weekly chengyu | `chengyu/cyx.js`, `chengyu/audio/`, `chengyu/strokes/`, `chengyu/vendor/` | See "Chengyu voice, strokes and flash cards" below |
 | Chengyu flash cards | `/chengyu/cards/` | `chengyu/cards/index.html`, `chengyu/cards/cards.js`, `chengyu/chengyu.json` | Hand-edited. Progress is kept in each visitor's browser. |
 | Write chengyu | `/chengyu/write/` | `chengyu/write/index.html`, `chengyu/write/write.js` | Hand-edited. Opens on the chengyu of the week; `?c=<characters>` opens another. Its calendar block is a copy of the one in `chengyu/cy.js`: change both together. |
+| Character parts | tap a character on a chengyu page, a flashcard answer or Write chengyu | `chengyu/parts.json` (with `chengyu/parts/LGPL`), drawn by `chengyu/cyx.js` | `tools/chengyu/parts.py`, from Make Me a Hanzi's `dictionary.txt` (see below) |
 | Chengyu credits | `/chengyu/credits/` | `chengyu/credits/index.html` | Hand-edited; linked from the one-line chengyu footer. |
 | Search engines | `sitemap.xml`, `robots.txt`, `llms.txt` | Hand-edited; the chengyu pages are added to `sitemap.xml` by the chengyu build | |
 | Explore Mohican | mohican.effrtlss.one | A separate repository, `effrtlss/explore-mahican-site` | Its own repository |
@@ -74,4 +75,10 @@ When the audio, strokes or scripts change, raise the `?v=` number on `cyx.js`, `
 Site menu: "Explore Chengyu" is a dropdown with three items, in Joel's words: Find chengyu (`/chengyu/`), Write chengyu (`/chengyu/write/`) and Chengyu flashcards (`/chengyu/cards/`). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html`, `chengyu/cards/index.html`, `chengyu/credits/index.html` and `chengyu/write/index.html`; the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
 
 "My chengyu" is the visitor's saved list. It is not in the menu: it shows in a box at the top of Find chengyu (also at `/chengyu/#mine`), as the "My chengyu" flash card deck, and as choices on Write chengyu.
+
+To redo the character parts (after adding chengyu), download `dictionary.txt` from Make Me a Hanzi (github.com/skishore/makemeahanzi) into a scratch folder and run:
+
+    python3 tools/chengyu/parts.py <scratch>/dictionary.txt chengyu/parts.json
+
+It keeps only what the file gives for each character in the chengyu (pinyin, definition, first-level parts, which strokes belong to which part, radical, etymology note) and lists, for each part, the chengyu with a character built from it. The data is under the GNU LGPL; keep `chengyu/parts/LGPL` beside it. 骍 has no entry.
 

@@ -69,12 +69,12 @@ const BASE = window.CYX ? CYX.base : "/chengyu/";
 let week = null, cur = null;
 function head(e, label) {
   $("#wHead").innerHTML = `<p class="wp-label">${esc(label)}</p>
-    <p class="wp-zh" lang="zh-Hans">${esc(e.zh)}</p><p class="wp-py">${esc(e.py)}</p><p class="wp-en">${esc(e.en || e.m)}</p>
+    <p class="wp-zh" lang="zh-Hans">${[...e.zh].map(c => HAN.test(c) ? `<button type="button" data-part="${esc(c)}" aria-label="See how ${esc(c)} is built">${esc(c)}</button>` : esc(c)).join("")}</p><p class="wp-py">${esc(e.py)}</p><p class="wp-en">${esc(e.en || e.m)}</p><p class="pp-tip">Tap a character to see its parts.</p>
     <div class="tools">${window.CYX ? CYX.tools(e.zh, e.py, {write: false}) : ""}<a class="lk" href="${esc(BASE + encodeURIComponent([...e.zh].filter(c => HAN.test(c)).join("")) + "/")}">Full entry ›</a></div>`;
 }
 function load(z, label, scroll) {
   const e = BY.get(z); if (!e) return;
-  cur = z; head(e, label);
+  cur = z; head(e, label); $("#wHead").dataset.zh = z;
   CYX.writeIt(e.zh, e.py, $("#wWriter"));
   drawChips();
   if (scroll) $("#wHead").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});

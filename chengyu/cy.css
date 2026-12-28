@@ -317,4 +317,44 @@ b,strong{font-weight:600}
 .wp-hit{display:grid;gap:2px;width:100%;text-align:left;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
 .wp-hit b{font-family:var(--zh);font-size:22px}
 .wp-hit span{font-size:15px;color:var(--mute)}
+/* parts panel: how a character is built */
+.pp-tip{margin:6px 0 0;font-size:13px;color:var(--mute);text-align:inherit}
+.fc-ans~.pp-tip,.fc-card .pp-tip{text-align:center}
+[data-part]{cursor:pointer}
+.wp-zh button{font:inherit;color:inherit;background:none;border:0;padding:0 .02em;cursor:pointer;border-radius:8px}
+.wp-zh button:hover,.wp-zh button:focus-visible{color:var(--ver)}
+.pp-top{display:flex;align-items:center;gap:16px;margin:4px 0 10px}
+.pp-glyph{width:112px;height:112px;flex:none;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.pp-big{width:112px;height:112px;flex:none;margin:0;display:grid;place-items:center;font-family:var(--zh);font-size:80px;border:1px solid var(--line);border-radius:12px}
+.pp-c{margin:0;font-size:18px}
+.pp-c b{font-family:var(--zh);font-size:30px;font-weight:700;margin-right:4px}
+.pp-c i{color:var(--mute)}
+.pp-d{margin:2px 0 0;font-size:15px;color:var(--mute);line-height:1.4}
+.pc0{color:var(--ver);fill:var(--ver)}
+.pc1{color:var(--teal);fill:var(--teal)}
+.pc2{color:var(--ink);fill:var(--ink)}
+.pcx{fill:var(--mute);opacity:.55}
+.pp-eq{margin:6px 0 10px;font-family:var(--zh);font-size:26px;text-align:center;color:var(--mute)}
+.pp-eq span{font-weight:700}
+.pp-eq b{color:var(--ink)}
+.pp-parts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.pp-parts li{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.pp-parts li b{grid-row:span 2;font-family:var(--zh);font-size:26px;font-weight:700}
+.pp-parts li span{color:var(--ink);font-size:15px;line-height:1.35}
+.pp-parts li i{color:var(--mute)}
+.pp-parts li small{font-size:13px;color:inherit;font-family:var(--disp);letter-spacing:.06em;text-transform:uppercase}
+.pp-note{margin:12px 0 0;font-size:15px;line-height:1.45}
+.pp-note b{font-family:var(--zh)}
+.pp-more{margin:14px 0 0}
+.pp-more>p:first-child{margin:0 0 6px;font-size:14px;color:var(--mute)}
+.pp-more>p:first-child b{font-family:var(--zh);font-size:17px;color:var(--ink)}
+.pp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.pp-chips a{padding:5px 10px;border:1px solid var(--line);border-radius:999px;font-family:var(--zh);font-size:17px;color:var(--mute);text-decoration:none;background:var(--paper)}
+.pp-chips a b{color:var(--ver);font-weight:700}
+.pp-chips span{font-size:13px;color:var(--mute);align-self:center}
+.pp-foot{margin:14px 0 0;text-align:center}
+/* a tappable character shows a quiet dotted line, so it reads as something to tap */
+[data-part] b{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,var(--ver) 55%,transparent);text-decoration-thickness:2px;text-underline-offset:.14em}
+.wp-zh button{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,var(--ver) 55%,transparent);text-decoration-thickness:2px;text-underline-offset:.14em}
+.wk .pp-tip{margin:8px 0 0}
 
