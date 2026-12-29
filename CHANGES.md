@@ -126,3 +126,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Pinyin answers with tone-mark buttons, fair grading for spoken tones and flagged second readings; Hint flashes the chengyu on every card; optional "Type the pinyin" on the answer side; ✕ End with a count and a wrap-up; one status line on the answer side.
 - Copy for Skritter moved off the flash cards page into the My chengyu box (Joel: "Move it").
 
+## 2026-12-29: Webtoons
+
+- Joel's chapter 1 webtoon package (Zhuangzi Vol. I, "Free and Unfettered Roaming", 17 AI-painted panels) went live at `/webtoons/` with a hub listing the seven Inner Chapters. Joel: "Put it live" after three preview rounds.
+- The webtoon reads the book in order, one chapter per episode. Speech and captions use the wording of his Vol. I translation and its names (Huizi, Great Toon, summer cicada, stinktree, spirit person, Mount Gu-ye, Village of Not-Even-Anything).
+- Preview fixes before going live: "Unabridged" and tech labels removed, panel codes removed, lines that covered faces or key art moved into caption strips above or below the picture.
+- Menu: "Webtoons" added after "Reading room" on every page (also in `chengyu/index.html`, which the chengyu build copies the menu from). Both pages added to `sitemap.xml`.
+
