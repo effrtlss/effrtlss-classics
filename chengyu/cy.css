@@ -456,3 +456,4 @@ a.lnk{display:inline-flex;align-items:center}
 .fc-res small{font-size:12px;color:var(--mute);text-decoration:none}
 .lnk.q{font-size:15px;color:var(--mute);margin-left:4px}
 .lnk.q:hover{color:var(--ver)}
+@media(max-width:860px){.fc-card .il.big .ic em{hyphens:none;overflow-wrap:normal;word-break:normal;font-size:min(3.2vw,15px)}}
