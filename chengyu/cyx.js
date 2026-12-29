@@ -51,7 +51,7 @@ function play(b) {
   playing = s; mark(true);
   au.addEventListener("ended", done);
   au.addEventListener("error", () => { done(); toast("The recording could not play just now"); });
-  au.play().catch(() => { done(); });
+  const pr = au.play(); if (pr && pr.catch) pr.catch(() => { done(); });
 }
 function mark(on) { document.querySelectorAll("[data-say]").forEach(b => { if (b.dataset.say === playing) b.classList.toggle("on", on); }); }
 function done() { mark(false); playing = null; }
@@ -284,6 +284,8 @@ function toast(m, ms = 2400) {
 
 const paintAll = () => document.querySelectorAll("[data-save]").forEach(paintSave);
 addEventListener("storage", ev => { if (ev.key === SKEY) { try { saved = JSON.parse(ev.newValue || "[]"); } catch { saved = []; } paintAll(); dispatchEvent(new CustomEvent("cy-saved")); } });
-window.CYX = {partsOf, tools, slug, saved: () => saved.slice(), isSaved, toggleSave, copySkritter, writeIt, base: BASE, canSave: () => canSave, toast, paintAll};
+// for the flash cards: read a chengyu aloud without a button, and the pieces of the writer
+const sayNow = s => { if (playing === s) return; play({dataset: {say: s}}); };
+window.CYX = {partsOf, tools, slug, saved: () => saved.slice(), isSaved, toggleSave, copySkritter, writeIt, base: BASE, canSave: () => canSave, toast, paintAll, sayNow, hw: {load: loadHW, data: strokeData, css}};
 if (document.readyState !== "loading") paintAll(); else document.addEventListener("DOMContentLoaded", paintAll);
 })();

@@ -410,12 +410,12 @@ function drawMine() {
   const n = CYX.saved().filter(z => BY.has(z)).length;
   el.innerHTML = `<p class="mine-h"><b>My chengyu</b> <span>${n ? `${n} saved` : "Tap ☆ Save on any chengyu to keep it here. Your list stays on this device."}</span></p>
     <p class="mine-acts"><a class="lk solid" href="${esc(CARDS)}${n ? "#saved" : ""}">Flash cards</a>` +
-    (n ? `<button type="button" class="lk" data-mine="show">Show my list</button><button type="button" class="lk" data-skritter>Copy for Skritter</button>` : "") + `</p>`;
+    (n ? `<button type="button" class="lk" data-mine="show">Show my list</button><button type="button" class="lnk q" data-skritter>Copy for Skritter</button>` : "") + `</p>`;
 }
 function showMine() {
   const list = CYX.saved().map(z => BY.get(z)).filter(Boolean);
   $("#out").innerHTML = list.length ? `<section class="grp"><h3>My chengyu<small>${list.length}</small></h3><ol class="list">${list.map(e => row(e, "", "s:")).join("")}</ol>
-    <p class="acts"><a class="lk solid" href="${esc(CARDS)}#saved">Study them as flash cards</a><button type="button" class="lk" data-skritter>Copy for Skritter</button></p>
+    <p class="acts"><a class="lk solid" href="${esc(CARDS)}#saved">Study them as flash cards</a><button type="button" class="lnk q" data-skritter>Copy for Skritter</button></p>
     <p class="note">Tap ★ Saved on a chengyu to take it off the list. Copy for Skritter copies the list, one per line, to paste into a Skritter custom list.</p></section>`
     : `<p class="note">My chengyu is empty. Tap ☆ Save on any chengyu to add it.</p>`;
 }

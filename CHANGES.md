@@ -119,3 +119,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Tap any character (the chengyu of the week, the lookup's word-by-word lines, every chengyu page, a flashcard's answer side, Write chengyu) to see its parts drawn in colour, what each part means, which part gives the meaning and which the sound where the data says so, and other chengyu with each part. Tappable characters have a dotted underline and a hint line.
 - Data: Make Me a Hanzi's dictionary (LGPL), cut to `chengyu/parts.json` by `tools/chengyu/parts.py`; credit on `/chengyu/credits/`.
 
+## 2026-12-28/29: Flash cards, Review and Test
+
+- Built with Joel round by round on his phone, then "Fix pinyin, then live".
+- Review (flip) and Test (answer first: show characters, English, pinyin or Jenny's voice; answer by writing or pinyin, picked right under the Test tile). One-tap Start that remembers the setup; Change setup for the rest, including two-button grading, the voice on reveal and Save my progress / Restore.
+- Pinyin answers with tone-mark buttons, fair grading for spoken tones and flagged second readings; Hint flashes the chengyu on every card; optional "Type the pinyin" on the answer side; ✕ End with a count and a wrap-up; one status line on the answer side.
+- Copy for Skritter moved off the flash cards page into the My chengyu box (Joel: "Move it").
+
