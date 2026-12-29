@@ -802,3 +802,9 @@ a { color: inherit; }
 @media (max-width: 560px) {
   .panel img { height: auto; }
 }
+/* Chengyu links to Explore Chengyu */
+a.cy-link { color: var(--teal); text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+a.cy-link:hover, a.cy-link:focus-visible { color: var(--crimson); }
+.cy-hint { font-size: 0.95rem; font-style: italic; color: var(--ink-muted); margin: -0.2rem 0 0.9rem; }
+.cy-hint a { color: var(--teal); }
+

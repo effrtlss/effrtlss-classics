@@ -133,3 +133,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Preview fixes before going live: "Unabridged" and tech labels removed, panel codes removed, lines that covered faces or key art moved into caption strips above or below the picture.
 - Menu: "Webtoons" added after "Reading room" on every page (also in `chengyu/index.html`, which the chengyu build copies the menu from). Both pages added to `sitemap.xml`.
 
+## 2026-12-29: Webtoon links
+
+- Joel: "Add those links".
+- Chapter 1 appendix: the six chengyu from the book link to their Explore Chengyu pages, with a one-line hint. The five companion phrases have no chengyu page and stay unlinked.
+- Reading room: Unpolished Jade Vol. I's page has a "Read it as a webtoon" button (chapter 1). The list of webtoon links is `WEBTOON` in `reading-room/rr.js`; add a book there when its webtoon goes live.
+
