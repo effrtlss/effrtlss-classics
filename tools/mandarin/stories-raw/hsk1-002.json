@@ -1,0 +1,568 @@
+{
+ "id": "hsk1-002",
+ "lang": "zh-Hans",
+ "zh": "我的新工作",
+ "en": "My New Job",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Work & Modern Adulting",
+ "genre": "Work life",
+ "minutes": 2,
+ "summary": "Zhang Daming describes his first weeks at a company in Beijing: the morning ride, lunch with an old classmate, a busy afternoon, and a surprise on the evening TV.",
+ "exceptions": [
+  "张大明",
+  "北京"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My name is Zhang Daming, and I'm twenty-five this year.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "叫",
+     "jiào",
+     "be called"
+    ],
+    [
+     "张大明",
+     "Zhāng Dàmíng",
+     "Zhang Daming (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "二十五",
+     "èrshíwǔ",
+     "twenty-five"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I work at a company in Beijing.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing (a name)"
+    ],
+    [
+     "的",
+     "de",
+     "'s, of"
+    ],
+    [
+     "一家",
+     "yī jiā",
+     "a (company)"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company",
+     1
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Monday to Friday, at eight in the morning, I ride to the office.",
+   "t": [
+    [
+     "星期一",
+     "xīngqīyī",
+     "Monday"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning",
+     1
+    ],
+    [
+     "八点",
+     "bā diǎn",
+     "eight o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "坐车",
+     "zuò chē",
+     "ride (in a car or bus)"
+    ],
+    [
+     "去",
+     "qù",
+     "go to"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My classmate works here too, and at noon we eat at a restaurant.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "my"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "同学",
+     "tóngxué",
+     "classmate",
+     1
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "在",
+     "zài",
+     "at"
+    ],
+    [
+     "这里",
+     "zhèlǐ",
+     "here"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "中午",
+     "zhōngwǔ",
+     "noon",
+     1
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "在",
+     "zài",
+     "at"
+    ],
+    [
+     "饭店",
+     "fàndiàn",
+     "restaurant"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "eat a meal"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "In the afternoon I'm very busy, and I drank a lot of tea.",
+   "t": [
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "忙",
+     "máng",
+     "busy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "喝",
+     "hē",
+     "drink"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a completed action)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "多",
+     "duō",
+     "much"
+    ],
+    [
+     "茶",
+     "chá",
+     "tea"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "In the evening I went home and turned on the TV.",
+   "t": [
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "开",
+     "kāi",
+     "turn on"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "电视",
+     "diànshì",
+     "TV",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Our company was on TV, and so was I!",
+   "t": [
+    [
+     "电视",
+     "diànshì",
+     "TV",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "our"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is"
+    ],
+    [
+     "我",
+     "wǒ",
+     "me"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "公司": {
+   "py": "gōngsī",
+   "en": "company",
+   "hsk": "2",
+   "lit": [
+    [
+     "公",
+     "public"
+    ],
+    [
+     "司",
+     "manage, run"
+    ]
+   ]
+  },
+  "工作": {
+   "py": "gōngzuò",
+   "en": "to work; a job",
+   "hsk": "1",
+   "lit": [
+    [
+     "工",
+     "work, labour"
+    ],
+    [
+     "作",
+     "do, make"
+    ]
+   ]
+  },
+  "早上": {
+   "py": "zǎoshang",
+   "en": "morning",
+   "hsk": "1",
+   "lit": [
+    [
+     "早",
+     "early"
+    ],
+    [
+     "上",
+     "upper part (of the day)"
+    ]
+   ]
+  },
+  "同学": {
+   "py": "tóngxué",
+   "en": "classmate",
+   "hsk": "1",
+   "lit": [
+    [
+     "同",
+     "same, together"
+    ],
+    [
+     "学",
+     "study"
+    ]
+   ]
+  },
+  "中午": {
+   "py": "zhōngwǔ",
+   "en": "noon",
+   "hsk": "1",
+   "lit": [
+    [
+     "中",
+     "middle"
+    ],
+    [
+     "午",
+     "noon (the 7th of the 12 old hours)"
+    ]
+   ]
+  },
+  "电视": {
+   "py": "diànshì",
+   "en": "television, TV",
+   "hsk": "1",
+   "lit": [
+    [
+     "电",
+     "electric"
+    ],
+    [
+     "视",
+     "look at, see"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "How old is Zhang Daming?",
+   "a": [
+    "Twenty-two",
+    "Twenty-five",
+    "Thirty-five"
+   ],
+   "ok": 1,
+   "why": "今年二十五岁。"
+  },
+  {
+   "type": "detail",
+   "q": "Where does he work?",
+   "a": [
+    "At a school in Shanghai",
+    "At a hospital",
+    "At a company in Beijing"
+   ],
+   "ok": 2,
+   "why": "我在北京的一家公司工作。"
+  },
+  {
+   "type": "detail",
+   "q": "Who does he have lunch with?",
+   "a": [
+    "His classmate",
+    "His mother",
+    "His boss"
+   ],
+   "ok": 0,
+   "why": "中午我们在饭店吃饭。"
+  },
+  {
+   "type": "detail",
+   "q": "What time does he go to work?",
+   "a": [
+    "Seven o'clock",
+    "Eight o'clock",
+    "Nine o'clock"
+   ],
+   "ok": 1,
+   "why": "早上八点，我坐车去公司。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did he drink a lot of tea?",
+   "a": [
+    "He was very busy",
+    "He was cold",
+    "He did not like coffee"
+   ],
+   "ok": 0,
+   "why": "下午我很忙，喝了很多茶。"
+  },
+  {
+   "type": "vocab",
+   "q": "公司 means…",
+   "a": [
+    "company",
+    "classmate",
+    "coffee"
+   ],
+   "ok": 0,
+   "why": "我在北京的一家公司工作。"
+  },
+  {
+   "type": "inference",
+   "q": "What did he see on TV?",
+   "a": [
+    "His company, and himself",
+    "A movie",
+    "His classmate's house"
+   ],
+   "ok": 0,
+   "why": "电视上有我们的公司，也有我！"
+  }
+ ],
+ "surprise": "His company is on the evening TV, and so is he."
+}

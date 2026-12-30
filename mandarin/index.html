@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-cy="./" data-rd="./" data-strokes="strokes/" data-site="https://effrtlss.one" data-cards="cards/index.html" data-list="Word Bank">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>effrtlss / mandarin · effrtlss ONE</title>
+<meta name="description" content="Free Chinese graded stories for Starter and HSK 1, checked word by word against the HSK 3.0 lists, with a dictionary of every HSK 3.0 word and the 1,200 characters the HSK asks you to write by hand.">
+<link rel="canonical" href="https://effrtlss.one/mandarin/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="effrtlss ONE">
+<meta property="og:title" content="effrtlss / mandarin · effrtlss ONE">
+<meta property="og:description" content="Free Chinese graded stories, a dictionary of every HSK 3.0 word, and the HSK's handwriting characters to write from memory.">
+<meta property="og:url" content="https://effrtlss.one/mandarin/">
+<meta property="og:image" content="https://effrtlss.one/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="claude:search" content="An interactive Chinese graded reader, effrtlss / mandarin: short Starter and HSK 1 stories checked word by word against the HSK 3.0 lists, plus a dictionary of every HSK 3.0 word, on ivory paper with an Oswald wordmark. Pinyin sits above each word and an English line under each sentence, the device voice reads every sentence and word, and a panel shows each word's meaning and the parts of its characters. Includes a comprehension quiz, a story word list and a word bank that feeds flash cards.">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="cy.css?v=1">
+<link rel="stylesheet" href="reader.css?v=1">
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <p class="crumbs"><a class="home" href="https://effrtlss.one/">effrtlss ONE</a><span>›</span><a class="home" href="#">Library</a></p>
+  <div class="mark"><h1 id="wm">effrtlss<span>/</span>mandarin</h1><span class="hsk" id="lvl">Starter to HSK 1</span></div>
+  <p class="sub">Editorial graded reading with character radicals, literal breakdowns &amp; sentence audio</p>
+  <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+ </div>
+</header>
+
+<div class="rbar" id="bar" hidden>
+ <div class="wrap">
+  <nav class="backrow" aria-label="Sections"><a class="backlib" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Library</a><a class="backlib" href="#dict">Dictionary</a><a class="backlib" href="#write">Write</a></nav>
+  <div class="rseg" role="group" aria-label="How to read">
+   <button type="button" data-mode="li" aria-pressed="false">Listening Only</button><button type="button" data-mode="zh" aria-pressed="false">Character Only</button><button type="button" data-mode="py" aria-pressed="false">Guided Pinyin</button><button type="button" data-mode="bi" aria-pressed="true">Bilingual</button>
+  </div>
+  <div class="row2">
+   <button type="button" class="tg" id="tg-py" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Pinyin <span class="st">On</span></button>
+   <button type="button" class="tg" id="tg-gl" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Gloss <span class="st">On</span></button>
+  </div>
+  <div class="player">
+   <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
+   <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
+   <span class="pos">Story <span id="pos">0 / 8</span></span>
+   <span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller characters">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Character size"><button type="button" class="lnk" id="zs+" aria-label="Larger characters">A+</button></span>
+   <button type="button" class="rate" id="rate" aria-label="Reading speed" aria-expanded="false" aria-controls="speeds">1.0x</button>
+  </div>
+  <div class="speeds" id="speeds" role="group" aria-label="Reading speed" hidden><span>Speed</span><button type="button" data-rate="0" aria-label="Word by word, slowest">Word by word</button><button type="button" data-rate="0.25" aria-label="Quarter speed" class="q25">¼x</button><button type="button" data-rate="0.5" aria-label="Half speed">½x</button><button type="button" data-rate="0.75" aria-label="Three-quarter speed">¾x</button><button type="button" data-rate="1" aria-label="Normal speed">1x</button><button type="button" data-rate="2" aria-label="Double speed">2x</button></div>
+ </div>
+</div>
+
+<main class="wrap">
+ <nav class="tabs" id="tabs" aria-label="Sections"><a href="#" data-tab="lib">Library</a><a href="#dict" data-tab="dict">Dictionary</a><a href="#write" data-tab="write">Write</a></nav>
+
+ <section id="lib" aria-labelledby="lib-h">
+  <div class="libhead"><div><p class="eyebrow">Library</p><h2 id="lib-h" class="libh">Graded stories</h2></div><span class="libn" id="libn"></span></div>
+  <label class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.6 10.8l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input id="q" type="search" placeholder="Search characters, pinyin or English" aria-label="Search the stories" autocomplete="off"></label>
+  <div class="ftools"><button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="facets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filter<b id="fcount"></b></button><label class="sort">Sort <select id="sort"><option value="level">By level</option><option value="title">By title</option><option value="short">Shortest first</option></select></label></div>
+  <div id="facets" class="facets" hidden></div>
+  <p class="miles" id="miles" aria-label="Your progress"></p>
+  <p class="listnote">Every word in every story is on its level's HSK 3.0 word list, checked word by word.</p>
+  <ul class="shelf" id="shelf"></ul>
+ </section>
+
+ <section id="dict" hidden aria-labelledby="dict-h">
+  <div class="libhead"><div><p class="eyebrow">Dictionary</p><h2 id="dict-h" class="libh">Look up a word</h2></div><span class="libn" id="dn"></span></div>
+  <label class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.6 10.8l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input id="dq" type="search" placeholder="Characters, pinyin (ni hao, nǐhǎo, ni3hao3) or English" aria-label="Search the dictionary" autocomplete="off" autocapitalize="off"></label>
+  <div class="frow dchiprow" id="dchips" role="group" aria-label="Which words"></div>
+  <div id="dsub"></div>
+  <ul class="dres" id="dres"><li class="empty">Loading the dictionary…</li></ul>
+  <p class="dmore"><button type="button" class="fbtn" id="dmore" hidden>Show more</button></p>
+ </section>
+
+
+ <section id="write" hidden aria-labelledby="write-h">
+  <div class="libhead"><div><p class="eyebrow">Write</p><h2 id="write-h" class="libh">From memory</h2></div><span class="libn" id="wn"></span></div>
+  <p class="wintro" id="wintro"></p>
+  <div class="frow" id="wchips" role="group" aria-label="What to write"></div>
+  <div class="wprog" id="wprog" aria-live="polite"></div>
+  <div class="wcard" id="wcard"></div>
+  <details class="wall" id="wall"><summary id="wall-h">All the characters</summary><div class="wtiles" id="wtiles"></div></details>
+ </section>
+
+ <div id="rd" hidden>
+ <article class="story" id="story"><p class="hint">Loading the story…</p></article>
+
+ <section class="rbox" aria-labelledby="q-h">
+  <div class="qhead"><div><p class="eyebrow">Check understanding</p><h3 id="q-h">Comprehension Quiz</h3></div>
+  <div class="score"><span>Score: <b id="score">0</b> / <b id="of">4</b></span><button type="button" class="lnk" id="qreset">Reset</button></div></div>
+  <div class="qmodes" role="group" aria-label="Quiz length"><button type="button" class="chip" data-qm="std" aria-pressed="true">Standard · 3 questions</button><button type="button" class="chip" data-qm="full" id="qfull" aria-pressed="false">Full Run</button><span class="peekn" id="peekn"></span></div>
+  <div class="ladder" id="ladder"></div>
+  <div id="quiz"></div>
+ </section>
+
+ <section class="rbox" aria-labelledby="l-h">
+  <div class="qhead"><div><p class="eyebrow k">Story lexicon</p><h3 id="l-h" style="font:500 14px var(--serif);color:var(--mute)"><b id="lexn" style="color:var(--ink)">12</b> annotated words</h3></div>
+  <button type="button" class="lnk pillb" id="onlysaved" aria-pressed="false">Saved (0)</button></div>
+  <ul class="lex" id="lex"></ul>
+ </section>
+
+ </div>
+
+ <p class="rcredits">Read aloud by your device's own Chinese voice. Meanings from <a href="https://www.mdbg.net/chinese/dictionary?page=cedict" target="_blank" rel="noopener">CC-CEDICT</a> (CC BY-SA); levels from the HSK 3.0 syllabus (2025). Overall frequency from the <a href="https://shiberu.app/chinese-frequency-list" target="_blank" rel="noopener">Shiberu Chinese (Mandarin) Word Frequency List 2026</a> by Shiberu (CC BY-SA 4.0), which also ranks the Starter list. Written frequency from Chinese Wikipedia counts (<a href="https://github.com/Wattsy2020/hanzi-frequency" target="_blank" rel="noopener">hanzi-frequency</a>, CC0); spoken frequency from film and TV subtitles (<a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">FrequencyWords</a>, from OpenSubtitles, CC BY-SA 4.0). Parts that Make Me a Hanzi leaves unnamed are filled from the <a href="https://github.com/cjkvi/cjkvi-ids" target="_blank" rel="noopener">CHISE IDS data</a> (GPLv2) and our own notes. Example sentences written for effrtlss. The must-write characters are the handwriting list (书写字) of the HSK 3.0 exam syllabus, November 2025. Character parts from <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a> (<a href="parts/LGPL.txt" target="_blank" rel="noopener">LGPL</a>); stroke order by <a href="https://hanziwriter.org/" target="_blank" rel="noopener">Hanzi Writer</a> (MIT) with Make Me a Hanzi data (<a href="strokes/ARPHICPL.TXT" target="_blank" rel="noopener">Arphic Public License</a>). <a href="credits/">Sources, credits and licences</a>.</p>
+</main>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Word Inspector">
+ <div class="sh-box"><div class="sh-top"><p id="sh-h">Word Inspector</p><button type="button" class="wr-x" id="sh-x" aria-label="Close">×</button></div><div id="sh-body"></div></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="nowbar" id="nowbar" hidden role="region" aria-label="Playing">
+ <button type="button" class="nb-pp" id="nb-pp"></button>
+ <span class="nb-t" id="nb-t" aria-live="polite"></span>
+ <button type="button" class="nb-x" id="nb-x" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<script src="cyx.js?v=1"></script>
+<script src="reader.js?v=1"></script>
+</body>
+</html>

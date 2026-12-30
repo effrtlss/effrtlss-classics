@@ -1,0 +1,577 @@
+{
+ "id": "hsk1-007",
+ "lang": "zh-Hans",
+ "zh": "学汉语",
+ "en": "Learning Chinese",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Travel & Culture",
+ "genre": "Travel & Culture",
+ "minutes": 2,
+ "summary": "David, fifty, loves China and Chinese characters, and studies Chinese every weekday with a teacher whose characters are beautiful.",
+ "surprise": "His Chinese teacher is ten years old: she is his daughter.",
+ "exceptions": [
+  "大卫"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My name is David, and I'm fifty this year.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "be called"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "五十",
+     "p": "wǔ shí",
+     "d": "wǔshí",
+     "g": "fifty"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I like China, and I like Chinese characters.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "中国",
+     "p": "Zhōng guó",
+     "d": "Zhōngguó",
+     "g": "China"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "汉字",
+     "p": "Hàn zì",
+     "d": "Hànzì",
+     "g": "Chinese characters",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "From Monday to Friday, I study Chinese.",
+   "t": [
+    {
+     "z": "星期一",
+     "p": "xīng qī yī",
+     "d": "xīngqīyí",
+     "g": "Monday"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to, until"
+    },
+    {
+     "z": "星期五",
+     "p": "xīng qī wǔ",
+     "d": "xīngqīwǔ",
+     "g": "Friday"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "学习",
+     "p": "xué xí",
+     "d": "xuéxí",
+     "g": "to learn",
+     "k": 1
+    },
+    {
+     "z": "汉语",
+     "p": "Hàn yǔ",
+     "d": "Hànyǔ",
+     "g": "Chinese (language)",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The characters my teacher writes are beautiful.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "汉字",
+     "p": "Hàn zì",
+     "d": "Hànzì",
+     "g": "Chinese characters",
+     "k": 1
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very much"
+    },
+    {
+     "z": "好看",
+     "p": "hǎo kàn",
+     "d": "hǎokàn",
+     "g": "good-looking",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She says: \"Your Chinese is very good!\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "汉语",
+     "p": "Hàn yǔ",
+     "d": "Hànyǔ",
+     "g": "Chinese (language)",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "good"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "I say: \"Thank you, teacher!\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you",
+     "k": 1
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "My teacher is ten years old: she is my daughter!",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "十",
+     "p": "shí",
+     "d": "shí",
+     "g": "ten"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "女儿",
+     "p": "nǚ ér",
+     "d": "nǚ'ér",
+     "g": "daughter"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "汉字": {
+   "py": "Hànzì",
+   "en": "Chinese character(s)",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ],
+   "p": "Hàn zì",
+   "hsk": "1"
+  },
+  "学习": {
+   "py": "xuéxí",
+   "en": "to learn",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "习",
+     "to study, to practice"
+    ]
+   ],
+   "p": "xué xí",
+   "hsk": "1"
+  },
+  "汉语": {
+   "py": "Hànyǔ",
+   "en": "Chinese (language)",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "语",
+     "words, language"
+    ]
+   ],
+   "p": "Hàn yǔ",
+   "hsk": "1"
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "en": "teacher",
+   "lit": [
+    [
+     "老",
+     "old, aged"
+    ],
+    [
+     "师",
+     "teacher, professional, master"
+    ]
+   ],
+   "p": "lǎo shī",
+   "hsk": "1"
+  },
+  "好看": {
+   "py": "hǎokàn",
+   "en": "good-looking, beautiful",
+   "lit": [
+    [
+     "好",
+     "good, excellent, fine"
+    ],
+    [
+     "看",
+     "to look, to see"
+    ]
+   ],
+   "p": "hǎo kàn",
+   "hsk": "1"
+  },
+  "谢谢": {
+   "py": "xièxie",
+   "en": "to thank",
+   "lit": [
+    [
+     "谢",
+     "to thank"
+    ],
+    [
+     "谢",
+     "to thank"
+    ]
+   ],
+   "p": "xiè xie",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "How old is David?",
+   "a": [
+    "Fifty",
+    "Fifteen",
+    "Ten"
+   ],
+   "ok": 0,
+   "why": "今年五十岁。"
+  },
+  {
+   "type": "detail",
+   "q": "What does David like?",
+   "a": [
+    "China and Chinese characters",
+    "Cats",
+    "Movies"
+   ],
+   "ok": 0,
+   "why": "我喜欢中国，也喜欢汉字。"
+  },
+  {
+   "type": "detail",
+   "q": "When does he study?",
+   "a": [
+    "Monday to Friday",
+    "Only Sunday",
+    "Every evening"
+   ],
+   "ok": 0,
+   "why": "星期一到星期五，我都学习汉语。"
+  },
+  {
+   "type": "detail",
+   "q": "What is special about the teacher's characters?",
+   "a": [
+    "They are beautiful",
+    "They are very big",
+    "They are old"
+   ],
+   "ok": 0,
+   "why": "我的老师写的汉字非常好看。"
+  },
+  {
+   "type": "inference",
+   "q": "Who is the teacher?",
+   "a": [
+    "David's daughter",
+    "David's friend",
+    "A university teacher"
+   ],
+   "ok": 0,
+   "why": "她是我的女儿！"
+  },
+  {
+   "type": "inference",
+   "q": "What does the teacher think of David's Chinese?",
+   "a": [
+    "It's very good",
+    "It's bad",
+    "It's slow"
+   ],
+   "ok": 0,
+   "why": "你的汉语很好！"
+  },
+  {
+   "type": "vocab",
+   "q": "汉字 means…",
+   "a": [
+    "Chinese characters",
+    "Chinese food",
+    "China"
+   ],
+   "ok": 0,
+   "why": "也喜欢汉字。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}

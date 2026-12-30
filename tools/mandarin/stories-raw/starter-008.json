@@ -1,0 +1,584 @@
+{
+ "id": "starter-008",
+ "lang": "zh-Hans",
+ "zh": "一个电话",
+ "en": "A Phone Call",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 1,
+ "summary": "Daming gets a call from a stranger looking for someone called Xiao Wang. He has no idea who that is, until he looks at the phone.",
+ "surprise": "Daming has picked up Xiao Wang's phone by mistake.",
+ "exceptions": [
+  "大明",
+  "小王"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today at three, someone called me.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "三点",
+     "sān diǎn",
+     "three o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have, there is"
+    ],
+    [
+     "人",
+     "rén",
+     "person"
+    ],
+    [
+     "给",
+     "gěi",
+     "give; to, for"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "来",
+     "lái",
+     "come (here: make)"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "phone call; phone",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"Is this Xiao Wang?\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"No, this is Daming.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "大明",
+     "Dàmíng",
+     "Daming (a name)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "He asked: \"Then do you know Xiao Wang?\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "那",
+     "nà",
+     "then, in that case"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "know (someone)",
+     1
+    ],
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"No, I don't. Who are you?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "know (someone)",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who",
+     1
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"I'm Xiao Wang's teacher. I've been looking for him all day.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "一",
+     "yī",
+     "one"
+    ],
+    [
+     "天",
+     "tiān",
+     "day"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I took a look at the phone: it wasn't my phone, it was Xiao Wang's!",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look, see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "一下",
+     "yīxià",
+     "a moment, a little"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "："
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "电话": {
+   "py": "diànhuà",
+   "en": "phone call; telephone",
+   "lit": [
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "话",
+     "talk, speech"
+    ]
+   ]
+  },
+  "认识": {
+   "py": "rènshi",
+   "en": "to know (someone)",
+   "lit": [
+    [
+     "认",
+     "to know, to recognize, to understand"
+    ],
+    [
+     "识",
+     "knowledge"
+    ]
+   ]
+  },
+  "谁": {
+   "py": "shéi",
+   "en": "who",
+   "lit": [
+    [
+     "谁",
+     "who? whom? whose? anyone?"
+    ]
+   ]
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "en": "teacher",
+   "lit": [
+    [
+     "老",
+     "old, aged"
+    ],
+    [
+     "师",
+     "teacher, professional, master"
+    ]
+   ]
+  },
+  "找": {
+   "py": "zhǎo",
+   "en": "to look for",
+   "lit": [
+    [
+     "找",
+     "to search for, to look for, to find"
+    ]
+   ]
+  },
+  "手机": {
+   "py": "shǒujī",
+   "en": "cell phone",
+   "lit": [
+    [
+     "手",
+     "hand"
+    ],
+    [
+     "机",
+     "desk"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "When did the call come?",
+   "a": [
+    "At three o'clock",
+    "At ten o'clock",
+    "At two o'clock"
+   ],
+   "ok": 0,
+   "why": "今天三点，有人给我来电话。"
+  },
+  {
+   "type": "detail",
+   "q": "Who was the caller looking for?",
+   "a": [
+    "Xiao Wang",
+    "Daming",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "是小王吗？"
+  },
+  {
+   "type": "detail",
+   "q": "Who is the caller?",
+   "a": [
+    "Xiao Wang's teacher",
+    "Daming's friend",
+    "Xiao Wang's son"
+   ],
+   "ok": 0,
+   "why": "我是小王的老师。"
+  },
+  {
+   "type": "detail",
+   "q": "How long had the caller been looking?",
+   "a": [
+    "All day",
+    "Ten minutes",
+    "Two days"
+   ],
+   "ok": 0,
+   "why": "我找了他一天了。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did the call come to Daming?",
+   "a": [
+    "He had Xiao Wang's phone",
+    "He knew the teacher",
+    "He was Xiao Wang"
+   ],
+   "ok": 0,
+   "why": "这不是我的手机，是小王的！"
+  },
+  {
+   "type": "inference",
+   "q": "Does Daming know Xiao Wang?",
+   "a": [
+    "No",
+    "Yes, very well",
+    "He is Xiao Wang"
+   ],
+   "ok": 0,
+   "why": "我说：“不认识。”"
+  },
+  {
+   "type": "vocab",
+   "q": "认识 means…",
+   "a": [
+    "to know (someone)",
+    "to look for",
+    "to call"
+   ],
+   "ok": 0,
+   "why": "你认识小王吗？"
+  }
+ ]
+}

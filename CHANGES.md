@@ -139,3 +139,13 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Chapter 1 appendix: the six chengyu from the book link to their Explore Chengyu pages, with a one-line hint. The five companion phrases have no chengyu page and stay unlinked.
 - Reading room: Unpolished Jade Vol. I's page has a "Read it as a webtoon" button (chapter 1). The list of webtoon links is `WEBTOON` in `reading-room/rr.js`; add a book there when its webtoon goes live.
 
+## 2026-12-30: effrtlss / mandarin
+
+- Joel: "How about we go live." The Chinese graded reader, built and previewed with him round by round (Dec 29–30), is now at `/mandarin/`.
+- 20 stories (10 Starter, 10 HSK 1), every word checked against the HSK 3.0 lists (syllabus of November 2025). The Starter list is the 170 most common HSK 1 words by the Shiberu frequency list. The rainy-night placeholder story stays out.
+- Dictionary of every HSK 3.0 word: all readings and meanings (CC-CEDICT), the real HSK level, how each character is built, frequency (Overall from Shiberu, Written from Chinese Wikipedia, Spoken from film subtitles), our example sentences.
+- Read & write: the syllabus's 1,200 handwriting characters by level, tagged in the dictionary, and a Write tab to write them from memory (exam-style sentences for HSK 1–2 and HSK 3; a word from the list for HSK 4 to 7–9 for now). Word Bank: Write them from memory, and a pen on each saved word.
+- `/mandarin/credits/` lists every source and licence. Our adapted data is shared alike: dict, detail and freq files under CC BY-SA 4.0, `parts.json` under GPLv2 (it carries CHISE IDS data); licence texts in `mandarin/licenses/`.
+- Menu: "Mandarin readers" dropdown added after Explore Chengyu on every page that has the site menu (also `chengyu/index.html`, which the chengyu build copies). `/mandarin/` and its credits added to `sitemap.xml`; a line in `llms.txt`.
+- Build tools and our source files in `tools/mandarin/` (see its README).
+

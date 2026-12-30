@@ -1,0 +1,540 @@
+{
+ "id": "starter-004",
+ "lang": "zh-Hans",
+ "zh": "谁的书",
+ "en": "Whose Book?",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 1,
+ "summary": "A student finds a book at school that nobody claims, and asks everyone whose it is, until the teacher walks in.",
+ "surprise": "The book is the teacher's, and she gives it to the student.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today at school I saw a book.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看到",
+     "kàndào",
+     "see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "一本",
+     "yī běn",
+     "a (book)"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "This book isn't mine.",
+   "t": [
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "本",
+     "běn",
+     "(measure word for books)"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I asked everyone: \"Whose book is this?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Everyone said: \"We don't know.\"",
+   "t": [
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, the teacher came in.",
+   "t": [
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "time, moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The teacher said: \"This book is mine.\"",
+   "t": [
+    [
+     "老师",
+     "lǎoshī",
+     "teacher",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "本",
+     "běn",
+     "(measure word for books)"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "She looked at me and said: \"Now it's yours!\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "看",
+     "kàn",
+     "look, see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look, see"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "now",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "学校": {
+   "py": "xuéxiào",
+   "en": "school",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "校",
+     "school"
+    ]
+   ]
+  },
+  "书": {
+   "py": "shū",
+   "en": "book",
+   "lit": [
+    [
+     "书",
+     "book, letter, document"
+    ]
+   ]
+  },
+  "谁": {
+   "py": "shéi",
+   "en": "who",
+   "lit": [
+    [
+     "谁",
+     "who? whom? whose? anyone?"
+    ]
+   ]
+  },
+  "知道": {
+   "py": "zhīdào",
+   "en": "to know",
+   "lit": [
+    [
+     "知",
+     "to know, to perceive, to comprehend"
+    ],
+    [
+     "道",
+     "method, way"
+    ]
+   ]
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "en": "teacher",
+   "lit": [
+    [
+     "老",
+     "old, aged"
+    ],
+    [
+     "师",
+     "teacher, professional, master"
+    ]
+   ]
+  },
+  "现在": {
+   "py": "xiànzài",
+   "en": "now",
+   "lit": [
+    [
+     "现",
+     "to appear, to manifest"
+    ],
+    [
+     "在",
+     "at, in, on"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Where did the narrator find the book?",
+   "a": [
+    "At school",
+    "At home",
+    "On a bus"
+   ],
+   "ok": 0,
+   "why": "今天在学校，我看到了一本书。"
+  },
+  {
+   "type": "detail",
+   "q": "Whose book is it?",
+   "a": [
+    "The narrator's",
+    "The teacher's",
+    "A friend's"
+   ],
+   "ok": 1,
+   "why": "这本书是我的。"
+  },
+  {
+   "type": "detail",
+   "q": "What did everyone say?",
+   "a": [
+    "They didn't know",
+    "It was theirs",
+    "It was old"
+   ],
+   "ok": 0,
+   "why": "大家都说：“不知道。”"
+  },
+  {
+   "type": "detail",
+   "q": "Who came in?",
+   "a": [
+    "The teacher",
+    "Mom",
+    "A friend"
+   ],
+   "ok": 0,
+   "why": "这时候，老师来了。"
+  },
+  {
+   "type": "inference",
+   "q": "What does the teacher do with the book?",
+   "a": [
+    "Gives it to the narrator",
+    "Takes it home",
+    "Puts it away"
+   ],
+   "ok": 0,
+   "why": "现在，它是你的了！"
+  },
+  {
+   "type": "inference",
+   "q": "How did the narrator try to find the owner?",
+   "a": [
+    "By asking everyone",
+    "By writing a note",
+    "By calling home"
+   ],
+   "ok": 0,
+   "why": "我问大家：“这是谁的书？”"
+  },
+  {
+   "type": "vocab",
+   "q": "谁 means…",
+   "a": [
+    "who",
+    "what",
+    "where"
+   ],
+   "ok": 0,
+   "why": "这是谁的书？"
+  },
+  {
+   "type": "vocab",
+   "q": "知道 means…",
+   "a": [
+    "to know",
+    "to look",
+    "to say"
+   ],
+   "ok": 0,
+   "why": "大家都说：“不知道。”"
+  }
+ ]
+}

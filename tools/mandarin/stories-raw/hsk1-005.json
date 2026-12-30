@@ -1,0 +1,524 @@
+{
+ "id": "hsk1-005",
+ "lang": "zh-Hans",
+ "zh": "买水果",
+ "en": "Buying Fruit",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 2,
+ "summary": "Apples are cheap at the supermarket, so a mom buys nine, plus milk and bread, and drives home pleased with herself.",
+ "surprise": "Her daughter bought apples today too, and the table is covered in them.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "In the afternoon I went to the supermarket to buy fruit.",
+   "t": [
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "水果",
+     "shuǐguǒ",
+     "fruit",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The apples at the supermarket were cheap: ten yuan for three.",
+   "t": [
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "cheap",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "十块",
+     "shí kuài",
+     "ten yuan"
+    ],
+    [
+     "钱",
+     "qián",
+     "money"
+    ],
+    [
+     "三个",
+     "sān gè",
+     "three (of them)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I bought nine apples, and milk and bread too.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "九个",
+     "jiǔ gè",
+     "nine (of them)"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "also; still"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "牛奶",
+     "niúnǎi",
+     "milk"
+    ],
+    [
+     "和",
+     "hé",
+     "(joining two nouns) and"
+    ],
+    [
+     "面包",
+     "miànbāo",
+     "bread"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I had a lot of things, so I drove home.",
+   "t": [
+    [
+     "东西",
+     "dōngxi",
+     "thing, stuff"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "多",
+     "duō",
+     "much, many"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "开车",
+     "kāichē",
+     "drive",
+     1
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "When I got home, my daughter said: \"Mom, look!\"",
+   "t": [
+    [
+     "回到家",
+     "huí dào jiā",
+     "got home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "看",
+     "kàn",
+     "look, see"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "There were lots of apples on the table.",
+   "t": [
+    [
+     "桌子",
+     "zhuōzi",
+     "table",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have; there is"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "多",
+     "duō",
+     "much, many"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My daughter said: \"I bought apples today too!\"",
+   "t": [
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "超市": {
+   "py": "chāoshì",
+   "en": "supermarket (abbr. for 超级市场)",
+   "lit": [
+    [
+     "超",
+     "to jump over, to leap over"
+    ],
+    [
+     "市",
+     "city, town"
+    ]
+   ]
+  },
+  "水果": {
+   "py": "shuǐguǒ",
+   "en": "fruit",
+   "lit": [
+    [
+     "水",
+     "water, liquid, lotion, juice"
+    ],
+    [
+     "果",
+     "fruit, nut"
+    ]
+   ]
+  },
+  "苹果": {
+   "py": "píngguǒ",
+   "en": "apple",
+   "lit": [
+    [
+     "苹",
+     "apple"
+    ],
+    [
+     "果",
+     "fruit, nut"
+    ]
+   ]
+  },
+  "便宜": {
+   "py": "piányi",
+   "en": "cheap",
+   "lit": [
+    [
+     "便",
+     "easy, convenient"
+    ],
+    [
+     "宜",
+     "fitting, proper, right"
+    ]
+   ]
+  },
+  "开车": {
+   "py": "kāichē",
+   "en": "to drive",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ]
+  },
+  "桌子": {
+   "py": "zhuōzi",
+   "en": "table",
+   "lit": [
+    [
+     "桌",
+     "table, stand, desk, counter"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Where did the mom go?",
+   "a": [
+    "The supermarket",
+    "The hospital",
+    "School"
+   ],
+   "ok": 0,
+   "why": "下午我去超市买水果。"
+  },
+  {
+   "type": "detail",
+   "q": "How much were the apples?",
+   "a": [
+    "Ten yuan for three",
+    "Three yuan each",
+    "Ten yuan each"
+   ],
+   "ok": 0,
+   "why": "十块钱三个。"
+  },
+  {
+   "type": "detail",
+   "q": "How many apples did she buy?",
+   "a": [
+    "Three",
+    "Nine",
+    "Ten"
+   ],
+   "ok": 1,
+   "why": "我买了九个苹果。"
+  },
+  {
+   "type": "detail",
+   "q": "How did she get home?",
+   "a": [
+    "She drove",
+    "By taxi",
+    "On foot"
+   ],
+   "ok": 0,
+   "why": "我开车回家。"
+  },
+  {
+   "type": "inference",
+   "q": "Why are there so many apples now?",
+   "a": [
+    "Her daughter bought apples too",
+    "A friend brought some",
+    "The shop sent them"
+   ],
+   "ok": 0,
+   "why": "我今天也买了苹果！"
+  },
+  {
+   "type": "inference",
+   "q": "Why did she buy so many apples?",
+   "a": [
+    "They were cheap",
+    "Her daughter asked",
+    "They were on the table"
+   ],
+   "ok": 0,
+   "why": "超市的苹果很便宜。"
+  },
+  {
+   "type": "vocab",
+   "q": "便宜 means…",
+   "a": [
+    "cheap",
+    "expensive",
+    "tasty"
+   ],
+   "ok": 0,
+   "why": "超市的苹果很便宜。"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "_about": "effrtlss fixes to Make Me a Hanzi where it leaves a part unnamed (？). k: the parts, same slots as Make Me a Hanzi so the colours still match; [] = drawn as one form. h: our note. t: pictographic or ideographic.",
+ "不": {
+  "k": [],
+  "t": "pictographic",
+  "h": "An old drawing, often read as a bird flying up toward the sky 一; borrowed for the sound of 'not'"
+ },
+ "也": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "习": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 習: wings 羽 beating over and over, a young bird practising flight"
+ },
+ "书": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 書: a hand holding a brush 聿 above 曰, words being written"
+ },
+ "五": {
+  "k": [],
+  "t": "ideographic"
+ },
+ "先": {
+  "k": [
+   "止",
+   "儿"
+  ],
+  "h": "A foot 止, squeezed on top, stepping out ahead of a person 儿"
+ },
+ "友": {
+  "k": [
+   "又",
+   "又"
+  ],
+  "h": "Two hands 又 joined in friendship; the upper hand is squeezed into ナ"
+ },
+ "年": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Once grain 禾 carried by a person 人: one harvest, one year"
+ },
+ "有": {
+  "k": [
+   "又",
+   "月"
+  ],
+  "t": "ideographic",
+  "h": "A hand 又, squeezed into ナ, holding meat 月: to have"
+ },
+ "气": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Wisps of vapour rising"
+ },
+ "水": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "白": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "衣": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "那": {
+  "k": [
+   "冉",
+   "阝"
+  ],
+  "t": "pictophonetic",
+  "s": "阝",
+  "f": "冉",
+  "h": "a town 邑"
+ },
+ "雨": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "非": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "面": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "飞": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Simplified from 飛, a bird spreading its wings"
+ },
+ "万": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Simplified from 萬, once a drawing of a scorpion, borrowed for 'ten thousand'"
+ },
+ "乐": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 樂, a musical instrument: strings 幺 on a wooden 木 frame"
+ },
+ "介": {
+  "k": [
+   "人",
+   "八"
+  ],
+  "h": "A person 人 standing between two sides 八"
+ },
+ "右": {
+  "k": [
+   "又",
+   "口"
+  ],
+  "t": "ideographic",
+  "h": "The right hand 又, squeezed into ナ, helping the mouth 口"
+ },
+ "左": {
+  "k": [
+   "又",
+   "工"
+  ],
+  "t": "ideographic",
+  "h": "The left hand, squeezed into ナ, holding a tool 工"
+ },
+ "己": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "步": {
+  "k": [
+   "止",
+   "止"
+  ],
+  "h": "Two feet 止, the lower one turned around: one step after another"
+ },
+ "自": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "足": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "长": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 長, an old man with long hair and a cane"
+ },
+ "门": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Simplified from 門, a two-leaved gate"
+ },
+ "世": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "业": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 業"
+ },
+ "久": {
+  "k": [],
+  "t": "ideographic"
+ },
+ "乎": {
+  "k": [],
+  "t": "ideographic"
+ },
+ "伞": {
+  "k": [],
+  "t": "pictographic",
+  "h": "An open umbrella"
+ },
+ "力": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "北": {
+  "k": [
+   "人",
+   "匕"
+  ],
+  "h": "Two people back to back, the left one squeezed; borrowed for 'north'"
+ },
+ "发": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from both 發 (to send out) and 髮 (hair)"
+ },
+ "才": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "方": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "片": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "瓜": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "用": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "羊": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "耳": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "节": {
+  "k": [
+   "艹",
+   "卩"
+  ],
+  "h": "Simplified from 節: the joints 卩 of a plant"
+ },
+ "页": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "马": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "黄": {
+  "k": [],
+  "t": "pictographic"
+ },
+ "与": {
+  "k": [],
+  "t": "ideographic",
+  "h": "Simplified from 與: hands giving and taking"
+ },
+ "黑": {
+  "k": [],
+  "t": "ideographic",
+  "h": "A face or a window blackened by soot from the fire 灬 below"
+ },
+ "印": {
+  "k": [
+   "爪",
+   "卩"
+  ],
+  "t": "ideographic",
+  "h": "A hand 爪, squeezed and turned, pressing down on a kneeling person 卩: a seal pressed into clay"
+ },
+ "即": {
+  "k": [
+   "皀",
+   "卩"
+  ],
+  "t": "ideographic",
+  "h": "A person 卩 kneeling right at a bowl of food 皀: to go up close, at once"
+ },
+ "既": {
+  "k": [
+   "皀",
+   "旡"
+  ],
+  "t": "ideographic",
+  "h": "A person 旡 turning away from a bowl of food 皀: already finished"
+ },
+ "鬼": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A figure with a huge masked head: a ghost"
+ },
+ "鼠": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A rat, with its teeth at the top and claws and tail below"
+ },
+ "鼎": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A bronze cooking vessel on legs"
+ },
+ "之": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A foot setting out from a line: to go; later a grammar word"
+ },
+ "丝": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Simplified from 絲, two skeins of silk"
+ },
+ "亦": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A person with dots at the armpits; borrowed for 'also'"
+ },
+ "升": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A ladle for measuring grain; also to rise"
+ },
+ "乌": {
+  "k": [],
+  "t": "pictographic",
+  "h": "Simplified from 烏, a crow, drawn without the dot of an eye because it is all black"
+ },
+ "互": {
+  "k": [],
+  "t": "pictographic",
+  "h": "A spool or rack for winding rope, the two hooks fitting into each other: mutual"
+ },
+ "旅": {
+  "k": [
+   "方",
+   "𠂉氏"
+  ],
+  "t": "ideographic",
+  "h": "A flag 㫃 with people gathered under it: a band of travelers"
+ }
+}

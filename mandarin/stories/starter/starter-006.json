@@ -1,0 +1,611 @@
+{
+ "id": "starter-006",
+ "lang": "zh-Hans",
+ "zh": "去中国",
+ "en": "Going to China",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Travel & Culture",
+ "genre": "Travel & Culture",
+ "minutes": 1,
+ "summary": "Anna, a university student, has studied Chinese for two years and finally gets to go to China in July. Her teacher asks where she wants to go.",
+ "surprise": "The teacher's family lives in Beijing, and Anna can stay with them.",
+ "exceptions": [
+  "安娜",
+  "北京"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My name is Anna, and I'm a university student.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "be called"
+    },
+    {
+     "z": "安娜",
+     "p": "Ān nà",
+     "d": "Ānnà",
+     "g": "Anna (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "大学",
+     "p": "dà xué",
+     "d": "dàxué",
+     "g": "university",
+     "k": 1
+    },
+    {
+     "z": "学生",
+     "p": "xué sheng",
+     "d": "xuésheng",
+     "g": "student",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I really want to go to China.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very much"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "中国",
+     "p": "Zhōng guó",
+     "d": "Zhōngguó",
+     "g": "China",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I've studied for two years at university.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "大学",
+     "p": "dà xué",
+     "d": "dàxué",
+     "g": "university",
+     "k": 1
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "study"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "两",
+     "p": "liǎng",
+     "d": "liǎng",
+     "g": "two"
+    },
+    {
+     "z": "年",
+     "p": "nián",
+     "d": "nián",
+     "g": "year(s)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "This July, I can finally go to China!",
+   "t": [
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year",
+     "k": 1
+    },
+    {
+     "z": "七月",
+     "p": "qī yuè",
+     "d": "qī yuè",
+     "g": "July"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can",
+     "k": 1
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "中国",
+     "p": "Zhōng guó",
+     "d": "Zhōngguó",
+     "g": "China",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "My teacher asked me: \"Where do you want to go?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "哪里",
+     "p": "nǎ lǐ",
+     "d": "nǎlǐ",
+     "g": "where"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "I said: \"I want to go to Beijing.\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "北京",
+     "p": "Běi jīng",
+     "d": "Běijīng",
+     "g": "Beijing (a place)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "My teacher said: \"Wonderful! My family is in Beijing. You can stay at our home.\"",
+   "t": [
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "太",
+     "p": "tài",
+     "d": "tài",
+     "g": "too, so"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "good"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "北京",
+     "p": "Běi jīng",
+     "d": "Běijīng",
+     "g": "Beijing (a place)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "可以",
+     "p": "kě yǐ",
+     "d": "kěyǐ",
+     "g": "can, may",
+     "k": 1
+    },
+    {
+     "z": "住",
+     "p": "zhù",
+     "d": "zhù",
+     "g": "live, stay"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "大学": {
+   "py": "dàxué",
+   "en": "university",
+   "lit": [
+    [
+     "大",
+     "big, great, vast, high, deep"
+    ],
+    [
+     "学",
+     "learning, knowledge, science"
+    ]
+   ],
+   "p": "dà xué",
+   "hsk": "1"
+  },
+  "学生": {
+   "py": "xuésheng",
+   "en": "student",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ],
+   "p": "xué sheng",
+   "hsk": "1"
+  },
+  "中国": {
+   "py": "Zhōngguó",
+   "en": "China",
+   "lit": [
+    [
+     "中",
+     "central"
+    ],
+    [
+     "国",
+     "country, nation, state"
+    ]
+   ],
+   "p": "Zhōng guó",
+   "hsk": "1"
+  },
+  "今年": {
+   "py": "jīnnián",
+   "en": "this year",
+   "lit": [
+    [
+     "今",
+     "modern, current"
+    ],
+    [
+     "年",
+     "year"
+    ]
+   ],
+   "p": "jīn nián",
+   "hsk": "1"
+  },
+  "能": {
+   "py": "néng",
+   "en": "can, be able to",
+   "lit": [
+    [
+     "能",
+     "can, may"
+    ]
+   ],
+   "p": "néng",
+   "hsk": "1"
+  },
+  "可以": {
+   "py": "kěyǐ",
+   "en": "can, may",
+   "lit": [
+    [
+     "可",
+     "may, can, -able"
+    ],
+    [
+     "以",
+     "according to"
+    ]
+   ],
+   "p": "kě yǐ",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What is Anna?",
+   "a": [
+    "A university student",
+    "A teacher",
+    "A doctor"
+   ],
+   "ok": 0,
+   "why": "我是大学学生。"
+  },
+  {
+   "type": "detail",
+   "q": "How long has she studied?",
+   "a": [
+    "Two years",
+    "Two months",
+    "Ten years"
+   ],
+   "ok": 0,
+   "why": "我在大学学了两年。"
+  },
+  {
+   "type": "detail",
+   "q": "When can she go to China?",
+   "a": [
+    "This July",
+    "Next year",
+    "Today"
+   ],
+   "ok": 0,
+   "why": "今年七月，我能去中国了！"
+  },
+  {
+   "type": "detail",
+   "q": "Where does she want to go?",
+   "a": [
+    "Beijing",
+    "Shanghai",
+    "Home"
+   ],
+   "ok": 0,
+   "why": "我想去北京。"
+  },
+  {
+   "type": "inference",
+   "q": "Where will Anna stay?",
+   "a": [
+    "At her teacher's family home",
+    "At a hotel",
+    "At a school"
+   ],
+   "ok": 0,
+   "why": "我家在北京，你可以住我家。"
+  },
+  {
+   "type": "inference",
+   "q": "How does the teacher feel about her plan?",
+   "a": [
+    "Very happy",
+    "Worried",
+    "Surprised and upset"
+   ],
+   "ok": 0,
+   "why": "太好了！"
+  },
+  {
+   "type": "vocab",
+   "q": "可以 means…",
+   "a": [
+    "can, may",
+    "to want",
+    "to know"
+   ],
+   "ok": 0,
+   "why": "你可以住我家。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}

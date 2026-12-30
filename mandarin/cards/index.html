@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-v="2" data-cy="../" data-strokes="strokes/" data-site="https://effrtlss.one" data-words="../words.json" data-dict="../data/dict.json" data-reader="../index.html" data-list="Word Bank">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chengyu flash cards · effrtlss ONE</title>
+<meta name="claude:search" content="Flash cards for the Chinese four-character idioms (chengyu) of the effrtlss classics, scheduled with FSRS, the spaced repetition method Anki uses. Pick a deck (every chengyu, your saved ones, a theme or a book) and a direction (characters to meaning, meaning to characters, or characters to pinyin), grade each card Again, Hard, Good or Easy, and see your stats and streak.">
+<meta name="description" content="Learn the chengyu of the effrtlss classics with flash cards that come back when you are about to forget them. Decks by theme, by book or from your saved chengyu, with Jenny's voice and stroke order.">
+<link rel="canonical" href="https://effrtlss.one/chengyu/cards/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="effrtlss ONE">
+<meta property="og:title" content="Chengyu flash cards · effrtlss ONE">
+<meta property="og:description" content="Flash cards for every chengyu in the effrtlss classics, scheduled with FSRS.">
+<meta property="og:url" content="https://effrtlss.one/chengyu/cards/">
+<meta property="og:image" content="https://effrtlss.one/og-image.jpg">
+<link rel="icon" href="https://effrtlss.one/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="https://effrtlss.one/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://effrtlss.one/apple-touch-icon.png">
+<meta name="theme-color" content="#f4efe6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../cy.css">
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="mark" href="https://effrtlss.one/" aria-label="effrtlss ONE, home">
+   <svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>
+   effrtlss ONE
+  </a>
+  <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="sitenav">Menu</button>
+  <nav aria-label="Pages" id="sitenav">
+   <details class="menu"><summary>Classics Collections</summary><div class="panel"><a href="https://effrtlss.one/#eastern-voices">Eastern Voices Collection</a><a href="https://effrtlss.one/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="https://effrtlss.one/#mohican-history">Native Voices Collection</a></div></details><a href="https://effrtlss.one/reading-room/">Reading room</a><a href="https://effrtlss.one/webtoons/">Webtoons</a><details class="menu cur"><summary>Explore Chengyu</summary><div class="panel"><a href="https://effrtlss.one/chengyu/">Find chengyu</a><a href="https://effrtlss.one/chengyu/write/">Write chengyu</a><a href="https://effrtlss.one/chengyu/cards/">Chengyu flashcards</a></div></details><details class="menu"><summary>Mandarin readers</summary><div class="panel"><a href="/mandarin/">Graded stories</a><a href="/mandarin/#dict">Dictionary</a><a href="/mandarin/#write">Write from memory</a></div></details><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a><details class="menu"><summary>About</summary><div class="panel"><a href="https://effrtlss.one/#made">How they’re made</a><a href="https://effrtlss.one/how-we-work/">How we work</a><a href="https://effrtlss.one/#about">About the imprint</a></div></details>
+  </nav>
+ </div>
+</header>
+
+
+<main>
+ <section class="band fc" aria-labelledby="fc-h">
+  <div class="wrap">
+   <p class="crumb"><a href="../index.html">‹ Back to the story</a></p>
+   <p id="loading" class="note">Loading the chengyu…</p>
+
+   <div id="v-cards">
+    <h1 id="fc-h" class="fc-h1">Flash cards</h1>
+    <p class="lede">Cards that come back just before you would forget them, scheduled with FSRS, the open memory method Anki uses.</p>
+    <div id="setup" hidden>
+     <div class="fc-mode" role="group" aria-label="How to study">
+      <button type="button" data-mode="review" aria-pressed="true"><b>Review</b><span>Flip the card, then say how well you knew it</span></button>
+      <button type="button" data-mode="test" aria-pressed="false"><b>Test</b><span>Answer first, by writing or pinyin. The card grades you</span></button>
+     </div>
+     <div class="fc-ansrow" id="ansRow" hidden>
+      <span>Answer by</span>
+      <div class="fc-pick" role="group" aria-label="Answer by">
+       <button type="button" data-ans="w" aria-pressed="true">Writing</button>
+       <button type="button" data-ans="p" aria-pressed="false">Pinyin</button>
+      </div>
+     </div>
+     <div class="fc-go">
+      <a class="lk ac solid big" id="start" href="#study">Start</a>
+      <p class="fc-sum" id="deckSum"></p>
+      <p class="fc-links"><button type="button" class="lnk" id="chg" aria-expanded="false" aria-controls="setupBox">Change setup</button><a class="lnk" href="#stats">Stats</a></p>
+     </div>
+     <div id="setupBox" class="fc-setup" hidden>
+      <div id="revBox">
+       <p class="fc-lbl">Which way</p>
+       <div class="fc-pick" role="group" aria-label="Which way">
+        <button type="button" data-dir="zh" aria-pressed="true">Characters → meaning</button>
+        <button type="button" data-dir="en" aria-pressed="false">Meaning → characters</button>
+        <button type="button" data-dir="py" aria-pressed="false">Characters → pinyin</button>
+       </div>
+      </div>
+      <div id="testBox" hidden>
+       <p class="fc-lbl">Show me</p>
+       <div class="fc-pick" role="group" aria-label="Show me">
+        <button type="button" data-show="zh" aria-pressed="false">Characters</button>
+        <button type="button" data-show="en" aria-pressed="true">English</button>
+        <button type="button" data-show="py" aria-pressed="false">Pinyin</button>
+        <button type="button" data-show="au" aria-pressed="false">Jenny’s voice</button>
+       </div>
+      </div>
+      <p class="fc-lbl">Deck</p>
+      <div class="fc-pick" role="group" aria-label="Deck">
+       <button type="button" data-seg="all" aria-pressed="true">Every chengyu</button>
+       <button type="button" data-seg="saved" aria-pressed="false">Word Bank</button>
+       <button type="button" data-seg="th" aria-pressed="false">A theme</button>
+       <button type="button" data-seg="bk" aria-pressed="false">A book</button>
+      </div>
+      <p id="deckRow" class="fc-row" hidden><label><span class="sr">Deck</span><select id="deckSel" class="fc-sel"></select></label></p>
+      <p id="newRow" class="fc-row"><label>New cards a day <select id="newDay" class="fc-sel small"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option></select></label></p>
+      <p class="fc-lbl">Grading</p>
+      <div class="fc-pick" role="group" aria-label="Grading buttons">
+       <button type="button" data-g2="0" aria-pressed="true">Again · Hard · Good · Easy</button>
+       <button type="button" data-g2="1" aria-pressed="false">Again · Good</button>
+      </div>
+      <p class="fc-row"><label class="fc-chk"><input type="checkbox" id="optSay"> Play Jenny’s voice when the answer shows</label></p>
+      <div class="fc-backup">
+       <p class="fc-lbl">Your progress</p>
+       <p id="saveNote"></p>
+       <p class="fc-acts"><button type="button" class="lk" id="saveFile">Save my progress</button><label class="lk">Restore<input type="file" id="loadFile" accept=".json,application/json" class="sr"></label></p>
+      </div>
+     </div>
+     <p class="note" id="pSum"></p>
+     <details class="fc-how">
+      <summary>How it works <span aria-hidden="true">›</span></summary>
+      <ul>
+       <li>Cards come back just before you would forget them.</li>
+       <li>Review lets you judge yourself. Test grades you, and you can change its grade.</li>
+       <li>Your progress lives on this device. Change setup can back it up.</li>
+      </ul>
+     </details>
+    </div>
+   </div>
+
+   <div id="v-study" hidden>
+    <div class="fc-top s"><button type="button" class="lnk fc-end" data-end>✕ End</button><span class="fc-count" id="studyCount"></span><span class="fc-deck" id="studyDeck"></span></div>
+    <div class="fc-card" id="card" aria-live="polite"></div>
+   </div>
+
+   <div id="v-stats" hidden>
+    <div class="fc-top"><a class="lk" href="#cards">‹ Decks</a><a class="lk ac" href="#study">Study</a></div>
+    <h1 class="fc-h1">Your stats</h1>
+    <div id="statsBody"></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 effrtlss™ global · Doing without doing.™ · <a class="credits-l" href="https://effrtlss.one/chengyu/credits/">Credits</a></span>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="../cyx.js"></script>
+<script src="cards.js"></script>
+<script>
+{
+const menus = [...document.querySelectorAll("nav details.menu")];
+document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+
+}
+</script>
+<script>
+{ // phones: one Menu button opens the site links
+const hdr = document.querySelector("header"), mb = document.getElementById("mbtn");
+if (hdr && mb) {
+ const set = on => { hdr.classList.toggle("open", on); mb.setAttribute("aria-expanded", on); mb.textContent = on ? "Close" : "Menu"; };
+ mb.addEventListener("click", () => set(!hdr.classList.contains("open")));
+ document.querySelectorAll("#sitenav a").forEach(a => a.addEventListener("click", () => set(false)));
+}
+}
+</script>
+</body>
+</html>

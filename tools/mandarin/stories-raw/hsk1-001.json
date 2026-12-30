@@ -1,0 +1,579 @@
+{
+ "id": "hsk1-001",
+ "lang": "zh-Hans",
+ "zh": "下雨了",
+ "en": "It's Raining",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday life",
+ "minutes": 2,
+ "summary": "On a cold afternoon, Li Ming waits out the rain in a restaurant with hot tea. A phone call brings a friend through the door, and she has news about the place.",
+ "exceptions": [
+  "李明",
+  "王小美"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "This afternoon the weather was very cold, and it started to rain.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "天气",
+     "tiānqì",
+     "weather",
+     1
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "冷",
+     "lěng",
+     "cold"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下雨",
+     "xiàyǔ",
+     "rain",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Li Ming was in a restaurant, drinking hot tea and reading.",
+   "t": [
+    [
+     "李明",
+     "Lǐ Míng",
+     "Li Ming (a name)"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "饭店",
+     "fàndiàn",
+     "restaurant",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "喝",
+     "hē",
+     "drink",
+     1
+    ],
+    [
+     "热茶",
+     "rè chá",
+     "hot tea"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看书",
+     "kànshū",
+     "read (a book)",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Wang Xiaomei called him: \"Where are you?\"",
+   "t": [
+    [
+     "王小美",
+     "Wáng Xiǎoměi",
+     "Wang Xiaomei (a name)"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "给",
+     "gěi",
+     "to"
+    ],
+    [
+     "他",
+     "tā",
+     "him"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "在",
+     "zài",
+     "be at"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Li Ming said: \"I'm at the restaurant over by the school.\"",
+   "t": [
+    [
+     "李明",
+     "Lǐ Míng",
+     "Li Ming (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "在",
+     "zài",
+     "am at"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "那边",
+     "nàbiān",
+     "over by"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "饭店",
+     "fàndiàn",
+     "restaurant",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Ten minutes later, Wang Xiaomei arrived by taxi.",
+   "t": [
+    [
+     "十",
+     "shí",
+     "ten"
+    ],
+    [
+     "分钟",
+     "fēnzhōng",
+     "minute"
+    ],
+    [
+     "后",
+     "hòu",
+     "after, later"
+    ],
+    [
+     "，"
+    ],
+    [
+     "王小美",
+     "Wáng Xiǎoměi",
+     "Wang Xiaomei (a name)"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ride, take"
+    ],
+    [
+     "出租车",
+     "chūzūchē",
+     "taxi",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The two of them drank tea and watched the rain.",
+   "t": [
+    [
+     "他们",
+     "tāmen",
+     "they"
+    ],
+    [
+     "两",
+     "liǎng",
+     "two"
+    ],
+    [
+     "个",
+     "gè",
+     "(measure word)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "喝茶",
+     "hē chá",
+     "drink tea"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看",
+     "kàn",
+     "watch"
+    ],
+    [
+     "下雨",
+     "xiàyǔ",
+     "rain",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Wang Xiaomei said: \"This restaurant is my family's. Today's tea is free!\"",
+   "t": [
+    [
+     "王小美",
+     "Wáng Xiǎoměi",
+     "Wang Xiaomei (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "饭店",
+     "fàndiàn",
+     "restaurant",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "my"
+    ],
+    [
+     "家",
+     "jiā",
+     "family"
+    ],
+    [
+     "的",
+     "de",
+     "(belongs to)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "茶",
+     "chá",
+     "tea"
+    ],
+    [
+     "不要",
+     "bùyào",
+     "not need"
+    ],
+    [
+     "钱",
+     "qián",
+     "money"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "天气": {
+   "py": "tiānqì",
+   "en": "weather",
+   "hsk": "1",
+   "lit": [
+    [
+     "天",
+     "sky, day"
+    ],
+    [
+     "气",
+     "air"
+    ]
+   ]
+  },
+  "下雨": {
+   "py": "xiàyǔ",
+   "en": "to rain",
+   "hsk": "1",
+   "lit": [
+    [
+     "下",
+     "come down, fall"
+    ],
+    [
+     "雨",
+     "rain"
+    ]
+   ]
+  },
+  "饭店": {
+   "py": "fàndiàn",
+   "en": "restaurant; hotel",
+   "hsk": "1",
+   "lit": [
+    [
+     "饭",
+     "meal, cooked rice"
+    ],
+    [
+     "店",
+     "shop"
+    ]
+   ]
+  },
+  "喝": {
+   "py": "hē",
+   "en": "to drink",
+   "hsk": "1",
+   "lit": [
+    [
+     "喝",
+     "drink (口 mouth gives the meaning)"
+    ]
+   ]
+  },
+  "看书": {
+   "py": "kànshū",
+   "en": "to read (a book)",
+   "hsk": "1",
+   "lit": [
+    [
+     "看",
+     "look at"
+    ],
+    [
+     "书",
+     "book"
+    ]
+   ]
+  },
+  "出租车": {
+   "py": "chūzūchē",
+   "en": "taxi",
+   "hsk": "1",
+   "lit": [
+    [
+     "出",
+     "out"
+    ],
+    [
+     "租",
+     "rent, hire"
+    ],
+    [
+     "车",
+     "vehicle"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Where was Li Ming?",
+   "a": [
+    "At home",
+    "In a restaurant",
+    "At school"
+   ],
+   "ok": 1,
+   "why": "李明在饭店里喝热茶。"
+  },
+  {
+   "type": "detail",
+   "q": "What was Li Ming drinking?",
+   "a": [
+    "Hot tea",
+    "Coffee",
+    "Water"
+   ],
+   "ok": 0,
+   "why": "李明在饭店里喝热茶。"
+  },
+  {
+   "type": "detail",
+   "q": "How did Wang Xiaomei get there?",
+   "a": [
+    "On foot",
+    "By taxi",
+    "By bus"
+   ],
+   "ok": 1,
+   "why": "王小美坐出租车来了。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did Wang Xiaomei call Li Ming?",
+   "a": [
+    "She wanted to know where he was",
+    "She wanted to buy a book",
+    "She was at school"
+   ],
+   "ok": 0,
+   "why": "“你在哪儿？”"
+  },
+  {
+   "type": "inference",
+   "q": "Where is the restaurant?",
+   "a": [
+    "Next to a hotel",
+    "Over by the school",
+    "Behind the station"
+   ],
+   "ok": 1,
+   "why": "我在学校那边的饭店。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 出租车 means…",
+   "a": [
+    "a taxi",
+    "a train",
+    "a plane"
+   ],
+   "ok": 0,
+   "why": "王小美坐出租车来了。"
+  },
+  {
+   "type": "vocab",
+   "q": "天气很冷 means…",
+   "a": [
+    "The tea is hot",
+    "The weather is cold",
+    "It is ten o'clock"
+   ],
+   "ok": 1,
+   "why": "今天下午，天气很冷。"
+  },
+  {
+   "type": "inference",
+   "q": "Why is the tea free today?",
+   "a": [
+    "The restaurant is Wang Xiaomei's family's",
+    "It is Li Ming's birthday",
+    "The tea is cold"
+   ],
+   "ok": 0,
+   "why": "这个饭店是我家的，今天的茶不要钱！"
+  }
+ ],
+ "surprise": "The restaurant belongs to Wang Xiaomei's family, so the tea is free."
+}

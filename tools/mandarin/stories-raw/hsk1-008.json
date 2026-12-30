@@ -1,0 +1,587 @@
+{
+ "id": "hsk1-008",
+ "lang": "zh-Hans",
+ "zh": "去北京",
+ "en": "Flying to Beijing",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Travel & Culture",
+ "genre": "Travel & Culture",
+ "minutes": 2,
+ "summary": "On a Sunday flight to Beijing for a new job, the narrator chats with the lady in the next seat about where they are going.",
+ "surprise": "She works at the same company, so they will see each other tomorrow.",
+ "exceptions": [
+  "北京"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Sunday morning, I flew to Beijing.",
+   "t": [
+    [
+     "星期天",
+     "xīngqītiān",
+     "Sunday",
+     1
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "坐",
+     "zuò",
+     "travel by"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane",
+     1
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing (a place)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I have a new job in Beijing.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing (a place)"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have; there is"
+    ],
+    [
+     "一个",
+     "yī gè",
+     "a, one"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job; work",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On the plane, there was a lady next to me.",
+   "t": [
+    [
+     "飞机上",
+     "fēijī shang",
+     "on the plane"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "边上",
+     "biān shang",
+     "next to"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have; there is"
+    ],
+    [
+     "一个",
+     "yī gè",
+     "a, one"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She asked me: \"What are you going to Beijing for?\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing (a place)"
+    ],
+    [
+     "做",
+     "zuò",
+     "do, be"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what?"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"I'm going to work at a new company. Tomorrow is my first day.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "一家",
+     "yī jiā",
+     "a (company)"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "office, company"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job; work",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "第一",
+     "dìyī",
+     "first"
+    ],
+    [
+     "天",
+     "tiān",
+     "day"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "She asked the company's name, and I told her.",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "office, company"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "name",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She said: \"I work at that company too! See you tomorrow!\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "那家",
+     "nà jiā",
+     "that (company)"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "office, company"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job; work",
+     1
+    ],
+    [
+     "！"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow",
+     1
+    ],
+    [
+     "见",
+     "jiàn",
+     "see (you)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "星期天": {
+   "py": "xīngqītiān",
+   "en": "Sunday",
+   "lit": [
+    [
+     "星",
+     "star, planet"
+    ],
+    [
+     "期",
+     "a period of time"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ]
+  },
+  "飞机": {
+   "py": "fēijī",
+   "en": "airplane",
+   "lit": [
+    [
+     "飞",
+     "to fly, to dart"
+    ],
+    [
+     "机",
+     "desk"
+    ]
+   ]
+  },
+  "工作": {
+   "py": "gōngzuò",
+   "en": "work",
+   "lit": [
+    [
+     "工",
+     "labor, work"
+    ],
+    [
+     "作",
+     "to make"
+    ]
+   ]
+  },
+  "女士": {
+   "py": "nǚshì",
+   "en": "lady, Ms.",
+   "lit": [
+    [
+     "女",
+     "woman, girl"
+    ],
+    [
+     "士",
+     "scholar, gentleman"
+    ]
+   ]
+  },
+  "名字": {
+   "py": "míngzi",
+   "en": "name",
+   "lit": [
+    [
+     "名",
+     "name"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ]
+  },
+  "明天": {
+   "py": "míngtiān",
+   "en": "tomorrow",
+   "lit": [
+    [
+     "明",
+     "bright, clear"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "When did the narrator fly?",
+   "a": [
+    "Sunday morning",
+    "Monday evening",
+    "Saturday night"
+   ],
+   "ok": 0,
+   "why": "星期天上午，我坐飞机去北京。"
+  },
+  {
+   "type": "detail",
+   "q": "Why is the narrator going to Beijing?",
+   "a": [
+    "For a new job",
+    "For school",
+    "To see family"
+   ],
+   "ok": 0,
+   "why": "我在北京有一个新工作。"
+  },
+  {
+   "type": "detail",
+   "q": "Who sat next to the narrator?",
+   "a": [
+    "A lady",
+    "A child",
+    "A doctor"
+   ],
+   "ok": 0,
+   "why": "我的边上有一个女士。"
+  },
+  {
+   "type": "detail",
+   "q": "When is the first day at work?",
+   "a": [
+    "Tomorrow",
+    "Next week",
+    "Today"
+   ],
+   "ok": 0,
+   "why": "明天是我的第一天。"
+  },
+  {
+   "type": "inference",
+   "q": "Why will they see each other tomorrow?",
+   "a": [
+    "They work at the same company",
+    "They live together",
+    "They have dinner plans"
+   ],
+   "ok": 0,
+   "why": "我也在那家公司工作！"
+  },
+  {
+   "type": "inference",
+   "q": "What did the lady want to know?",
+   "a": [
+    "Why the narrator was going to Beijing",
+    "What time it was",
+    "Where to sit"
+   ],
+   "ok": 0,
+   "why": "你去北京做什么？"
+  },
+  {
+   "type": "vocab",
+   "q": "明天见 means…",
+   "a": [
+    "See you tomorrow",
+    "Good morning",
+    "Thank you"
+   ],
+   "ok": 0,
+   "why": "明天见！"
+  }
+ ]
+}

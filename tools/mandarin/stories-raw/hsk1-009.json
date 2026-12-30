@@ -1,0 +1,552 @@
+{
+ "id": "hsk1-009",
+ "lang": "zh-Hans",
+ "zh": "做饭",
+ "en": "Cooking for Mom",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 2,
+ "summary": "Mom is busy on Sunday, so her son decides to cook. He can't make dumplings or noodles, but he can make eggs and rice.",
+ "surprise": "Mom loves it so much that she asks him to cook breakfast, lunch and dinner tomorrow.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today is Sunday, and Mom is very busy.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "星期日",
+     "xīngqīrì",
+     "Sunday",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "忙",
+     "máng",
+     "busy",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I want to cook for her.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "want to"
+    ],
+    [
+     "给",
+     "gěi",
+     "give; to, for"
+    ],
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "做饭",
+     "zuòfàn",
+     "cook",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I can't make dumplings, and I can't make noodles.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "会",
+     "huì",
+     "know how to, can"
+    ],
+    [
+     "做",
+     "zuò",
+     "make, cook"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "dumplings",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "会",
+     "huì",
+     "know how to, can"
+    ],
+    [
+     "做",
+     "zuò",
+     "make, cook"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I can make eggs and rice.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "会",
+     "huì",
+     "know how to, can"
+    ],
+    [
+     "做",
+     "zuò",
+     "make, cook"
+    ],
+    [
+     "鸡蛋",
+     "jīdàn",
+     "egg"
+    ],
+    [
+     "和",
+     "hé",
+     "(joining two nouns) and"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "cooked rice"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At noon Mom came home, and I said: \"Mom, lunch is ready!\"",
+   "t": [
+    [
+     "中午",
+     "zhōngwǔ",
+     "noon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "eat"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Mom ate the food I made and said: \"It's really delicious!\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "做",
+     "zuò",
+     "make, cook"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "饭",
+     "fàn",
+     "meal, food"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "真",
+     "zhēn",
+     "really"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "tasty",
+     1
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Tomorrow, you can make breakfast, lunch and dinner too!\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "还",
+     "hái",
+     "also; still"
+    ],
+    [
+     "做",
+     "zuò",
+     "make, cook"
+    ],
+    [
+     "早饭",
+     "zǎofàn",
+     "breakfast",
+     1
+    ],
+    [
+     "、"
+    ],
+    [
+     "午饭",
+     "wǔfàn",
+     "lunch"
+    ],
+    [
+     "和",
+     "hé",
+     "(joining two nouns) and"
+    ],
+    [
+     "晚饭",
+     "wǎnfàn",
+     "dinner"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "星期日": {
+   "py": "xīngqīrì",
+   "en": "Sunday",
+   "lit": [
+    [
+     "星",
+     "star, planet"
+    ],
+    [
+     "期",
+     "a period of time"
+    ],
+    [
+     "日",
+     "sun"
+    ]
+   ]
+  },
+  "忙": {
+   "py": "máng",
+   "en": "busy",
+   "lit": [
+    [
+     "忙",
+     "busy, hurried, pressed for time"
+    ]
+   ]
+  },
+  "做饭": {
+   "py": "zuòfàn",
+   "en": "to cook",
+   "lit": [
+    [
+     "做",
+     "to work, to make"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ]
+  },
+  "饺子": {
+   "py": "jiǎozi",
+   "en": "dumpling",
+   "lit": [
+    [
+     "饺",
+     "stuffed dumplings"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  },
+  "好吃": {
+   "py": "hǎochī",
+   "en": "tasty, delicious",
+   "lit": [
+    [
+     "好",
+     "good, excellent, fine"
+    ],
+    [
+     "吃",
+     "to eat"
+    ]
+   ]
+  },
+  "早饭": {
+   "py": "zǎofàn",
+   "en": "breakfast",
+   "lit": [
+    [
+     "早",
+     "early"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What day is it?",
+   "a": [
+    "Sunday",
+    "Monday",
+    "Friday"
+   ],
+   "ok": 0,
+   "why": "今天是星期日。"
+  },
+  {
+   "type": "detail",
+   "q": "Why does the son cook?",
+   "a": [
+    "Mom is busy",
+    "Mom is sick",
+    "It's his job"
+   ],
+   "ok": 0,
+   "why": "妈妈很忙。我想给她做饭。"
+  },
+  {
+   "type": "detail",
+   "q": "What can the son make?",
+   "a": [
+    "Eggs and rice",
+    "Dumplings",
+    "Noodles"
+   ],
+   "ok": 0,
+   "why": "我会做鸡蛋和米饭。"
+  },
+  {
+   "type": "detail",
+   "q": "When does Mom come home?",
+   "a": [
+    "At noon",
+    "In the evening",
+    "In the morning"
+   ],
+   "ok": 0,
+   "why": "中午，妈妈回家了。"
+  },
+  {
+   "type": "inference",
+   "q": "What does Mom think of the food?",
+   "a": [
+    "It's delicious",
+    "It's too salty",
+    "It's cold"
+   ],
+   "ok": 0,
+   "why": "真好吃！"
+  },
+  {
+   "type": "inference",
+   "q": "What will the son do tomorrow?",
+   "a": [
+    "Cook all three meals",
+    "Go to school",
+    "Buy dumplings"
+   ],
+   "ok": 0,
+   "why": "明天，你还做早饭、午饭和晚饭吧！"
+  },
+  {
+   "type": "vocab",
+   "q": "午饭 means…",
+   "a": [
+    "lunch",
+    "breakfast",
+    "dinner"
+   ],
+   "ok": 0,
+   "why": "你还做早饭、午饭和晚饭吧！"
+  }
+ ]
+}

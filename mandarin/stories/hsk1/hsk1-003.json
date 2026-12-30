@@ -1,0 +1,700 @@
+{
+ "id": "hsk1-003",
+ "lang": "zh-Hans",
+ "zh": "坐火车",
+ "en": "Taking the Train",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Travel & Culture",
+ "genre": "Travel",
+ "minutes": 2,
+ "summary": "Xiao Wang takes the train on Saturday morning to visit his mother in Shanghai and asks a stranger which train to take. Once the train leaves, he calls her.",
+ "exceptions": [
+  "小王",
+  "上海"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones (一个 yí ge). The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Saturday morning, Xiao Wang went to take the train.",
+   "t": [
+    {
+     "z": "星期六",
+     "p": "xīng qī liù",
+     "d": "xīngqīliù",
+     "g": "Saturday"
+    },
+    {
+     "z": "上午",
+     "p": "shàng wǔ",
+     "d": "shàngwǔ",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小王",
+     "p": "Xiǎo Wáng",
+     "d": "Xiǎo Wáng",
+     "g": "Xiao Wang (a name)"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "ride, take"
+    },
+    {
+     "z": "火车",
+     "p": "huǒ chē",
+     "d": "huǒchē",
+     "g": "train",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He wanted to go to Shanghai to see his mother.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go to"
+    },
+    {
+     "z": "上海",
+     "p": "Shàng hǎi",
+     "d": "Shànghǎi",
+     "g": "Shanghai",
+     "k": 1
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "visit, see"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "his"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "'s"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mother",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "There were a lot of people there.",
+   "t": [
+    {
+     "z": "那里",
+     "p": "nà lǐ",
+     "d": "nàlǐ",
+     "g": "there"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "many"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He asked a man: \"Excuse me, what time does the train to Shanghai leave?\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "一个",
+     "p": "yī gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "gentleman, Mr."
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "请问",
+     "p": "qǐng wèn",
+     "d": "qǐngwèn",
+     "g": "excuse me, may I ask",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go to"
+    },
+    {
+     "z": "上海",
+     "p": "Shàng hǎi",
+     "d": "Shànghǎi",
+     "g": "Shanghai",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links a description)"
+    },
+    {
+     "z": "火车",
+     "p": "huǒ chē",
+     "d": "huǒchē",
+     "g": "train",
+     "k": 1
+    },
+    {
+     "z": "几点",
+     "p": "jǐ diǎn",
+     "d": "jǐ diǎn",
+     "g": "what time",
+     "k": 1
+    },
+    {
+     "z": "开",
+     "p": "kāi",
+     "d": "kāi",
+     "g": "leave, start"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The man said: \"Ten o'clock. Look, it's over there.\"",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "gentleman, Mr."
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "十点",
+     "p": "shí diǎn",
+     "d": "shí diǎn",
+     "g": "ten o'clock"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "be at"
+    },
+    {
+     "z": "那儿",
+     "p": "nà r",
+     "d": "nàr",
+     "g": "there"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Wang said \"Thank you!\" He was happy, and got on the train.",
+   "t": [
+    {
+     "z": "小王",
+     "p": "Xiǎo Wáng",
+     "d": "Xiǎo Wáng",
+     "g": "Xiao Wang (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you",
+     "k": 1
+    },
+    {
+     "z": "！”"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "get on"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a completed action)"
+    },
+    {
+     "z": "火车",
+     "p": "huǒ chē",
+     "d": "huǒchē",
+     "g": "train",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The train left, and Xiao Wang called his mother.",
+   "t": [
+    {
+     "z": "火车",
+     "p": "huǒ chē",
+     "d": "huǒchē",
+     "g": "train",
+     "k": 1
+    },
+    {
+     "z": "开",
+     "p": "kāi",
+     "d": "kāi",
+     "g": "set off"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小王",
+     "p": "Xiǎo Wáng",
+     "d": "Xiǎo Wáng",
+     "g": "Xiao Wang (a name)"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "to"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "His mother said: \"I'm not in Shanghai. I'm at your place!\"",
+   "t": [
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "be at"
+    },
+    {
+     "z": "上海",
+     "p": "Shàng hǎi",
+     "d": "Shànghǎi",
+     "g": "Shanghai",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "be at"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "your"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "火车": {
+   "py": "huǒchē",
+   "en": "train",
+   "hsk": "1",
+   "lit": [
+    [
+     "火",
+     "fire"
+    ],
+    [
+     "车",
+     "vehicle"
+    ]
+   ],
+   "p": "huǒ chē"
+  },
+  "上海": {
+   "py": "Shànghǎi",
+   "en": "Shanghai",
+   "lit": [
+    [
+     "上",
+     "on, up"
+    ],
+    [
+     "海",
+     "sea"
+    ]
+   ],
+   "p": "Shàng hǎi"
+  },
+  "妈妈": {
+   "py": "māma",
+   "en": "mother, mom",
+   "hsk": "1",
+   "lit": [
+    [
+     "妈",
+     "mother"
+    ],
+    [
+     "妈",
+     "mother"
+    ]
+   ],
+   "p": "mā ma"
+  },
+  "请问": {
+   "py": "qǐngwèn",
+   "en": "excuse me, may I ask",
+   "hsk": "1",
+   "lit": [
+    [
+     "请",
+     "please"
+    ],
+    [
+     "问",
+     "ask"
+    ]
+   ],
+   "p": "qǐng wèn"
+  },
+  "几点": {
+   "py": "jǐ diǎn",
+   "en": "what time",
+   "lit": [
+    [
+     "几",
+     "how many"
+    ],
+    [
+     "点",
+     "o'clock"
+    ]
+   ],
+   "p": "jǐ diǎn"
+  },
+  "谢谢": {
+   "py": "xièxie",
+   "en": "thank you",
+   "hsk": "1",
+   "lit": [
+    [
+     "谢",
+     "thank"
+    ],
+    [
+     "谢",
+     "thank"
+    ]
+   ],
+   "p": "xiè xie"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What day did Xiao Wang take the train?",
+   "a": [
+    "Saturday",
+    "Sunday",
+    "Monday"
+   ],
+   "ok": 0,
+   "why": "星期六上午，小王去坐火车。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did he want to go?",
+   "a": [
+    "Beijing",
+    "Shanghai",
+    "Home"
+   ],
+   "ok": 1,
+   "why": "他想去上海看他的妈妈。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did he want to see?",
+   "a": [
+    "His teacher",
+    "His friend",
+    "His mother"
+   ],
+   "ok": 2,
+   "why": "他想去上海看他的妈妈。"
+  },
+  {
+   "type": "detail",
+   "q": "What time does the train leave?",
+   "a": [
+    "Eight o'clock",
+    "Ten o'clock",
+    "Twelve o'clock"
+   ],
+   "ok": 1,
+   "why": "“十点。”"
+  },
+  {
+   "type": "inference",
+   "q": "Why did Xiao Wang ask the man a question?",
+   "a": [
+    "He did not know when the train left",
+    "He wanted to buy tea",
+    "He was looking for his mother"
+   ],
+   "ok": 0,
+   "why": "请问，去上海的火车几点开？"
+  },
+  {
+   "type": "inference",
+   "q": "How busy was it there?",
+   "a": [
+    "Empty and quiet",
+    "Very crowded",
+    "Closed"
+   ],
+   "ok": 1,
+   "why": "那里人很多。"
+  },
+  {
+   "type": "vocab",
+   "q": "请问 means…",
+   "a": [
+    "thank you",
+    "excuse me, may I ask",
+    "goodbye"
+   ],
+   "ok": 1,
+   "why": "请问，去上海的火车几点开？"
+  },
+  {
+   "type": "inference",
+   "q": "Where is his mother?",
+   "a": [
+    "At his home",
+    "In Shanghai",
+    "On the train"
+   ],
+   "ok": 0,
+   "why": "我不在上海，我在你家！"
+  }
+ ],
+ "surprise": "His mother isn't in Shanghai: she came to visit him and is at his home.",
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}

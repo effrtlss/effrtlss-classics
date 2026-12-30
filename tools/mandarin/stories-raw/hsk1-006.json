@@ -1,0 +1,536 @@
+{
+ "id": "hsk1-006",
+ "lang": "zh-Hans",
+ "zh": "我的猫",
+ "en": "My Cat",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 2,
+ "summary": "The family cat, Rice, loves sleeping and eggs. One evening she doesn't come home, and her owner searches outside for two hours.",
+ "surprise": "In the morning Rice is back on the chair, with four new kittens.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "We have a cat at home, and she is called Rice.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "家",
+     "jiā",
+     "home; (measure word for companies)"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have; there is"
+    ],
+    [
+     "一只",
+     "yī zhī",
+     "a (cat)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "叫",
+     "jiào",
+     "be called"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "Rice (the cat); cooked rice"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Rice loves sleeping, and she loves eating eggs.",
+   "t": [
+    [
+     "米饭",
+     "mǐfàn",
+     "Rice (the cat); cooked rice"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "鸡蛋",
+     "jīdàn",
+     "egg",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Last night, Rice didn't come home.",
+   "t": [
+    [
+     "昨天",
+     "zuótiān",
+     "yesterday",
+     1
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "Rice (the cat); cooked rice"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "not have; did not"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I looked for her outside for two hours.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "两个",
+     "liǎng gè",
+     "two"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "hour",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I asked lots of people: \"Have you seen my cat?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "多",
+     "duō",
+     "much, many"
+    ],
+    [
+     "人",
+     "rén",
+     "person"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "you (all)"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "This morning, Rice was on my chair.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "Rice (the cat); cooked rice"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Next to Rice were four little kittens!",
+   "t": [
+    [
+     "米饭",
+     "mǐfàn",
+     "Rice (the cat); cooked rice"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "边上",
+     "biān shang",
+     "next to"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have; there is"
+    ],
+    [
+     "四只",
+     "sì zhī",
+     "four (animals)"
+    ],
+    [
+     "小猫",
+     "xiǎo māo",
+     "kitten"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "猫": {
+   "py": "māo",
+   "en": "cat",
+   "lit": [
+    [
+     "猫",
+     "cat"
+    ]
+   ]
+  },
+  "睡觉": {
+   "py": "shuìjiào",
+   "en": "to go to bed",
+   "lit": [
+    [
+     "睡",
+     "to sleep, to doze"
+    ],
+    [
+     "觉",
+     "conscious"
+    ]
+   ]
+  },
+  "鸡蛋": {
+   "py": "jīdàn",
+   "en": "(chicken) egg",
+   "lit": [
+    [
+     "鸡",
+     "chicken"
+    ],
+    [
+     "蛋",
+     "egg"
+    ]
+   ]
+  },
+  "昨天": {
+   "py": "zuótiān",
+   "en": "yesterday",
+   "lit": [
+    [
+     "昨",
+     "yesterday"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ]
+  },
+  "小时": {
+   "py": "xiǎoshí",
+   "en": "hour",
+   "lit": [
+    [
+     "小",
+     "small, tiny, insignificant"
+    ],
+    [
+     "时",
+     "time, season"
+    ]
+   ]
+  },
+  "椅子": {
+   "py": "yǐzi",
+   "en": "chair",
+   "lit": [
+    [
+     "椅",
+     "chair, seat"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What is the cat's name?",
+   "a": [
+    "Rice",
+    "Egg",
+    "Tea"
+   ],
+   "ok": 0,
+   "why": "它叫米饭。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Rice like to eat?",
+   "a": [
+    "Eggs",
+    "Apples",
+    "Bread"
+   ],
+   "ok": 0,
+   "why": "也很喜欢吃鸡蛋。"
+  },
+  {
+   "type": "detail",
+   "q": "When did Rice not come home?",
+   "a": [
+    "Last night",
+    "This morning",
+    "On Sunday"
+   ],
+   "ok": 0,
+   "why": "昨天晚上，米饭没有回家。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did the owner search?",
+   "a": [
+    "Two hours",
+    "Ten minutes",
+    "All week"
+   ],
+   "ok": 0,
+   "why": "我在外边找了两个小时。"
+  },
+  {
+   "type": "detail",
+   "q": "Where was Rice in the morning?",
+   "a": [
+    "On a chair",
+    "On the table",
+    "Outside"
+   ],
+   "ok": 0,
+   "why": "米饭在我的椅子上。"
+  },
+  {
+   "type": "inference",
+   "q": "Why was Rice away all night?",
+   "a": [
+    "She was having kittens",
+    "She was lost",
+    "She was eating eggs"
+   ],
+   "ok": 0,
+   "why": "米饭的边上有四只小猫！"
+  },
+  {
+   "type": "vocab",
+   "q": "椅子 means…",
+   "a": [
+    "chair",
+    "table",
+    "bed"
+   ],
+   "ok": 0,
+   "why": "米饭在我的椅子上。"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "id": "starter-002",
+ "lang": "zh-Hans",
+ "zh": "看电影",
+ "en": "At the Movies",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 1,
+ "summary": "Two friends go to a three o'clock movie, get there early and buy something to eat. Everyone loves the film, and then the friend shares a secret.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today my friend and I went to see a movie.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and, with"
+    ],
+    [
+     "朋友",
+     "péngyou",
+     "friend",
+     1
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "看",
+     "kàn",
+     "see, watch"
+    ],
+    [
+     "电影",
+     "diànyǐng",
+     "movie",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The movie was at three o'clock.",
+   "t": [
+    [
+     "电影",
+     "diànyǐng",
+     "movie",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "三点",
+     "sān diǎn",
+     "three o'clock"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "We got there at two o'clock.",
+   "t": [
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "两点",
+     "liǎng diǎn",
+     "two o'clock"
+    ],
+    [
+     "到",
+     "dào",
+     "arrive"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "那里",
+     "nàlǐ",
+     "there"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My friend asked me: \"What do you want to eat?\"",
+   "t": [
+    [
+     "朋友",
+     "péngyou",
+     "friend",
+     1
+    ],
+    [
+     "问",
+     "wèn",
+     "ask",
+     1
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "want to"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what",
+     1
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"Let's buy something to eat.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "一些",
+     "yīxiē",
+     "some"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things, stuff",
+     1
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "The movie was really good, and everyone liked it a lot.",
+   "t": [
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "电影",
+     "diànyǐng",
+     "movie",
+     1
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very much"
+    ],
+    [
+     "好",
+     "hǎo",
+     "good"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone",
+     1
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My friend said: \"My mom made this movie!\"",
+   "t": [
+    [
+     "朋友",
+     "péngyou",
+     "friend",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "电影",
+     "diànyǐng",
+     "movie",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "my"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "做",
+     "zuò",
+     "make"
+    ],
+    [
+     "的",
+     "de",
+     "(the one who did it)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "电影": {
+   "py": "diànyǐng",
+   "en": "movie, film",
+   "lit": [
+    [
+     "电",
+     "electric"
+    ],
+    [
+     "影",
+     "shadow, image"
+    ]
+   ]
+  },
+  "朋友": {
+   "py": "péngyou",
+   "en": "friend",
+   "lit": [
+    [
+     "朋",
+     "friend"
+    ],
+    [
+     "友",
+     "friend"
+    ]
+   ]
+  },
+  "问": {
+   "py": "wèn",
+   "en": "to ask",
+   "lit": [
+    [
+     "问",
+     "ask (口 mouth inside 门 a door)"
+    ]
+   ]
+  },
+  "什么": {
+   "py": "shénme",
+   "en": "what",
+   "lit": [
+    [
+     "什",
+     "(part of 什么)"
+    ],
+    [
+     "么",
+     "(part of 什么)"
+    ]
+   ]
+  },
+  "东西": {
+   "py": "dōngxi",
+   "en": "thing, stuff",
+   "lit": [
+    [
+     "东",
+     "east"
+    ],
+    [
+     "西",
+     "west"
+    ]
+   ]
+  },
+  "大家": {
+   "py": "dàjiā",
+   "en": "everyone",
+   "lit": [
+    [
+     "大",
+     "big"
+    ],
+    [
+     "家",
+     "family, home"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Who did the narrator go with?",
+   "a": [
+    "A friend",
+    "Mom",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "今天我和朋友去看电影。"
+  },
+  {
+   "type": "detail",
+   "q": "What time was the movie?",
+   "a": [
+    "Two o'clock",
+    "Three o'clock",
+    "Ten o'clock"
+   ],
+   "ok": 1,
+   "why": "电影是三点的。"
+  },
+  {
+   "type": "detail",
+   "q": "What time did they get there?",
+   "a": [
+    "Two o'clock",
+    "Three o'clock",
+    "Four o'clock"
+   ],
+   "ok": 0,
+   "why": "我们两点到了那里。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did they buy something?",
+   "a": [
+    "They wanted to eat",
+    "They were bored",
+    "It was free"
+   ],
+   "ok": 0,
+   "why": "朋友问我：“你想吃什么？”"
+  },
+  {
+   "type": "inference",
+   "q": "Did people like the movie?",
+   "a": [
+    "Yes, everyone liked it",
+    "No, nobody liked it",
+    "Only the friend did"
+   ],
+   "ok": 0,
+   "why": "大家都很喜欢。"
+  },
+  {
+   "type": "vocab",
+   "q": "东西 means…",
+   "a": [
+    "things, stuff",
+    "friends",
+    "time"
+   ],
+   "ok": 0,
+   "why": "我们买一些东西吃吧。"
+  },
+  {
+   "type": "vocab",
+   "q": "大家 means…",
+   "a": [
+    "everyone",
+    "a big house",
+    "a teacher"
+   ],
+   "ok": 0,
+   "why": "大家都很喜欢。"
+  },
+  {
+   "type": "inference",
+   "q": "Who made the movie?",
+   "a": [
+    "The friend's mom",
+    "The narrator",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "这个电影是我妈妈做的！"
+  }
+ ],
+ "surprise": "The friend's mom made the movie."
+}

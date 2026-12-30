@@ -1,0 +1,606 @@
+{
+ "id": "starter-003",
+ "lang": "zh-Hans",
+ "zh": "新手机",
+ "en": "A New Phone",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 1,
+ "summary": "Mr. Wang's phone is too small, so he asks his daughter which new one to buy. He loves her pick, and then she reveals why she was so helpful.",
+ "exceptions": [
+  "王"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Mr. Wang works at a big company.",
+   "t": [
+    [
+     "王",
+     "Wáng",
+     "Wang (a name)"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mr."
+    ],
+    [
+     "在",
+     "zài",
+     "in, at"
+    ],
+    [
+     "一家",
+     "yī jiā",
+     "a (company)"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company",
+     1
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "His phone was too small, and he wanted to buy a new one.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "太",
+     "tài",
+     "too"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "small"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "want to"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy",
+     1
+    ],
+    [
+     "一个",
+     "yī gè",
+     "a, one"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He asked his daughter: \"Which phone is good?\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter",
+     1
+    ],
+    [
+     "：“"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "好",
+     "hǎo",
+     "good"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "His daughter said: \"This one is good. It's big, and it doesn't cost much.\"",
+   "t": [
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "好",
+     "hǎo",
+     "good"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "，"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "也",
+     "yě",
+     "also"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "多",
+     "duō",
+     "much"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Mr. Wang paid three thousand yuan and bought this phone.",
+   "t": [
+    [
+     "王",
+     "Wáng",
+     "Wang (a name)"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mr."
+    ],
+    [
+     "给",
+     "gěi",
+     "for, to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "三千",
+     "sānqiān",
+     "three thousand"
+    ],
+    [
+     "元",
+     "yuán",
+     "yuan (money)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Now he really likes his new phone.",
+   "t": [
+    [
+     "现在",
+     "xiànzài",
+     "now",
+     1
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very much"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "His daughter said: \"Your little phone is mine now!\"",
+   "t": [
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "small"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "now",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "me"
+    ],
+    [
+     "的",
+     "de",
+     "(mine)"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "公司": {
+   "py": "gōngsī",
+   "en": "company",
+   "lit": [
+    [
+     "公",
+     "public"
+    ],
+    [
+     "司",
+     "manage"
+    ]
+   ]
+  },
+  "手机": {
+   "py": "shǒujī",
+   "en": "mobile phone",
+   "lit": [
+    [
+     "手",
+     "hand"
+    ],
+    [
+     "机",
+     "machine"
+    ]
+   ]
+  },
+  "买": {
+   "py": "mǎi",
+   "en": "to buy",
+   "lit": [
+    [
+     "买",
+     "buy"
+    ]
+   ]
+  },
+  "女儿": {
+   "py": "nǚ'ér",
+   "en": "daughter",
+   "lit": [
+    [
+     "女",
+     "woman, female"
+    ],
+    [
+     "儿",
+     "child"
+    ]
+   ]
+  },
+  "钱": {
+   "py": "qián",
+   "en": "money",
+   "lit": [
+    [
+     "钱",
+     "money (钅 metal gives the meaning)"
+    ]
+   ]
+  },
+  "现在": {
+   "py": "xiànzài",
+   "en": "now",
+   "lit": [
+    [
+     "现",
+     "appear, present"
+    ],
+    [
+     "在",
+     "be at"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Where does Mr. Wang work?",
+   "a": [
+    "At a big company",
+    "At a school",
+    "At a hospital"
+   ],
+   "ok": 0,
+   "why": "王先生在一家大公司工作。"
+  },
+  {
+   "type": "detail",
+   "q": "Why did he want a new phone?",
+   "a": [
+    "His phone was too small",
+    "He lost his phone",
+    "His phone was broken"
+   ],
+   "ok": 0,
+   "why": "他的手机太小了。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did he ask for advice?",
+   "a": [
+    "His daughter",
+    "His son",
+    "His teacher"
+   ],
+   "ok": 0,
+   "why": "他问女儿：“什么手机好？”"
+  },
+  {
+   "type": "detail",
+   "q": "How much did the phone cost?",
+   "a": [
+    "300 yuan",
+    "3,000 yuan",
+    "30 yuan"
+   ],
+   "ok": 1,
+   "why": "王先生给了三千元。"
+  },
+  {
+   "type": "inference",
+   "q": "What did his daughter think of that phone?",
+   "a": [
+    "It was a good choice",
+    "It was too small",
+    "It cost too much"
+   ],
+   "ok": 0,
+   "why": "这个好，它很大，钱也不多。"
+  },
+  {
+   "type": "inference",
+   "q": "How does Mr. Wang feel now?",
+   "a": [
+    "He likes his new phone",
+    "He wants another phone",
+    "He is angry"
+   ],
+   "ok": 0,
+   "why": "现在他非常喜欢他的新手机。"
+  },
+  {
+   "type": "vocab",
+   "q": "女儿 means…",
+   "a": [
+    "daughter",
+    "son",
+    "mother"
+   ],
+   "ok": 0,
+   "why": "他问女儿。"
+  },
+  {
+   "type": "inference",
+   "q": "What happens to the old phone?",
+   "a": [
+    "His daughter takes it",
+    "He throws it away",
+    "He sells it"
+   ],
+   "ok": 0,
+   "why": "你的小手机，现在是我的了！"
+  }
+ ],
+ "surprise": "The daughter wanted his old phone all along."
+}

@@ -1,0 +1,597 @@
+{
+ "id": "starter-005",
+ "lang": "zh-Hans",
+ "zh": "找手机",
+ "en": "Where Is My Phone?",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 1,
+ "summary": "Mr. Li is late for work because he can't find his phone. He searches the house and asks his son, then his daughter.",
+ "surprise": "His daughter had the phone all along: she was watching a movie on it.",
+ "exceptions": [
+  "李"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Mr. Li was about to go to work.",
+   "t": [
+    {
+     "z": "李",
+     "p": "Lǐ",
+     "d": "Lǐ",
+     "g": "Li (a name)"
+    },
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "Mr."
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "be about to, want"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He couldn't find his phone.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "找不到",
+     "p": "zhǎo bu dào",
+     "d": "zhǎobúdào",
+     "g": "can't find"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "mobile phone",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He looked around the house for twenty minutes.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "in, inside"
+    },
+    {
+     "z": "找",
+     "p": "zhǎo",
+     "d": "zhǎo",
+     "g": "look for",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "二十",
+     "p": "èr shí",
+     "d": "èrshí",
+     "g": "twenty"
+    },
+    {
+     "z": "分钟",
+     "p": "fēn zhōng",
+     "d": "fēnzhōng",
+     "g": "minute",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He asked his son: \"Do you know where my phone is?\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "mobile phone",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "哪里",
+     "p": "nǎ lǐ",
+     "d": "nǎlǐ",
+     "g": "where",
+     "k": 1
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "His son said: \"No idea. Let's ask her.\" ",
+   "t": [
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "一下",
+     "p": "yī xià",
+     "d": "yíxià",
+     "g": "a moment, a little"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "His daughter said: \"Your phone is here with me.\"",
+   "t": [
+    {
+     "z": "女儿",
+     "p": "nǚ ér",
+     "d": "nǚ'ér",
+     "g": "daughter"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "mobile phone",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "这里",
+     "p": "zhè lǐ",
+     "d": "zhèlǐ",
+     "g": "here"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I'm in the middle of a movie!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "正在",
+     "p": "zhèng zài",
+     "d": "zhèngzài",
+     "g": "be in the middle of",
+     "k": 1
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look, see"
+    },
+    {
+     "z": "电影",
+     "p": "diàn yǐng",
+     "d": "diànyǐng",
+     "g": "movie"
+    },
+    {
+     "z": "呢",
+     "p": "ne",
+     "d": "ne",
+     "g": "(softens a question)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "公司": {
+   "py": "gōngsī",
+   "en": "company",
+   "lit": [
+    [
+     "公",
+     "fair, equitable"
+    ],
+    [
+     "司",
+     "to take charge of, to control, to manage"
+    ]
+   ],
+   "p": "gōng sī",
+   "hsk": "1"
+  },
+  "找": {
+   "py": "zhǎo",
+   "en": "to look for",
+   "lit": [
+    [
+     "找",
+     "to search for, to look for, to find"
+    ]
+   ],
+   "p": "zhǎo",
+   "hsk": "1"
+  },
+  "手机": {
+   "py": "shǒujī",
+   "en": "cell phone",
+   "lit": [
+    [
+     "手",
+     "hand"
+    ],
+    [
+     "机",
+     "desk"
+    ]
+   ],
+   "p": "shǒu jī",
+   "hsk": "1"
+  },
+  "分钟": {
+   "py": "fēnzhōng",
+   "en": "minute",
+   "lit": [
+    [
+     "分",
+     "to divide, to allocate"
+    ],
+    [
+     "钟",
+     "clock"
+    ]
+   ],
+   "p": "fēn zhōng",
+   "hsk": "1"
+  },
+  "哪里": {
+   "py": "nǎlǐ",
+   "en": "where?",
+   "lit": [
+    [
+     "哪",
+     "which? where? how?"
+    ],
+    [
+     "里",
+     "unit of distance equal to 0.5km"
+    ]
+   ],
+   "p": "nǎ lǐ",
+   "hsk": "1"
+  },
+  "正在": {
+   "py": "zhèngzài",
+   "en": "in the middle of (doing)",
+   "lit": [
+    [
+     "正",
+     "straight, right, proper, correct, just, true"
+    ],
+    [
+     "在",
+     "at, in, on"
+    ]
+   ],
+   "p": "zhèng zài",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Where was Mr. Li going?",
+   "a": [
+    "To work",
+    "To school",
+    "To the hospital"
+   ],
+   "ok": 0,
+   "why": "李先生要去公司了。"
+  },
+  {
+   "type": "detail",
+   "q": "What could he not find?",
+   "a": [
+    "His phone",
+    "His book",
+    "His car"
+   ],
+   "ok": 0,
+   "why": "他找不到他的手机。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did he search?",
+   "a": [
+    "Two minutes",
+    "Twenty minutes",
+    "Two hours"
+   ],
+   "ok": 1,
+   "why": "他在家里找了二十分钟。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did he ask first?",
+   "a": [
+    "His son",
+    "His daughter",
+    "His wife"
+   ],
+   "ok": 0,
+   "why": "他问儿子。"
+  },
+  {
+   "type": "inference",
+   "q": "Where was the phone?",
+   "a": [
+    "With his daughter",
+    "In the car",
+    "At the office"
+   ],
+   "ok": 0,
+   "why": "你的手机在我这里。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did his daughter have the phone?",
+   "a": [
+    "She was watching a movie",
+    "She was calling a friend",
+    "She found it outside"
+   ],
+   "ok": 0,
+   "why": "我正在看电影呢！"
+  },
+  {
+   "type": "vocab",
+   "q": "找 means…",
+   "a": [
+    "to look for",
+    "to buy",
+    "to open"
+   ],
+   "ok": 0,
+   "why": "他在家里找了二十分钟。"
+  },
+  {
+   "type": "vocab",
+   "q": "哪里 means…",
+   "a": [
+    "where",
+    "who",
+    "when"
+   ],
+   "ok": 0,
+   "why": "你知道我的手机在哪里吗？"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}

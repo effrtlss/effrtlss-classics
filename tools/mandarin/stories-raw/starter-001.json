@@ -1,0 +1,529 @@
+{
+ "id": "starter-001",
+ "lang": "zh-Hans",
+ "zh": "我的家",
+ "en": "My Family",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 1,
+ "summary": "Ten-year-old Xiao Yue lives with her mom in Beijing and loves her school. Today Mom hands her a new book, and Xiao Yue finds out who wrote it.",
+ "exceptions": [
+  "小月",
+  "北京"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My name is Xiao Yue, and I'm ten this year.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "叫",
+     "jiào",
+     "be called",
+     1
+    ],
+    [
+     "小月",
+     "Xiǎo Yuè",
+     "Xiao Yue (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "十",
+     "shí",
+     "ten"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My mom and I live in Beijing.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and, with"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "住",
+     "zhù",
+     "live",
+     1
+    ],
+    [
+     "在",
+     "zài",
+     "in, at"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing (a place)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Mom is a teacher; she works at a university.",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she"
+    ],
+    [
+     "在",
+     "zài",
+     "in, at"
+    ],
+    [
+     "一个",
+     "yī gè",
+     "a, one"
+    ],
+    [
+     "大学",
+     "dàxué",
+     "university"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I am a student, and I really like my school.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "学生",
+     "xuésheng",
+     "student",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like",
+     1
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Today Mom gave me a new book.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "me"
+    ],
+    [
+     "一本",
+     "yī běn",
+     "a (book)"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I took a look: Mom wrote this book!",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "看",
+     "kàn",
+     "look"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "一下",
+     "yīxià",
+     "a little, a moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "本",
+     "běn",
+     "(measure word for books)"
+    ],
+    [
+     "书",
+     "shū",
+     "book",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "写",
+     "xiě",
+     "write"
+    ],
+    [
+     "的",
+     "de",
+     "(the one who did it)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "I love my mom very much.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very much"
+    ],
+    [
+     "爱",
+     "ài",
+     "love"
+    ],
+    [
+     "我",
+     "wǒ",
+     "my"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "叫": {
+   "py": "jiào",
+   "en": "to be called",
+   "lit": [
+    [
+     "叫",
+     "call out (口 mouth gives the meaning)"
+    ]
+   ]
+  },
+  "住": {
+   "py": "zhù",
+   "en": "to live (somewhere)",
+   "lit": [
+    [
+     "住",
+     "live, stay (亻 person + 主 host)"
+    ]
+   ]
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "en": "teacher",
+   "lit": [
+    [
+     "老",
+     "old, respected"
+    ],
+    [
+     "师",
+     "teacher, master"
+    ]
+   ]
+  },
+  "学生": {
+   "py": "xuésheng",
+   "en": "student",
+   "lit": [
+    [
+     "学",
+     "study"
+    ],
+    [
+     "生",
+     "one who is born; a person"
+    ]
+   ]
+  },
+  "喜欢": {
+   "py": "xǐhuan",
+   "en": "to like",
+   "lit": [
+    [
+     "喜",
+     "joy"
+    ],
+    [
+     "欢",
+     "glad"
+    ]
+   ]
+  },
+  "书": {
+   "py": "shū",
+   "en": "book",
+   "lit": [
+    [
+     "书",
+     "book, writing"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "How old is Xiao Yue?",
+   "a": [
+    "Eight",
+    "Ten",
+    "Twelve"
+   ],
+   "ok": 1,
+   "why": "我叫小月，今年十岁。"
+  },
+  {
+   "type": "detail",
+   "q": "Who does she live with?",
+   "a": [
+    "Her mom",
+    "Her teacher",
+    "Her friend"
+   ],
+   "ok": 0,
+   "why": "我和妈妈住在北京。"
+  },
+  {
+   "type": "detail",
+   "q": "What is her mom's job?",
+   "a": [
+    "A doctor",
+    "A teacher",
+    "A student"
+   ],
+   "ok": 1,
+   "why": "妈妈是老师。"
+  },
+  {
+   "type": "detail",
+   "q": "What did her mom give her today?",
+   "a": [
+    "A phone",
+    "A new book",
+    "Some water"
+   ],
+   "ok": 1,
+   "why": "今天妈妈给了我一本新书。"
+  },
+  {
+   "type": "inference",
+   "q": "How does Xiao Yue feel about her school?",
+   "a": [
+    "She likes it",
+    "She does not like it",
+    "She is new there"
+   ],
+   "ok": 0,
+   "why": "我很喜欢我的学校。"
+  },
+  {
+   "type": "inference",
+   "q": "How does Xiao Yue feel about her mom?",
+   "a": [
+    "She loves her very much",
+    "She thinks she is too busy",
+    "She misses her"
+   ],
+   "ok": 0,
+   "why": "我非常爱我的妈妈。"
+  },
+  {
+   "type": "vocab",
+   "q": "住 means…",
+   "a": [
+    "to live (somewhere)",
+    "to write",
+    "to eat"
+   ],
+   "ok": 0,
+   "why": "我和妈妈住在北京。"
+  },
+  {
+   "type": "inference",
+   "q": "What is surprising about the new book?",
+   "a": [
+    "Mom wrote it",
+    "It is very old",
+    "It is in English"
+   ],
+   "ok": 0,
+   "why": "这本书是妈妈写的！"
+  }
+ ],
+ "surprise": "The new book was written by Mom herself."
+}

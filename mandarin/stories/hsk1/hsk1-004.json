@@ -1,0 +1,594 @@
+{
+ "id": "hsk1-004",
+ "lang": "zh-Hans",
+ "zh": "生病了",
+ "en": "Feeling Sick",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 2,
+ "summary": "On a weekday morning, Xiao Ming says he's ill and won't get up, so his mom takes him to the hospital to see a doctor.",
+ "surprise": "The doctor sees through it: he's Xiao Ming's teacher's husband.",
+ "exceptions": [
+  "小明"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Monday morning, Xiao Ming didn't get up.",
+   "t": [
+    {
+     "z": "星期一",
+     "p": "xīng qī yī",
+     "d": "xīngqīyì",
+     "g": "Monday"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小明",
+     "p": "Xiǎo Míng",
+     "d": "Xiǎo Míng",
+     "g": "Xiao Ming (a name)"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "not have; did not"
+    },
+    {
+     "z": "起床",
+     "p": "qǐ chuáng",
+     "d": "qǐchuáng",
+     "g": "get up",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He said: \"Mom, I'm sick.\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "病",
+     "p": "bìng",
+     "d": "bìng",
+     "g": "be ill",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mom said: \"Let's go to the hospital and see a doctor.\"",
+   "t": [
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital",
+     "k": 1
+    },
+    {
+     "z": "看病",
+     "p": "kàn bìng",
+     "d": "kànbìng",
+     "g": "see a doctor",
+     "k": 1
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The doctor looked him over and asked: \"What's wrong?\"",
+   "t": [
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look, see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look, see"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how; what (is wrong)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Ming said: \"I don't want to go to school today.\"",
+   "t": [
+    {
+     "z": "小明",
+     "p": "Xiǎo Míng",
+     "d": "Xiǎo Míng",
+     "g": "Xiao Ming (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "学校",
+     "p": "xué xiào",
+     "d": "xuéxiào",
+     "g": "school",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The doctor said: \"You're not sick.\"",
+   "t": [
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "not have; did not"
+    },
+    {
+     "z": "病",
+     "p": "bìng",
+     "d": "bìng",
+     "g": "be ill",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I know you. I'm your teacher's husband!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "know (someone)"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "husband; Mr."
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "起床": {
+   "py": "qǐchuáng",
+   "en": "to get out of bed",
+   "lit": [
+    [
+     "起",
+     "to begin, to initiate"
+    ],
+    [
+     "床",
+     "bed, couch"
+    ]
+   ],
+   "p": "qǐ chuáng",
+   "hsk": "1"
+  },
+  "病": {
+   "py": "bìng",
+   "en": "to be ill; illness",
+   "lit": [
+    [
+     "病",
+     "sickness, illness, disease"
+    ]
+   ],
+   "p": "bìng",
+   "hsk": "1"
+  },
+  "医院": {
+   "py": "yīyuàn",
+   "en": "hospital",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "院",
+     "court, yard, courtyard"
+    ]
+   ],
+   "p": "yī yuàn",
+   "hsk": "1"
+  },
+  "看病": {
+   "py": "kànbìng",
+   "en": "to see a doctor",
+   "lit": [
+    [
+     "看",
+     "to look, to see"
+    ],
+    [
+     "病",
+     "sickness, illness, disease"
+    ]
+   ],
+   "p": "kàn bìng",
+   "hsk": "1"
+  },
+  "医生": {
+   "py": "yīshēng",
+   "en": "doctor",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ],
+   "p": "yī shēng",
+   "hsk": "1"
+  },
+  "学校": {
+   "py": "xuéxiào",
+   "en": "school",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "校",
+     "school"
+    ]
+   ],
+   "p": "xué xiào",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What day was it?",
+   "a": [
+    "Monday",
+    "Saturday",
+    "Sunday"
+   ],
+   "ok": 0,
+   "why": "星期一早上，小明没有起床。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Xiao Ming say?",
+   "a": [
+    "He was sick",
+    "He was hungry",
+    "He was late"
+   ],
+   "ok": 0,
+   "why": "妈妈，我病了。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did they go?",
+   "a": [
+    "To the hospital",
+    "To school",
+    "To a shop"
+   ],
+   "ok": 0,
+   "why": "我们去医院看病吧。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Xiao Ming tell the doctor?",
+   "a": [
+    "He didn't want to go to school",
+    "His head hurt",
+    "He was cold"
+   ],
+   "ok": 0,
+   "why": "我今天不想去学校。"
+  },
+  {
+   "type": "inference",
+   "q": "Was Xiao Ming really sick?",
+   "a": [
+    "No",
+    "Yes, very",
+    "A little"
+   ],
+   "ok": 0,
+   "why": "你没有病。"
+  },
+  {
+   "type": "inference",
+   "q": "Who is the doctor?",
+   "a": [
+    "The teacher's husband",
+    "Xiao Ming's uncle",
+    "Mom's friend"
+   ],
+   "ok": 0,
+   "why": "我是你老师的先生！"
+  },
+  {
+   "type": "vocab",
+   "q": "医院 means…",
+   "a": [
+    "hospital",
+    "school",
+    "doctor"
+   ],
+   "ok": 0,
+   "why": "我们去医院看病吧。"
+  },
+  {
+   "type": "vocab",
+   "q": "起床 means…",
+   "a": [
+    "to get up",
+    "to sleep",
+    "to eat"
+   ],
+   "ok": 0,
+   "why": "小明没有起床。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}

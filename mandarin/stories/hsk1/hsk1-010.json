@@ -1,0 +1,610 @@
+{
+ "id": "hsk1-010",
+ "lang": "zh-Hans",
+ "zh": "星期几",
+ "en": "What Day Is It?",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 2,
+ "summary": "The narrator wakes up at eight, skips breakfast and rushes to the office by taxi, only to find nobody there.",
+ "surprise": "It's Sunday, and the friend on the phone says to go home and sleep.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "I got up in the morning, looked at my phone, and it was eight o'clock!",
+   "t": [
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "起床",
+     "p": "qǐ chuáng",
+     "d": "qǐchuáng",
+     "g": "get up",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一看",
+     "p": "yī kàn",
+     "d": "yí kàn",
+     "g": "one look"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "phone"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "八点",
+     "p": "bā diǎn",
+     "d": "bā diǎn",
+     "g": "eight o'clock"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "I didn't eat breakfast, and I didn't drink tea.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; there is no"
+    },
+    {
+     "z": "吃",
+     "p": "chī",
+     "d": "chī",
+     "g": "eat"
+    },
+    {
+     "z": "早饭",
+     "p": "zǎo fàn",
+     "d": "zǎofàn",
+     "g": "breakfast",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; there is no"
+    },
+    {
+     "z": "喝",
+     "p": "hē",
+     "d": "hē",
+     "g": "drink"
+    },
+    {
+     "z": "茶",
+     "p": "chá",
+     "d": "chá",
+     "g": "tea"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I put on my clothes and took a taxi to the office.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "穿",
+     "p": "chuān",
+     "d": "chuān",
+     "g": "put on (clothes)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "衣服",
+     "p": "yī fu",
+     "d": "yīfu",
+     "g": "clothes",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "travel by"
+    },
+    {
+     "z": "出租车",
+     "p": "chū zū chē",
+     "d": "chūzūchē",
+     "g": "taxi",
+     "k": 1
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "office, company"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I got to the office, there was nobody there.",
+   "t": [
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "arrive"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "office, company"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "那里",
+     "p": "nà li",
+     "d": "nàli",
+     "g": "there"
+    },
+    {
+     "z": "一个人",
+     "p": "yī gè rén",
+     "d": "yí gè rén",
+     "g": "a single person"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; there is no"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I called my friend: \"Where is everyone?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to, for"
+    },
+    {
+     "z": "朋友",
+     "p": "péng you",
+     "d": "péngyou",
+     "g": "friend"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call",
+     "k": 1
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "哪儿",
+     "p": "nǎ r",
+     "d": "nǎr",
+     "g": "where"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "My friend said: \"Do you know what day it is today?\"",
+   "t": [
+    {
+     "z": "朋友",
+     "p": "péng you",
+     "d": "péngyou",
+     "g": "friend"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "星期几",
+     "p": "xīng qī jǐ",
+     "d": "xīngqī jǐ",
+     "g": "which day of the week"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "\"It's Sunday! Go home and sleep!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "星期天",
+     "p": "xīng qī tiān",
+     "d": "xīngqītiān",
+     "g": "Sunday",
+     "k": 1
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "睡觉",
+     "p": "shuì jiào",
+     "d": "shuìjiào",
+     "g": "sleep"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "起床": {
+   "py": "qǐchuáng",
+   "en": "to get out of bed",
+   "lit": [
+    [
+     "起",
+     "to begin, to initiate"
+    ],
+    [
+     "床",
+     "bed, couch"
+    ]
+   ],
+   "p": "qǐ chuáng",
+   "hsk": "1"
+  },
+  "早饭": {
+   "py": "zǎofàn",
+   "en": "breakfast",
+   "lit": [
+    [
+     "早",
+     "early"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ],
+   "p": "zǎo fàn",
+   "hsk": "1"
+  },
+  "衣服": {
+   "py": "yīfu",
+   "en": "clothes",
+   "lit": [
+    [
+     "衣",
+     "cloth"
+    ],
+    [
+     "服",
+     "clothes"
+    ]
+   ],
+   "p": "yī fu",
+   "hsk": "1"
+  },
+  "出租车": {
+   "py": "chūzūchē",
+   "en": "taxi",
+   "lit": [
+    [
+     "出",
+     "to go out, to send out"
+    ],
+    [
+     "租",
+     "to rent, to lease"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ],
+   "p": "chū zū chē",
+   "hsk": "1"
+  },
+  "打电话": {
+   "py": "dǎdiànhuà",
+   "en": "to make a phone call",
+   "lit": [
+    [
+     "打",
+     "to attack, to beat, to hit, to strike"
+    ],
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "话",
+     "talk, speech"
+    ]
+   ],
+   "p": "dǎ diàn huà",
+   "hsk": "1"
+  },
+  "星期天": {
+   "py": "xīngqītiān",
+   "en": "Sunday",
+   "lit": [
+    [
+     "星",
+     "star, planet"
+    ],
+    [
+     "期",
+     "a period of time"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ],
+   "p": "xīng qī tiān",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What time did the narrator see on the phone?",
+   "a": [
+    "Eight o'clock",
+    "Ten o'clock",
+    "Six o'clock"
+   ],
+   "ok": 0,
+   "why": "一看手机，八点了！"
+  },
+  {
+   "type": "detail",
+   "q": "What did the narrator skip?",
+   "a": [
+    "Breakfast and tea",
+    "Lunch",
+    "A shower"
+   ],
+   "ok": 0,
+   "why": "我没有吃早饭，也没有喝茶。"
+  },
+  {
+   "type": "detail",
+   "q": "How did the narrator get to the office?",
+   "a": [
+    "By taxi",
+    "By car",
+    "On foot"
+   ],
+   "ok": 0,
+   "why": "坐出租车去公司。"
+  },
+  {
+   "type": "detail",
+   "q": "Who was at the office?",
+   "a": [
+    "Nobody",
+    "Everyone",
+    "The boss"
+   ],
+   "ok": 0,
+   "why": "那里一个人也没有。"
+  },
+  {
+   "type": "inference",
+   "q": "Why was the office empty?",
+   "a": [
+    "It's Sunday",
+    "It's very early",
+    "Everyone was sick"
+   ],
+   "ok": 0,
+   "why": "今天是星期天！"
+  },
+  {
+   "type": "inference",
+   "q": "What does the friend suggest?",
+   "a": [
+    "Go home and sleep",
+    "Wait at the office",
+    "Have breakfast"
+   ],
+   "ok": 0,
+   "why": "你回家睡觉吧！"
+  },
+  {
+   "type": "vocab",
+   "q": "衣服 means…",
+   "a": [
+    "clothes",
+    "shoes",
+    "breakfast"
+   ],
+   "ok": 0,
+   "why": "我穿了衣服。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}

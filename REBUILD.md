@@ -22,6 +22,7 @@ Updated December 29, 2026.
 | Chengyu credits | `/chengyu/credits/` | `chengyu/credits/index.html` | Hand-edited; linked from the one-line chengyu footer. |
 | Webtoons | `/webtoons/` and `/webtoons/zhuangzi/ch01/` | `webtoons/` (hub `index.html`, shared `ewu.css`, one folder per chapter with its `panels/` WebP images) | Hand-edited static pages, no scripts. A new chapter goes in its own folder (`webtoons/zhuangzi/ch02/`); then change its row on the hub from "In Production" to a Read link, and the "Coming Soon" pill on the chapter before it to a link. One chapter of the book is one episode, in order. Captions use the wording of the finished translation. |
 | Search engines | `sitemap.xml`, `robots.txt`, `llms.txt` | Hand-edited; the chengyu pages are added to `sitemap.xml` by the chengyu build | |
+| effrtlss / mandarin | `/mandarin/` (stories `#<id>`, `#dict`, `#write`), `/mandarin/credits/` | `tools/mandarin/` (stories, word lists, sentences, build scripts) plus outside sources listed in its README | `tools/mandarin/README.md`: two commands. Plain files; `mandarin/` keeps its own copies of `cyx.js` (with sharded strokes), `cy.css`, parts and strokes. Saved words share `cy-saved` with Explore Chengyu. |
 | Explore Mohican | mohican.effrtlss.one | A separate repository, `effrtlss/explore-mahican-site` | Its own repository |
 
 `CHANGES.md` records every change and decision, newest at the bottom.
@@ -77,6 +78,8 @@ To record a new chengyu or redo one, use `tools/chengyu/audio/` (see its README)
 When the audio, strokes or scripts change, raise the `?v=` number on `cyx.js`, `cy.js` or `cy.css` in `chengyu/index.html` and run the chengyu build, so every page asks for the new file.
 
 Site menu: "Webtoons" (`/webtoons/`) sits after "Reading room". "Explore Chengyu" is a dropdown with three items, in Joel's words: Find chengyu (`/chengyu/`), Write chengyu (`/chengyu/write/`) and Chengyu flashcards (`/chengyu/cards/`). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html`, `chengyu/cards/index.html`, `chengyu/credits/index.html` and `chengyu/write/index.html`; the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
+
+"Mandarin readers" is a dropdown after Explore Chengyu, with Graded stories (`/mandarin/`), Dictionary (`/mandarin/#dict`) and Write from memory (`/mandarin/#write`). It sits in the same pages as the Explore Chengyu menu and is changed the same way. The reader page itself keeps its own editorial header.
 
 "My chengyu" is the visitor's saved list. It is not in the menu: it shows in a box at the top of Find chengyu (also at `/chengyu/#mine`), as the "My chengyu" flash card deck, and as choices on Write chengyu.
 

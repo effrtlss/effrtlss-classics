@@ -1,0 +1,389 @@
+[
+ {
+  "id": "hsk1-001",
+  "title": "下雨了",
+  "ceiling": 1,
+  "tokens": 57,
+  "tokens_ok": 57,
+  "pct": 100.0,
+  "words": 43,
+  "words_ok": 43,
+  "names": [
+   "李明",
+   "王小美"
+  ],
+  "composed": [
+   "喝茶 = 喝+茶",
+   "热茶 = 热+茶",
+   "看书 = 看+书"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-002",
+  "title": "我的新工作",
+  "ceiling": 1,
+  "tokens": 58,
+  "tokens_ok": 58,
+  "pct": 100.0,
+  "words": 39,
+  "words_ok": 39,
+  "names": [
+   "北京",
+   "张大明"
+  ],
+  "composed": [
+   "一家 = 一+家",
+   "八点 = 八+点",
+   "吃饭 = 吃+饭",
+   "回家 = 回+家",
+   "坐车 = 坐+车",
+   "星期一 = 星期+一",
+   "星期五 = 星期+五"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-003",
+  "title": "坐火车",
+  "ceiling": 1,
+  "tokens": 63,
+  "tokens_ok": 63,
+  "pct": 100.0,
+  "words": 37,
+  "words_ok": 37,
+  "names": [
+   "上海",
+   "小王"
+  ],
+  "composed": [
+   "一个 = 一+个",
+   "几点 = 几+点",
+   "十点 = 十+点",
+   "星期六 = 星期+六"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-004",
+  "title": "生病了",
+  "ceiling": 1,
+  "tokens": 49,
+  "tokens_ok": 49,
+  "pct": 100.0,
+  "words": 30,
+  "words_ok": 30,
+  "names": [
+   "小明"
+  ],
+  "composed": [
+   "星期一 = 星期+一"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-005",
+  "title": "买水果",
+  "ceiling": 1,
+  "tokens": 51,
+  "tokens_ok": 51,
+  "pct": 100.0,
+  "words": 34,
+  "words_ok": 34,
+  "names": [],
+  "composed": [
+   "三个 = 三+个",
+   "九个 = 九+个",
+   "十块 = 十+块",
+   "回到家 = 回+到+家",
+   "回家 = 回+家"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-006",
+  "title": "我的猫",
+  "ceiling": 1,
+  "tokens": 56,
+  "tokens_ok": 56,
+  "pct": 100.0,
+  "words": 38,
+  "words_ok": 38,
+  "names": [],
+  "composed": [
+   "一只 = 一+只",
+   "两个 = 两+个",
+   "四只 = 四+只",
+   "回家 = 回+家",
+   "小猫 = 小+猫",
+   "边上 = 边+上"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-007",
+  "title": "学汉语",
+  "ceiling": 1,
+  "tokens": 49,
+  "tokens_ok": 49,
+  "pct": 100.0,
+  "words": 30,
+  "words_ok": 30,
+  "names": [
+   "大卫"
+  ],
+  "composed": [
+   "星期一 = 星期+一",
+   "星期五 = 星期+五"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-008",
+  "title": "去北京",
+  "ceiling": 1,
+  "tokens": 62,
+  "tokens_ok": 62,
+  "pct": 100.0,
+  "words": 33,
+  "words_ok": 33,
+  "names": [
+   "北京"
+  ],
+  "composed": [
+   "一个 = 一+个",
+   "一家 = 一+家",
+   "第一 = 第+一",
+   "边上 = 边+上",
+   "那家 = 那+家",
+   "飞机上 = 飞机+上"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-009",
+  "title": "做饭",
+  "ceiling": 1,
+  "tokens": 55,
+  "tokens_ok": 55,
+  "pct": 100.0,
+  "words": 37,
+  "words_ok": 37,
+  "names": [],
+  "composed": [
+   "吃饭 = 吃+饭",
+   "回家 = 回+家"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "hsk1-010",
+  "title": "星期几",
+  "ceiling": 1,
+  "tokens": 52,
+  "tokens_ok": 52,
+  "pct": 100.0,
+  "words": 39,
+  "words_ok": 39,
+  "names": [],
+  "composed": [
+   "一个人 = 一+个+人",
+   "一看 = 一+看",
+   "八点 = 八+点",
+   "回家 = 回+家",
+   "星期几 = 星期+几"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-001",
+  "title": "我的家",
+  "ceiling": 0,
+  "tokens": 54,
+  "tokens_ok": 54,
+  "pct": 100.0,
+  "words": 35,
+  "words_ok": 35,
+  "names": [
+   "北京",
+   "小月"
+  ],
+  "composed": [
+   "一个 = 一+个",
+   "一本 = 一+本"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-002",
+  "title": "看电影",
+  "ceiling": 0,
+  "tokens": 48,
+  "tokens_ok": 48,
+  "pct": 100.0,
+  "words": 34,
+  "words_ok": 34,
+  "names": [],
+  "composed": [
+   "三点 = 三+点",
+   "两点 = 两+点"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-003",
+  "title": "新手机",
+  "ceiling": 0,
+  "tokens": 65,
+  "tokens_ok": 65,
+  "pct": 100.0,
+  "words": 38,
+  "words_ok": 38,
+  "names": [
+   "王"
+  ],
+  "composed": [
+   "一个 = 一+个",
+   "一家 = 一+家"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-004",
+  "title": "谁的书",
+  "ceiling": 0,
+  "tokens": 53,
+  "tokens_ok": 53,
+  "pct": 100.0,
+  "words": 27,
+  "words_ok": 27,
+  "names": [],
+  "composed": [
+   "一本 = 一+本",
+   "看到 = 看+到"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-005",
+  "title": "找手机",
+  "ceiling": 0,
+  "tokens": 52,
+  "tokens_ok": 52,
+  "pct": 100.0,
+  "words": 35,
+  "words_ok": 35,
+  "names": [
+   "李"
+  ],
+  "composed": [
+   "找不到 = 找+不+到"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-006",
+  "title": "去中国",
+  "ceiling": 0,
+  "tokens": 55,
+  "tokens_ok": 55,
+  "pct": 100.0,
+  "words": 30,
+  "words_ok": 30,
+  "names": [
+   "北京",
+   "安娜"
+  ],
+  "composed": [
+   "七月 = 七+月"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-007",
+  "title": "多少钱",
+  "ceiling": 0,
+  "tokens": 62,
+  "tokens_ok": 62,
+  "pct": 100.0,
+  "words": 40,
+  "words_ok": 40,
+  "names": [
+   "王"
+  ],
+  "composed": [
+   "一本 = 一+本",
+   "看到 = 看+到"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-008",
+  "title": "一个电话",
+  "ceiling": 0,
+  "tokens": 62,
+  "tokens_ok": 62,
+  "pct": 100.0,
+  "words": 30,
+  "words_ok": 30,
+  "names": [
+   "大明",
+   "小王"
+  ],
+  "composed": [
+   "三点 = 三+点"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-009",
+  "title": "我的儿子",
+  "ceiling": 0,
+  "tokens": 53,
+  "tokens_ok": 53,
+  "pct": 100.0,
+  "words": 34,
+  "words_ok": 34,
+  "names": [],
+  "composed": [],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-010",
+  "title": "第一天",
+  "ceiling": 0,
+  "tokens": 55,
+  "tokens_ok": 55,
+  "pct": 100.0,
+  "words": 33,
+  "words_ok": 33,
+  "names": [
+   "大明"
+  ],
+  "composed": [
+   "一个 = 一+个",
+   "第一 = 第+一"
+  ],
+  "flagged": [],
+  "enforced": true
+ }
+]

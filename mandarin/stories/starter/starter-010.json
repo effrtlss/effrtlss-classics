@@ -1,0 +1,611 @@
+{
+ "id": "starter-010",
+ "lang": "zh-Hans",
+ "zh": "第一天",
+ "en": "The First Day",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 1,
+ "summary": "It's Daming's first day at a new company. He doesn't know anyone and has a lot of questions, until someone walks up and says his name.",
+ "surprise": "The woman who helps him was his friend when they were little.",
+ "exceptions": [
+  "大明"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today is my first day at a new company.",
+   "t": [
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "新",
+     "p": "xīn",
+     "d": "xīn",
+     "g": "new",
+     "k": 1
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "第一",
+     "p": "dì yī",
+     "d": "dìyī",
+     "g": "first",
+     "k": 1
+    },
+    {
+     "z": "天",
+     "p": "tiān",
+     "d": "tiān",
+     "g": "day"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I don't know anyone here.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "know (someone)",
+     "k": 1
+    },
+    {
+     "z": "这里",
+     "p": "zhè lǐ",
+     "d": "zhèlǐ",
+     "g": "here"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "person"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I have a lot of questions and don't know who to ask.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "have, there is"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "much, many"
+    },
+    {
+     "z": "问题",
+     "p": "wèn tí",
+     "d": "wèntí",
+     "g": "question",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "who"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Just then, someone came over.",
+   "t": [
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "time, moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "have, there is"
+    },
+    {
+     "z": "一个",
+     "p": "yī gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "person"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She said: \"Are you Daming?\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "大明",
+     "p": "Dà míng",
+     "d": "Dàmíng",
+     "g": "Daming (a name)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "I said: \"Yes. And you are…?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "…"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "who"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "She said: \"Don't you know me? We were friends when we were little!\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "know (someone)",
+     "k": 1
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small, little"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "time, moment"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "朋友",
+     "p": "péng you",
+     "d": "péngyou",
+     "g": "friend",
+     "k": 1
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "新": {
+   "py": "xīn",
+   "en": "new",
+   "lit": [
+    [
+     "新",
+     "new, recent, fresh, modern"
+    ]
+   ],
+   "p": "xīn",
+   "hsk": "1"
+  },
+  "公司": {
+   "py": "gōngsī",
+   "en": "company",
+   "lit": [
+    [
+     "公",
+     "fair, equitable"
+    ],
+    [
+     "司",
+     "to take charge of, to control, to manage"
+    ]
+   ],
+   "p": "gōng sī",
+   "hsk": "1"
+  },
+  "第一": {
+   "py": "dìyī",
+   "en": "first",
+   "lit": [
+    [
+     "第",
+     "sequence, number"
+    ],
+    [
+     "一",
+     "one"
+    ]
+   ],
+   "p": "dì yī"
+  },
+  "认识": {
+   "py": "rènshi",
+   "en": "to know",
+   "lit": [
+    [
+     "认",
+     "to know, to recognize, to understand"
+    ],
+    [
+     "识",
+     "knowledge"
+    ]
+   ],
+   "p": "rèn shi",
+   "hsk": "1"
+  },
+  "问题": {
+   "py": "wèntí",
+   "en": "question, problem",
+   "lit": [
+    [
+     "问",
+     "to ask about, to inquire after"
+    ],
+    [
+     "题",
+     "forehead"
+    ]
+   ],
+   "p": "wèn tí",
+   "hsk": "1"
+  },
+  "朋友": {
+   "py": "péngyou",
+   "en": "friend",
+   "lit": [
+    [
+     "朋",
+     "friend, pal, acquaintance"
+    ],
+    [
+     "友",
+     "friend, companion"
+    ]
+   ],
+   "p": "péng you",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "What day is it for Daming?",
+   "a": [
+    "His first day at a new company",
+    "His last day at school",
+    "A holiday"
+   ],
+   "ok": 0,
+   "why": "今天是我在新公司的第一天。"
+  },
+  {
+   "type": "detail",
+   "q": "Does Daming know people there?",
+   "a": [
+    "No",
+    "Yes, everyone",
+    "Only his boss"
+   ],
+   "ok": 0,
+   "why": "我不认识这里的人。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Daming have a lot of?",
+   "a": [
+    "Questions",
+    "Money",
+    "Friends"
+   ],
+   "ok": 0,
+   "why": "我有很多问题。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the woman ask first?",
+   "a": [
+    "If he was Daming",
+    "What time it was",
+    "Where he lived"
+   ],
+   "ok": 0,
+   "why": "你是大明吗？"
+  },
+  {
+   "type": "inference",
+   "q": "Who is the woman?",
+   "a": [
+    "His childhood friend",
+    "His teacher",
+    "His sister"
+   ],
+   "ok": 0,
+   "why": "我们小时候是朋友！"
+  },
+  {
+   "type": "inference",
+   "q": "Why did Daming ask who she was?",
+   "a": [
+    "He didn't recognise her",
+    "He was angry",
+    "She was famous"
+   ],
+   "ok": 0,
+   "why": "你是…谁？"
+  },
+  {
+   "type": "vocab",
+   "q": "问题 means…",
+   "a": [
+    "question",
+    "friend",
+    "company"
+   ],
+   "ok": 0,
+   "why": "我有很多问题。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}

@@ -1,0 +1,594 @@
+{
+ "id": "starter-009",
+ "lang": "zh-Hans",
+ "zh": "我的儿子",
+ "en": "My Son",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 1,
+ "summary": "A parent worries: their eight-year-old son doesn't like to study or write, he just loves to play. Then his teacher comes to the house.",
+ "surprise": "The son is doing well at school, and he now says he wants to be a teacher.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My son is eight this year.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son",
+     "k": 1
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "八",
+     "p": "bā",
+     "d": "bā",
+     "g": "eight"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He doesn't like studying, and he doesn't like writing.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "学习",
+     "p": "xué xí",
+     "d": "xuéxí",
+     "g": "study",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write",
+     "k": 1
+    },
+    {
+     "z": "东西",
+     "p": "dōng xi",
+     "d": "dōngxi",
+     "g": "thing, stuff"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He loves to play.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "玩",
+     "p": "wán",
+     "d": "wán",
+     "g": "play",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Today his teacher came to our home.",
+   "t": [
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The teacher said: \"Your son is doing really well at school. Everyone likes him.\"",
+   "t": [
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "学校",
+     "p": "xué xiào",
+     "d": "xuéxiào",
+     "g": "school",
+     "k": 1
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very much"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "good"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "I asked: \"Really?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "真",
+     "p": "zhēn",
+     "d": "zhēn",
+     "g": "real, true"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The teacher said: \"He also says he wants to be a teacher!\"",
+   "t": [
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "also"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "be, work as"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher",
+     "k": 1
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "儿子": {
+   "py": "érzi",
+   "en": "son",
+   "lit": [
+    [
+     "儿",
+     "son, child"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ],
+   "p": "ér zi",
+   "hsk": "1"
+  },
+  "学习": {
+   "py": "xuéxí",
+   "en": "to learn",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "习",
+     "to study, to practice"
+    ]
+   ],
+   "p": "xué xí",
+   "hsk": "1"
+  },
+  "写": {
+   "py": "xiě",
+   "en": "to write",
+   "lit": [
+    [
+     "写",
+     "to write"
+    ]
+   ],
+   "p": "xiě",
+   "hsk": "1"
+  },
+  "玩": {
+   "py": "wán",
+   "en": "to play",
+   "lit": [
+    [
+     "玩",
+     "to play with, to joke, to entertain"
+    ]
+   ],
+   "p": "wán",
+   "hsk": "1"
+  },
+  "学校": {
+   "py": "xuéxiào",
+   "en": "school",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "校",
+     "school"
+    ]
+   ],
+   "p": "xué xiào",
+   "hsk": "1"
+  },
+  "老师": {
+   "py": "lǎoshī",
+   "en": "teacher",
+   "lit": [
+    [
+     "老",
+     "old, aged"
+    ],
+    [
+     "师",
+     "teacher, professional, master"
+    ]
+   ],
+   "p": "lǎo shī",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "How old is the son?",
+   "a": [
+    "Six",
+    "Eight",
+    "Ten"
+   ],
+   "ok": 1,
+   "why": "我的儿子今年八岁。"
+  },
+  {
+   "type": "detail",
+   "q": "What does the son love to do?",
+   "a": [
+    "Play",
+    "Study",
+    "Write"
+   ],
+   "ok": 0,
+   "why": "他很喜欢玩。"
+  },
+  {
+   "type": "detail",
+   "q": "Who came to the house?",
+   "a": [
+    "The son's teacher",
+    "A friend",
+    "A doctor"
+   ],
+   "ok": 0,
+   "why": "他的老师来我家了。"
+  },
+  {
+   "type": "detail",
+   "q": "How is the son doing at school?",
+   "a": [
+    "Really well",
+    "Badly",
+    "He never goes"
+   ],
+   "ok": 0,
+   "why": "你儿子在学校非常好。"
+  },
+  {
+   "type": "inference",
+   "q": "What does the son want to be?",
+   "a": [
+    "A teacher",
+    "A doctor",
+    "A student"
+   ],
+   "ok": 0,
+   "why": "他想做老师！"
+  },
+  {
+   "type": "inference",
+   "q": "How did the parent react to the news?",
+   "a": [
+    "Surprised",
+    "Angry",
+    "Bored"
+   ],
+   "ok": 0,
+   "why": "我问：“真的吗？”"
+  },
+  {
+   "type": "vocab",
+   "q": "玩 means…",
+   "a": [
+    "to play",
+    "to write",
+    "to study"
+   ],
+   "ok": 0,
+   "why": "他很喜欢玩。"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}

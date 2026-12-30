@@ -1,0 +1,658 @@
+{
+ "id": "starter-007",
+ "lang": "zh-Hans",
+ "zh": "多少钱",
+ "en": "How Much?",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 1,
+ "summary": "A child goes shopping for something for Mom and finds a big Chinese book, but it costs far more than the fifty yuan in their pocket.",
+ "surprise": "The seller knows the child's mom, Teacher Wang, and sells the book for fifty yuan.",
+ "exceptions": [
+  "王"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Today I wanted to buy something for Mom.",
+   "t": [
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "want to"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to, for"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "买",
+     "p": "mǎi",
+     "d": "mǎi",
+     "g": "buy",
+     "k": 1
+    },
+    {
+     "z": "一些",
+     "p": "yī xiē",
+     "d": "yìxiē",
+     "g": "some"
+    },
+    {
+     "z": "东西",
+     "p": "dōng xi",
+     "d": "dōngxi",
+     "g": "thing, stuff",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I saw a big book, a book from China.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "看到",
+     "p": "kàn dào",
+     "d": "kàndào",
+     "g": "see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "一本",
+     "p": "yī běn",
+     "d": "yì běn",
+     "g": "a (book)"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "中国",
+     "p": "Zhōng guó",
+     "d": "Zhōngguó",
+     "g": "China"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I asked: \"How much is this book?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "本",
+     "p": "běn",
+     "d": "běn",
+     "g": "(measure word for books)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "多少",
+     "p": "duō shao",
+     "d": "duōshao",
+     "g": "how much, how many",
+     "k": 1
+    },
+    {
+     "z": "钱",
+     "p": "qián",
+     "d": "qián",
+     "g": "money",
+     "k": 1
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The man said: \"Two hundred yuan.\"",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "person"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "两百",
+     "p": "liǎng bǎi",
+     "d": "liǎngbǎi",
+     "g": "two hundred"
+    },
+    {
+     "z": "元",
+     "p": "yuán",
+     "d": "yuán",
+     "g": "yuan (money)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "I said: \"That's too much! I have fifty yuan, and that's not much.\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "太",
+     "p": "tài",
+     "d": "tài",
+     "g": "too, so"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "much, many"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "have, there is"
+    },
+    {
+     "z": "五十",
+     "p": "wǔ shí",
+     "d": "wǔshí",
+     "g": "fifty"
+    },
+    {
+     "z": "元",
+     "p": "yuán",
+     "d": "yuán",
+     "g": "yuan (money)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "much, many"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The man looked at me and said: \"Are you Teacher Wang's child?\"",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "person"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look, see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一下",
+     "p": "yī xià",
+     "d": "yíxià",
+     "g": "a moment, a little"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "王",
+     "p": "Wáng",
+     "d": "Wáng",
+     "g": "Wang (a name)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child",
+     "k": 1
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "\"I know your mom. Fifty yuan is fine!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "know (someone)",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "五十",
+     "p": "wǔ shí",
+     "d": "wǔshí",
+     "g": "fifty"
+    },
+    {
+     "z": "元",
+     "p": "yuán",
+     "d": "yuán",
+     "g": "yuan (money)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "可以",
+     "p": "kě yǐ",
+     "d": "kěyǐ",
+     "g": "can, may"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "买": {
+   "py": "mǎi",
+   "en": "to buy",
+   "lit": [
+    [
+     "买",
+     "to buy, to purchase"
+    ]
+   ],
+   "p": "mǎi",
+   "hsk": "1"
+  },
+  "东西": {
+   "py": "dōngxi",
+   "en": "thing",
+   "lit": [
+    [
+     "东",
+     "east, eastern, eastward"
+    ],
+    [
+     "西",
+     "west, western, westward"
+    ]
+   ],
+   "p": "dōng xi",
+   "hsk": "1"
+  },
+  "多少": {
+   "py": "duōshao",
+   "en": "how much, how many",
+   "lit": [
+    [
+     "多",
+     "much, many, multi-"
+    ],
+    [
+     "少",
+     "few, little"
+    ]
+   ],
+   "p": "duō shao",
+   "hsk": "1"
+  },
+  "钱": {
+   "py": "qián",
+   "en": "money",
+   "lit": [
+    [
+     "钱",
+     "money, currency, coins"
+    ]
+   ],
+   "p": "qián",
+   "hsk": "1"
+  },
+  "孩子": {
+   "py": "háizi",
+   "en": "child",
+   "lit": [
+    [
+     "孩",
+     "baby, child"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ],
+   "p": "hái zi",
+   "hsk": "1"
+  },
+  "认识": {
+   "py": "rènshi",
+   "en": "to know",
+   "lit": [
+    [
+     "认",
+     "to know, to recognize, to understand"
+    ],
+    [
+     "识",
+     "knowledge"
+    ]
+   ],
+   "p": "rèn shi",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "detail",
+   "q": "Who was the narrator shopping for?",
+   "a": [
+    "Mom",
+    "A teacher",
+    "A friend"
+   ],
+   "ok": 0,
+   "why": "今天我想给妈妈买一些东西。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the narrator want to buy?",
+   "a": [
+    "A big Chinese book",
+    "A phone",
+    "Some water"
+   ],
+   "ok": 0,
+   "why": "我看到了一本大书，是中国的书。"
+  },
+  {
+   "type": "detail",
+   "q": "How much was the book at first?",
+   "a": [
+    "Fifty yuan",
+    "Two hundred yuan",
+    "Two thousand yuan"
+   ],
+   "ok": 1,
+   "why": "两百元。"
+  },
+  {
+   "type": "detail",
+   "q": "How much money did the narrator have?",
+   "a": [
+    "Fifty yuan",
+    "Two hundred yuan",
+    "None"
+   ],
+   "ok": 0,
+   "why": "我有五十元，不多。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did the price change?",
+   "a": [
+    "The seller knows the narrator's mom",
+    "The book was old",
+    "The narrator asked twice"
+   ],
+   "ok": 0,
+   "why": "我认识你妈妈。五十元，可以！"
+  },
+  {
+   "type": "inference",
+   "q": "What is the narrator's mom's job?",
+   "a": [
+    "Teacher",
+    "Doctor",
+    "Seller"
+   ],
+   "ok": 0,
+   "why": "你是王老师的孩子吗？"
+  },
+  {
+   "type": "vocab",
+   "q": "多少钱 means…",
+   "a": [
+    "How much is it?",
+    "Where is it?",
+    "Whose is it?"
+   ],
+   "ok": 0,
+   "why": "这本书多少钱？"
+  }
+ ],
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}
