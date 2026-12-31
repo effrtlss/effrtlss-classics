@@ -236,3 +236,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Joel says the clothing comes in a variety of colors. The Koonamanthe tee, Koonamanthe hoodie and BTC MKE tee cards each say “Available in several colors. Choose yours on Amazon.” The photo alt text names the color shown.
 
 - Dec 31: HSK 3 opens with The Song Upstairs (楼上的歌), an HSK 3 serial. Chapter 1, 十一点的歌 (about 555 characters, every word on the HSK 1–3 lists).
+
+- Dec 31: The Song Upstairs chapter 2, 八点的课, HSK 3.
