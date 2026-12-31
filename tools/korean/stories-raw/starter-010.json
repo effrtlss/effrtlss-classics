@@ -1,0 +1,207 @@
+{
+ "id": "starter-010",
+ "order": 10,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "돈이 없어요",
+ "en": "No Money",
+ "summary": "A son asks Dad for money. Dad has a problem of his own.",
+ "surprise": "Dad has no money either, so Mom pays for both of them.",
+ "key": [
+  "돈",
+  "주세요",
+  "사요"
+ ],
+ "names": {},
+ "forms": {
+  "뭐": [
+   [
+    "뭐",
+    "NP"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아들이 아빠한테 와요.",
+   "en": "A son comes to his dad.",
+   "g": [
+    "son (subject)",
+    "to Dad",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“아빠, 돈 좀 주세요.”",
+   "en": "“Dad, can I have some money?”",
+   "g": [
+    "Dad",
+    "money",
+    "a little",
+    "please give"
+   ]
+  },
+  {
+   "ko": "“왜요? 뭐 사요?”",
+   "en": "“Why? What are you buying?”",
+   "g": [
+    "why",
+    "what",
+    "buy"
+   ]
+  },
+  {
+   "ko": "“친구하고 같이 무엇을 사요.”",
+   "en": "“Something with my friend.”",
+   "g": [
+    "friend and",
+    "together",
+    "something (object)",
+    "buy"
+   ]
+  },
+  {
+   "ko": "아빠가 생각해요.",
+   "en": "Dad thinks about it.",
+   "g": [
+    "Dad (subject)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "그리고 말해요. “아빠도 돈이 없어요.”",
+   "en": "Then he says, “I don't have any money either.”",
+   "g": [
+    "and",
+    "says",
+    "Dad too",
+    "money (subject)",
+    "doesn't have"
+   ]
+  },
+  {
+   "ko": "두 사람이 엄마를 봐요.",
+   "en": "The two of them look at Mom.",
+   "g": [
+    "two",
+    "people (subject)",
+    "Mom (object)",
+    "look at"
+   ]
+  },
+  {
+   "ko": "엄마가 말해요. “또 돈이요?”",
+   "en": "Mom says, “Money again?”",
+   "g": [
+    "Mom (subject)",
+    "says",
+    "again",
+    "money?"
+   ]
+  },
+  {
+   "ko": "엄마는 두 사람한테 돈을 줘요.",
+   "en": "Mom gives them both money.",
+   "g": [
+    "Mom (topic)",
+    "two",
+    "to the people",
+    "money (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "그리고 아빠한테 말해요.",
+   "en": "Then she says to Dad,",
+   "g": [
+    "and",
+    "to Dad",
+    "says"
+   ]
+  },
+  {
+   "ko": "“다음에는 아빠가 주세요!”",
+   "en": "“Next time, you pay!”",
+   "g": [
+    "next time (topic)",
+    "Dad (subject)",
+    "please give"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the son want?",
+   "a": [
+    "Money",
+    "A phone",
+    "A friend",
+    "Dad's help at school"
+   ],
+   "ok": 0,
+   "why": "“아빠, 돈 좀 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who will he buy something with?",
+   "a": [
+    "His friend",
+    "Mom",
+    "Dad",
+    "Alone"
+   ],
+   "ok": 0,
+   "why": "“친구하고 같이 무엇을 사요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What is Dad's problem?",
+   "a": [
+    "He has no money either",
+    "He is angry",
+    "He is not home",
+    "He forgot"
+   ],
+   "ok": 0,
+   "why": "“아빠도 돈이 없어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Mom say “Money again?”",
+   "a": [
+    "They often ask her for money",
+    "She lost her money",
+    "She is happy",
+    "She wants to buy something"
+   ],
+   "ok": 0,
+   "why": "엄마가 말해요. “또 돈이요?”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 돈 mean?",
+   "a": [
+    "money",
+    "friend",
+    "son",
+    "something"
+   ],
+   "ok": 0,
+   "why": "“아빠, 돈 좀 주세요.”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 또 mean?",
+   "a": [
+    "again",
+    "next time",
+    "together",
+    "too"
+   ],
+   "ok": 0,
+   "why": "“또 돈이요?”",
+   "type": "vocab"
+  }
+ ]
+}

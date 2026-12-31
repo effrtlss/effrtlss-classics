@@ -1,0 +1,476 @@
+{
+ "id": "topik1-013",
+ "order": 13,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 5,
+ "title": "우유하고 빵",
+ "en": "Chapter 4: Milk and Bread",
+ "summary": "Grandpa doesn't even like milk. So who gets the milk and bread he buys every morning?",
+ "surprise": "Grandpa met Grandma in the park long ago over milk and bread, and he still brings her breakfast every day.",
+ "key": [
+  "아침",
+  "공원",
+  "처음"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "민수가 서연 씨한테 물어요.",
+   "en": "Minsu asks Seoyeon,",
+   "g": [
+    "Minsu (subject)",
+    "Seoyeon",
+    "Ms. (to)",
+    "asks"
+   ]
+  },
+  {
+   "ko": "“할아버지는 왜 매일 우유하고 빵을 사요?”",
+   "en": "“Why does your grandpa buy milk and bread every day?”",
+   "g": [
+    "grandpa (topic)",
+    "why",
+    "every day",
+    "milk and",
+    "bread (object)",
+    "buys"
+   ]
+  },
+  {
+   "ko": "서연 씨도 잘 몰라요.",
+   "en": "Seoyeon doesn't really know either.",
+   "g": [
+    "Seoyeon",
+    "Ms. too",
+    "well",
+    "doesn't know"
+   ]
+  },
+  {
+   "ko": "“할아버지는 우유를 안 좋아해요.”",
+   "en": "“Grandpa doesn't even like milk.”",
+   "g": [
+    "grandpa (topic)",
+    "milk (object)",
+    "not",
+    "likes"
+   ]
+  },
+  {
+   "ko": "“그럼 누가 먹어요?”",
+   "en": "“Then who eats it?”",
+   "g": [
+    "then",
+    "who (subject)",
+    "eats"
+   ]
+  },
+  {
+   "ko": "다음 날 아침, 할아버지가 또 우유하고 빵을 사요.",
+   "en": "The next morning, Grandpa buys milk and bread again.",
+   "g": [
+    "next",
+    "day",
+    "morning",
+    "grandpa (subject)",
+    "again",
+    "milk and",
+    "bread (object)",
+    "buys"
+   ]
+  },
+  {
+   "ko": "서연 씨가 말해요. “민수 씨, 가게 좀 봐 주세요.”",
+   "en": "Seoyeon says, “Minsu, could you watch the shop?”",
+   "g": [
+    "Seoyeon",
+    "Ms. (subject)",
+    "says",
+    "Minsu",
+    "Mr.",
+    "shop",
+    "a little",
+    "watching",
+    "please do"
+   ]
+  },
+  {
+   "ko": "서연 씨는 할아버지 뒤에서 걸어가요.",
+   "en": "Seoyeon walks along behind Grandpa.",
+   "g": [
+    "Seoyeon",
+    "Ms. (topic)",
+    "grandpa",
+    "behind (from)",
+    "walks"
+   ]
+  },
+  {
+   "ko": "할아버지는 공원으로 가요.",
+   "en": "Grandpa goes to the park.",
+   "g": [
+    "grandpa (topic)",
+    "to the park",
+    "goes"
+   ]
+  },
+  {
+   "ko": "공원 의자에 할머니 한 분이 앉아 있어요.",
+   "en": "An old woman is sitting on a park bench.",
+   "g": [
+    "park",
+    "bench (on)",
+    "grandma",
+    "one",
+    "person (subject)",
+    "sitting",
+    "is"
+   ]
+  },
+  {
+   "ko": "할아버지는 할머니한테 우유하고 빵을 줘요.",
+   "en": "Grandpa gives her the milk and bread.",
+   "g": [
+    "grandpa (topic)",
+    "to grandma",
+    "milk and",
+    "bread (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "두 분은 같이 아침을 먹어요.",
+   "en": "The two of them eat breakfast together.",
+   "g": [
+    "two",
+    "people (topic)",
+    "together",
+    "breakfast (object)",
+    "eat"
+   ]
+  },
+  {
+   "ko": "그분은 서연 씨의 할머니예요!",
+   "en": "She is Seoyeon's grandma!",
+   "g": [
+    "that person (topic)",
+    "Seoyeon",
+    "Ms.'s",
+    "is grandma"
+   ]
+  },
+  {
+   "ko": "서연 씨는 가게에 돌아와서 민수한테 다 말해요.",
+   "en": "Seoyeon comes back to the shop and tells Minsu everything.",
+   "g": [
+    "Seoyeon",
+    "Ms. (topic)",
+    "to the shop",
+    "comes back and",
+    "to Minsu",
+    "everything",
+    "tells"
+   ]
+  },
+  {
+   "ko": "그날 저녁, 할아버지가 가게에 와요.",
+   "en": "That evening, Grandpa comes into the shop.",
+   "g": [
+    "that day",
+    "evening",
+    "grandpa (subject)",
+    "to the shop",
+    "comes"
+   ]
+  },
+  {
+   "ko": "서연 씨가 물어요. “할아버지, 왜 매일 공원에서 아침을 먹어요?”",
+   "en": "Seoyeon asks, “Grandpa, why do you eat breakfast in the park every day?”",
+   "g": [
+    "Seoyeon",
+    "Ms. (subject)",
+    "asks",
+    "grandpa",
+    "why",
+    "every day",
+    "park (at)",
+    "breakfast (object)",
+    "eat"
+   ]
+  },
+  {
+   "ko": "할아버지가 웃어요.",
+   "en": "Grandpa smiles.",
+   "g": [
+    "grandpa (subject)",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "“옛날에 할머니를 그 공원에서 처음 만났어요.”",
+   "en": "“Long ago, I first met your grandma in that park.”",
+   "g": [
+    "long ago (at)",
+    "grandma (object)",
+    "that",
+    "park (at)",
+    "first",
+    "met"
+   ]
+  },
+  {
+   "ko": "“그날 저는 할머니한테 우유하고 빵을 줬어요.”",
+   "en": "“That day I gave her milk and bread.”",
+   "g": [
+    "that day",
+    "I (topic)",
+    "to grandma",
+    "milk and",
+    "bread (object)",
+    "gave"
+   ]
+  },
+  {
+   "ko": "“그리고 지금도 매일 줘요.”",
+   "en": "“And I still give them to her every day.”",
+   "g": [
+    "and",
+    "now too",
+    "every day",
+    "give"
+   ]
+  },
+  {
+   "ko": "민수하고 서연 씨는 서로 봐요.",
+   "en": "Minsu and Seoyeon look at each other.",
+   "g": [
+    "Minsu and",
+    "Seoyeon",
+    "Ms. (topic)",
+    "each other",
+    "look at"
+   ]
+  },
+  {
+   "ko": "다음 날 아침, 민수가 할아버지한테 우유 하나를 더 줘요.",
+   "en": "The next morning, Minsu gives Grandpa one more milk.",
+   "g": [
+    "next",
+    "day",
+    "morning",
+    "Minsu (subject)",
+    "to grandpa",
+    "milk",
+    "one (object)",
+    "more",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“오늘은 할아버지 우유도 있어요. 우리 선물이에요.”",
+   "en": "“Today there's milk for you too. It's our present.”",
+   "g": [
+    "today (topic)",
+    "grandpa's",
+    "milk too",
+    "is there",
+    "our",
+    "is a present"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does Minsu ask Seoyeon?",
+   "a": [
+    "Why Grandpa buys milk and bread every day",
+    "Where Grandpa lives",
+    "What time the shop opens",
+    "Who the owner is"
+   ],
+   "ok": 0,
+   "why": "“할아버지는 왜 매일 우유하고 빵을 사요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Seoyeon say about Grandpa and milk?",
+   "a": [
+    "He doesn't like milk",
+    "He loves milk",
+    "He drinks three a day",
+    "He is sick from milk"
+   ],
+   "ok": 0,
+   "why": "“할아버지는 우유를 안 좋아해요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who watches the shop?",
+   "a": [
+    "Minsu",
+    "Seoyeon",
+    "Grandpa",
+    "The owner"
+   ],
+   "ok": 0,
+   "why": "“민수 씨, 가게 좀 봐 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Grandpa go?",
+   "a": [
+    "To the park",
+    "To the hospital",
+    "To the school",
+    "Home"
+   ],
+   "ok": 0,
+   "why": "할아버지는 공원으로 가요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is on the bench?",
+   "a": [
+    "Seoyeon's grandma",
+    "A child",
+    "Minsu's mom",
+    "A cat"
+   ],
+   "ok": 0,
+   "why": "그분은 서연 씨의 할머니예요!",
+   "type": "detail"
+  },
+  {
+   "q": "What do Grandpa and Grandma do together?",
+   "a": [
+    "Eat breakfast",
+    "Go shopping",
+    "Read books",
+    "Walk the dog"
+   ],
+   "ok": 0,
+   "why": "두 분은 같이 아침을 먹어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where did they first meet?",
+   "a": [
+    "In that park",
+    "In the shop",
+    "At school",
+    "On the bus"
+   ],
+   "ok": 0,
+   "why": "“옛날에 할머니를 그 공원에서 처음 만났어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Grandpa buy milk and bread every day?",
+   "a": [
+    "He has given her breakfast every day since they met",
+    "He is always hungry",
+    "The shop needs money",
+    "Seoyeon asked him to"
+   ],
+   "ok": 0,
+   "why": "“그리고 지금도 매일 줘요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does Minsu give Grandpa the next day?",
+   "a": [
+    "One more milk, as a present",
+    "An umbrella",
+    "Money",
+    "A cake"
+   ],
+   "ok": 0,
+   "why": "“오늘은 할아버지 우유도 있어요. 우리 선물이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 처음 mean?",
+   "a": [
+    "first, for the first time",
+    "every day",
+    "long ago",
+    "together"
+   ],
+   "ok": 0,
+   "why": "“옛날에 할머니를 그 공원에서 처음 만났어요.”",
+   "type": "vocab"
+  }
+ ]
+}

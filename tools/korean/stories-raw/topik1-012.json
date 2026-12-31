@@ -1,0 +1,486 @@
+{
+ "id": "topik1-012",
+ "order": 12,
+ "level": "TOPIK 1",
+ "track": "Jiu's cat, Bap",
+ "minutes": 5,
+ "title": "반찬이 없어요",
+ "en": "Chapter 4: Banchan Is Gone",
+ "summary": "Banchan stops coming to the park, and Bap won't even eat. Jiu goes looking for the old dog.",
+ "surprise": "Banchan has had three puppies, and Jiu names one Kimchi.",
+ "key": [
+  "아기",
+  "걱정해요",
+  "살아요"
+ ],
+ "names": {
+  "지우": "Jiu (a name)",
+  "민수": "Minsu (a name)",
+  "반찬": "Banchan (a dog's name; the word means side dish)",
+  "김치": "Kimchi (a puppy's name; the word is the pickled cabbage dish)"
+ },
+ "exceptions": [
+  "반찬",
+  "김치"
+ ],
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "오늘 공원에 반찬이 없어요.",
+   "en": "Today Banchan isn't at the park.",
+   "g": [
+    "today",
+    "park (at)",
+    "Banchan (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "밥은 나무 밑에서 계속 기다려요.",
+   "en": "Bap keeps waiting under the tree.",
+   "g": [
+    "Bap (topic)",
+    "tree",
+    "under (at)",
+    "keeps",
+    "waits"
+   ]
+  },
+  {
+   "ko": "다음 날도 반찬이 안 와요.",
+   "en": "The next day, Banchan doesn't come either.",
+   "g": [
+    "next",
+    "day too",
+    "Banchan (subject)",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "그 다음 날도 안 와요.",
+   "en": "Or the day after that.",
+   "g": [
+    "that",
+    "next",
+    "day too",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "밥은 이제 밥도 안 먹어요.",
+   "en": "Now Bap won't even eat his food.",
+   "g": [
+    "Bap (topic)",
+    "now",
+    "food too",
+    "not",
+    "eats"
+   ]
+  },
+  {
+   "ko": "지우는 걱정해요.",
+   "en": "Jiu is worried.",
+   "g": [
+    "Jiu (topic)",
+    "worries"
+   ]
+  },
+  {
+   "ko": "“반찬 할머니 집은 어디예요?”",
+   "en": "“Where does Banchan's grandma live?”",
+   "g": [
+    "Banchan",
+    "grandma's",
+    "house (topic)",
+    "is where"
+   ]
+  },
+  {
+   "ko": "지우는 민수한테 전화해요.",
+   "en": "Jiu calls Minsu.",
+   "g": [
+    "Jiu (topic)",
+    "to Minsu",
+    "calls"
+   ]
+  },
+  {
+   "ko": "민수는 요즘 공원 옆 가게에서 일해요.",
+   "en": "These days Minsu works at the shop next to the park.",
+   "g": [
+    "Minsu (topic)",
+    "these days",
+    "park",
+    "next to",
+    "shop (at)",
+    "works"
+   ]
+  },
+  {
+   "ko": "“그 할머니요? 우리 가게 뒤에 살아요.”",
+   "en": "“That grandma? She lives behind our shop.”",
+   "g": [
+    "that",
+    "grandma?",
+    "our",
+    "shop",
+    "behind (at)",
+    "lives"
+   ]
+  },
+  {
+   "ko": "지우하고 밥은 가게 뒤로 가요.",
+   "en": "Jiu and Bap go behind the shop.",
+   "g": [
+    "Jiu and",
+    "Bap (topic)",
+    "shop",
+    "behind (to)",
+    "go"
+   ]
+  },
+  {
+   "ko": "작은 집 앞에 할머니가 있어요.",
+   "en": "The grandma is outside a small house.",
+   "g": [
+    "small",
+    "house",
+    "front (at)",
+    "grandma (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“할머니, 반찬은 괜찮아요?”",
+   "en": "“Grandma, is Banchan all right?”",
+   "g": [
+    "grandma",
+    "Banchan (topic)",
+    "is okay"
+   ]
+  },
+  {
+   "ko": "할머니가 웃어요. “들어와요. 보세요.”",
+   "en": "She smiles. “Come in and see.”",
+   "g": [
+    "grandma (subject)",
+    "smiles",
+    "come in",
+    "please look"
+   ]
+  },
+  {
+   "ko": "집 안에 반찬이 있어요.",
+   "en": "Banchan is inside the house.",
+   "g": [
+    "house",
+    "inside (at)",
+    "Banchan (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "그리고 반찬 옆에 아주 작은 개가 셋 있어요!",
+   "en": "And next to Banchan are three tiny dogs!",
+   "g": [
+    "and",
+    "Banchan",
+    "beside (at)",
+    "very",
+    "small",
+    "dogs (subject)",
+    "three",
+    "are"
+   ]
+  },
+  {
+   "ko": "반찬의 아기들이에요.",
+   "en": "They're Banchan's babies.",
+   "g": [
+    "Banchan's",
+    "are babies"
+   ]
+  },
+  {
+   "ko": "밥은 아기들을 봐요.",
+   "en": "Bap looks at the babies.",
+   "g": [
+    "Bap (topic)",
+    "babies (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "아기 하나가 밥한테 와요.",
+   "en": "One of them comes over to Bap.",
+   "g": [
+    "baby",
+    "one (subject)",
+    "to Bap",
+    "comes"
+   ]
+  },
+  {
+   "ko": "할머니가 말해요. “이 아기는 아직 이름이 없어요.”",
+   "en": "The grandma says, “This little one doesn't have a name yet.”",
+   "g": [
+    "grandma (subject)",
+    "says",
+    "this",
+    "baby (topic)",
+    "yet",
+    "name (subject)",
+    "doesn't have"
+   ]
+  },
+  {
+   "ko": "“지우 씨, 이름 좀 생각해 주세요.”",
+   "en": "“Jiu, could you think of a name?”",
+   "g": [
+    "Jiu",
+    "Ms.",
+    "name",
+    "a little",
+    "thinking",
+    "please do"
+   ]
+  },
+  {
+   "ko": "지우는 생각해요. 밥, 반찬…",
+   "en": "Jiu thinks. Bap, Banchan…",
+   "g": [
+    "Jiu (topic)",
+    "thinks",
+    "Bap",
+    "Banchan"
+   ]
+  },
+  {
+   "ko": "“김치 어때요?”",
+   "en": "“How about Kimchi?”",
+   "g": [
+    "Kimchi",
+    "how about"
+   ]
+  },
+  {
+   "ko": "아기가 바로 지우한테 와요.",
+   "en": "The little dog comes straight to Jiu.",
+   "g": [
+    "baby (subject)",
+    "right away",
+    "to Jiu",
+    "comes"
+   ]
+  },
+  {
+   "ko": "이제 밥은 친구가 둘이에요. 반찬하고 김치!",
+   "en": "Now Bap has two friends: Banchan and Kimchi!",
+   "g": [
+    "now",
+    "Bap (topic)",
+    "friends (subject)",
+    "are two",
+    "Banchan and",
+    "Kimchi"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who is missing from the park?",
+   "a": [
+    "Banchan",
+    "Bap",
+    "Jiu",
+    "Minsu"
+   ],
+   "ok": 0,
+   "why": "오늘 공원에 반찬이 없어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Bap wait?",
+   "a": [
+    "Under the tree",
+    "At home",
+    "In Minsu's bag",
+    "At the shop"
+   ],
+   "ok": 0,
+   "why": "밥은 나무 밑에서 계속 기다려요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Bap stop doing?",
+   "a": [
+    "Eating",
+    "Sleeping",
+    "Going outside",
+    "Playing with Jiu"
+   ],
+   "ok": 0,
+   "why": "밥은 이제 밥도 안 먹어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who does Jiu call?",
+   "a": [
+    "Minsu",
+    "Grandma",
+    "Mom",
+    "The police"
+   ],
+   "ok": 0,
+   "why": "지우는 민수한테 전화해요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Minsu work?",
+   "a": [
+    "At the shop next to the park",
+    "At a school",
+    "At the park",
+    "At a hospital"
+   ],
+   "ok": 0,
+   "why": "민수는 요즘 공원 옆 가게에서 일해요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where does the grandma live?",
+   "a": [
+    "Behind the shop",
+    "Next to the school",
+    "In the park",
+    "Far away"
+   ],
+   "ok": 0,
+   "why": "“그 할머니요? 우리 가게 뒤에 살아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why hasn't Banchan come to the park?",
+   "a": [
+    "She has new puppies",
+    "She is lost",
+    "She is angry with Bap",
+    "She moved away"
+   ],
+   "ok": 0,
+   "why": "반찬의 아기들이에요.",
+   "type": "inference"
+  },
+  {
+   "q": "How many babies are there?",
+   "a": [
+    "Three",
+    "Two",
+    "One",
+    "Four"
+   ],
+   "ok": 0,
+   "why": "아주 작은 개가 셋 있어요!",
+   "type": "detail"
+  },
+  {
+   "q": "What name does Jiu choose?",
+   "a": [
+    "Kimchi",
+    "Banchan",
+    "Gureum",
+    "Uyu"
+   ],
+   "ok": 0,
+   "why": "“김치 어때요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 아기 mean?",
+   "a": [
+    "baby",
+    "dog",
+    "tree",
+    "grandma"
+   ],
+   "ok": 0,
+   "why": "반찬의 아기들이에요.",
+   "type": "vocab"
+  }
+ ]
+}

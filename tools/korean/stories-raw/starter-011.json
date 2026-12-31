@@ -1,0 +1,249 @@
+{
+ "id": "starter-011",
+ "order": 11,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "제 이름을 써요",
+ "en": "I Write My Name",
+ "summary": "A child has learned to write her name, and now she writes it everywhere.",
+ "surprise": "She writes it on Dad's hand because he is hers.",
+ "key": [
+  "써요",
+  "이름",
+  "손"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 이름을 써요.",
+   "en": "A child writes her name.",
+   "g": [
+    "child (subject)",
+    "name (object)",
+    "writes"
+   ]
+  },
+  {
+   "ko": "이름을 정말 잘 써요.",
+   "en": "She writes it really well.",
+   "g": [
+    "name (object)",
+    "really",
+    "well",
+    "writes"
+   ]
+  },
+  {
+   "ko": "그래서 다 써요.",
+   "en": "So she writes it everywhere.",
+   "g": [
+    "so",
+    "everywhere",
+    "writes"
+   ]
+  },
+  {
+   "ko": "집 앞에도 써요.",
+   "en": "In front of the house.",
+   "g": [
+    "house",
+    "front (at) too",
+    "writes"
+   ]
+  },
+  {
+   "ko": "전화 뒤에도 써요.",
+   "en": "On the back of the phone.",
+   "g": [
+    "phone",
+    "back (on) too",
+    "writes"
+   ]
+  },
+  {
+   "ko": "그리고 아빠 손에도 써요.",
+   "en": "And even on Dad's hand.",
+   "g": [
+    "and",
+    "Dad's",
+    "hand (on) too",
+    "writes"
+   ]
+  },
+  {
+   "ko": "아빠가 말해요. “왜 아빠 손에도 써요?”",
+   "en": "Dad says, “Why on my hand too?”",
+   "g": [
+    "Dad (subject)",
+    "says",
+    "why",
+    "Dad's",
+    "hand (on) too",
+    "write"
+   ]
+  },
+  {
+   "ko": "“아빠는 제 아빠예요!”",
+   "en": "“Because you're my dad!”",
+   "g": [
+    "Dad (topic)",
+    "my",
+    "are Dad"
+   ]
+  },
+  {
+   "ko": "그런데 엄마가 와요.",
+   "en": "Then Mom comes in.",
+   "g": [
+    "but",
+    "Mom (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“그럼 엄마는?”",
+   "en": "“Then what about me?”",
+   "g": [
+    "then",
+    "Mom (topic)"
+   ]
+  },
+  {
+   "ko": "아이가 바로 엄마 손에도 써요.",
+   "en": "Right away, the child writes on Mom's hand too.",
+   "g": [
+    "child (subject)",
+    "right away",
+    "Mom's",
+    "hand (on) too",
+    "writes"
+   ]
+  },
+  {
+   "ko": "이제 엄마하고 아빠 손에 아이 이름이 있어요.",
+   "en": "Now Mom's and Dad's hands both have her name.",
+   "g": [
+    "now",
+    "Mom and",
+    "Dad's",
+    "hand (on)",
+    "child's",
+    "name (subject)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child write?",
+   "a": [
+    "Her name",
+    "Dad's name",
+    "A letter",
+    "A number"
+   ],
+   "ok": 0,
+   "why": "아이가 이름을 써요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where does she write first?",
+   "a": [
+    "In front of the house",
+    "On the phone",
+    "On Dad's hand",
+    "On Mom's hand"
+   ],
+   "ok": 0,
+   "why": "집 앞에도 써요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does she write on Dad's hand?",
+   "a": [
+    "Because he is her dad",
+    "He asked her to",
+    "She has no paper",
+    "He is sleeping"
+   ],
+   "ok": 0,
+   "why": "“아빠는 제 아빠예요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does Mom want?",
+   "a": [
+    "Her hand written on too",
+    "Her phone back",
+    "The child to stop",
+    "A new name"
+   ],
+   "ok": 0,
+   "why": "“그럼 엄마는?”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 써요 mean?",
+   "a": [
+    "write",
+    "say",
+    "come",
+    "have"
+   ],
+   "ok": 0,
+   "why": "아이가 이름을 써요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 손 mean?",
+   "a": [
+    "hand",
+    "house",
+    "back",
+    "name"
+   ],
+   "ok": 0,
+   "why": "그리고 아빠 손에도 써요.",
+   "type": "vocab"
+  }
+ ]
+}

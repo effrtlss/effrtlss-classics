@@ -1,0 +1,260 @@
+{
+ "id": "starter-009",
+ "order": 9,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "학교 앞에서",
+ "en": "In Front of the School",
+ "summary": "After school, a child waits and waits for Dad. Where is he?",
+ "surprise": "Dad was waiting behind the school the whole time.",
+ "key": [
+  "기다려요",
+  "앞",
+  "뒤"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "저": [
+   [
+    "저",
+    "NP"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 학교 앞에 있어요.",
+   "en": "A child is in front of the school.",
+   "g": [
+    "child (subject)",
+    "school",
+    "front (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아빠를 기다려요.",
+   "en": "She's waiting for Dad.",
+   "g": [
+    "Dad (object)",
+    "waits for"
+   ]
+  },
+  {
+   "ko": "사람이 많이 나와요.",
+   "en": "Lots of people come out.",
+   "g": [
+    "people (subject)",
+    "a lot",
+    "come out"
+   ]
+  },
+  {
+   "ko": "하지만 아빠는 없어요.",
+   "en": "But Dad isn't there.",
+   "g": [
+    "but",
+    "Dad (topic)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "아이는 계속 기다려요.",
+   "en": "She keeps waiting.",
+   "g": [
+    "child (topic)",
+    "keeps",
+    "waits"
+   ]
+  },
+  {
+   "ko": "시간이 많이 가요.",
+   "en": "A long time goes by.",
+   "g": [
+    "time (subject)",
+    "a lot",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그런데 아이 전화가 와요.",
+   "en": "Then her phone rings.",
+   "g": [
+    "but",
+    "child's",
+    "call (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“어디 있어요?” 아빠예요.",
+   "en": "“Where are you?” It's Dad.",
+   "g": [
+    "where",
+    "are",
+    "is Dad"
+   ]
+  },
+  {
+   "ko": "“저 학교 앞에 있어요.”",
+   "en": "“I'm in front of the school.”",
+   "g": [
+    "I",
+    "school",
+    "front (at)",
+    "am"
+   ]
+  },
+  {
+   "ko": "“아빠는 학교 뒤에 있어요!”",
+   "en": "“I'm behind the school!”",
+   "g": [
+    "Dad (topic)",
+    "school",
+    "back (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아이는 바로 학교 뒤로 가요.",
+   "en": "She goes straight to the back of the school.",
+   "g": [
+    "child (topic)",
+    "right away",
+    "school",
+    "back (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "아빠가 손을 들어요.",
+   "en": "Dad raises his hand.",
+   "g": [
+    "Dad (subject)",
+    "hand (object)",
+    "raises"
+   ]
+  },
+  {
+   "ko": "“아빠, 다음에는 앞에서 만나요!”",
+   "en": "“Dad, next time let's meet in front!”",
+   "g": [
+    "Dad",
+    "next time (topic)",
+    "in front",
+    "let's meet"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where does the child wait?",
+   "a": [
+    "In front of the school",
+    "At home",
+    "Behind the school",
+    "At a friend's house"
+   ],
+   "ok": 0,
+   "why": "아이가 학교 앞에 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is she waiting for?",
+   "a": [
+    "Dad",
+    "Mom",
+    "A friend",
+    "Her teacher"
+   ],
+   "ok": 0,
+   "why": "아빠를 기다려요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Dad?",
+   "a": [
+    "Behind the school",
+    "At home",
+    "In front of the school",
+    "Outside the house"
+   ],
+   "ok": 0,
+   "why": "“아빠는 학교 뒤에 있어요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Why didn't they find each other?",
+   "a": [
+    "They waited at different sides of the school",
+    "Dad forgot",
+    "The phone was broken",
+    "The school was closed"
+   ],
+   "ok": 0,
+   "why": "“아빠, 다음에는 앞에서 만나요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 기다려요 mean?",
+   "a": [
+    "wait",
+    "come out",
+    "raise",
+    "meet"
+   ],
+   "ok": 0,
+   "why": "아빠를 기다려요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 뒤 mean?",
+   "a": [
+    "back, behind",
+    "front",
+    "inside",
+    "next time"
+   ],
+   "ok": 0,
+   "why": "“아빠는 학교 뒤에 있어요!”",
+   "type": "vocab"
+  }
+ ]
+}
