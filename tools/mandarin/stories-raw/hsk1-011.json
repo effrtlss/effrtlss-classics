@@ -1,0 +1,1573 @@
+{
+ "id": "hsk1-011",
+ "lang": "zh-Hans",
+ "zh": "哥哥的女朋友",
+ "en": "My Brother's Girlfriend",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "My big brother is bringing his girlfriend home for Saturday dinner, and he won't tell anyone who she is. The whole family gets ready.",
+ "surprise": "She is my own teacher, who has seen me sleeping in her class all week.",
+ "exceptions": [
+  "小明",
+  "王老师"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "My big brother is twenty-six this year. He works at a computer company.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "二十六",
+     "èrshíliù",
+     "twenty-six"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "一家",
+     "yì jiā",
+     "a (company)"
+    ],
+    [
+     "电脑",
+     "diànnǎo",
+     "computer"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Last week he said: \"On Saturday, my girlfriend is coming to our place for dinner.\"",
+   "t": [
+    [
+     "上个",
+     "shàng ge",
+     "last"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "week"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "女朋友",
+     "nǚpéngyou",
+     "girlfriend",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "晚饭",
+     "wǎnfàn",
+     "dinner",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Everyone in our family was happy, and everyone wanted to know: who is she?",
+   "t": [
+    [
+     "我们家",
+     "wǒmen jiā",
+     "our family"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "："
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "en": "Mom asked: \"What's her name?\" My brother said: \"You'll find out on Saturday.\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "name",
+     1
+    ],
+    [
+     "？”"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Dad asked: \"What does she do?\" My brother said: \"She's very busy.\"",
+   "t": [
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "做",
+     "zuò",
+     "do; make"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work",
+     1
+    ],
+    [
+     "？”"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "忙",
+     "máng",
+     "busy"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I asked: \"Is she pretty?\" My brother said: \"Very.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "pretty",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "pretty",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "On Saturday morning, Mom went to the supermarket and bought lots of food and fruit.",
+   "t": [
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "菜",
+     "cài",
+     "vegetables, dishes"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "水果",
+     "shuǐguǒ",
+     "fruit"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Dad made dumplings. I put on new clothes too.",
+   "t": [
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "做",
+     "zuò",
+     "do; make"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "dumplings",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "穿",
+     "chuān",
+     "put on"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At five in the afternoon, someone arrived. My brother said: \"She's here!\"",
+   "t": [
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "五点",
+     "wǔ diǎn",
+     "five o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "I saw a woman of about thirty, very pretty.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady"
+    ],
+    [
+     "，"
+    ],
+    [
+     "三十",
+     "sānshí",
+     "thirty"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "pretty",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I looked at her, and she looked at me.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "We both said: \"It's you!\"",
+   "t": [
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "两个人",
+     "liǎng gè rén",
+     "both of us"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "She was my teacher at school, Teacher Wang!",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "，"
+    ],
+    [
+     "王老师",
+     "Wáng lǎoshī",
+     "Teacher Wang"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Teacher Wang said: \"Hello, Xiao Ming! This week, whenever you slept in class, I saw it all.\"",
+   "t": [
+    [
+     "王老师",
+     "Wáng lǎoshī",
+     "Teacher Wang"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "hello"
+    ],
+    [
+     "，"
+    ],
+    [
+     "小明",
+     "Xiǎo Míng",
+     "Xiao Ming (a name)"
+    ],
+    [
+     "！"
+    ],
+    [
+     "这个星期",
+     "zhège xīngqī",
+     "this week"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "be in class",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment, time"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Mom and Dad both looked at me. All through dinner, I didn't say a word.",
+   "t": [
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "。"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "eat (a meal)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment, time"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "说话",
+     "shuōhuà",
+     "speak"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "After dinner, Teacher Wang asked: \"Xiao Ming, tomorrow in class, will you still want to sleep?\"",
+   "t": [
+    [
+     "饭后",
+     "fàn hòu",
+     "after the meal"
+    ],
+    [
+     "，"
+    ],
+    [
+     "王老师",
+     "Wáng lǎoshī",
+     "Teacher Wang"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "小明",
+     "Xiǎo Míng",
+     "Xiao Ming (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "be in class",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"Not anymore!\" Everyone was delighted.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不想",
+     "bù xiǎng",
+     "don't want to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！”"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "That night, I asked my brother: \"Why didn't you say who she was?\"",
+   "t": [
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "why, how come"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "My brother said: \"If I had, would you have come to dinner?\"",
+   "t": [
+    [
+     "哥哥",
+     "gēge",
+     "older brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "晚饭",
+     "wǎnfàn",
+     "dinner",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "女朋友": {
+   "py": "nǚpéngyou",
+   "en": "girlfriend",
+   "lit": [
+    [
+     "女",
+     "woman, girl"
+    ],
+    [
+     "朋",
+     "friend, pal, acquaintance"
+    ],
+    [
+     "友",
+     "friend, companion"
+    ]
+   ]
+  },
+  "晚饭": {
+   "py": "wǎnfàn",
+   "en": "evening meal",
+   "lit": [
+    [
+     "晚",
+     "night, evening"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ]
+  },
+  "漂亮": {
+   "py": "piàoliang",
+   "en": "pretty",
+   "lit": [
+    [
+     "漂",
+     "to drift, to float"
+    ],
+    [
+     "亮",
+     "bright, brilliant, radiant, light"
+    ]
+   ]
+  },
+  "超市": {
+   "py": "chāoshì",
+   "en": "supermarket (abbr. for 超级市场)",
+   "lit": [
+    [
+     "超",
+     "to jump over, to leap over"
+    ],
+    [
+     "市",
+     "city, town"
+    ]
+   ]
+  },
+  "饺子": {
+   "py": "jiǎozi",
+   "en": "dumpling",
+   "lit": [
+    [
+     "饺",
+     "stuffed dumplings"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  },
+  "衣服": {
+   "py": "yīfu",
+   "en": "clothes",
+   "lit": [
+    [
+     "衣",
+     "cloth"
+    ],
+    [
+     "服",
+     "clothes"
+    ]
+   ]
+  },
+  "上课": {
+   "py": "shàngkè",
+   "en": "to have class",
+   "lit": [
+    [
+     "上",
+     "above, on top, superior"
+    ],
+    [
+     "课",
+     "subject, lesson, course"
+    ]
+   ]
+  },
+  "睡觉": {
+   "py": "shuìjiào",
+   "en": "to go to bed",
+   "lit": [
+    [
+     "睡",
+     "to sleep, to doze"
+    ],
+    [
+     "觉",
+     "conscious"
+    ]
+   ]
+  },
+  "名字": {
+   "py": "míngzi",
+   "en": "name (of a person or thing)",
+   "lit": [
+    [
+     "名",
+     "name"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ]
+  },
+  "工作": {
+   "py": "gōngzuò",
+   "en": "work",
+   "lit": [
+    [
+     "工",
+     "labor, work"
+    ],
+    [
+     "作",
+     "to make"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Meeting my brother's girlfriend, who turns out to be my teacher",
+    "My brother starting a new job",
+    "Cooking dumplings for a party"
+   ],
+   "ok": 0,
+   "why": "她是我学校的老师，王老师！"
+  },
+  {
+   "type": "detail",
+   "q": "Where does my brother work?",
+   "a": [
+    "A computer company",
+    "A school",
+    "A supermarket"
+   ],
+   "ok": 0,
+   "why": "他在一家电脑公司工作。"
+  },
+  {
+   "type": "detail",
+   "q": "When is the girlfriend coming?",
+   "a": [
+    "Saturday",
+    "Sunday",
+    "Monday"
+   ],
+   "ok": 0,
+   "why": "星期六，我女朋友来我们家吃晚饭。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Dad make?",
+   "a": [
+    "Dumplings",
+    "Noodles",
+    "Rice"
+   ],
+   "ok": 0,
+   "why": "爸爸做了饺子。"
+  },
+  {
+   "type": "detail",
+   "q": "What time did she arrive?",
+   "a": [
+    "Five in the afternoon",
+    "Eight in the morning",
+    "Ten at night"
+   ],
+   "ok": 0,
+   "why": "下午五点，有人来了。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 漂亮 means…",
+   "a": [
+    "pretty",
+    "busy",
+    "tall"
+   ],
+   "ok": 0,
+   "why": "她漂亮吗？"
+  },
+  {
+   "type": "inference",
+   "q": "Why didn't Xiao Ming talk during dinner?",
+   "a": [
+    "His teacher told his parents he slept in class",
+    "He was very hungry",
+    "He was sick"
+   ],
+   "ok": 0,
+   "why": "这个星期你上课的时候睡觉，我都看见了。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Mom went to the supermarket",
+    "Someone arrived at five",
+    "Teacher Wang asked about tomorrow"
+   ],
+   "ok": 0,
+   "why": "星期六上午，妈妈去超市买了很多菜和水果。"
+  },
+  {
+   "type": "vocab",
+   "q": "不想了 means…",
+   "a": [
+    "don't want to anymore",
+    "thought about it",
+    "can't think"
+   ],
+   "ok": 0,
+   "why": "不想了！"
+  },
+  {
+   "type": "inference",
+   "q": "Why didn't the brother say who she was?",
+   "a": [
+    "Xiao Ming might not have come to dinner",
+    "He forgot her name",
+    "She asked him not to"
+   ],
+   "ok": 0,
+   "why": "我说了，你会来吃晚饭吗？"
+  }
+ ],
+ "qn": 10
+}

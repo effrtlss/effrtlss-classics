@@ -1,0 +1,1498 @@
+{
+ "id": "hsk1-012",
+ "lang": "zh-Hans",
+ "zh": "一百块钱",
+ "en": "A Hundred Yuan",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "Outside the supermarket I find a hundred yuan with nobody around, and I ask everyone in the shop whose it is until a woman claims it.",
+ "surprise": "At the till, my own hundred is gone. Then the woman comes back: hers was in her pocket all along.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Saturday morning, I went to the supermarket to buy a few things.",
+   "t": [
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "In front of the supermarket, I saw a hundred yuan lying there.",
+   "t": [
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "the front; in front",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一百块",
+     "yìbǎi kuài",
+     "a hundred yuan"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I looked ahead: nobody. I looked behind: nobody there either.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "the front; in front",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "后边",
+     "hòubian",
+     "behind",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Whose money was this? I thought: I need to find out whose money this is.",
+   "t": [
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "要",
+     "yào",
+     "want"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I went into the supermarket and asked the man at the counter.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "，"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "卖",
+     "mài",
+     "sell",
+     1
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "husband; Mr."
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"I don't know. Try asking around.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "问问",
+     "wènwen",
+     "ask around"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I asked lots of people in the shop: \"Excuse me, is this your money?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "supermarket",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "excuse me",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "They all said: \"No.\"",
+   "t": [
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Then a woman said: \"It's mine!\" I was glad, and gave it to her.",
+   "t": [
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "！”"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "After choosing my things, I went to pay. I looked for my hundred yuan… it was gone!",
+   "t": [
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "要",
+     "yào",
+     "want"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "一百块",
+     "yìbǎi kuài",
+     "a hundred yuan"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "……"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "That hundred yuan was mine!",
+   "t": [
+    [
+     "那",
+     "nà",
+     "that"
+    ],
+    [
+     "一百块",
+     "yìbǎi kuài",
+     "a hundred yuan"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "I went to look for the woman, but she was gone.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "不在",
+     "bú zài",
+     "not be there"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I had no money to buy anything. I was upset and wanted to go home.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, the woman came back.",
+   "t": [
+    [
+     "这个时候",
+     "zhège shíhou",
+     "at that moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She said: \"I'm so sorry! My hundred yuan was in my pocket. This isn't mine.\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对不起",
+     "duìbuqǐ",
+     "sorry",
+     1
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "一百块",
+     "yìbǎi kuài",
+     "a hundred yuan"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "She gave me the hundred yuan, and an apple too: \"Thank you. You're a good person.\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "一百块",
+     "yìbǎi kuài",
+     "a hundred yuan"
+    ],
+    [
+     "钱",
+     "qián",
+     "money",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "：“"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "thank you"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "好人",
+     "hǎo rén",
+     "good person"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"You're welcome.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不客气",
+     "bú kèqi",
+     "you're welcome",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Today I didn't buy anything, but I got an apple. That's fine too!",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apple",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "超市": {
+   "py": "chāoshì",
+   "en": "supermarket (abbr. for 超级市场)",
+   "lit": [
+    [
+     "超",
+     "to jump over, to leap over"
+    ],
+    [
+     "市",
+     "city, town"
+    ]
+   ]
+  },
+  "钱": {
+   "py": "qián",
+   "en": "money",
+   "lit": [
+    [
+     "钱",
+     "money, currency, coins"
+    ]
+   ]
+  },
+  "前边": {
+   "py": "qiánbian",
+   "en": "the front; in front",
+   "lit": [
+    [
+     "前",
+     "in front, forward"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ]
+  },
+  "后边": {
+   "py": "hòubian",
+   "en": "behind",
+   "lit": [
+    [
+     "后",
+     "after"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ]
+  },
+  "卖": {
+   "py": "mài",
+   "en": "to sell",
+   "lit": [
+    [
+     "卖",
+     "to sell"
+    ]
+   ]
+  },
+  "请问": {
+   "py": "qǐngwèn",
+   "en": "excuse me, may I ask",
+   "lit": [
+    [
+     "请",
+     "to ask, to request"
+    ],
+    [
+     "问",
+     "to ask about, to inquire after"
+    ]
+   ]
+  },
+  "女士": {
+   "py": "nǚshì",
+   "en": "madam",
+   "lit": [
+    [
+     "女",
+     "woman, girl"
+    ],
+    [
+     "士",
+     "scholar, gentleman"
+    ]
+   ]
+  },
+  "对不起": {
+   "py": "duìbuqǐ",
+   "en": "I'm sorry",
+   "lit": [
+    [
+     "对",
+     "correct, right"
+    ],
+    [
+     "不",
+     "no, not, un-"
+    ],
+    [
+     "起",
+     "to begin, to initiate"
+    ]
+   ]
+  },
+  "苹果": {
+   "py": "píngguǒ",
+   "en": "apple",
+   "lit": [
+    [
+     "苹",
+     "apple"
+    ],
+    [
+     "果",
+     "fruit, nut"
+    ]
+   ]
+  },
+  "不客气": {
+   "py": "búkèqi",
+   "en": "you're welcome",
+   "lit": [
+    [
+     "不",
+     "no, not, un-"
+    ],
+    [
+     "客",
+     "guest, traveller"
+    ],
+    [
+     "气",
+     "air, gas"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Finding money and trying to return it",
+    "Losing a phone",
+    "Buying apples cheaply"
+   ],
+   "ok": 0,
+   "why": "这是谁的钱？"
+  },
+  {
+   "type": "detail",
+   "q": "Where did I find the money?",
+   "a": [
+    "In front of the supermarket",
+    "At school",
+    "In a taxi"
+   ],
+   "ok": 0,
+   "why": "在超市前边，我看见有一百块钱。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did I ask first?",
+   "a": [
+    "The man at the counter",
+    "A woman",
+    "My mom"
+   ],
+   "ok": 0,
+   "why": "问卖东西的先生。"
+  },
+  {
+   "type": "detail",
+   "q": "What did most people say?",
+   "a": [
+    "\"No\"",
+    "\"Yes, it's mine\"",
+    "\"I don't know you\""
+   ],
+   "ok": 0,
+   "why": "大家都说：“不是。”"
+  },
+  {
+   "type": "inference",
+   "q": "Whose money was it really?",
+   "a": [
+    "Mine",
+    "The woman's",
+    "The shopkeeper's"
+   ],
+   "ok": 0,
+   "why": "那一百块，是我的！"
+  },
+  {
+   "type": "detail",
+   "q": "Where was the woman's own money?",
+   "a": [
+    "In her pocket",
+    "In her bag",
+    "At home"
+   ],
+   "ok": 0,
+   "why": "我的一百块钱在我的衣服里。"
+  },
+  {
+   "type": "detail",
+   "q": "What else did she give me?",
+   "a": [
+    "An apple",
+    "A book",
+    "Some tea"
+   ],
+   "ok": 0,
+   "why": "还给了我一个苹果。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 不客气 means…",
+   "a": [
+    "you're welcome",
+    "not polite",
+    "no thanks"
+   ],
+   "ok": 0,
+   "why": "不客气。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "I gave the money to the woman",
+    "I found my money was gone",
+    "The woman came back"
+   ],
+   "ok": 0,
+   "why": "我很高兴，给了她。"
+  },
+  {
+   "type": "vocab",
+   "q": "她不在了 means…",
+   "a": [
+    "she was gone",
+    "she was not well",
+    "she was not sure"
+   ],
+   "ok": 0,
+   "why": "她不在了。"
+  }
+ ],
+ "qn": 10
+}

@@ -245,3 +245,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: The Song Upstairs chapters 4 (医院里的歌) and 5 (第一名, the last), HSK 3.
 
 - Dec 31: Starter stories 11 (爱睡觉的狗) and 12 (妈妈的公司), about twice the length of the first ten, 6-question quizzes.
+
+- Dec 31: HSK 1 stories 11 (哥哥的女朋友) and 12 (一百块钱), about 300 characters each, 10-question quizzes.
