@@ -1,0 +1,426 @@
+{
+ "id": "topik1-022",
+ "order": 22,
+ "level": "TOPIK 1",
+ "track": "New in Seoul",
+ "minutes": 5,
+ "title": "할머니가 아파요",
+ "en": "Chapter 5: Grandma Is Sick",
+ "summary": "The grandma catches a bad cold, and Yuna and Junho try to look after her. Then the doorbell keeps ringing.",
+ "surprise": "All day, neighbors bring food. Every one of them once lived in the grandma's house as a student.",
+ "key": [
+  "아파요",
+  "감기",
+  "이웃"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "준호": "Junho (a name)",
+  "서울": "Seoul",
+  "부산": "Busan (a city)",
+  "대구": "Daegu (a city)",
+  "신촌": "Sinchon (a part of Seoul)"
+ },
+ "forms": {
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "토요일 아침, 할머니가 일어나지 않아요.",
+   "en": "On Saturday morning, the grandma doesn't get up.",
+   "g": [
+    "Saturday",
+    "morning",
+    "grandma (subject)",
+    "get up",
+    "does not"
+   ]
+  },
+  {
+   "ko": "오늘은 김밥을 만드는 날이에요. 그런데 부엌이 조용해요.",
+   "en": "It's gimbap day. But the kitchen is quiet.",
+   "g": [
+    "today (topic)",
+    "gimbap (object)",
+    "making",
+    "is the day",
+    "but",
+    "kitchen (subject)",
+    "is quiet"
+   ]
+  },
+  {
+   "ko": "유나가 할머니 방 문을 열어요.",
+   "en": "Yuna opens the door to the grandma's room.",
+   "g": [
+    "Yuna (subject)",
+    "grandma's",
+    "room",
+    "door (object)",
+    "opens"
+   ]
+  },
+  {
+   "ko": "할머니는 침대에 있어요. 얼굴이 아주 안 좋아요.",
+   "en": "The grandma is in bed. She looks very unwell.",
+   "g": [
+    "grandma (topic)",
+    "bed (in)",
+    "is",
+    "face (subject)",
+    "very",
+    "not",
+    "is good"
+   ]
+  },
+  {
+   "ko": "“할머니, 괜찮아요?”",
+   "en": "“Grandma, are you all right?”",
+   "g": [
+    "grandma",
+    "are you okay"
+   ]
+  },
+  {
+   "ko": "“괜찮아요… 감기예요.”",
+   "en": "“I'm fine… it's just a cold.”",
+   "g": [
+    "it's okay",
+    "is a cold"
+   ]
+  },
+  {
+   "ko": "유나는 바로 준호를 불러요.",
+   "en": "Yuna calls Junho right away.",
+   "g": [
+    "Yuna (topic)",
+    "right away",
+    "Junho (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "두 사람은 약국에 가서 약을 사요.",
+   "en": "The two of them go to the pharmacy and buy medicine.",
+   "g": [
+    "two",
+    "people (topic)",
+    "to the pharmacy",
+    "go and",
+    "medicine (object)",
+    "buy"
+   ]
+  },
+  {
+   "ko": "그리고 할머니한테 따뜻한 물을 드려요.",
+   "en": "And they give the grandma some warm water.",
+   "g": [
+    "and",
+    "to grandma",
+    "warm",
+    "water (object)",
+    "give"
+   ]
+  },
+  {
+   "ko": "그런데 그때 누가 문 앞에서 불러요.",
+   "en": "Just then, someone calls from the door.",
+   "g": [
+    "but",
+    "then",
+    "someone (subject)",
+    "door",
+    "front (at)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "밖에 아저씨 한 분이 서 있어요. 손에 과일이 있어요.",
+   "en": "A man is standing outside with fruit in his hands.",
+   "g": [
+    "outside (at)",
+    "man",
+    "one",
+    "person (subject)",
+    "standing",
+    "is",
+    "hand (in)",
+    "fruit (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“할머니가 아파요? 이거 드리세요.”",
+   "en": "“Is the grandma sick? Please give her this.”",
+   "g": [
+    "grandma (subject)",
+    "is sick",
+    "this",
+    "please give"
+   ]
+  },
+  {
+   "ko": "조금 뒤에 또 누가 와요. 이번에는 여자예요.",
+   "en": "A little later, someone else comes. This time it's a woman.",
+   "g": [
+    "a little",
+    "later (at)",
+    "again",
+    "someone (subject)",
+    "comes",
+    "this time (topic)",
+    "is a woman"
+   ]
+  },
+  {
+   "ko": "여자는 따뜻한 음식을 가지고 왔어요.",
+   "en": "She has brought some hot food.",
+   "g": [
+    "woman (topic)",
+    "warm",
+    "food (object)",
+    "having",
+    "came"
+   ]
+  },
+  {
+   "ko": "오후에도, 저녁에도 사람들이 계속 와요.",
+   "en": "All afternoon and into the evening, people keep coming.",
+   "g": [
+    "afternoon (in) too",
+    "evening (in) too",
+    "people (subject)",
+    "keep",
+    "come"
+   ]
+  },
+  {
+   "ko": "부엌에 음식이 아주 많아요.",
+   "en": "The kitchen fills up with food.",
+   "g": [
+    "kitchen (in)",
+    "food (subject)",
+    "very",
+    "is a lot"
+   ]
+  },
+  {
+   "ko": "준호가 물어요. “이분들은 다 누구예요?”",
+   "en": "Junho asks, “Who are all these people?”",
+   "g": [
+    "Junho (subject)",
+    "asks",
+    "these people (topic)",
+    "all",
+    "are who"
+   ]
+  },
+  {
+   "ko": "할머니가 침대에서 작게 웃어요.",
+   "en": "The grandma smiles weakly from her bed.",
+   "g": [
+    "grandma (subject)",
+    "bed (from)",
+    "quietly",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "“다 옛날에 이 집에 살던 학생들이에요.”",
+   "en": "“They're all students who used to live in this house.”",
+   "g": [
+    "all",
+    "long ago",
+    "this",
+    "house (in)",
+    "who lived",
+    "are students"
+   ]
+  },
+  {
+   "ko": "“그 아저씨는 이십 년 전에 학생 방에 살았어요.”",
+   "en": "“That man lived in your room twenty years ago.”",
+   "g": [
+    "that",
+    "man (topic)",
+    "twenty",
+    "years",
+    "ago (at)",
+    "student's",
+    "room (in)",
+    "lived"
+   ]
+  },
+  {
+   "ko": "유나하고 준호는 서로 봐요.",
+   "en": "Yuna and Junho look at each other.",
+   "g": [
+    "Yuna and",
+    "Junho (topic)",
+    "each other",
+    "look at"
+   ]
+  },
+  {
+   "ko": "이 집에는 할머니의 가족이 정말 많아요.",
+   "en": "The grandma has a really big family in this house.",
+   "g": [
+    "this",
+    "house (in, topic)",
+    "grandma's",
+    "family (subject)",
+    "really",
+    "is a lot"
+   ]
+  },
+  {
+   "ko": "그리고 이제 유나하고 준호도 그 가족이에요.",
+   "en": "And now Yuna and Junho are part of that family too.",
+   "g": [
+    "and",
+    "now",
+    "Yuna and",
+    "Junho too",
+    "that",
+    "are family"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What's wrong with the grandma?",
+   "a": [
+    "She has a cold",
+    "She is angry",
+    "She lost her key",
+    "She is in Busan"
+   ],
+   "ok": 0,
+   "why": "“괜찮아요… 감기예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What day is it?",
+   "a": [
+    "Saturday, gimbap day",
+    "Monday",
+    "Her birthday",
+    "A holiday"
+   ],
+   "ok": 0,
+   "why": "오늘은 김밥을 만드는 날이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where do Yuna and Junho go?",
+   "a": [
+    "To the pharmacy",
+    "To the market",
+    "To school",
+    "To the hospital"
+   ],
+   "ok": 0,
+   "why": "두 사람은 약국에 가서 약을 사요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the first man bring?",
+   "a": [
+    "Fruit",
+    "Hot food",
+    "Gimbap",
+    "Medicine"
+   ],
+   "ok": 0,
+   "why": "손에 과일이 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the woman bring?",
+   "a": [
+    "Hot food",
+    "Flowers",
+    "Fruit",
+    "Bread"
+   ],
+   "ok": 0,
+   "why": "여자는 따뜻한 음식을 가지고 왔어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How long do people keep coming?",
+   "a": [
+    "All afternoon and evening",
+    "Only in the morning",
+    "Just once",
+    "Until noon"
+   ],
+   "ok": 0,
+   "why": "오후에도, 저녁에도 사람들이 계속 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who are the visitors?",
+   "a": [
+    "Students who once lived in the house",
+    "The grandma's children",
+    "Doctors",
+    "Junho's friends"
+   ],
+   "ok": 0,
+   "why": "“다 옛날에 이 집에 살던 학생들이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "When did the man live in Yuna's room?",
+   "a": [
+    "Twenty years ago",
+    "Last year",
+    "Two years ago",
+    "Fifty years ago"
+   ],
+   "ok": 0,
+   "why": "“그 아저씨는 이십 년 전에 학생 방에 살았어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the story say about the grandma's family?",
+   "a": [
+    "Her former students are like her family",
+    "She has no family",
+    "Her family lives in Busan",
+    "She has ten children"
+   ],
+   "ok": 0,
+   "why": "이 집에는 할머니의 가족이 정말 많아요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 감기 mean?",
+   "a": [
+    "a cold",
+    "medicine",
+    "soup",
+    "fruit"
+   ],
+   "ok": 0,
+   "why": "“괜찮아요… 감기예요.”",
+   "type": "vocab"
+  }
+ ]
+}
