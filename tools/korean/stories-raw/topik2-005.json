@@ -1,0 +1,537 @@
+{
+ "id": "topik2-005",
+ "order": 5,
+ "level": "TOPIK 2",
+ "track": "History with Daniel",
+ "minutes": 6,
+ "title": "세종대왕",
+ "en": "Chapter 1: King Sejong",
+ "summary": "Yuna's first history lesson with Daniel takes place in Gwanghwamun Square, in front of a very large king.",
+ "surprise": "Daniel discovers that the king who made Hangul is also on the 10,000-won note in his wallet.",
+ "key": [
+  "글자를",
+  "한글을",
+  "만든"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "다니엘": "Daniel (a name)",
+  "세종대왕": "King Sejong the Great (1397–1450)",
+  "광화문": "Gwanghwamun (a gate and square in central Seoul)",
+  "한글": "Hangul, the Korean alphabet",
+  "중국": "China",
+  "한국": "Korea"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "잠깐만요": [
+   [
+    "잠깐",
+    "NNG"
+   ],
+   [
+    "만",
+    "JX"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "토요일 오후, 유나는 다니엘을 광화문에서 만났어요.",
+   "en": "On Saturday afternoon, Yuna met Daniel at Gwanghwamun.",
+   "g": [
+    "Saturday",
+    "afternoon",
+    "Yuna (topic)",
+    "Daniel (object)",
+    "at Gwanghwamun",
+    "met"
+   ]
+  },
+  {
+   "ko": "넓은 길 가운데에 아주 큰 사람이 의자에 앉아 있었어요.",
+   "en": "In the middle of the wide street, a very large man sat on a chair.",
+   "g": [
+    "wide",
+    "street",
+    "middle (at)",
+    "very",
+    "big",
+    "person (subject)",
+    "chair (on)",
+    "sitting",
+    "was"
+   ]
+  },
+  {
+   "ko": "물론 진짜 사람은 아니었어요.",
+   "en": "Not a real man, of course.",
+   "g": [
+    "of course",
+    "real",
+    "person (topic)",
+    "wasn't"
+   ]
+  },
+  {
+   "ko": "“이분은 누구예요?” 다니엘이 물었어요.",
+   "en": "“Who is this?” Daniel asked.",
+   "g": [
+    "this person (topic)",
+    "is who",
+    "Daniel (subject)",
+    "asked"
+   ]
+  },
+  {
+   "ko": "“세종대왕이에요. 한글을 만든 분이에요.”",
+   "en": "“That's King Sejong. He's the one who made Hangul.”",
+   "g": [
+    "is King Sejong",
+    "Hangul (object)",
+    "who made",
+    "is the person"
+   ]
+  },
+  {
+   "ko": "“옛날에는 한국 사람들이 중국 글자를 썼어요.”",
+   "en": "“Long ago, Koreans wrote with Chinese characters.”",
+   "g": [
+    "long ago (at, topic)",
+    "Korea",
+    "people (subject)",
+    "China",
+    "letters (object)",
+    "used"
+   ]
+  },
+  {
+   "ko": "“그런데 중국 글자는 너무 어려워서, 많은 사람들이 글을 읽을 수 없었어요.”",
+   "en": "“But Chinese characters were so hard that most people couldn't read.”",
+   "g": [
+    "but",
+    "China",
+    "letters (topic)",
+    "too",
+    "were hard, so",
+    "many",
+    "people (subject)",
+    "writing (object)",
+    "read",
+    "ability",
+    "there wasn't"
+   ]
+  },
+  {
+   "ko": "“세종대왕은 그것 때문에 마음이 아팠어요.”",
+   "en": "“That made King Sejong sad.”",
+   "g": [
+    "King Sejong (topic)",
+    "that",
+    "because of",
+    "heart (subject)",
+    "hurt"
+   ]
+  },
+  {
+   "ko": "“그래서 누구나 쉽게 배울 수 있는 글자를 만들었어요. 그게 한글이에요.”",
+   "en": "“So he made letters anyone could learn easily. That's Hangul.”",
+   "g": [
+    "so",
+    "anyone",
+    "easily",
+    "learn",
+    "ability",
+    "that exists",
+    "letters (object)",
+    "made",
+    "that (subject)",
+    "is Hangul"
+   ]
+  },
+  {
+   "ko": "다니엘이 놀랐어요. “왕이 직접 글자를 만들었어요?”",
+   "en": "Daniel was amazed. “A king made letters himself?”",
+   "g": [
+    "Daniel (subject)",
+    "was surprised",
+    "king (subject)",
+    "personally",
+    "letters (object)",
+    "made"
+   ]
+  },
+  {
+   "ko": "“네. 그래서 사람들은 한글을 하루 아침에 배울 수 있다고 해요.”",
+   "en": "“Yes. That's why people say you can learn Hangul in a single morning.”",
+   "g": [
+    "yes",
+    "so",
+    "people (topic)",
+    "Hangul (object)",
+    "one day's",
+    "in the morning",
+    "learn",
+    "ability",
+    "that there is",
+    "say"
+   ]
+  },
+  {
+   "ko": "다니엘이 웃었어요. “저는 한 달 걸렸어요.”",
+   "en": "Daniel laughed. “It took me a month.”",
+   "g": [
+    "Daniel (subject)",
+    "laughed",
+    "I (topic)",
+    "one",
+    "month",
+    "took"
+   ]
+  },
+  {
+   "ko": "“괜찮아요. 한 달도 아주 빨라요!”",
+   "en": "“That's fine. A month is really fast too!”",
+   "g": [
+    "it's okay",
+    "one",
+    "month too",
+    "very",
+    "is fast"
+   ]
+  },
+  {
+   "ko": "두 사람은 걸으면서 이야기했어요.",
+   "en": "The two of them talked as they walked.",
+   "g": [
+    "two",
+    "people (topic)",
+    "while walking",
+    "talked"
+   ]
+  },
+  {
+   "ko": "그런데 다니엘이 갑자기 지갑에서 만 원을 꺼냈어요.",
+   "en": "Suddenly Daniel pulled a 10,000-won note out of his wallet.",
+   "g": [
+    "but",
+    "Daniel (subject)",
+    "suddenly",
+    "wallet (from)",
+    "ten thousand",
+    "won (object)",
+    "took out"
+   ]
+  },
+  {
+   "ko": "“잠깐만요! 이 사람도 세종대왕이에요?”",
+   "en": "“Wait! Is this King Sejong too?”",
+   "g": [
+    "just a moment",
+    "this",
+    "person too",
+    "is King Sejong"
+   ]
+  },
+  {
+   "ko": "“맞아요. 한국 사람들이 가장 사랑하는 왕이니까요.”",
+   "en": "“That's right. He's the king Koreans love most.”",
+   "g": [
+    "right",
+    "Korea",
+    "people (subject)",
+    "most",
+    "love",
+    "because he is king"
+   ]
+  },
+  {
+   "ko": "다니엘은 만 원을 다시 지갑에 넣었어요.",
+   "en": "Daniel put the note back in his wallet.",
+   "g": [
+    "Daniel (topic)",
+    "ten thousand",
+    "won (object)",
+    "again",
+    "wallet (in)",
+    "put"
+   ]
+  },
+  {
+   "ko": "“그럼 이 돈은 안 쓸 거예요. 제 선생님이니까요.”",
+   "en": "“Then I'm never spending this. He's my teacher.”",
+   "g": [
+    "then",
+    "this",
+    "money (topic)",
+    "not",
+    "spend",
+    "will",
+    "my",
+    "because he is teacher"
+   ]
+  },
+  {
+   "ko": "유나가 웃었어요. “그 돈으로 커피를 사 주세요. 세종대왕도 좋아할 거예요.”",
+   "en": "Yuna laughed. “Buy us coffee with it. King Sejong would like that.”",
+   "g": [
+    "Yuna (subject)",
+    "laughed",
+    "that",
+    "money (with)",
+    "coffee (object)",
+    "buying",
+    "please give",
+    "King Sejong too",
+    "like",
+    "will"
+   ]
+  },
+  {
+   "ko": "그날 두 사람은 세종대왕 덕분에 맛있는 커피를 마셨어요.",
+   "en": "That day, thanks to King Sejong, the two of them had delicious coffee.",
+   "g": [
+    "that day",
+    "two",
+    "people (topic)",
+    "King Sejong",
+    "thanks to",
+    "delicious",
+    "coffee (object)",
+    "drank"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where do Yuna and Daniel meet?",
+   "a": [
+    "Gwanghwamun",
+    "A café",
+    "The convenience store",
+    "Yuna's school"
+   ],
+   "ok": 0,
+   "why": "토요일 오후, 유나는 다니엘을 광화문에서 만났어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is the very large man?",
+   "a": [
+    "A statue of King Sejong",
+    "A giant",
+    "A police officer",
+    "Daniel's friend"
+   ],
+   "ok": 0,
+   "why": "물론 진짜 사람은 아니었어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What did King Sejong make?",
+   "a": [
+    "Hangul",
+    "Gimbap",
+    "A palace",
+    "Money"
+   ],
+   "ok": 0,
+   "why": "“세종대왕이에요. 한글을 만든 분이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "How did Koreans write before Hangul?",
+   "a": [
+    "With Chinese characters",
+    "With English letters",
+    "They didn't write at all",
+    "With pictures"
+   ],
+   "ok": 0,
+   "why": "“옛날에는 한국 사람들이 중국 글자를 썼어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why was the old way a problem?",
+   "a": [
+    "It was too hard, so many people couldn't read",
+    "It was too expensive",
+    "It was too slow to write",
+    "The king didn't like China"
+   ],
+   "ok": 0,
+   "why": "많은 사람들이 글을 읽을 수 없었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What do people say about learning Hangul?",
+   "a": [
+    "You can learn it in a single morning",
+    "It takes ten years",
+    "Only kings can learn it",
+    "It is harder than Chinese"
+   ],
+   "ok": 0,
+   "why": "사람들은 한글을 하루 아침에 배울 수 있다고 해요.",
+   "type": "detail"
+  },
+  {
+   "q": "How long did Hangul take Daniel?",
+   "a": [
+    "A month",
+    "A morning",
+    "A year",
+    "A week"
+   ],
+   "ok": 0,
+   "why": "“저는 한 달 걸렸어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel find in his wallet?",
+   "a": [
+    "King Sejong on a 10,000-won note",
+    "A photo of Yuna",
+    "A banana milk coupon",
+    "A train ticket"
+   ],
+   "ok": 0,
+   "why": "“잠깐만요! 이 사람도 세종대왕이에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Why doesn't Daniel want to spend the note?",
+   "a": [
+    "King Sejong is his teacher, in a way",
+    "It's his last money",
+    "It's a fake",
+    "He collects money"
+   ],
+   "ok": 0,
+   "why": "“제 선생님이니까요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 글자 mean?",
+   "a": [
+    "letter, character",
+    "king",
+    "money",
+    "street"
+   ],
+   "ok": 0,
+   "why": "“그래서 누구나 쉽게 배울 수 있는 글자를 만들었어요.",
+   "type": "vocab"
+  }
+ ]
+}
