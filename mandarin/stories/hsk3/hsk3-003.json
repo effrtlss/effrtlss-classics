@@ -1,0 +1,1525 @@
+{
+ "id": "hsk3-003",
+ "lang": "zh-Hans",
+ "zh": "地铁上的女孩儿",
+ "en": "The Girl on the Subway",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "Every morning on the 7:30 train, Li Tian sits across from a girl who is always reading. One day she gets off and leaves her book behind.",
+ "surprise": "Inside the book is a note for him: she noticed he was reading along every day, and the book is a gift.",
+ "exceptions": [
+  "李天"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Every morning at half past seven, Li Tian takes the subway to work.",
+   "t": [
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day",
+     "k": 1
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "七点半",
+     "p": "qī diǎn bàn",
+     "d": "qī diǎn bàn",
+     "g": "half past seven"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "地铁",
+     "p": "dì tiě",
+     "d": "dìtiě",
+     "g": "subway",
+     "k": 1
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Every day he sees the same girl. She sits across from him, always reading.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "前面",
+     "p": "qián mian",
+     "d": "qiánmian",
+     "g": "ahead",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "看书",
+     "p": "kàn shū",
+     "d": "kàn shū",
+     "g": "read",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The book she reads is an old one. Li Tian doesn't know its title.",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "一本",
+     "p": "yì běn",
+     "d": "yì běn",
+     "g": "a (book)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "旧",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "old"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "名字",
+     "p": "míng zi",
+     "d": "míngzi",
+     "g": "name"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "One day, Li Tian glanced at her book. The story inside looked interesting.",
+   "t": [
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "一天",
+     "p": "yì tiān",
+     "d": "yì tiān",
+     "g": "a day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "故事",
+     "p": "gù shi",
+     "d": "gùshi",
+     "g": "story"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "好像",
+     "p": "hǎo xiàng",
+     "d": "hǎoxiàng",
+     "g": "seem"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "有意思",
+     "p": "yǒu yì si",
+     "d": "yǒu yìsi",
+     "g": "interesting",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "After that, he read a little of the girl's book every day. She didn't seem to notice.",
+   "t": [
+    {
+     "z": "以后",
+     "p": "yǐ hòu",
+     "d": "yǐhòu",
+     "g": "after that"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "一点儿",
+     "p": "yì diǎn r",
+     "d": "yìdiǎnr",
+     "g": "a bit"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "好像",
+     "p": "hǎo xiàng",
+     "d": "hǎoxiàng",
+     "g": "seem"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "One week went by, then two.",
+   "t": [
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "星期",
+     "p": "xīng qī",
+     "d": "xīngqī",
+     "g": "week (day)"
+    },
+    {
+     "z": "过去",
+     "p": "guò qu",
+     "d": "guòqu",
+     "g": "pass"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "两个",
+     "p": "liǎng gè",
+     "d": "liǎng gè",
+     "g": "two"
+    },
+    {
+     "z": "星期",
+     "p": "xīng qī",
+     "d": "xīngqī",
+     "g": "week (day)"
+    },
+    {
+     "z": "过去",
+     "p": "guò qu",
+     "d": "guòqu",
+     "g": "pass"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "On Friday morning, when the girl got off, her book was left on the seat.",
+   "t": [
+    {
+     "z": "星期五",
+     "p": "xīng qī wǔ",
+     "d": "xīngqīwǔ",
+     "g": "Friday"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "下车",
+     "p": "xià chē",
+     "d": "xià chē",
+     "g": "get off",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "moment, time"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "椅子",
+     "p": "yǐ zi",
+     "d": "yǐzi",
+     "g": "chair"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Li Tian grabbed the book and ran off the train, but she was already gone.",
+   "t": [
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "carry, hold"
+    },
+    {
+     "z": "着",
+     "p": "zhe",
+     "d": "zhe",
+     "g": "(-ing)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "下车",
+     "p": "xià chē",
+     "d": "xià chē",
+     "g": "get off",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "已经",
+     "p": "yǐ jīng",
+     "d": "yǐjīng",
+     "g": "already",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Li Tian thought: \"I'll give it back to her tomorrow.\"",
+   "t": [
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "还给",
+     "p": "huán gěi",
+     "d": "huán gěi",
+     "g": "give back"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "At work, he opened the book. Inside was a little piece of paper. On it was written:",
+   "t": [
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "打开",
+     "p": "dǎ kāi",
+     "d": "dǎkāi",
+     "g": "open"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small"
+    },
+    {
+     "z": "纸",
+     "p": "zhǐ",
+     "d": "zhǐ",
+     "g": "paper"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "上面",
+     "p": "shàng miàn",
+     "d": "shàngmiàn",
+     "g": "on top of"
+    },
+    {
+     "z": "写着",
+     "p": "xiě zhe",
+     "d": "xiě zhe",
+     "g": "was written"
+    },
+    {
+     "z": "："
+    }
+   ]
+  },
+  {
+   "en": "\"You've been reading my book every day. I've finished it, so it's yours.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "已经",
+     "p": "yǐ jīng",
+     "d": "yǐjīng",
+     "g": "already",
+     "k": 1
+    },
+    {
+     "z": "看完",
+     "p": "kàn wán",
+     "d": "kàn wán",
+     "g": "finish reading"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "送给",
+     "p": "sòng gěi",
+     "d": "sòng gěi",
+     "g": "give (as a gift)",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I hope you like it too. See you tomorrow!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "希望",
+     "p": "xī wàng",
+     "d": "xīwàng",
+     "g": "hope",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "明天见",
+     "p": "míng tiān jiàn",
+     "d": "míngtiān jiàn",
+     "g": "see you tomorrow"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Li Tian smiled. He was happy all day.",
+   "t": [
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "一",
+     "p": "yī",
+     "d": "yì",
+     "g": "one"
+    },
+    {
+     "z": "天",
+     "p": "tiān",
+     "d": "tiān",
+     "g": "sky"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The next morning at half past seven, the girl came. She sat down next to Li Tian.",
+   "t": [
+    {
+     "z": "第二天",
+     "p": "dì èr tiān",
+     "d": "dì èr tiān",
+     "g": "the next day"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "七点半",
+     "p": "qī diǎn bàn",
+     "d": "qī diǎn bàn",
+     "g": "half past seven"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "李天",
+     "p": "Lǐ Tiān",
+     "d": "Lǐ Tiān",
+     "g": "Li Tian (a name)"
+    },
+    {
+     "z": "旁边",
+     "p": "páng biān",
+     "d": "pángbiān",
+     "g": "next to",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She said: \"Which page are you up to?\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "第",
+     "p": "dì",
+     "d": "dì",
+     "g": "(before a number) first, second, third, etc."
+    },
+    {
+     "z": "几",
+     "p": "jǐ",
+     "d": "jǐ",
+     "g": "a few"
+    },
+    {
+     "z": "页",
+     "p": "yè",
+     "d": "yè",
+     "g": "page"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "地铁": {
+   "py": "dìtiě",
+   "en": "underground railway",
+   "lit": [
+    [
+     "地",
+     "earth, ground, soil"
+    ],
+    [
+     "铁",
+     "iron"
+    ]
+   ],
+   "p": "dì tiě",
+   "hsk": "2"
+  },
+  "每天": {
+   "py": "měitiān",
+   "en": "every day",
+   "lit": [
+    [
+     "每",
+     "each, every"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ],
+   "p": "měi tiān"
+  },
+  "前面": {
+   "py": "qiánmian",
+   "en": "in front",
+   "lit": [
+    [
+     "前",
+     "in front, forward"
+    ],
+    [
+     "面",
+     "face"
+    ]
+   ],
+   "p": "qián mian",
+   "hsk": "2"
+  },
+  "看书": {
+   "py": "kànshū",
+   "en": "read",
+   "lit": [
+    [
+     "看",
+     "to look, to see"
+    ],
+    [
+     "书",
+     "book, letter, document"
+    ]
+   ],
+   "p": "kàn shū"
+  },
+  "有意思": {
+   "py": "yǒuyìsi",
+   "en": "interesting",
+   "lit": [
+    [
+     "有",
+     "to have, to own, to possess"
+    ],
+    [
+     "意",
+     "thought, idea, opinion"
+    ],
+    [
+     "思",
+     "to think, to ponder, to consider"
+    ]
+   ],
+   "p": "yǒu yì si",
+   "hsk": "2"
+  },
+  "下车": {
+   "py": "xiàchē",
+   "en": "to get off",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ],
+   "p": "xià chē"
+  },
+  "已经": {
+   "py": "yǐjīng",
+   "en": "already",
+   "lit": [
+    [
+     "已",
+     "already"
+    ],
+    [
+     "经",
+     "the classics"
+    ]
+   ],
+   "p": "yǐ jīng",
+   "hsk": "2"
+  },
+  "送给": {
+   "py": "sònggěi",
+   "en": "give (as a gift)",
+   "lit": [
+    [
+     "送",
+     "to see off, to send off, to dispatch"
+    ],
+    [
+     "给",
+     "to give, to lend"
+    ]
+   ],
+   "p": "sòng gěi"
+  },
+  "希望": {
+   "py": "xīwàng",
+   "en": "to hope",
+   "lit": [
+    [
+     "希",
+     "rare"
+    ],
+    [
+     "望",
+     "to expect, to hope, to look forward to"
+    ]
+   ],
+   "p": "xī wàng",
+   "hsk": "2"
+  },
+  "旁边": {
+   "py": "pángbiān",
+   "en": "side",
+   "lit": [
+    [
+     "旁",
+     "side"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ],
+   "p": "páng biān",
+   "hsk": "2"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A book shared between two strangers on the subway",
+    "A lost phone",
+    "A new job"
+   ],
+   "ok": 0,
+   "why": "你每天都看我的书。"
+  },
+  {
+   "type": "detail",
+   "q": "When does Li Tian take the subway?",
+   "a": [
+    "At half past seven",
+    "At noon",
+    "At ten at night"
+   ],
+   "ok": 0,
+   "why": "李天每天早上七点半坐地铁去公司。"
+  },
+  {
+   "type": "detail",
+   "q": "What is the girl always doing?",
+   "a": [
+    "Reading",
+    "Sleeping",
+    "On her phone"
+   ],
+   "ok": 0,
+   "why": "每天都在看书。"
+  },
+  {
+   "type": "detail",
+   "q": "What was the book like?",
+   "a": [
+    "Old",
+    "New",
+    "Very big"
+   ],
+   "ok": 0,
+   "why": "是一本很旧的书。"
+  },
+  {
+   "type": "detail",
+   "q": "What happened on Friday?",
+   "a": [
+    "She left her book on the seat",
+    "She gave him her phone number",
+    "She didn't come"
+   ],
+   "ok": 0,
+   "why": "她的书还在椅子上。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 已经 means…",
+   "a": [
+    "already",
+    "not yet",
+    "still"
+   ],
+   "ok": 0,
+   "why": "女孩儿已经走了。"
+  },
+  {
+   "type": "inference",
+   "q": "Did the girl know he was reading her book?",
+   "a": [
+    "Yes",
+    "No",
+    "Only on Friday"
+   ],
+   "ok": 0,
+   "why": "你每天都看我的书。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "He started reading her book",
+    "He found the note",
+    "She sat next to him"
+   ],
+   "ok": 0,
+   "why": "他每天都看一点儿女孩儿的书。"
+  },
+  {
+   "type": "vocab",
+   "q": "希望你也喜欢 means…",
+   "a": [
+    "I hope you like it too",
+    "I like you too",
+    "I hope you come too"
+   ],
+   "ok": 0,
+   "why": "希望你也喜欢。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did she sit the next morning?",
+   "a": [
+    "Next to Li Tian",
+    "Across from him",
+    "In another carriage"
+   ],
+   "ok": 0,
+   "why": "她坐在李天旁边。"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 3,
+ "audio": false
+}

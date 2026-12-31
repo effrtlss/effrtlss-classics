@@ -1,0 +1,1738 @@
+{
+ "id": "hsk3-004",
+ "lang": "zh-Hans",
+ "zh": "奶奶学手机",
+ "en": "Grandma Learns Her Phone",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "When her granddaughter goes abroad to study, seventy-five-year-old Grandma decides to learn how to use her phone, one mistake at a time.",
+ "surprise": "By winter, Grandma has learned to shop online, and a parcel arrives abroad: a big red coat, because she heard it was cold there.",
+ "exceptions": [
+  "小美"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Grandma is seventy-five. Xiaomei, her son's daughter, went abroad last year to study.",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "七十五",
+     "p": "qī shí wǔ",
+     "d": "qīshíwǔ",
+     "g": "seventy-five"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "女儿",
+     "p": "nǚ ér",
+     "d": "nǚ'ér",
+     "g": "daughter"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "去年",
+     "p": "qù nián",
+     "d": "qùnián",
+     "g": "last year"
+    },
+    {
+     "z": "出国",
+     "p": "chū guó",
+     "d": "chūguó",
+     "g": "go abroad",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "外国",
+     "p": "wài guó",
+     "d": "wàiguó",
+     "g": "a foreign country",
+     "k": 1
+    },
+    {
+     "z": "学习",
+     "p": "xué xí",
+     "d": "xuéxí",
+     "g": "study"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Grandma misses Xiaomei a lot. But she doesn't know how to use her phone. She can only make calls.",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; want"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "用",
+     "p": "yòng",
+     "d": "yòng",
+     "g": "use"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "phone"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "只",
+     "p": "zhī",
+     "d": "zhī",
+     "g": "(measure word for animals)"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Calls are expensive. Xiaomei said: \"Grandma, learn to use your phone. Then we can talk online.\"",
+   "t": [
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "贵",
+     "p": "guì",
+     "d": "guì",
+     "g": "expensive"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "用",
+     "p": "yòng",
+     "d": "yòng",
+     "g": "use"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "phone"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "可以",
+     "p": "kě yǐ",
+     "d": "kěyǐ",
+     "g": "may, can"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "网上",
+     "p": "wǎng shàng",
+     "d": "wǎngshàng",
+     "g": "online",
+     "k": 1
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "speak"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Grandma's son, Xiaomei's dad, started teaching her.",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "儿子",
+     "p": "ér zi",
+     "d": "érzi",
+     "g": "son"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "开始",
+     "p": "kāi shǐ",
+     "d": "kāishǐ",
+     "g": "start",
+     "k": 1
+    },
+    {
+     "z": "教",
+     "p": "jiāo",
+     "d": "jiāo",
+     "g": "teach",
+     "k": 1
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "On the first day, Grandma practised for two hours and still couldn't do it.",
+   "t": [
+    {
+     "z": "第一",
+     "p": "dì yī",
+     "d": "dìyī",
+     "g": "first"
+    },
+    {
+     "z": "天",
+     "p": "tiān",
+     "d": "tiān",
+     "g": "sky"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "两个",
+     "p": "liǎng gè",
+     "d": "liǎng gè",
+     "g": "two"
+    },
+    {
+     "z": "小时",
+     "p": "xiǎo shí",
+     "d": "xiǎoshí",
+     "g": "hours"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "还是",
+     "p": "hái shi",
+     "d": "háishi",
+     "g": "still"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The next day she tried to call Xiaomei, but dialled wrong and got a restaurant.",
+   "t": [
+    {
+     "z": "第二天",
+     "p": "dì èr tiān",
+     "d": "dì èr tiān",
+     "g": "the next day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "打",
+     "p": "dǎ",
+     "d": "dǎ",
+     "g": "to hit, to strike, to fight"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "电话",
+     "p": "diàn huà",
+     "d": "diànhuà",
+     "g": "phone call"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "打错",
+     "p": "dǎ cuò",
+     "d": "dǎ cuò",
+     "g": "dial the wrong number",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "打",
+     "p": "dǎ",
+     "d": "dǎ",
+     "g": "to hit, to strike, to fight"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "饭馆",
+     "p": "fàn guǎn",
+     "d": "fànguǎn",
+     "g": "restaurant"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The restaurant asked: \"What would you like to eat?\" Grandma said: \"I want my Xiaomei!\"",
+   "t": [
+    {
+     "z": "饭馆",
+     "p": "fàn guǎn",
+     "d": "fànguǎn",
+     "g": "restaurant"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people, anyone"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "您",
+     "p": "nín",
+     "d": "nín",
+     "g": "you (polite)"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "吃",
+     "p": "chī",
+     "d": "chī",
+     "g": "eat"
+    },
+    {
+     "z": "什么",
+     "p": "shén me",
+     "d": "shénme",
+     "g": "what"
+    },
+    {
+     "z": "？”"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "But Grandma didn't give up. She learned a little every day.",
+   "t": [
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "一点儿",
+     "p": "yì diǎn r",
+     "d": "yìdiǎnr",
+     "g": "a bit"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "A month later, she could talk to Xiaomei online.",
+   "t": [
+    {
+     "z": "一个月",
+     "p": "yí gè yuè",
+     "d": "yí gè yuè",
+     "g": "a month"
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "网上",
+     "p": "wǎng shàng",
+     "d": "wǎngshàng",
+     "g": "online",
+     "k": 1
+    },
+    {
+     "z": "跟",
+     "p": "gēn",
+     "d": "gēn",
+     "g": "to, with"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "speak"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Two months later, she could read the news online.",
+   "t": [
+    {
+     "z": "两个月",
+     "p": "liǎng gè yuè",
+     "d": "liǎng gè yuè",
+     "g": "two months"
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "上网",
+     "p": "shàng wǎng",
+     "d": "shàngwǎng",
+     "g": "go online",
+     "k": 1
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "新闻",
+     "p": "xīn wén",
+     "d": "xīnwén",
+     "g": "news"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Winter came. Xiaomei said: \"Grandma, it's so cold here!\"",
+   "t": [
+    {
+     "z": "冬天",
+     "p": "dōng tiān",
+     "d": "dōngtiān",
+     "g": "winter"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这里",
+     "p": "zhè lǐ",
+     "d": "zhèlǐ",
+     "g": "here"
+    },
+    {
+     "z": "太",
+     "p": "tài",
+     "d": "tài",
+     "g": "too"
+    },
+    {
+     "z": "冷",
+     "p": "lěng",
+     "d": "lěng",
+     "g": "cold"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Grandma didn't say anything.",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "什么",
+     "p": "shén me",
+     "d": "shénme",
+     "g": "what"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "A week later, a big parcel arrived at Xiaomei's school.",
+   "t": [
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "星期",
+     "p": "xīng qī",
+     "d": "xīngqī",
+     "g": "week (day)"
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "学校",
+     "p": "xué xiào",
+     "d": "xuéxiào",
+     "g": "school"
+    },
+    {
+     "z": "送来",
+     "p": "sòng lai",
+     "d": "sòng lai",
+     "g": "bring over"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "包",
+     "p": "bāo",
+     "d": "bāo",
+     "g": "parcel"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Xiaomei opened it. Inside was a big red coat.",
+   "t": [
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "打开",
+     "p": "dǎ kāi",
+     "d": "dǎkāi",
+     "g": "open"
+    },
+    {
+     "z": "包",
+     "p": "bāo",
+     "d": "bāo",
+     "g": "parcel"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "里面",
+     "p": "lǐ miàn",
+     "d": "lǐmiàn",
+     "g": "inside"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "一件",
+     "p": "yí jiàn",
+     "d": "yí jiàn",
+     "g": "a (piece of clothing)",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "红色",
+     "p": "hóng sè",
+     "d": "hóngsè",
+     "g": "red"
+    },
+    {
+     "z": "衣服",
+     "p": "yī fu",
+     "d": "yīfu",
+     "g": "clothes"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "There was also a little note in Grandma's writing: \"I bought it online all by myself!\"",
+   "t": [
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small"
+    },
+    {
+     "z": "纸",
+     "p": "zhǐ",
+     "d": "zhǐ",
+     "g": "paper"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "上面",
+     "p": "shàng miàn",
+     "d": "shàngmiàn",
+     "g": "on top of"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "字",
+     "p": "zì",
+     "d": "zì",
+     "g": "characters"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "自己",
+     "p": "zì jǐ",
+     "d": "zìjǐ",
+     "g": "by herself",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "网上",
+     "p": "wǎng shàng",
+     "d": "wǎngshàng",
+     "g": "online",
+     "k": 1
+    },
+    {
+     "z": "买",
+     "p": "mǎi",
+     "d": "mǎi",
+     "g": "buy"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Xiaomei put on the coat and called Grandma: \"Grandma, it's so comfy! Thank you!\"",
+   "t": [
+    {
+     "z": "小美",
+     "p": "Xiǎo měi",
+     "d": "Xiǎoměi",
+     "g": "Xiaomei (a name)"
+    },
+    {
+     "z": "穿上",
+     "p": "chuān shang",
+     "d": "chuān shang",
+     "g": "put on"
+    },
+    {
+     "z": "衣服",
+     "p": "yī fu",
+     "d": "yīfu",
+     "g": "clothes"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "衣服",
+     "p": "yī fu",
+     "d": "yīfu",
+     "g": "clothes"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "舒服",
+     "p": "shū fu",
+     "d": "shūfu",
+     "g": "comfortable",
+     "k": 1
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "您",
+     "p": "nín",
+     "d": "nín",
+     "g": "you (polite)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Grandma said: \"You're welcome. I can buy all sorts of things now!\"",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不客气",
+     "p": "bù kè qi",
+     "d": "búkèqi",
+     "g": "you're welcome"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "现在",
+     "p": "xiàn zài",
+     "d": "xiànzài",
+     "g": "now"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "买",
+     "p": "mǎi",
+     "d": "mǎi",
+     "g": "buy"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "东西",
+     "p": "dōng xi",
+     "d": "dōngxi",
+     "g": "things, food"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "出国": {
+   "py": "chūguó",
+   "en": "to go abroad",
+   "lit": [
+    [
+     "出",
+     "to go out, to send out"
+    ],
+    [
+     "国",
+     "country, nation, state"
+    ]
+   ],
+   "p": "chū guó",
+   "hsk": "2"
+  },
+  "外国": {
+   "py": "wàiguó",
+   "en": "foreign country",
+   "lit": [
+    [
+     "外",
+     "out, outside, external"
+    ],
+    [
+     "国",
+     "country, nation, state"
+    ]
+   ],
+   "p": "wài guó",
+   "hsk": "2"
+  },
+  "教": {
+   "py": "jiāo",
+   "en": "to teach",
+   "lit": [
+    [
+     "教",
+     "school, education"
+    ]
+   ],
+   "p": "jiāo",
+   "hsk": "2"
+  },
+  "开始": {
+   "py": "kāishǐ",
+   "en": "to begin",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "始",
+     "to begin, to start"
+    ]
+   ],
+   "p": "kāi shǐ",
+   "hsk": "2"
+  },
+  "打错": {
+   "py": "dǎcuò",
+   "en": "dial the wrong number",
+   "lit": [
+    [
+     "打",
+     "to attack, to beat, to hit, to strike"
+    ],
+    [
+     "错",
+     "error, mistake"
+    ]
+   ],
+   "p": "dǎ cuò"
+  },
+  "网上": {
+   "py": "wǎngshàng",
+   "en": "online",
+   "lit": [
+    [
+     "网",
+     "net"
+    ],
+    [
+     "上",
+     "above, on top, superior"
+    ]
+   ],
+   "p": "wǎng shàng",
+   "hsk": "2"
+  },
+  "上网": {
+   "py": "shàngwǎng",
+   "en": "to go online",
+   "lit": [
+    [
+     "上",
+     "above, on top, superior"
+    ],
+    [
+     "网",
+     "net"
+    ]
+   ],
+   "p": "shàng wǎng",
+   "hsk": "2"
+  },
+  "一件": {
+   "py": "yíjiàn",
+   "en": "a (piece of clothing)",
+   "lit": [
+    [
+     "一",
+     "one"
+    ],
+    [
+     "件",
+     "item, matter"
+    ]
+   ],
+   "p": "yí jiàn"
+  },
+  "自己": {
+   "py": "zìjǐ",
+   "en": "oneself",
+   "lit": [
+    [
+     "自",
+     "self"
+    ],
+    [
+     "己",
+     "self, oneself"
+    ]
+   ],
+   "p": "zì jǐ",
+   "hsk": "2"
+  },
+  "舒服": {
+   "py": "shūfu",
+   "en": "comfortable",
+   "lit": [
+    [
+     "舒",
+     "relaxed, comfortable"
+    ],
+    [
+     "服",
+     "clothes"
+    ]
+   ],
+   "p": "shū fu",
+   "hsk": "2"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Grandma learning to use her phone",
+    "Xiaomei studying abroad",
+    "Buying a phone"
+   ],
+   "ok": 0,
+   "why": "奶奶学手机。"
+  },
+  {
+   "type": "detail",
+   "q": "How old is Grandma?",
+   "a": [
+    "Seventy-five",
+    "Sixty",
+    "Ninety"
+   ],
+   "ok": 0,
+   "why": "奶奶今年七十五岁。"
+  },
+  {
+   "type": "detail",
+   "q": "Where is Xiaomei?",
+   "a": [
+    "Abroad, studying",
+    "At home",
+    "At a restaurant"
+   ],
+   "ok": 0,
+   "why": "在外国学习。"
+  },
+  {
+   "type": "detail",
+   "q": "Who taught Grandma?",
+   "a": [
+    "Xiaomei's dad",
+    "Xiaomei",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "小美的爸爸，开始教她。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did Grandma call by mistake?",
+   "a": [
+    "A restaurant",
+    "A hospital",
+    "A school"
+   ],
+   "ok": 0,
+   "why": "打到了一个饭馆。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 打错 means…",
+   "a": [
+    "dial the wrong number",
+    "hit someone",
+    "make a phone call"
+   ],
+   "ok": 0,
+   "why": "但是打错了。"
+  },
+  {
+   "type": "detail",
+   "q": "What could Grandma do after two months?",
+   "a": [
+    "Read the news online",
+    "Drive a car",
+    "Speak English"
+   ],
+   "ok": 0,
+   "why": "她会上网看新闻了。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened last?",
+   "a": [
+    "A parcel arrived",
+    "Grandma called a restaurant",
+    "Xiaomei said it was cold"
+   ],
+   "ok": 0,
+   "why": "小美的学校送来了一个大包。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did Grandma send a coat?",
+   "a": [
+    "Xiaomei said it was very cold",
+    "It was her birthday",
+    "Xiaomei asked for red"
+   ],
+   "ok": 0,
+   "why": "奶奶，这里太冷了！"
+  },
+  {
+   "type": "vocab",
+   "q": "我自己在网上买的 means…",
+   "a": [
+    "I bought it online myself",
+    "I bought it for myself",
+    "I made it myself"
+   ],
+   "ok": 0,
+   "why": "我自己在网上买的！"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 3,
+ "audio": false
+}

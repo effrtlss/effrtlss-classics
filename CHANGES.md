@@ -255,3 +255,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: HSK 2 story 3 (妻子的生日) and HSK 3 story 2 (电梯里的老人), 10-question quizzes.
 
 - Dec 31: The Snowman (雪人), HSK 1 serial in three chapters, 10-question quizzes.
+
+- Dec 31: HSK 3 stories 3 (地铁上的女孩儿) and 4 (奶奶学手机), 10-question quizzes.
