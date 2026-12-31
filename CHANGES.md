@@ -161,7 +161,7 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 
 - Joel: "the effrtlss Korean learn Hangul all the voicing is all jacked up."
 - What was wrong: the lesson word clips (`audio/words.mp3`) were cut at the wrong times, so taps played part of the next word; letter cards and block grids had no recording and fell back to the phone voice; the player started the recording after the tap, which iPhone Safari can refuse.
-- Now every Hangul lesson sound is Yoonkyung from one file, `korean/audio/hangul.mp3` (276 clips: syllables, letter names, lesson words). Lone syllables were read with ElevenLabs v3 (v2 garbled them), and all clips were checked by ElevenLabs Scribe transcripts. `words.mp3` removed.
+- Now every Hangul lesson sound is Yoonkyung from one file, `korean/audio/hangul.mp3` (277 clips: syllables, letter names, lesson words). Lone syllables were read with ElevenLabs v3 (v2 garbled them), and all clips were checked by ElevenLabs Scribe transcripts. `words.mp3` removed.
 - Letter cards show the letter's name (기역) as well as its sound in a syllable (가). Practice grids use the six basic vowels and drop the rare blocks 햬, 홰 and 훠.
 - The player now starts inside the tap, muted until it reaches the clip. Cache busters: `ko.css?v=2`, `reader-ko.js?v=2`.
 
