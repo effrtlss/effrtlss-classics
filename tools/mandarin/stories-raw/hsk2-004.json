@@ -1,0 +1,1501 @@
+{
+ "id": "hsk2-004",
+ "lang": "zh-Hans",
+ "zh": "新同学",
+ "en": "The New Classmate",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "A new boy from America joins Xiao Ming's class, speaking only a little Chinese, and Xiao Ming spends the week helping him.",
+ "surprise": "On Friday the teacher asks David to read aloud, and he reads better than anyone: he has been studying every night to keep up with his new friend.",
+ "exceptions": [
+  "大卫",
+  "小明",
+  "美国"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Monday morning, the teacher said: \"We have a new classmate.\"",
+   "t": [
+    [
+     "星期一",
+     "xīngqīyī",
+     "Monday"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "同学",
+     "tóngxué",
+     "classmate",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "A boy came in. He was fourteen, and he looked happy.",
+   "t": [
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "男",
+     "nán",
+     "male"
+    ],
+    [
+     "学生",
+     "xuésheng",
+     "student"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "十四",
+     "shísì",
+     "fourteen"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"Hello, everyone! I'm David, I'm American. I speak a little Chinese.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "美国",
+     "Měiguó",
+     "America"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "会",
+     "huì",
+     "can"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "a little",
+     1
+    ],
+    [
+     "汉语",
+     "Hànyǔ",
+     "Chinese",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "The teacher said: \"David, please sit next to Xiao Ming.\"",
+   "t": [
+    [
+     "老师",
+     "lǎoshī",
+     "teacher"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "please"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "小明",
+     "Xiǎo Míng",
+     "Xiao Ming (a name)"
+    ],
+    [
+     "边上",
+     "biān shang",
+     "next to"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I'm Xiao Ming.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "就",
+     "jiù",
+     "precisely"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "小明",
+     "Xiǎo Míng",
+     "Xiao Ming (a name)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At noon we went to eat. David didn't know what to have.",
+   "t": [
+    [
+     "中午",
+     "zhōngwǔ",
+     "noon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "eat"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"This is rice, that's egg, and this dish is really good.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "rice",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "鸡蛋",
+     "jīdàn",
+     "eggs"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "菜",
+     "cài",
+     "dishes",
+     1
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "tasty"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "David said: \"Thank you, Xiao Ming!\"",
+   "t": [
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "thank you"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "，"
+    ],
+    [
+     "小明",
+     "Xiǎo Míng",
+     "Xiao Ming (a name)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "In the afternoon, the teacher had us write characters. David wrote slowly.",
+   "t": [
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "写",
+     "xiě",
+     "write",
+     1
+    ],
+    [
+     "汉字",
+     "Hànzì",
+     "Chinese characters",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "写",
+     "xiě",
+     "write",
+     1
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "慢",
+     "màn",
+     "slowly"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "After class, David and I wrote them together, one character at a time.",
+   "t": [
+    [
+     "下课",
+     "xiàkè",
+     "after class",
+     1
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "字",
+     "zì",
+     "character(s)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a"
+    ],
+    [
+     "字",
+     "zì",
+     "character(s)"
+    ],
+    [
+     "地",
+     "de",
+     "(-ly)"
+    ],
+    [
+     "写",
+     "xiě",
+     "write",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "David asked me lots of questions. I asked him lots too: what are American schools like? What do Americans like to eat?",
+   "t": [
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "question(s)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "question(s)"
+    ],
+    [
+     "："
+    ],
+    [
+     "美国",
+     "Měiguó",
+     "America"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "怎么样",
+     "zěnmeyàng",
+     "how (is he)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "美国",
+     "Měiguó",
+     "America"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "en": "A week later, we were good friends.",
+   "t": [
+    [
+     "一个星期",
+     "yí gè xīngqī",
+     "a week"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "好朋友",
+     "hǎo péngyou",
+     "good friend",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On Friday, the teacher said: \"David, please read a bit of this book aloud.\"",
+   "t": [
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "teacher"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "please"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "读",
+     "dú",
+     "read (aloud)",
+     1
+    ],
+    [
+     "一下",
+     "yīxià",
+     "a moment, a little"
+    ],
+    [
+     "这本",
+     "zhè běn",
+     "this (book)"
+    ],
+    [
+     "书",
+     "shū",
+     "book"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I thought: \"Can David read it?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "会",
+     "huì",
+     "can"
+    ],
+    [
+     "读",
+     "dú",
+     "read (aloud)",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "David read. He read beautifully! Everyone looked at him.",
+   "t": [
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "读",
+     "dú",
+     "read (aloud)",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "读",
+     "dú",
+     "read (aloud)",
+     1
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "After class, I asked him: \"How can you read so well?\"",
+   "t": [
+    [
+     "下课",
+     "xiàkè",
+     "after class",
+     1
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "why, how come"
+    ],
+    [
+     "读",
+     "dú",
+     "read (aloud)",
+     1
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "这么",
+     "zhème",
+     "so"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "David said: \"Every afternoon you study characters with me. In the evenings, I study for two more hours at home.\"",
+   "t": [
+    [
+     "大卫",
+     "Dàwèi",
+     "David (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "学",
+     "xué",
+     "learn"
+    ],
+    [
+     "汉字",
+     "Hànzì",
+     "Chinese characters",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "还",
+     "hái",
+     "also; still"
+    ],
+    [
+     "学",
+     "xué",
+     "learn"
+    ],
+    [
+     "两个",
+     "liǎng gè",
+     "two"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "hour"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"You're my good friend. I want to be able to really talk with you.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "好朋友",
+     "hǎo péngyou",
+     "good friend",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "能",
+     "néng",
+     "can"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "说话",
+     "shuōhuà",
+     "talk"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "同学": {
+   "py": "tóngxué",
+   "en": "classmate",
+   "lit": [
+    [
+     "同",
+     "same, similar"
+    ],
+    [
+     "学",
+     "learning, knowledge, science"
+    ]
+   ]
+  },
+  "一点儿": {
+   "py": "yìdiǎnr",
+   "en": "a bit, a little bit",
+   "lit": [
+    [
+     "一",
+     "one"
+    ],
+    [
+     "点",
+     "dot, point, speck"
+    ],
+    [
+     "儿",
+     "son, child"
+    ]
+   ]
+  },
+  "汉语": {
+   "py": "Hànyǔ",
+   "en": "Chinese language",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "语",
+     "words, language"
+    ]
+   ]
+  },
+  "米饭": {
+   "py": "mǐfàn",
+   "en": "(cooked) rice",
+   "lit": [
+    [
+     "米",
+     "rice, millet, grain"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ]
+  },
+  "菜": {
+   "py": "cài",
+   "en": "vegetable",
+   "lit": [
+    [
+     "菜",
+     "vegetables"
+    ]
+   ]
+  },
+  "汉字": {
+   "py": "Hànzì",
+   "en": "Chinese character(s)",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ]
+  },
+  "写": {
+   "py": "xiě",
+   "en": "to write",
+   "lit": [
+    [
+     "写",
+     "to write"
+    ]
+   ]
+  },
+  "下课": {
+   "py": "xiàkè",
+   "en": "to finish class",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "课",
+     "subject, lesson, course"
+    ]
+   ]
+  },
+  "读": {
+   "py": "dú",
+   "en": "to read (aloud)",
+   "lit": [
+    [
+     "读",
+     "to study, to learn"
+    ]
+   ]
+  },
+  "好朋友": {
+   "py": "hǎopéngyou",
+   "en": "good friend",
+   "lit": [
+    [
+     "好",
+     "good, excellent, fine"
+    ],
+    [
+     "朋",
+     "friend, pal, acquaintance"
+    ],
+    [
+     "友",
+     "friend, companion"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A new classmate becoming a good friend",
+    "A class trip to America",
+    "A Chinese exam"
+   ],
+   "ok": 0,
+   "why": "一个星期后，我们是好朋友了。"
+  },
+  {
+   "type": "detail",
+   "q": "Where is David from?",
+   "a": [
+    "America",
+    "China",
+    "England"
+   ],
+   "ok": 0,
+   "why": "我是美国人。"
+  },
+  {
+   "type": "detail",
+   "q": "How old is David?",
+   "a": [
+    "Fourteen",
+    "Ten",
+    "Eighteen"
+   ],
+   "ok": 0,
+   "why": "他十四岁。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did the teacher ask David to sit?",
+   "a": [
+    "Next to Xiao Ming",
+    "At the front",
+    "By the door"
+   ],
+   "ok": 0,
+   "why": "大卫，请坐在小明边上。"
+  },
+  {
+   "type": "detail",
+   "q": "What did they do after class?",
+   "a": [
+    "Wrote characters together",
+    "Played football",
+    "Watched TV"
+   ],
+   "ok": 0,
+   "why": "我和大卫一个字一个字地写。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 下课 means…",
+   "a": [
+    "after class",
+    "go downstairs",
+    "start class"
+   ],
+   "ok": 0,
+   "why": "下课后……"
+  },
+  {
+   "type": "detail",
+   "q": "What did the teacher ask David to do on Friday?",
+   "a": [
+    "Read a book aloud",
+    "Write a letter",
+    "Sing a song"
+   ],
+   "ok": 0,
+   "why": "大卫，请你读一下这本书。"
+  },
+  {
+   "type": "inference",
+   "q": "Why was Xiao Ming worried?",
+   "a": [
+    "He thought David could not read it",
+    "He had forgotten his book",
+    "He was late"
+   ],
+   "ok": 0,
+   "why": "大卫会读吗？"
+  },
+  {
+   "type": "detail",
+   "q": "How long does David study at home each evening?",
+   "a": [
+    "Two hours",
+    "Ten minutes",
+    "All night"
+   ],
+   "ok": 0,
+   "why": "晚上，我在家里还学两个小时。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Xiao Ming explained the lunch dishes",
+    "David read the book aloud",
+    "They became good friends"
+   ],
+   "ok": 0,
+   "why": "这个是米饭，那个是鸡蛋。"
+  }
+ ],
+ "qn": 10
+}

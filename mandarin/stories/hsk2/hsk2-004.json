@@ -1,0 +1,1714 @@
+{
+ "id": "hsk2-004",
+ "lang": "zh-Hans",
+ "zh": "新同学",
+ "en": "The New Classmate",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "A new boy from America joins Xiao Ming's class, speaking only a little Chinese, and Xiao Ming spends the week helping him.",
+ "surprise": "On Friday the teacher asks David to read aloud, and he reads better than anyone: he has been studying every night to keep up with his new friend.",
+ "exceptions": [
+  "大卫",
+  "小明",
+  "美国"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Monday morning, the teacher said: \"We have a new classmate.\"",
+   "t": [
+    {
+     "z": "星期一",
+     "p": "xīng qī yī",
+     "d": "xīngqīyí",
+     "g": "Monday"
+    },
+    {
+     "z": "上午",
+     "p": "shàng wǔ",
+     "d": "shàngwǔ",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "新",
+     "p": "xīn",
+     "d": "xīn",
+     "g": "new"
+    },
+    {
+     "z": "同学",
+     "p": "tóng xué",
+     "d": "tóngxué",
+     "g": "classmate",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "A boy came in. He was fourteen, and he looked happy.",
+   "t": [
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "男",
+     "p": "nán",
+     "d": "nán",
+     "g": "male"
+    },
+    {
+     "z": "学生",
+     "p": "xué sheng",
+     "d": "xuésheng",
+     "g": "student"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "十四",
+     "p": "shí sì",
+     "d": "shísì",
+     "g": "fourteen"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He said: \"Hello, everyone! I'm David, I'm American. I speak a little Chinese.\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "your (shop)"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call; be called"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "美国",
+     "p": "Měi guó",
+     "d": "Měiguó",
+     "g": "America"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "一点儿",
+     "p": "yì diǎn r",
+     "d": "yìdiǎnr",
+     "g": "a little",
+     "k": 1
+    },
+    {
+     "z": "汉语",
+     "p": "Hàn yǔ",
+     "d": "Hànyǔ",
+     "g": "Chinese",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The teacher said: \"David, please sit next to Xiao Ming.\"",
+   "t": [
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "请",
+     "p": "qǐng",
+     "d": "qǐng",
+     "g": "please"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "小明",
+     "p": "Xiǎo Míng",
+     "d": "Xiǎo Míng",
+     "g": "Xiao Ming (a name)"
+    },
+    {
+     "z": "边上",
+     "p": "biān shang",
+     "d": "biān shang",
+     "g": "next to"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "I'm Xiao Ming.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "precisely"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "小明",
+     "p": "Xiǎo Míng",
+     "d": "Xiǎo Míng",
+     "g": "Xiao Ming (a name)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "At noon we went to eat. David didn't know what to have.",
+   "t": [
+    {
+     "z": "中午",
+     "p": "zhōng wǔ",
+     "d": "zhōngwǔ",
+     "g": "noon"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "吃饭",
+     "p": "chī fàn",
+     "d": "chīfàn",
+     "g": "eat"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "吃",
+     "p": "chī",
+     "d": "chī",
+     "g": "eat"
+    },
+    {
+     "z": "什么",
+     "p": "shén me",
+     "d": "shénme",
+     "g": "what"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I said: \"This is rice, that's egg, and this dish is really good.\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "米饭",
+     "p": "mǐ fàn",
+     "d": "mǐfàn",
+     "g": "rice",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "鸡蛋",
+     "p": "jī dàn",
+     "d": "jīdàn",
+     "g": "eggs"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "菜",
+     "p": "cài",
+     "d": "cài",
+     "g": "dishes",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好吃",
+     "p": "hǎo chī",
+     "d": "hǎochī",
+     "g": "tasty"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "David said: \"Thank you, Xiao Ming!\"",
+   "t": [
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小明",
+     "p": "Xiǎo Míng",
+     "d": "Xiǎo Míng",
+     "g": "Xiao Ming (a name)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "In the afternoon, the teacher had us write characters. David wrote slowly.",
+   "t": [
+    {
+     "z": "下午",
+     "p": "xià wǔ",
+     "d": "xiàwǔ",
+     "g": "afternoon"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call; be called"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write",
+     "k": 1
+    },
+    {
+     "z": "汉字",
+     "p": "Hàn zì",
+     "d": "Hànzì",
+     "g": "Chinese characters",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write",
+     "k": 1
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "慢",
+     "p": "màn",
+     "d": "màn",
+     "g": "slowly"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "After class, David and I wrote them together, one character at a time.",
+   "t": [
+    {
+     "z": "下课",
+     "p": "xià kè",
+     "d": "xiàkè",
+     "g": "after class",
+     "k": 1
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "字",
+     "p": "zì",
+     "d": "zì",
+     "g": "character(s)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "字",
+     "p": "zì",
+     "d": "zì",
+     "g": "character(s)"
+    },
+    {
+     "z": "地",
+     "p": "de",
+     "d": "de",
+     "g": "(-ly)"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "David asked me lots of questions. I asked him lots too: what are American schools like? What do Americans like to eat?",
+   "t": [
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "问题",
+     "p": "wèn tí",
+     "d": "wèntí",
+     "g": "question(s)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "问题",
+     "p": "wèn tí",
+     "d": "wèntí",
+     "g": "question(s)"
+    },
+    {
+     "z": "："
+    },
+    {
+     "z": "美国",
+     "p": "Měi guó",
+     "d": "Měiguó",
+     "g": "America"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "学校",
+     "p": "xué xiào",
+     "d": "xuéxiào",
+     "g": "school"
+    },
+    {
+     "z": "怎么样",
+     "p": "zěn me yàng",
+     "d": "zěnmeyàng",
+     "g": "how (is he)"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "美国",
+     "p": "Měi guó",
+     "d": "Měiguó",
+     "g": "America"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "吃",
+     "p": "chī",
+     "d": "chī",
+     "g": "eat"
+    },
+    {
+     "z": "什么",
+     "p": "shén me",
+     "d": "shénme",
+     "g": "what"
+    },
+    {
+     "z": "？"
+    }
+   ]
+  },
+  {
+   "en": "A week later, we were good friends.",
+   "t": [
+    {
+     "z": "一个星期",
+     "p": "yí gè xīng qī",
+     "d": "yí gè xīngqī",
+     "g": "a week"
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "好朋友",
+     "p": "hǎo péng you",
+     "d": "hǎo péngyou",
+     "g": "good friend",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "On Friday, the teacher said: \"David, please read a bit of this book aloud.\"",
+   "t": [
+    {
+     "z": "星期五",
+     "p": "xīng qī wǔ",
+     "d": "xīngqīwǔ",
+     "g": "Friday"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "teacher"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "请",
+     "p": "qǐng",
+     "d": "qǐng",
+     "g": "please"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "读",
+     "p": "dú",
+     "d": "dú",
+     "g": "read (aloud)",
+     "k": 1
+    },
+    {
+     "z": "一下",
+     "p": "yī xià",
+     "d": "yíxià",
+     "g": "a moment, a little"
+    },
+    {
+     "z": "这本",
+     "p": "zhè běn",
+     "d": "zhè běn",
+     "g": "this (book)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "I thought: \"Can David read it?\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can"
+    },
+    {
+     "z": "读",
+     "p": "dú",
+     "d": "dú",
+     "g": "read (aloud)",
+     "k": 1
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "David read. He read beautifully! Everyone looked at him.",
+   "t": [
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "读",
+     "p": "dú",
+     "d": "dú",
+     "g": "read (aloud)",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "读",
+     "p": "dú",
+     "d": "dú",
+     "g": "read (aloud)",
+     "k": 1
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "always; all"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "After class, I asked him: \"How can you read so well?\"",
+   "t": [
+    {
+     "z": "下课",
+     "p": "xià kè",
+     "d": "xiàkè",
+     "g": "after class",
+     "k": 1
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "why, how come"
+    },
+    {
+     "z": "读",
+     "p": "dú",
+     "d": "dú",
+     "g": "read (aloud)",
+     "k": 1
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "这么",
+     "p": "zhè me",
+     "d": "zhème",
+     "g": "so"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "David said: \"Every afternoon you study characters with me. In the evenings, I study for two more hours at home.\"",
+   "t": [
+    {
+     "z": "大卫",
+     "p": "Dà wèi",
+     "d": "Dàwèi",
+     "g": "David (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "下午",
+     "p": "xià wǔ",
+     "d": "xiàwǔ",
+     "g": "afternoon"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "汉字",
+     "p": "Hàn zì",
+     "d": "Hànzì",
+     "g": "Chinese characters",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "also; still"
+    },
+    {
+     "z": "学",
+     "p": "xué",
+     "d": "xué",
+     "g": "learn"
+    },
+    {
+     "z": "两个",
+     "p": "liǎng gè",
+     "d": "liǎng gè",
+     "g": "two"
+    },
+    {
+     "z": "小时",
+     "p": "xiǎo shí",
+     "d": "xiǎoshí",
+     "g": "hour"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"You're my good friend. I want to be able to really talk with you.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "好朋友",
+     "p": "hǎo péng you",
+     "d": "hǎo péngyou",
+     "g": "good friend",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "talk"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "同学": {
+   "py": "tóngxué",
+   "en": "classmate",
+   "lit": [
+    [
+     "同",
+     "same, similar"
+    ],
+    [
+     "学",
+     "learning, knowledge, science"
+    ]
+   ],
+   "p": "tóng xué",
+   "hsk": "1"
+  },
+  "一点儿": {
+   "py": "yìdiǎnr",
+   "en": "a bit, a little bit",
+   "lit": [
+    [
+     "一",
+     "one"
+    ],
+    [
+     "点",
+     "dot, point, speck"
+    ],
+    [
+     "儿",
+     "son, child"
+    ]
+   ],
+   "p": "yì diǎn r",
+   "hsk": "1"
+  },
+  "汉语": {
+   "py": "Hànyǔ",
+   "en": "Chinese language",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "语",
+     "words, language"
+    ]
+   ],
+   "p": "Hàn yǔ",
+   "hsk": "1"
+  },
+  "米饭": {
+   "py": "mǐfàn",
+   "en": "(cooked) rice",
+   "lit": [
+    [
+     "米",
+     "rice, millet, grain"
+    ],
+    [
+     "饭",
+     "meal, food"
+    ]
+   ],
+   "p": "mǐ fàn",
+   "hsk": "1"
+  },
+  "菜": {
+   "py": "cài",
+   "en": "vegetable",
+   "lit": [
+    [
+     "菜",
+     "vegetables"
+    ]
+   ],
+   "p": "cài",
+   "hsk": "1"
+  },
+  "汉字": {
+   "py": "Hànzì",
+   "en": "Chinese character(s)",
+   "lit": [
+    [
+     "汉",
+     "Chinese people"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ],
+   "p": "Hàn zì",
+   "hsk": "1"
+  },
+  "写": {
+   "py": "xiě",
+   "en": "to write",
+   "lit": [
+    [
+     "写",
+     "to write"
+    ]
+   ],
+   "p": "xiě",
+   "hsk": "1"
+  },
+  "下课": {
+   "py": "xiàkè",
+   "en": "to finish class",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "课",
+     "subject, lesson, course"
+    ]
+   ],
+   "p": "xià kè",
+   "hsk": "1"
+  },
+  "读": {
+   "py": "dú",
+   "en": "to read (aloud)",
+   "lit": [
+    [
+     "读",
+     "to study, to learn"
+    ]
+   ],
+   "p": "dú",
+   "hsk": "1"
+  },
+  "好朋友": {
+   "py": "hǎopéngyou",
+   "en": "good friend",
+   "lit": [
+    [
+     "好",
+     "good, excellent, fine"
+    ],
+    [
+     "朋",
+     "friend, pal, acquaintance"
+    ],
+    [
+     "友",
+     "friend, companion"
+    ]
+   ],
+   "p": "hǎo péng you"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A new classmate becoming a good friend",
+    "A class trip to America",
+    "A Chinese exam"
+   ],
+   "ok": 0,
+   "why": "一个星期后，我们是好朋友了。"
+  },
+  {
+   "type": "detail",
+   "q": "Where is David from?",
+   "a": [
+    "America",
+    "China",
+    "England"
+   ],
+   "ok": 0,
+   "why": "我是美国人。"
+  },
+  {
+   "type": "detail",
+   "q": "How old is David?",
+   "a": [
+    "Fourteen",
+    "Ten",
+    "Eighteen"
+   ],
+   "ok": 0,
+   "why": "他十四岁。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did the teacher ask David to sit?",
+   "a": [
+    "Next to Xiao Ming",
+    "At the front",
+    "By the door"
+   ],
+   "ok": 0,
+   "why": "大卫，请坐在小明边上。"
+  },
+  {
+   "type": "detail",
+   "q": "What did they do after class?",
+   "a": [
+    "Wrote characters together",
+    "Played football",
+    "Watched TV"
+   ],
+   "ok": 0,
+   "why": "我和大卫一个字一个字地写。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 下课 means…",
+   "a": [
+    "after class",
+    "go downstairs",
+    "start class"
+   ],
+   "ok": 0,
+   "why": "下课后……"
+  },
+  {
+   "type": "detail",
+   "q": "What did the teacher ask David to do on Friday?",
+   "a": [
+    "Read a book aloud",
+    "Write a letter",
+    "Sing a song"
+   ],
+   "ok": 0,
+   "why": "大卫，请你读一下这本书。"
+  },
+  {
+   "type": "inference",
+   "q": "Why was Xiao Ming worried?",
+   "a": [
+    "He thought David could not read it",
+    "He had forgotten his book",
+    "He was late"
+   ],
+   "ok": 0,
+   "why": "大卫会读吗？"
+  },
+  {
+   "type": "detail",
+   "q": "How long does David study at home each evening?",
+   "a": [
+    "Two hours",
+    "Ten minutes",
+    "All night"
+   ],
+   "ok": 0,
+   "why": "晚上，我在家里还学两个小时。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Xiao Ming explained the lunch dishes",
+    "David read the book aloud",
+    "They became good friends"
+   ],
+   "ok": 0,
+   "why": "这个是米饭，那个是鸡蛋。"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 2,
+ "audio": false
+}
