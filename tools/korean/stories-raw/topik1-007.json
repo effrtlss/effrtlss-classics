@@ -1,0 +1,345 @@
+{
+ "id": "topik1-007",
+ "order": 7,
+ "level": "TOPIK 1",
+ "track": "Jiu's cat, Bap",
+ "minutes": 4,
+ "title": "밥이 없어요",
+ "en": "Chapter 2: Bap Is Missing",
+ "summary": "One morning, Bap is nowhere to be found. Jiu and Minsu search the whole neighborhood.",
+ "surprise": "Bap was asleep in Minsu's bag the whole time.",
+ "key": [
+  "찾아요",
+  "가방",
+  "걱정해요"
+ ],
+ "names": {
+  "지우": "Jiu (a name)",
+  "민수": "Minsu (a name)"
+ },
+ "sentences": [
+  {
+   "ko": "아침에 지우가 일어나요.",
+   "en": "In the morning, Jiu wakes up.",
+   "g": [
+    "in the morning",
+    "Jiu (subject)",
+    "gets up"
+   ]
+  },
+  {
+   "ko": "그런데 밥이 없어요.",
+   "en": "But Bap isn't there.",
+   "g": [
+    "but",
+    "Bap (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "방에도 없고, 부엌에도 없어요.",
+   "en": "Not in her room, not in the kitchen.",
+   "g": [
+    "in the room too",
+    "isn't and",
+    "in the kitchen too",
+    "isn't"
+   ]
+  },
+  {
+   "ko": "지우는 걱정해요.",
+   "en": "Jiu is worried.",
+   "g": [
+    "Jiu (topic)",
+    "worries"
+   ]
+  },
+  {
+   "ko": "“밥! 밥!”",
+   "en": "“Bap! Bap!”",
+   "g": [
+    "Bap",
+    "Bap"
+   ]
+  },
+  {
+   "ko": "엄마가 웃어요. “밥 먹고 싶어요?”",
+   "en": "Mom laughs. “Do you want to eat?”",
+   "g": [
+    "Mom (subject)",
+    "laughs",
+    "food",
+    "eat",
+    "want to"
+   ]
+  },
+  {
+   "ko": "“아니요, 고양이요!”",
+   "en": "“No, the cat!”",
+   "g": [
+    "no",
+    "the cat"
+   ]
+  },
+  {
+   "ko": "지우는 밖에 나가요.",
+   "en": "Jiu goes outside.",
+   "g": [
+    "Jiu (topic)",
+    "outside (to)",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "집 앞에서 민수를 만나요.",
+   "en": "In front of the house she meets Minsu.",
+   "g": [
+    "house",
+    "in front (at)",
+    "Minsu (object)",
+    "meets"
+   ]
+  },
+  {
+   "ko": "“민수 씨, 제 고양이 봤어요?”",
+   "en": "“Minsu, have you seen my cat?”",
+   "g": [
+    "Minsu",
+    "Mr.",
+    "my",
+    "cat",
+    "saw"
+   ]
+  },
+  {
+   "ko": "“아니요. 우리 같이 찾아요.”",
+   "en": "“No. Let's look together.”",
+   "g": [
+    "no",
+    "we",
+    "together",
+    "look for"
+   ]
+  },
+  {
+   "ko": "두 사람은 공원에 가요.",
+   "en": "The two of them go to the park.",
+   "g": [
+    "two",
+    "people (topic)",
+    "to the park",
+    "go"
+   ]
+  },
+  {
+   "ko": "공원에도 고양이가 없어요.",
+   "en": "There's no cat in the park either.",
+   "g": [
+    "in the park too",
+    "cat (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "학교 앞에도 없어요.",
+   "en": "Not in front of the school either.",
+   "g": [
+    "school",
+    "in front (at) too",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "지우는 울고 싶어요.",
+   "en": "Jiu wants to cry.",
+   "g": [
+    "Jiu (topic)",
+    "cry",
+    "wants to"
+   ]
+  },
+  {
+   "ko": "그때 민수의 가방이 움직여요!",
+   "en": "Just then, Minsu's bag moves!",
+   "g": [
+    "then",
+    "Minsu's",
+    "bag (subject)",
+    "moves"
+   ]
+  },
+  {
+   "ko": "민수가 가방을 열어요.",
+   "en": "Minsu opens the bag.",
+   "g": [
+    "Minsu (subject)",
+    "bag (object)",
+    "opens"
+   ]
+  },
+  {
+   "ko": "가방 안에서 밥이 나와요!",
+   "en": "Out of the bag comes Bap!",
+   "g": [
+    "bag",
+    "from inside",
+    "Bap (subject)",
+    "comes out"
+   ]
+  },
+  {
+   "ko": "밥은 아침부터 계속 가방 안에 있었어요.",
+   "en": "Bap had been in the bag since morning.",
+   "g": [
+    "Bap (topic)",
+    "since morning",
+    "the whole time",
+    "bag",
+    "inside (at)",
+    "was"
+   ]
+  },
+  {
+   "ko": "“밥, 왜 거기 있어요?”",
+   "en": "“Bap, why are you in there?”",
+   "g": [
+    "Bap",
+    "why",
+    "there",
+    "are"
+   ]
+  },
+  {
+   "ko": "밥은 아직 자고 싶어요.",
+   "en": "Bap still looks sleepy.",
+   "g": [
+    "Bap (topic)",
+    "still",
+    "sleep",
+    "wants to"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What's wrong in the morning?",
+   "a": [
+    "Bap is missing",
+    "Jiu is late",
+    "Mom is sick",
+    "It's raining"
+   ],
+   "ok": 0,
+   "why": "그런데 밥이 없어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Mom laugh?",
+   "a": [
+    "She thinks Jiu wants food",
+    "The cat is funny",
+    "Jiu is still sleeping",
+    "Minsu is at the door"
+   ],
+   "ok": 0,
+   "why": "엄마가 웃어요. “밥 먹고 싶어요?”",
+   "type": "inference"
+  },
+  {
+   "q": "Who does Jiu meet outside?",
+   "a": [
+    "Minsu",
+    "Her dad",
+    "A teacher",
+    "A dog"
+   ],
+   "ok": 0,
+   "why": "집 앞에서 민수를 만나요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Minsu offer to do?",
+   "a": [
+    "Look for the cat together",
+    "Buy a new cat",
+    "Call the police",
+    "Go home"
+   ],
+   "ok": 0,
+   "why": "“아니요. 우리 같이 찾아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where do they look?",
+   "a": [
+    "The park and in front of the school",
+    "Only the kitchen",
+    "The station",
+    "A shop"
+   ],
+   "ok": 0,
+   "why": "공원에도 고양이가 없어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Jiu feel before the bag moves?",
+   "a": [
+    "She wants to cry",
+    "She is happy",
+    "She is angry at Minsu",
+    "She is sleepy"
+   ],
+   "ok": 0,
+   "why": "지우는 울고 싶어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What moves?",
+   "a": [
+    "Minsu's bag",
+    "A tree",
+    "Jiu's phone",
+    "A car"
+   ],
+   "ok": 0,
+   "why": "그때 민수의 가방이 움직여요!",
+   "type": "detail"
+  },
+  {
+   "q": "How long was Bap in the bag?",
+   "a": [
+    "Since the morning",
+    "Five minutes",
+    "All week",
+    "Since last night"
+   ],
+   "ok": 0,
+   "why": "밥은 아침부터 계속 가방 안에 있었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 걱정해요 mean?",
+   "a": [
+    "worry",
+    "laugh",
+    "meet",
+    "open"
+   ],
+   "ok": 0,
+   "why": "지우는 걱정해요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 가방 mean?",
+   "a": [
+    "bag",
+    "park",
+    "room",
+    "cat"
+   ],
+   "ok": 0,
+   "why": "민수가 가방을 열어요.",
+   "type": "vocab"
+  }
+ ]
+}

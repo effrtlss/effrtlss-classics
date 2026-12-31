@@ -1,0 +1,351 @@
+{
+ "id": "topik1-008",
+ "order": 8,
+ "level": "TOPIK 1",
+ "track": "Jiu's cat, Bap",
+ "minutes": 4,
+ "title": "밥의 친구",
+ "en": "Chapter 3: Bap's Friend",
+ "summary": "Bap disappears every afternoon and comes home happy. Jiu follows to find out where.",
+ "surprise": "Bap's secret friend is a big dog named Banchan, side dish to Bap's rice.",
+ "key": [
+  "친구",
+  "개",
+  "놀아요"
+ ],
+ "names": {
+  "지우": "Jiu (a name)",
+  "반찬": "Banchan (a dog's name; the word means side dish)"
+ },
+ "exceptions": [
+  "반찬"
+ ],
+ "forms": {
+  "마요": [
+   [
+    "말",
+    "VX"
+   ],
+   [
+    "아요",
+    "EF"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "요즘 밥은 매일 밖에 나가요.",
+   "en": "These days Bap goes out every day.",
+   "g": [
+    "these days",
+    "Bap (topic)",
+    "every day",
+    "outside (to)",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "그리고 저녁에 돌아와요.",
+   "en": "And comes back in the evening.",
+   "g": [
+    "and",
+    "in the evening",
+    "comes back"
+   ]
+  },
+  {
+   "ko": "밥은 아주 기분이 좋아요.",
+   "en": "Bap is always in a very good mood.",
+   "g": [
+    "Bap (topic)",
+    "very",
+    "mood (subject)",
+    "is good"
+   ]
+  },
+  {
+   "ko": "지우는 생각해요. “밥은 어디에 가요?”",
+   "en": "Jiu wonders, “Where does Bap go?”",
+   "g": [
+    "Jiu (topic)",
+    "thinks",
+    "Bap (topic)",
+    "where (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "오늘은 지우도 밥하고 같이 나가요.",
+   "en": "Today Jiu goes out with Bap.",
+   "g": [
+    "today (topic)",
+    "Jiu too",
+    "with Bap",
+    "together",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "밥은 공원으로 가요.",
+   "en": "Bap heads to the park.",
+   "g": [
+    "Bap (topic)",
+    "to the park",
+    "goes"
+   ]
+  },
+  {
+   "ko": "공원 나무 밑에 큰 개가 있어요.",
+   "en": "Under a tree in the park there's a big dog.",
+   "g": [
+    "park",
+    "tree",
+    "under (at)",
+    "big",
+    "dog (subject)",
+    "is there"
+   ]
+  },
+  {
+   "ko": "지우는 무서워요.",
+   "en": "Jiu is scared.",
+   "g": [
+    "Jiu (topic)",
+    "is scared"
+   ]
+  },
+  {
+   "ko": "“밥, 가지 마요!”",
+   "en": "“Bap, don't go!”",
+   "g": [
+    "Bap",
+    "go",
+    "don't"
+   ]
+  },
+  {
+   "ko": "그런데 밥은 개 옆에 가요.",
+   "en": "But Bap walks right up to the dog.",
+   "g": [
+    "but",
+    "Bap (topic)",
+    "dog",
+    "beside (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그리고 개 옆에 앉아요.",
+   "en": "And sits down next to it.",
+   "g": [
+    "and",
+    "dog",
+    "beside (at)",
+    "sits"
+   ]
+  },
+  {
+   "ko": "개도 밥을 아주 좋아해요.",
+   "en": "The dog seems to like Bap a lot too.",
+   "g": [
+    "dog too",
+    "Bap (object)",
+    "very",
+    "likes"
+   ]
+  },
+  {
+   "ko": "그때 할머니 한 분이 와요.",
+   "en": "Just then, an old woman comes over.",
+   "g": [
+    "then",
+    "grandmother",
+    "one",
+    "person (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“아, 이 고양이가 매일 우리 개하고 놀아요.”",
+   "en": "“Oh, this cat plays with our dog every day.”",
+   "g": [
+    "oh",
+    "this",
+    "cat (subject)",
+    "every day",
+    "our",
+    "with the dog",
+    "plays"
+   ]
+  },
+  {
+   "ko": "“우리 개 이름은 반찬이에요.”",
+   "en": "“Our dog's name is Banchan.”",
+   "g": [
+    "our",
+    "dog",
+    "name (topic)",
+    "is Banchan"
+   ]
+  },
+  {
+   "ko": "지우는 크게 웃어요.",
+   "en": "Jiu laughs out loud.",
+   "g": [
+    "Jiu (topic)",
+    "loudly",
+    "laughs"
+   ]
+  },
+  {
+   "ko": "“밥하고 반찬! 정말 좋은 친구예요!”",
+   "en": "“Rice and side dish! What good friends!”",
+   "g": [
+    "with Bap",
+    "Banchan",
+    "really",
+    "good",
+    "are friends"
+   ]
+  },
+  {
+   "ko": "그날부터 지우도 매일 공원에 가요.",
+   "en": "From that day on, Jiu goes to the park every day too.",
+   "g": [
+    "from that day",
+    "Jiu too",
+    "every day",
+    "to the park",
+    "goes"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does Bap do every day these days?",
+   "a": [
+    "Goes outside",
+    "Sleeps in a bag",
+    "Eats all day",
+    "Hides in the kitchen"
+   ],
+   "ok": 0,
+   "why": "요즘 밥은 매일 밖에 나가요.",
+   "type": "detail"
+  },
+  {
+   "q": "When does Bap come home?",
+   "a": [
+    "In the evening",
+    "In the morning",
+    "At lunch",
+    "Never"
+   ],
+   "ok": 0,
+   "why": "그리고 저녁에 돌아와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Jiu go out with Bap today?",
+   "a": [
+    "To find out where Bap goes",
+    "To buy food",
+    "To meet Minsu",
+    "To go to school"
+   ],
+   "ok": 0,
+   "why": "지우는 생각해요. “밥은 어디에 가요?”",
+   "type": "inference"
+  },
+  {
+   "q": "Where does Bap go?",
+   "a": [
+    "The park",
+    "School",
+    "Minsu's house",
+    "A shop"
+   ],
+   "ok": 0,
+   "why": "밥은 공원으로 가요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is under the tree?",
+   "a": [
+    "A big dog",
+    "Another cat",
+    "A bag",
+    "An old woman"
+   ],
+   "ok": 0,
+   "why": "공원 나무 밑에 큰 개가 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Jiu feel when she sees the dog?",
+   "a": [
+    "Scared",
+    "Happy",
+    "Bored",
+    "Angry"
+   ],
+   "ok": 0,
+   "why": "지우는 무서워요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Bap do next to the dog?",
+   "a": [
+    "Sits down",
+    "Runs away",
+    "Fights",
+    "Cries"
+   ],
+   "ok": 0,
+   "why": "그리고 개 옆에 앉아요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Jiu laugh at the dog's name?",
+   "a": [
+    "Bap means rice and Banchan means side dish",
+    "The name is very long",
+    "It's Jiu's name too",
+    "The dog is tiny"
+   ],
+   "ok": 0,
+   "why": "“밥하고 반찬! 정말 좋은 친구예요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 무서워요 mean?",
+   "a": [
+    "am scared",
+    "am happy",
+    "am hungry",
+    "am tired"
+   ],
+   "ok": 0,
+   "why": "지우는 무서워요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 놀아요 mean?",
+   "a": [
+    "play",
+    "sit",
+    "laugh",
+    "come back"
+   ],
+   "ok": 0,
+   "why": "“아, 이 고양이가 매일 우리 개하고 놀아요.”",
+   "type": "vocab"
+  }
+ ]
+}

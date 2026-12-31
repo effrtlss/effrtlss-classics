@@ -455,3 +455,4 @@ html.sh-open,html.sh-open body{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.lsvg.won{animation:none}}
 .lname{margin:0;font-size:11px;color:var(--ink-muted)}.lname b{font:500 12px var(--ko);color:var(--ink-carbon);cursor:pointer}
 html{touch-action:manipulation}button,[data-tts],a{touch-action:manipulation}
+.bgrid .bt{display:grid;justify-items:center;min-width:52px;padding:6px 6px 4px;border:1px solid var(--hair);border-radius:var(--radius-sm);background:var(--bg-ivory);font:500 24px/1.1 var(--ko);color:var(--ink-carbon)}.bgrid .bt i{font:normal 11px var(--font-ui);color:var(--accent-ox)}.lex{font-size:12px;color:var(--ink-muted)}.lex b{font:500 14px var(--ko);color:var(--ink-carbon)}

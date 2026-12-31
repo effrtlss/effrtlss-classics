@@ -1,0 +1,322 @@
+{
+ "id": "topik1-006",
+ "order": 6,
+ "level": "TOPIK 1",
+ "track": "Jiu's cat, Bap",
+ "minutes": 4,
+ "title": "이름이 없는 고양이",
+ "en": "Chapter 1: The Cat with No Name",
+ "summary": "Jiu's birthday kitten still has no name. Every name she tries, the kitten ignores.",
+ "surprise": "The kitten only comes running at the word 밥 (food), so that becomes its name.",
+ "key": [
+  "이름",
+  "고양이",
+  "불러요",
+  "밥"
+ ],
+ "names": {
+  "지우": "Jiu (a name)",
+  "민수": "Minsu (a name)"
+ },
+ "sentences": [
+  {
+   "ko": "지우의 고양이는 아직 이름이 없어요.",
+   "en": "Jiu's cat still has no name.",
+   "g": [
+    "Jiu's",
+    "cat (topic)",
+    "still",
+    "name (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "생일 선물로 받은 고양이예요.",
+   "en": "It's the cat she got as a birthday present.",
+   "g": [
+    "birthday",
+    "as a present",
+    "received",
+    "is a cat"
+   ]
+  },
+  {
+   "ko": "고양이는 아주 작아요.",
+   "en": "The cat is very small.",
+   "g": [
+    "cat (topic)",
+    "very",
+    "is small"
+   ]
+  },
+  {
+   "ko": "지우는 친구들한테 물어봐요.",
+   "en": "Jiu asks her friends.",
+   "g": [
+    "Jiu (topic)",
+    "to friends",
+    "asks"
+   ]
+  },
+  {
+   "ko": "“고양이 이름, 뭐가 좋아요?”",
+   "en": "“What's a good name for a cat?”",
+   "g": [
+    "cat",
+    "name",
+    "what (subject)",
+    "is good"
+   ]
+  },
+  {
+   "ko": "민수가 말해요. “구름 어때요?”",
+   "en": "Minsu says, “How about Cloud?”",
+   "g": [
+    "Minsu (subject)",
+    "says",
+    "cloud",
+    "how about"
+   ]
+  },
+  {
+   "ko": "“고양이가 구름 같아요.”",
+   "en": "“The cat looks like a cloud.”",
+   "g": [
+    "cat (subject)",
+    "cloud",
+    "is like"
+   ]
+  },
+  {
+   "ko": "다른 친구가 말해요. “우유 어때요?”",
+   "en": "Another friend says, “How about Milk?”",
+   "g": [
+    "another",
+    "friend (subject)",
+    "says",
+    "milk",
+    "how about"
+   ]
+  },
+  {
+   "ko": "집에서 지우는 고양이를 불러요.",
+   "en": "At home, Jiu calls the cat.",
+   "g": [
+    "at home",
+    "Jiu (topic)",
+    "cat (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“구름아!”",
+   "en": "“Cloud!”",
+   "g": [
+    "Cloud"
+   ]
+  },
+  {
+   "ko": "고양이는 안 와요.",
+   "en": "The cat doesn't come.",
+   "g": [
+    "cat (topic)",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“우유야!”",
+   "en": "“Milk!”",
+   "g": [
+    "Milk"
+   ]
+  },
+  {
+   "ko": "고양이는 또 안 와요.",
+   "en": "Again the cat doesn't come.",
+   "g": [
+    "cat (topic)",
+    "again",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "지우는 조금 슬퍼요.",
+   "en": "Jiu is a little sad.",
+   "g": [
+    "Jiu (topic)",
+    "a little",
+    "is sad"
+   ]
+  },
+  {
+   "ko": "그때 부엌에서 아빠가 말해요.",
+   "en": "Just then, Dad calls from the kitchen.",
+   "g": [
+    "then",
+    "from the kitchen",
+    "Dad (subject)",
+    "says"
+   ]
+  },
+  {
+   "ko": "“밥 먹어요!”",
+   "en": "“Food's ready!”",
+   "g": [
+    "food",
+    "eat"
+   ]
+  },
+  {
+   "ko": "고양이가 빨리 부엌으로 가요.",
+   "en": "The cat runs straight to the kitchen.",
+   "g": [
+    "cat (subject)",
+    "quickly",
+    "to the kitchen",
+    "goes"
+   ]
+  },
+  {
+   "ko": "지우는 웃어요.",
+   "en": "Jiu laughs.",
+   "g": [
+    "Jiu (topic)",
+    "laughs"
+   ]
+  },
+  {
+   "ko": "“고양이 이름은 이제 밥이에요!”",
+   "en": "“From now on, the cat's name is Bap!”",
+   "g": [
+    "cat",
+    "name (topic)",
+    "now",
+    "is Bap"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What is the cat's problem at the start?",
+   "a": [
+    "It has no name",
+    "It is lost",
+    "It is sick",
+    "It is hungry"
+   ],
+   "ok": 0,
+   "why": "지우의 고양이는 아직 이름이 없어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where did the cat come from?",
+   "a": [
+    "It was a birthday present",
+    "Jiu found it outside",
+    "Minsu gave it back",
+    "It came from a shop"
+   ],
+   "ok": 0,
+   "why": "생일 선물로 받은 고양이예요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who does Jiu ask for ideas?",
+   "a": [
+    "Her friends",
+    "Her teacher",
+    "Her mom",
+    "A cat shop"
+   ],
+   "ok": 0,
+   "why": "지우는 친구들한테 물어봐요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Minsu suggest Cloud?",
+   "a": [
+    "The cat looks like a cloud",
+    "He likes the sky",
+    "It's raining",
+    "Cloud is his name"
+   ],
+   "ok": 0,
+   "why": "“고양이가 구름 같아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What happens when Jiu calls 'Cloud' and 'Milk'?",
+   "a": [
+    "The cat doesn't come",
+    "The cat comes running",
+    "The cat sleeps",
+    "The cat cries"
+   ],
+   "ok": 0,
+   "why": "고양이는 또 안 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is in the kitchen?",
+   "a": [
+    "Dad",
+    "Mom",
+    "Minsu",
+    "Jiu"
+   ],
+   "ok": 0,
+   "why": "그때 부엌에서 아빠가 말해요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the cat run to the kitchen?",
+   "a": [
+    "It hears the word for food",
+    "Dad calls its name",
+    "It is scared",
+    "It wants to sleep"
+   ],
+   "ok": 0,
+   "why": "“밥 먹어요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What name does Jiu choose?",
+   "a": [
+    "Bap",
+    "Cloud",
+    "Milk",
+    "Minsu"
+   ],
+   "ok": 0,
+   "why": "“고양이 이름은 이제 밥이에요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 고양이 mean?",
+   "a": [
+    "cat",
+    "dog",
+    "cloud",
+    "friend"
+   ],
+   "ok": 0,
+   "why": "지우의 고양이는 아직 이름이 없어요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 불러요 mean?",
+   "a": [
+    "call (someone)",
+    "eat",
+    "laugh",
+    "ask"
+   ],
+   "ok": 0,
+   "why": "집에서 지우는 고양이를 불러요.",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "starter-005",
+ "order": 5,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "민수를 불러요",
+ "en": "Calling Minsu",
+ "summary": "Mom calls her son's name outside. The wrong boys come running.",
+ "surprise": "Her son Minsu was standing right behind her.",
+ "key": [
+  "불러요",
+  "이름",
+  "뒤에"
+ ],
+ "names": {
+  "민수": "Minsu (a name)"
+ },
+ "forms": {
+  "저": [
+   [
+    "저",
+    "NP"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "엄마가 집 밖에 나가요.",
+   "en": "Mom goes outside the house.",
+   "g": [
+    "Mom (subject)",
+    "house",
+    "outside (to)",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "그리고 아들 이름을 불러요.",
+   "en": "Then she calls her son's name.",
+   "g": [
+    "and",
+    "son",
+    "name (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“민수!”",
+   "en": "“Minsu!”",
+   "g": [
+    "Minsu"
+   ]
+  },
+  {
+   "ko": "그런데 두 아이가 와요.",
+   "en": "But two children come.",
+   "g": [
+    "but",
+    "two",
+    "children (subject)",
+    "come"
+   ]
+  },
+  {
+   "ko": "“네!” “네!”",
+   "en": "“Yes?” “Yes?”",
+   "g": [
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "ko": "“제 이름도 민수예요!”",
+   "en": "“My name is Minsu too!”",
+   "g": [
+    "my",
+    "name too",
+    "is Minsu"
+   ]
+  },
+  {
+   "ko": "엄마는 두 아이를 봐요.",
+   "en": "Mom looks at the two children.",
+   "g": [
+    "Mom (topic)",
+    "two",
+    "children (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "두 아이는 엄마 아들이 아니에요.",
+   "en": "Neither of them is her son.",
+   "g": [
+    "two",
+    "children (topic)",
+    "Mom's",
+    "son (subject)",
+    "is not"
+   ]
+  },
+  {
+   "ko": "“민수, 어디 있어요?”",
+   "en": "“Minsu, where are you?”",
+   "g": [
+    "Minsu",
+    "where",
+    "are"
+   ]
+  },
+  {
+   "ko": "엄마 뒤에 누가 있어요.",
+   "en": "Someone is standing behind Mom.",
+   "g": [
+    "Mom",
+    "behind (at)",
+    "someone (subject)",
+    "is there"
+   ]
+  },
+  {
+   "ko": "“엄마, 저 여기 있어요!”",
+   "en": "“Mom, I'm right here!”",
+   "g": [
+    "Mom",
+    "I",
+    "here",
+    "am"
+   ]
+  },
+  {
+   "ko": "아들 민수는 바로 엄마 뒤에 있어요!",
+   "en": "Her son Minsu is right behind her!",
+   "g": [
+    "son",
+    "Minsu (topic)",
+    "right",
+    "Mom",
+    "behind (at)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who does Mom call?",
+   "a": [
+    "Her son Minsu",
+    "Her husband",
+    "A friend",
+    "Her mother"
+   ],
+   "ok": 0,
+   "why": "그리고 아들 이름을 불러요.",
+   "type": "detail"
+  },
+  {
+   "q": "How many children come?",
+   "a": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "ok": 0,
+   "why": "그런데 두 아이가 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why do the children come?",
+   "a": [
+    "Their name is Minsu too",
+    "They are hungry",
+    "They know Mom",
+    "They are lost"
+   ],
+   "ok": 0,
+   "why": "“제 이름도 민수예요!”",
+   "type": "inference"
+  },
+  {
+   "q": "Where is the real Minsu?",
+   "a": [
+    "Right behind Mom",
+    "At school",
+    "Inside the house",
+    "At a friend's house"
+   ],
+   "ok": 0,
+   "why": "아들 민수는 바로 엄마 뒤에 있어요!",
+   "type": "detail"
+  },
+  {
+   "q": "What does 불러요 mean?",
+   "a": [
+    "call (someone)",
+    "look at",
+    "come",
+    "go out"
+   ],
+   "ok": 0,
+   "why": "그리고 아들 이름을 불러요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 뒤 mean?",
+   "a": [
+    "behind",
+    "inside",
+    "in front",
+    "above"
+   ],
+   "ok": 0,
+   "why": "그때 엄마 뒤에 누가 있어요.",
+   "type": "vocab"
+  }
+ ]
+}

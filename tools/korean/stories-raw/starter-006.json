@@ -1,0 +1,233 @@
+{
+ "id": "starter-006",
+ "order": 6,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "엄마한테 보내요",
+ "en": "Sending It to Mom",
+ "summary": "A child writes a little note and sends it to Mom.",
+ "surprise": "Mom was in the same house all along.",
+ "key": [
+  "보내요",
+  "사랑해요"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 무엇을 써요.",
+   "en": "A child is writing something.",
+   "g": [
+    "child (subject)",
+    "what (object)",
+    "writes"
+   ]
+  },
+  {
+   "ko": "“엄마, 사랑해요.”",
+   "en": "“Mom, I love you.”",
+   "g": [
+    "Mom",
+    "love"
+   ]
+  },
+  {
+   "ko": "아이는 그것을 엄마한테 보내요.",
+   "en": "The child sends it to Mom.",
+   "g": [
+    "child (topic)",
+    "it (object)",
+    "to Mom",
+    "sends"
+   ]
+  },
+  {
+   "ko": "그런데 엄마는 지금 집에 있어요.",
+   "en": "But Mom is at home right now.",
+   "g": [
+    "but",
+    "Mom (topic)",
+    "now",
+    "home (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아이도 지금 집에 있어요.",
+   "en": "The child is at home right now too.",
+   "g": [
+    "child too",
+    "now",
+    "home (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "엄마가 전화를 봐요.",
+   "en": "Mom looks at her phone.",
+   "g": [
+    "Mom (subject)",
+    "phone (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그리고 아이 앞에 와요.",
+   "en": "Then she comes over to the child.",
+   "g": [
+    "and",
+    "child",
+    "in front (to)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“이거 뭐예요?”",
+   "en": "“What's this?”",
+   "g": [
+    "this",
+    "is what"
+   ]
+  },
+  {
+   "ko": "아이는 말을 못 해요.",
+   "en": "The child can't say a word.",
+   "g": [
+    "child (topic)",
+    "words (object)",
+    "can't",
+    "say"
+   ]
+  },
+  {
+   "ko": "엄마가 아이 손을 잡아요.",
+   "en": "Mom takes the child's hand.",
+   "g": [
+    "Mom (subject)",
+    "child's",
+    "hand (object)",
+    "holds"
+   ]
+  },
+  {
+   "ko": "“엄마도 사랑해요!”",
+   "en": "“I love you too!”",
+   "g": [
+    "Mom too",
+    "love"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child write?",
+   "a": [
+    "Mom, I love you",
+    "Mom, I'm hungry",
+    "Mom, come home",
+    "Happy birthday"
+   ],
+   "ok": 0,
+   "why": "“엄마, 사랑해요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who does the child send it to?",
+   "a": [
+    "Mom",
+    "Dad",
+    "A friend",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "아이는 그것을 엄마한테 보내요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Mom?",
+   "a": [
+    "At home, like the child",
+    "At work",
+    "At school",
+    "Outside"
+   ],
+   "ok": 0,
+   "why": "그런데 엄마는 지금 집에 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why is the ending sweet?",
+   "a": [
+    "The child sent a note instead of saying it face to face",
+    "Mom was far away",
+    "The child was sad",
+    "Mom didn't read it"
+   ],
+   "ok": 0,
+   "why": "아이는 말을 못 해요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 보내요 mean?",
+   "a": [
+    "send",
+    "write",
+    "hold",
+    "come"
+   ],
+   "ok": 0,
+   "why": "아이는 그것을 엄마한테 보내요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 사랑해요 mean?",
+   "a": [
+    "love",
+    "thanks",
+    "sorry",
+    "hello"
+   ],
+   "ok": 0,
+   "why": "“엄마, 사랑해요.”",
+   "type": "vocab"
+  }
+ ]
+}

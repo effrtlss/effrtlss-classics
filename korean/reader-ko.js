@@ -365,7 +365,7 @@ function inspectLetter(L, push) {
     const info = HG.LETTERS[L] || ["", "", ""], isV = HG.JUNG.includes(L);
     const ex = isV ? HG.join("ㅇ", L, "") : HG.CHO.includes(L) ? HG.join(L, "ㅏ", "") : L;
     openSheet("Letter", `<div class="ins-head"><b class="ins-w big" lang="ko">${esc(L)}</b><span class="ins-r">${esc(info[1])}</span><span class="ins-meta">${isV ? "vowel" : "consonant"} · its name is <span lang="ko">${esc(info[0])}</span></span></div>
-      <div class="cyt"><button type="button" class="lk say" data-tts="${esc(ex)}" data-rate="0.7">${SAY}Hear ${esc(ex)}</button><button type="button" class="lk say" data-tts="${esc(info[0])}" data-rate="0.6">${SAY}Hear its name</button><a class="lk" href="#write-${KSTROKES.ORDER.indexOf(L) + 1}" data-close>Write it</a>${backBtn()}</div>
+      <div class="cyt"><button type="button" class="lk say" data-tts="${esc(info[0])}" data-rate="0.6">${SAY}Hear its name</button><a class="lk" href="#write-${KSTROKES.ORDER.indexOf(L) + 1}" data-close>Write it</a>${backBtn()}</div>
       <p>${esc(info[2])}.</p><div class="lw-demo" id="lw-demo"></div>`);
     demo($("lw-demo"), L, {loop: true});
   };
@@ -448,10 +448,10 @@ function lesson(id) {
   $("hangul").innerHTML = `<p class="crumb2"><a href="#hangul">‹ Hangul from zero</a></p>
     <div class="libhead"><div><p class="eyebrow">Lesson ${i + 1}</p><h2 id="hangul-h" class="libh">${esc(L.title)}</h2></div></div>
     <p class="lead">${esc(L.lead)}</p>
-    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><button type="button" class="lk mini" data-tts="${esc(ex)}" data-rate="0.7">${SAY}${esc(ex)}</button><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
+    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><span class="lex">as in <b lang="ko">${esc(ex)}</b></span><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
     <ul class="notes">${L.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
-    ${L.letters && i < 8 ? `<div class="rbox"><p class="eyebrow">Build blocks</p><h3>Tap a block to hear it</h3><p class="hint">Tall vowels sit to the right of the consonant; flat vowels sit underneath.</p>
-      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><button type="button" data-tts="${esc(b)}" data-rate="0.7" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
+    ${L.letters && i < 8 ? `<div class="rbox"><p class="eyebrow">Build blocks</p><h3>Read the blocks</h3><p class="hint">Tall vowels sit to the right of the consonant; flat vowels sit underneath.</p>
+      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><span class="bt" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
     <div class="rbox"><p class="eyebrow">Read these words</p><h3>Words you can read now</h3>
       <div class="rseg wl" role="group" aria-label="How much help"><button type="button" data-wl="ro" aria-pressed="${lay === "ro"}">With romanization</button><button type="button" data-wl="ko" aria-pressed="${lay === "ko"}">Hangul only</button><button type="button" data-wl="li" aria-pressed="${lay === "li"}">Listen first</button></div>
       <ul class="cwords wl-${esc(lay)}">${L.words.map(([w, en]) => { const p = HG.pronounce(w); return `<li><button type="button" class="cw" data-tts="${esc(w)}" data-rate="0.6"><b lang="ko">${esc(w)}</b><i>${esc(HG.rom(w))}</i>${p.said !== w ? `<span class="said" lang="ko">[${esc(p.said)}]</span>` : ""}<em>${esc(en)}</em></button><button type="button" class="lnk reveal" aria-label="Show">Show</button></li>`; }).join("")}</ul>
@@ -487,7 +487,7 @@ function courseQuiz(L, i) {
 let qset = [], qright = 0, qans = 0;
 function newSet() {
   const pool = S.quizPool || [], by = t => shuffle(pool.filter(q => q.type === t));
-  qset = [by("detail")[0], by("inference")[0], by("vocab")[0]].filter(Boolean).map(q => { const order = shuffle(q.a.map((a, i) => i)); return {...q, a: order.map(i => q.a[i]), ok: order.indexOf(q.ok)}; });
+  qset = (pool.length >= 10 ? pool.slice(0, 10) : [by("detail")[0], by("inference")[0], by("vocab")[0]].filter(Boolean)).map(q => { const order = shuffle(q.a.map((a, i) => i)); return {...q, a: order.map(i => q.a[i]), ok: order.indexOf(q.ok)}; });
   qright = 0; qans = 0; $("score").textContent = 0; $("of").textContent = qset.length;
   $("quiz").innerHTML = qset.map((q, k) => `<div class="q" data-k="${k}"><p class="qt">${k + 1}. ${esc(q.q)}</p>${q.a.map((a, j) => `<button type="button" class="opt" data-j="${j}">${esc(a)}</button>`).join("")}<p class="why" hidden lang="ko">${esc(q.why)}</p></div>`).join("");
   $("quiz").querySelectorAll(".q").forEach(div => div.addEventListener("click", ev => {
@@ -500,7 +500,7 @@ function newSet() {
 }
 $("qreset").addEventListener("click", () => newSet());
 function finish() {
-  const pass = qright >= qset.length - 1, p = prog[S.id] || (prog[S.id] = {m: {}}), m = set.mode === "custom" ? "bi" : set.mode;
+  const need = qset.length >= 10 ? 8 : qset.length - 1, pass = qright >= need, p = prog[S.id] || (prog[S.id] = {m: {}}), m = set.mode === "custom" ? "bi" : set.mode;
   if (pass && (m !== "li" || (qright === qset.length && !peeks))) p.m[m] = Date.now();
   if (pass) setState(S.id, "done");
   jset("ko-prog", prog); ladderLine();
@@ -509,7 +509,7 @@ function finish() {
   const nextMode = {bi: "ro", ro: "ko", ko: "li"}[m], nDone = IDX.filter(e => state[e.id] === "done").length;
   const earned = pass && p.m[m];
   $("quiz").insertAdjacentHTML("beforeend", doneCard({soft: !pass, t: `${qright} of ${qset.length} right`,
-    sub: earned ? `You earned the <b>${esc(seal)}</b> seal for reading in ${esc(modeName)}. ${seals(S.id)}` : pass ? `Listening Only seals need every answer right with no Peek.` : `Two right earns this mode's seal. Read it again, or try another set.`,
+    sub: earned ? `You earned the <b>${esc(seal)}</b> seal for reading in ${esc(modeName)}. ${seals(S.id)}` : pass ? `Listening Only seals need every answer right with no Peek.` : `${need} right earns this mode's seal. Read it again, or try another set.`,
     prog: [nDone, IDX.length, "stories read"],
     acts: `${nx ? `<a class="lk solid" href="#${esc(nx.id)}">Next story ›</a>` : ""}${earned && nextMode ? `<button type="button" class="lk" data-harder="${nextMode}">Try it in ${esc({ro: "Guided Romanization", ko: "Hangul Only", li: "Listening Only"}[nextMode])}</button>` : ""}<a class="lk" href="#stories">All stories</a>`}));
   const hb = $("quiz").querySelector("[data-harder]"); if (hb) hb.addEventListener("click", () => { mode(hb.dataset.harder); newSet(); window.scrollTo({top: 0, behavior: "smooth"}); });
@@ -602,9 +602,9 @@ function write(L) {
     tracer(pad, L, WSTEPS[s][0], () => {
       if (s === 3) { WKNOWN[L] = Date.now(); jset("ko-write", WKNOWN); msg.textContent = "";
         const all = groups.map(g => g[1]).join(""), nx = all[all.indexOf(L) + 1], isV = /[ㅏ-ㅣ]/.test(L), syl = isV ? HG.join("ㅇ", L) : HG.join(L, "ㅏ");
-        sayText(syl, 0.75); pad.querySelector("svg").classList.add("won");
+        pad.querySelector("svg").classList.add("won");
         loadStarter().then(SW => { const w = SW.find(([, x]) => [...x].some(ch => (HG.blocks(ch)[0] || {parts: []}).parts.includes(L)));
-          $("wdone").innerHTML = doneCard({t: `<span lang="ko">${esc(L)}</span> written from memory`, sub: `It sounds like <b lang="ko" data-tts="${esc(syl)}" role="button" tabindex="0">${esc(syl)}</b> at the start of a block.`, prog: [Object.keys(WKNOWN).length, 40, "letters written from memory"],
+          $("wdone").innerHTML = doneCard({t: `<span lang="ko">${esc(L)}</span> written from memory`, sub: `It sounds like the start of <b lang="ko">${esc(syl)}</b>.`, prog: [Object.keys(WKNOWN).length, 40, "letters written from memory"],
             acts: `${nx ? `<a class="lk solid" href="#write-${KSTROKES.ORDER.indexOf(nx) + 1}">Next letter: <span lang="ko">${esc(nx)}</span></a>` : ""}${w ? `<a class="lk" href="#write-word-${w[0]}">Write a word: <span lang="ko">${esc(w[1])}</span></a>` : ""}`}); }); }
       else { msg.textContent = `Well done. Next: ${WSTEPS[s + 1][1]}.`; setTimeout(() => go(s + 1), 900); }
     });

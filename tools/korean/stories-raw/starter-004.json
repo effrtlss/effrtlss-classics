@@ -1,0 +1,226 @@
+{
+ "id": "starter-004",
+ "order": 4,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "전화가 어디 있어요?",
+ "en": "Where's the Phone?",
+ "summary": "Dad searches the whole house for his phone. Mom spots it right away.",
+ "surprise": "The phone was in Dad's hand the whole time.",
+ "key": [
+  "찾아요",
+  "전화가",
+  "손에"
+ ],
+ "names": {},
+ "forms": {
+  "위도": [
+   [
+    "위",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "뒤도": [
+   [
+    "뒤",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아빠가 무엇을 찾아요.",
+   "en": "Dad is looking for something.",
+   "g": [
+    "Dad (subject)",
+    "what (object)",
+    "looks for"
+   ]
+  },
+  {
+   "ko": "“제 전화가 없어요!”",
+   "en": "“My phone is gone!”",
+   "g": [
+    "my",
+    "phone (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "아빠는 집을 다 봐요.",
+   "en": "Dad looks all over the house.",
+   "g": [
+    "Dad (topic)",
+    "house (object)",
+    "all",
+    "looks"
+   ]
+  },
+  {
+   "ko": "위도 봐요.",
+   "en": "He looks up high.",
+   "g": [
+    "top too",
+    "looks"
+   ]
+  },
+  {
+   "ko": "뒤도 봐요.",
+   "en": "He looks behind things too.",
+   "g": [
+    "back too",
+    "looks"
+   ]
+  },
+  {
+   "ko": "밖에도 나가요.",
+   "en": "He even goes outside.",
+   "g": [
+    "outside (to) too",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "하지만 전화는 없어요.",
+   "en": "But the phone isn't there.",
+   "g": [
+    "but",
+    "phone (topic)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "아빠가 엄마를 불러요.",
+   "en": "Dad calls Mom.",
+   "g": [
+    "Dad (subject)",
+    "Mom (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“제 전화가 어디 있어요?”",
+   "en": "“Where is my phone?”",
+   "g": [
+    "my",
+    "phone (subject)",
+    "where",
+    "is"
+   ]
+  },
+  {
+   "ko": "엄마가 아빠를 봐요.",
+   "en": "Mom looks at Dad.",
+   "g": [
+    "Mom (subject)",
+    "Dad (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그리고 말해요. “손에 뭐가 있어요?”",
+   "en": "Then she says, “What's in your hand?”",
+   "g": [
+    "and",
+    "says",
+    "hand (in)",
+    "what (subject)",
+    "is there"
+   ]
+  },
+  {
+   "ko": "전화는 바로 아빠 손에 있어요!",
+   "en": "The phone is right there in Dad's hand!",
+   "g": [
+    "phone (topic)",
+    "right",
+    "Dad's",
+    "hand (in)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What is Dad looking for?",
+   "a": [
+    "His phone",
+    "His money",
+    "His friend",
+    "Mom"
+   ],
+   "ok": 0,
+   "why": "“제 전화가 없어요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Dad look?",
+   "a": [
+    "All through the house and outside",
+    "Only at school",
+    "In the car",
+    "At a friend's house"
+   ],
+   "ok": 0,
+   "why": "아빠는 집 안을 다 봐요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who does Dad ask for help?",
+   "a": [
+    "Mom",
+    "His son",
+    "A friend",
+    "Nobody"
+   ],
+   "ok": 0,
+   "why": "아빠가 엄마를 불러요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the phone?",
+   "a": [
+    "In Dad's hand",
+    "Outside",
+    "Behind the door",
+    "With Mom"
+   ],
+   "ok": 0,
+   "why": "전화는 바로 아빠 손에 있어요!",
+   "type": "detail"
+  },
+  {
+   "q": "What does 찾아요 mean?",
+   "a": [
+    "look for",
+    "call",
+    "see",
+    "go out"
+   ],
+   "ok": 0,
+   "why": "아빠가 무엇을 찾아요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 손 mean?",
+   "a": [
+    "hand",
+    "house",
+    "phone",
+    "face"
+   ],
+   "ok": 0,
+   "why": "“손에 뭐가 있어요?”",
+   "type": "vocab"
+  }
+ ]
+}

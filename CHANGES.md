@@ -157,6 +157,12 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dictionary: All is the default (it was "In the stories"). It is now complete: every HSK 3.0 word and character, our 728 chengyu (marked Chengyu, each linked to its Explore Chengyu page; a Chengyu chip lists them), and the rest of CC-CEDICT, about 98,000 more entries ("Beyond HSK"), in `mandarin/data/cedict.json`, loaded the first time someone searches.
 - Write: two modes. Practice takes each character through Watch, Trace, With hints and From memory. Test keeps the exam style, with a choice of help: With outline, With hints or On your own.
 
+## 2026-12-31: Korean library batch 1, syllables silent
+
+- Joel: "pause our ElevenLabs use for now and turn off all audio for syllables". Letter-card syllables, block-grid tiles, the letter inspector's syllable and the Write finish card play nothing now; letter names, words, sentences and stories keep their audio. New stories use the device voice.
+- Joel: "masssively increase our reading library". Batch 1: Starter 004-006 and a TOPIK 1 serial, "Jiu's cat, Bap" chapters 1-3 (topik1-006..008), each word on its level's list (build_stories.py check). 14 stories in all.
+- Stories with 10 or more quiz questions show all 10, and 8 right earns the seal. Cache busters `?v=4`.
+
 ## 2026-12-31 (evening): Learn Hangul uses the device voice
 
 - Joel heard wrong sounds on lesson 6's tight-sound tiles (싸 played another syllable, 쓰 and 씨 garbled). A transcript check found 13 tight-sound tiles cut one syllable off in the recording.
