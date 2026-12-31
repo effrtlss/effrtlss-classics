@@ -45,24 +45,33 @@ const AUD = {data: null, el: null, raf: 0, stopAt: 0, onEnd: null, onTick: null,
   ok(src) { return !(this.failed && this.failed.has(src)); },
   play(src, a, b, rate, onEnd, onTick) {
     tts.stop(); this.stop(); const el = this.get(), g = ++this.gen;
-    this.stopAt = b; this.onEnd = onEnd; this.onTick = onTick;
-    const go = () => { if (g !== this.gen) return; try { el.currentTime = a; } catch {} el.playbackRate = rate || 1; if ("preservesPitch" in el) el.preservesPitch = true;
-      const p = el.play(); if (p && p.catch) p.catch(() => { if (g === this.gen) { this.gen++; onEnd && onEnd(false); } }); this.loop(g); };
-    if (el.dataset.src !== src) { el.dataset.src = src; el.src = src; el.addEventListener("loadedmetadata", go, {once: true}); el.load(); } else go();
+    this.stopAt = b; this.startAt = a; this.onEnd = onEnd; this.onTick = onTick; this.placed = false; this.t0 = performance.now();
+    if (el.dataset.src !== src) { el.dataset.src = src; el.src = src; }
+    /* play() is called right away, inside the tap, so iPhone Safari allows it; the voice stays muted until the seek has landed */
+    el.muted = true; try { el.currentTime = a; } catch {}
+    el.playbackRate = rate || 1; if ("preservesPitch" in el) el.preservesPitch = true;
+    const p = el.play(); if (p && p.catch) p.catch(() => { if (g === this.gen) { this.gen++; el.muted = false; onEnd && onEnd(false); } });
+    this.loop(g);
     return true;
   },
+  warm(src) { const el = this.get(); if (el.dataset.src !== src && el.paused) { el.dataset.src = src; el.src = src; el.load(); } },
   loop(g) { const step = () => { if (g !== this.gen) return; const el = this.el, t = el.currentTime;
+      if (!this.placed) {
+        if (performance.now() - this.t0 > 2500) { el.pause(); el.muted = false; this.gen++; const f = this.onEnd; this.onEnd = null; f && f(false); return; }
+        if (el.readyState >= 1 && (t < this.startAt - 0.08 || t > this.stopAt)) { try { el.currentTime = this.startAt; } catch {} this.raf = requestAnimationFrame(step); return; }
+        if (el.readyState >= 1) { this.placed = true; el.muted = false; } else { this.raf = requestAnimationFrame(step); return; }
+      }
       if (this.onTick) this.onTick(t);
       if (t >= this.stopAt || el.ended) { el.pause(); this.gen++; const f = this.onEnd; this.onEnd = null; f && f(true); return; }
       this.raf = requestAnimationFrame(step); }; this.raf = requestAnimationFrame(step); },
-  stop() { this.gen++; cancelAnimationFrame(this.raf); if (this.el && !this.el.paused) this.el.pause(); },
+  stop() { this.gen++; cancelAnimationFrame(this.raf); if (this.el) { if (!this.el.paused) this.el.pause(); this.el.muted = false; } },
   clip(text) { const c = this.data && this.data.clips[text.trim()]; return c && this.ok(c[0]) ? c : null; }
 };
 AUD.load();
 /* say a word or sentence: the recording when there is one, else the device voice */
 function sayText(text, rate) {
   const c = AUD.clip(text);
-  if (c) { AUD.play(c[0], Math.max(0, c[1] - 0.04), c[2] + 0.08, rate && rate < 0.6 ? 0.7 : 1, ok => { if (ok === false) tts.say(text, rate || 0.75); }); return; }
+  if (c) { const pad = c[0] === "audio/hangul.mp3" ? 0 : 1; AUD.play(c[0], Math.max(0, c[1] - 0.04 * pad), c[2] + 0.08 * pad, rate && rate < 0.6 ? 0.85 : 1, ok => { if (ok === false) tts.say(text, rate || 0.75); }); return; }
   tts.say(text, rate || 0.75);
 }
 
@@ -430,19 +439,20 @@ function hangulIndex() {
 let cq = null;
 function lesson(id) {
   const i = KCOURSE.findIndex(L => L.id === id), L = KCOURSE[i]; if (!L) return hangulIndex();
+  AUD.warm("audio/hangul.mp3");
   document.title = `${L.title} · effrtlss / korean`; $("lvl").textContent = `Lesson ${i + 1} of ${KCOURSE.length}`;
   const known = taughtUpTo(i);
   const cons = HG.CHO.filter(c => known.has(c)), vows = HG.JUNG.filter(v => known.has(v));
   const newCons = [...L.letters].filter(c => HG.CHO.includes(c)), newVows = [...L.letters].filter(v => HG.JUNG.includes(v));
-  const gridC = i === 0 ? ["ㅇ"] : (newCons.length ? newCons : cons.filter(c => c !== "ㅇ").slice(-6)), gridV = newVows.length ? newVows : vows.slice(0, 6);
+  const gridC = i === 0 ? ["ㅇ"] : (newCons.length ? newCons : (newVows.includes("ㅑ") ? ["ㅇ", "ㄱ", "ㅅ", "ㅎ"] : ["ㅇ", "ㄱ", "ㅎ"]).filter(c => known.has(c))), gridV = newVows.length ? newVows : ["ㅏ", "ㅓ", "ㅗ", "ㅜ", "ㅡ", "ㅣ"], NOGRID = new Set(["햬", "홰", "훠"]);
   const lay = localStorage.getItem("ko-wlayer") || "ro";
   $("hangul").innerHTML = `<p class="crumb2"><a href="#hangul">‹ Hangul from zero</a></p>
     <div class="libhead"><div><p class="eyebrow">Lesson ${i + 1}</p><h2 id="hangul-h" class="libh">${esc(L.title)}</h2></div></div>
     <p class="lead">${esc(L.lead)}</p>
-    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p><p class="lhint">${esc(info[2])}</p><p class="lacts"><button type="button" class="lk mini" data-tts="${esc(ex)}" data-rate="0.5">${SAY}${esc(ex)}</button><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
+    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><button type="button" class="lk mini" data-tts="${esc(ex)}" data-rate="0.5">${SAY}${esc(ex)}</button><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
     <ul class="notes">${L.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
     ${L.letters && i < 8 ? `<div class="rbox"><p class="eyebrow">Build blocks</p><h3>Tap a block to hear it</h3><p class="hint">Tall vowels sit to the right of the consonant; flat vowels sit underneath.</p>
-      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); return `<td><button type="button" data-tts="${esc(b)}" data-rate="0.5" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
+      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><button type="button" data-tts="${esc(b)}" data-rate="0.5" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
     <div class="rbox"><p class="eyebrow">Read these words</p><h3>Words you can read now</h3>
       <div class="rseg wl" role="group" aria-label="How much help"><button type="button" data-wl="ro" aria-pressed="${lay === "ro"}">With romanization</button><button type="button" data-wl="ko" aria-pressed="${lay === "ko"}">Hangul only</button><button type="button" data-wl="li" aria-pressed="${lay === "li"}">Listen first</button></div>
       <ul class="cwords wl-${esc(lay)}">${L.words.map(([w, en]) => { const p = HG.pronounce(w); return `<li><button type="button" class="cw" data-tts="${esc(w)}" data-rate="0.6"><b lang="ko">${esc(w)}</b><i>${esc(HG.rom(w))}</i>${p.said !== w ? `<span class="said" lang="ko">[${esc(p.said)}]</span>` : ""}<em>${esc(en)}</em></button><button type="button" class="lnk reveal" aria-label="Show">Show</button></li>`; }).join("")}</ul>
