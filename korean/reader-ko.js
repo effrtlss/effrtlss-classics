@@ -93,7 +93,7 @@ const loadStarter = () => STARTER ? Promise.resolve(STARTER) : fetch("data/start
 const loadHanja = () => HANJA ? Promise.resolve(HANJA) : fetch("data/hanja.json").then(r => r.json()).then(d => (HANJA = d));
 const PDET = {}, PKIN = {};
 const loadDetail = id => { if (PDET[id]) return Promise.resolve({[id]: PDET[id]}); const k = String(id % 64).padStart(2, "0"); return DET[k] ? Promise.resolve(DET[k]) : fetch(`data/detail/${k}.json`).then(r => r.json()).then(d => (DET[k] = d)); };
-const loadIndex = () => IDX.length ? Promise.resolve(IDX) : fetch("stories/index.json").then(r => r.json()).then(d => (IDX = d));
+const loadIndex = () => IDX.length ? Promise.resolve(IDX) : fetch("stories/index.json", {cache: "no-cache"}).then(r => r.json()).then(d => (IDX = d));
 const hanjaOf = o => [...(o || "")].filter(c => /[\u3400-\u9fff\uf900-\ufaff]/.test(c));
 const lvOf = e => e ? (e.st ? 0 : e.lv) : 7;
 
@@ -705,7 +705,7 @@ let GUSE = null;
 async function grammarUse() {
   if (GUSE) return GUSE;
   await loadIndex();
-  const all = await Promise.all(IDX.map(e => fetch(`stories/${e.id}.json`).then(r => r.json()).catch(() => null)));
+  const all = await Promise.all(IDX.map(e => fetch(`stories/${e.id}.json`, {cache: "no-cache"}).then(r => r.json()).catch(() => null)));
   const use = {}, add = (k, st, si, ti, n) => { (use[k] = use[k] || []).push({st, si, ti, n: n || 1}); };
   all.forEach(st => { if (!st) return; st.sentences.forEach((sen, si) => sen.t.forEach((t, ti) => {
     const seen = new Set();
@@ -911,7 +911,7 @@ async function route() {
   await loadIndex();
   const e = IDX.find(x => x.id === h); if (!e) { view("stories"); stories(); return; }
   view("rd"); window.scrollTo(0, 0);
-  S = await fetch(`stories/${e.id}.json`).then(r => r.json());
+  S = await fetch(`stories/${e.id}.json`, {cache: "no-cache"}).then(r => r.json());
   if (S.pack) { const P = S.pack; P.rows.forEach(r => { if (!BYID.has(r[0])) BYID.set(r[0], {id: r[0], w: r[1], h: r[2], p: r[3], lv: r[4], en: r[5], o: r[6], said: r[7], rank: r[8], rom: r[9], st: r[10]}); });
     Object.entries(P.det).forEach(([k, v]) => { PDET[k] = v; }); Object.entries(P.kin).forEach(([c, v]) => { PKIN[c] = v; }); HJP = Object.assign(HJP || {}, P.hj); delete S.pack; }
   cur = -1; renderStory();
