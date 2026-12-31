@@ -1,0 +1,580 @@
+{
+ "id": "topik2-002",
+ "order": 2,
+ "level": "TOPIK 2",
+ "track": "Night shift",
+ "minutes": 6,
+ "title": "기차표",
+ "en": "Chapter 2: The Train Ticket",
+ "summary": "After a month of night shifts, Yuna finally has the money for a ticket home. But every ticket is sold out.",
+ "surprise": "If Yuna can't go to Busan, her mom comes to Seoul instead, back to the house where she once lived.",
+ "key": [
+  "기차표",
+  "모았어요",
+  "고향"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "대구": "Daegu (a city)",
+  "서울": "Seoul"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "명절이 일주일 남았어요.",
+   "en": "The holiday was a week away.",
+   "g": [
+    "holiday (subject)",
+    "one week",
+    "remained"
+   ]
+  },
+  {
+   "ko": "유나는 한 달 동안 열심히 일해서 돈을 모았어요.",
+   "en": "Yuna had worked hard for a month and saved up money.",
+   "g": [
+    "Yuna (topic)",
+    "one",
+    "month",
+    "for",
+    "hard",
+    "worked and",
+    "money (object)",
+    "saved"
+   ]
+  },
+  {
+   "ko": "이제 기차표를 살 수 있어요!",
+   "en": "Now she could buy a train ticket!",
+   "g": [
+    "now",
+    "train ticket (object)",
+    "buy",
+    "ability",
+    "can"
+   ]
+  },
+  {
+   "ko": "유나는 핸드폰으로 기차표를 찾아봤어요.",
+   "en": "She looked for tickets on her phone.",
+   "g": [
+    "Yuna (topic)",
+    "with her phone",
+    "train ticket (object)",
+    "looked for"
+   ]
+  },
+  {
+   "ko": "그런데 표가 하나도 없었어요.",
+   "en": "But there wasn't a single ticket left.",
+   "g": [
+    "but",
+    "ticket (subject)",
+    "not even one",
+    "there wasn't"
+   ]
+  },
+  {
+   "ko": "명절에는 모두 고향에 가니까 표가 빨리 없어져요.",
+   "en": "At the holidays everyone goes home, so tickets disappear fast.",
+   "g": [
+    "holiday (at, topic)",
+    "everyone",
+    "hometown (to)",
+    "goes, so",
+    "tickets (subject)",
+    "quickly",
+    "disappear"
+   ]
+  },
+  {
+   "ko": "다음 날 밤, 유나는 편의점에서 계속 기분이 안 좋았어요.",
+   "en": "The next night at the store, Yuna was down the whole shift.",
+   "g": [
+    "next",
+    "day",
+    "night",
+    "Yuna (topic)",
+    "convenience store (at)",
+    "continuously",
+    "mood (subject)",
+    "not",
+    "was good"
+   ]
+  },
+  {
+   "ko": "새벽 한 시, 강 경찰관이 들어왔어요.",
+   "en": "At one in the morning, Officer Kang came in.",
+   "g": [
+    "dawn",
+    "one",
+    "o'clock",
+    "Kang",
+    "officer (subject)",
+    "came in"
+   ]
+  },
+  {
+   "ko": "“학생, 무슨 일이 있어요? 얼굴이 안 좋아요.”",
+   "en": "“What's wrong? You don't look well.”",
+   "g": [
+    "student",
+    "what",
+    "matter (subject)",
+    "is there",
+    "face (subject)",
+    "not",
+    "is good"
+   ]
+  },
+  {
+   "ko": "유나는 기차표 이야기를 했어요.",
+   "en": "Yuna told him about the train ticket.",
+   "g": [
+    "Yuna (topic)",
+    "train ticket",
+    "story (object)",
+    "told"
+   ]
+  },
+  {
+   "ko": "“버스는 어때요?” “버스 표도 없어요.”",
+   "en": "“What about the bus?” “No bus tickets either.”",
+   "g": [
+    "bus (topic)",
+    "how about",
+    "bus",
+    "ticket too",
+    "there isn't"
+   ]
+  },
+  {
+   "ko": "강 경찰관은 잠깐 생각하다가 말했어요.",
+   "en": "Officer Kang thought for a moment, then said,",
+   "g": [
+    "Kang",
+    "officer (topic)",
+    "for a moment",
+    "thinking, then",
+    "said"
+   ]
+  },
+  {
+   "ko": "“걱정하지 마세요. 방법이 있을 거예요.”",
+   "en": "“Don't worry. There'll be a way.”",
+   "g": [
+    "worry",
+    "don't",
+    "way (subject)",
+    "being",
+    "will be"
+   ]
+  },
+  {
+   "ko": "그날 밤, 유나는 엄마한테 전화했어요.",
+   "en": "That night, Yuna called her mom.",
+   "g": [
+    "that day",
+    "night",
+    "Yuna (topic)",
+    "to Mom",
+    "called"
+   ]
+  },
+  {
+   "ko": "“엄마, 미안해요. 이번에는 못 가요.”",
+   "en": "“Mom, I'm sorry. I can't come this time.”",
+   "g": [
+    "Mom",
+    "sorry",
+    "this time (topic)",
+    "can't",
+    "go"
+   ]
+  },
+  {
+   "ko": "엄마는 조용히 듣고 말했어요. “괜찮아. 엄마가 생각이 있어.”",
+   "en": "Her mom listened quietly and said, “It's all right. I have an idea.”",
+   "g": [
+    "Mom (topic)",
+    "quietly",
+    "listened and",
+    "said",
+    "it's fine",
+    "Mom (subject)",
+    "idea (subject)",
+    "has"
+   ]
+  },
+  {
+   "ko": "명절 아침, 유나는 혼자 방에 있었어요.",
+   "en": "On the morning of the holiday, Yuna was alone in her room.",
+   "g": [
+    "holiday",
+    "morning",
+    "Yuna (topic)",
+    "alone",
+    "room (in)",
+    "was"
+   ]
+  },
+  {
+   "ko": "준호도 대구에 가서 집이 아주 조용했어요.",
+   "en": "Junho had gone to Daegu too, so the house was very quiet.",
+   "g": [
+    "Junho too",
+    "to Daegu",
+    "went, so",
+    "house (subject)",
+    "very",
+    "was quiet"
+   ]
+  },
+  {
+   "ko": "그때 할머니가 아래에서 불렀어요. “학생, 내려와 봐요!”",
+   "en": "Then the grandma called from downstairs, “Come down here a minute!”",
+   "g": [
+    "then",
+    "grandma (subject)",
+    "from below",
+    "called",
+    "student",
+    "coming down",
+    "try"
+   ]
+  },
+  {
+   "ko": "유나가 내려갔어요.",
+   "en": "Yuna went down.",
+   "g": [
+    "Yuna (subject)",
+    "went down"
+   ]
+  },
+  {
+   "ko": "문 앞에 엄마가 서 있었어요!",
+   "en": "Her mom was standing at the door!",
+   "g": [
+    "door",
+    "in front (at)",
+    "Mom (subject)",
+    "standing",
+    "was"
+   ]
+  },
+  {
+   "ko": "“엄마! 어떻게 왔어요?”",
+   "en": "“Mom! How did you get here?”",
+   "g": [
+    "Mom",
+    "how",
+    "came"
+   ]
+  },
+  {
+   "ko": "“유나가 부산에 못 오면, 엄마가 서울에 오면 되지.”",
+   "en": "“If you can't come to Busan, I'll just come to Seoul.”",
+   "g": [
+    "Yuna (subject)",
+    "to Busan",
+    "can't",
+    "if she comes",
+    "Mom (subject)",
+    "to Seoul",
+    "if she comes",
+    "that's fine"
+   ]
+  },
+  {
+   "ko": "“새벽 버스를 탔어. 표가 하나만 있었어.”",
+   "en": "“I took the early-morning bus. There was just one ticket left.”",
+   "g": [
+    "dawn",
+    "bus (object)",
+    "took",
+    "ticket (subject)",
+    "only one",
+    "there was"
+   ]
+  },
+  {
+   "ko": "할머니와 엄마는 손을 잡고 오랫동안 웃었어요.",
+   "en": "The grandma and Yuna's mom held hands and laughed for a long time.",
+   "g": [
+    "grandma and",
+    "Mom (topic)",
+    "hands (object)",
+    "held and",
+    "for a long time",
+    "laughed"
+   ]
+  },
+  {
+   "ko": "그날 세 사람은 그 작은 집에서 같이 김밥을 만들었어요.",
+   "en": "That day, the three of them made gimbap together in that little house.",
+   "g": [
+    "that day",
+    "three",
+    "people (topic)",
+    "that",
+    "small",
+    "house (in)",
+    "together",
+    "gimbap (object)",
+    "made"
+   ]
+  },
+  {
+   "ko": "유나는 생각했어요. “고향은 장소가 아니에요. 사람이에요.”",
+   "en": "Yuna thought, “Home isn't a place. It's people.”",
+   "g": [
+    "Yuna (topic)",
+    "thought",
+    "hometown (topic)",
+    "place (subject)",
+    "is not",
+    "is people"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "How long until the holiday?",
+   "a": [
+    "One week",
+    "One day",
+    "One month",
+    "Two weeks"
+   ],
+   "ok": 0,
+   "why": "명절이 일주일 남았어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How long did Yuna work to save money?",
+   "a": [
+    "A month",
+    "A week",
+    "A year",
+    "Two days"
+   ],
+   "ok": 0,
+   "why": "유나는 한 달 동안 열심히 일해서 돈을 모았어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What problem does she find?",
+   "a": [
+    "The train tickets are sold out",
+    "She lost her money",
+    "The train is cancelled",
+    "Her phone is broken"
+   ],
+   "ok": 0,
+   "why": "그런데 표가 하나도 없었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why do tickets disappear so fast?",
+   "a": [
+    "Everyone goes home for the holiday",
+    "They are very cheap",
+    "The station is closing",
+    "Officer Kang bought them"
+   ],
+   "ok": 0,
+   "why": "명절에는 모두 고향에 가니까 표가 빨리 없어져요.",
+   "type": "inference"
+  },
+  {
+   "q": "What about bus tickets?",
+   "a": [
+    "None left either",
+    "Plenty left",
+    "Very cheap",
+    "Only at night"
+   ],
+   "ok": 0,
+   "why": "“버스 표도 없어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Officer Kang say?",
+   "a": [
+    "Don't worry, there'll be a way",
+    "Take a taxi",
+    "Stay in Seoul",
+    "Ask the owner for money"
+   ],
+   "ok": 0,
+   "why": "“걱정하지 마세요. 방법이 있을 거예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why is the house quiet on the holiday morning?",
+   "a": [
+    "Junho has gone to Daegu",
+    "The grandma is asleep",
+    "Yuna is at work",
+    "Everyone is at the store"
+   ],
+   "ok": 0,
+   "why": "준호도 대구에 가서 집이 아주 조용했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is at the door?",
+   "a": [
+    "Yuna's mom",
+    "Junho",
+    "Officer Kang",
+    "Minsu"
+   ],
+   "ok": 0,
+   "why": "문 앞에 엄마가 서 있었어요!",
+   "type": "detail"
+  },
+  {
+   "q": "How did her mom get to Seoul?",
+   "a": [
+    "On an early-morning bus",
+    "By train",
+    "By plane",
+    "Officer Kang drove her"
+   ],
+   "ok": 0,
+   "why": "“새벽 버스를 탔어. 표가 하나만 있었어.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Yuna realize about 고향?",
+   "a": [
+    "Home is people, not a place",
+    "Busan is better than Seoul",
+    "Tickets are too expensive",
+    "She should move back"
+   ],
+   "ok": 0,
+   "why": "“고향은 장소가 아니에요. 사람이에요.”",
+   "type": "inference"
+  }
+ ]
+}
