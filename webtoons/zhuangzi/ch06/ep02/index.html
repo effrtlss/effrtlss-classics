@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. 大宗师 · Learning from the Great Ancestor — Part 2: Nü Yu and the Way | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 6, Part 2 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 6.4–6.5 and 2 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch06-ep2-splash::before {
+  content: "大宗师";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-sage { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-sage .spk { color: var(--teal); }
+.fb-bubble.bubble-nuyu { background: #f2f8f7; border-color: var(--ink); }
+.fb-bubble.bubble-nuyu .spk { color: #24535a; }
+.fb-bubble.bubble-nanbo { background: #f6f1eb; border-color: var(--ink); }
+.fb-bubble.bubble-nanbo .spk { color: #5f4c3d; }
+.fb-bubble.bubble-voice { background: #fff6f4; border-color: var(--ink); }
+.fb-bubble.bubble-voice .spk { color: var(--crimson); }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep2-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep2-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep2-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P2.2, P2.3, P2.4, P2.6, P2.8, P2.10) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep2-p02 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p02 img {
+  object-position: 50% 22%;
+  transform: scale(2.1);
+}
+.zoom-ep2-p03 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p03 img {
+  object-position: 78% 28%;
+  transform: scale(2.15);
+}
+.zoom-ep2-p04 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p04 img {
+  object-position: 74% 38%;
+  transform: scale(2.1);
+}
+.zoom-ep2-p06 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p06 img {
+  object-position: 86% 52%;
+  transform: scale(2.0);
+}
+.zoom-ep2-p08 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p08 img {
+  object-position: 18% 72%;
+  transform: scale(2.1);
+}
+.zoom-ep2-p10 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p10 img {
+  object-position: 40% 82%;
+  transform: scale(1.95);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch06-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch06-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch06-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch06-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch06-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch06-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.lineage-chain {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+.lineage-node {
+  background: #faf5ea;
+  border: 1.5px solid var(--ink);
+  padding: 0.28rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+}
+.lineage-arrow {
+  align-self: center;
+  color: var(--crimson);
+  font-weight: 700;
+}
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch06-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep01/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep03/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch06-ep2-splash">
+      <p class="kicker">Unpolished Jade · Chapter 6 · Part 2 of 4</p>
+      <h1>Nü Yu and the Way</h1>
+      <p class="cover-sub">6. 大宗师 · Learning from the Great Ancestor — Dà zōng shī (§6.4–6.5)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 2 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P2.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Nü Yu Under the Stars</span>
+        <span class="page-folio">P2.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P2_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Nü Yu, white-haired yet youthful, sits cross-legged on a stone cliff beneath a twisted pine as pale jade ribbons of qi drift upward toward starlight constellations over misty mountain peaks.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 6 Continues · §6.4–6.5</span>
+        <p class="ns-text">The Way is real and can be trusted, yet it does nothing and has no form. It can be handed down but not received; it can be gained but not seen.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §6.4 The Cosmic Way & Mythic Roll Call -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§6.4 · The Way That Holds the Heavens</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 2: P2.2 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">TURN!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-voice tail-left">
+              <span class="spk">Zhuangzi</span>It is above the highest point of the universe, yet it isn’t high; it is below the six directions, yet it isn’t deep.
+            </div>
+          </div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P2_02_Cosmic_Way_Big_Dipper.webp" width="1493" height="640" loading="eager" alt="Wide panoramic woodblock illustration of jagged mountain peaks beneath swirling night nebulae where the seven stars of the Dipper blaze above lone seated and walking sages beside pine trees and waterfalls.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">无始无终 · Before Heaven and Earth</span>
+            <p class="ns-text">It is its own trunk and its own root. Before there was heaven and earth, it was already there, firm from the beginning. It made the ghosts and gods divine, and gave birth to heaven and to earth.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P2.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P2.2) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-sage tail-right">
+                <span class="spk">Zhuangzi</span>Xiwei got it, and held heaven and earth together. Fu Xi got it, and entered into the mother of all breath.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep2-left">
+              <img src="panels/P2_03_Mythic_Roll_Call_Kunlun.webp" width="1344" height="756" loading="eager" alt="An elder watches from a pine cliff as mythic immortals drift across golden clouds toward the glowing palace of the Queen Mother of the West perched on Mount Kunlun beneath the Dipper.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">The Mythic Roll Call · §6.4</span>
+              <p class="ns-text">Kanpi got it, and made Mount Kunlun his home. Feng Yi got it, and roams the great river. Shoulder-Self got it, and lives on Mount Tai. The Yellow Emperor got it, and climbed up into the clouds of heaven.</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card">
+              <div class="zoom-cut zoom-ep2-p02">
+                <img src="panels/P2_02_Cosmic_Way_Big_Dipper.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of the seven bright stars of the Dipper turning inside a dark vortex of ink clouds.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 4 · The Dipper</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P2.3) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p03">
+            <img src="panels/P2_03_Mythic_Roll_Call_Kunlun.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of the Queen Mother of the West enthroned in radiant golden clouds among pine trees and jade pavilions at Shaoguang.">
+            <span class="panel-badge">Close-Up · Beat 5 · P2.3</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Shaoguang to Fu Yue · §6.4</span>
+            <p class="ns-text">The Queen Mother of the West got it, and sits on Mount Shaoguang; no one knows her beginning, no one knows her end. Fu Yue got it, and became chief minister to Wu Ding, who ruled the whole world.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §6.5 Nanbo Zikui Meets Nü Yu -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§6.5 · Crane-White Hair, Child’s Face</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 6: P2.4 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-nanbo tail-right">
+              <span class="spk">Nanbo Zikui</span>You are old in years, yet you have the complexion of a child. How is that?
+            </div>
+            <div class="fb-bubble bubble-nuyu tail-left">
+              <span class="spk">Nü Yu</span>I have heard the Way.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_04_Nanbo_Zikui_Meets_Nu_Yu.webp" width="1152" height="864" loading="lazy" alt="In a misty courtyard lined with autumn ginkgo leaves, bearded old Nanbo Zikui leans across a stone table gesturing in astonishment at white-haired, youthful Nü Yu seated calmly opposite him.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Nanbo Zikui &amp; Nü Yu · §6.5</span>
+            <p class="ns-text">“Can the Way be learned?” “Oh, no! How could it be? You’re not the right person.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 7 (P2.5) + Beat 8 (Pure-CSS Zoom Close-Up #3: P2.4) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-nuyu tail-right">
+                <span class="spk">Nü Yu</span>Now Buliang Yi had the talent of a sage but not the Way of a sage. I had the Way of a sage but not the talent of a sage.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep2-right">
+              <img src="panels/P2_05_Nu_Yu_Close_Up.webp" width="1152" height="864" loading="lazy" alt="Close-up portrait of Nü Yu smiling gently beneath a pine branch as wind sweeps her long silver-white hair and drifting leaves past old Nanbo Zikui.">
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">Talent vs. Quiet Waiting</span>
+              <p class="ns-text">“I wanted to teach him, hoping he might really become a sage. You would think that teaching the Way of a sage to someone with a sage’s talent would be easy. Even so, I had to stay with him and keep telling him.”</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card tilt-left">
+              <div class="zoom-cut zoom-ep2-p04">
+                <img src="panels/P2_04_Nanbo_Zikui_Meets_Nu_Yu.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Nü Yu's calm, youthful face framed by long white hair tied with a wooden hairpin.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 8 · 鹤发童颜</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center pause-crimson">
+          “You are old in years, yet you have the complexion of a child.”<br>
+          “I have heard the Way.”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">鹤发童颜 · 闻道矣</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §6.5 Three, Seven, and Nine Days -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§6.5 · Three, Seven, and Nine Days</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 9: P2.6 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-crimson">RELEASE!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-nuyu tail-right">
+              <span class="spk">Nü Yu</span>After three days he could put the world outside himself.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_06_Buliang_Yi_3_7_9_Days.webp" width="1344" height="756" loading="lazy" alt="Three-stage triptych showing Buliang Yi meditating: first scrolls and coins whirl away into wind, next the temple courtyard dissolves into mist, finally he sits glowing inside radiant dawn light.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Peeling Away Every Layer · §6.5</span>
+            <p class="ns-text">“When he had put the world outside, I stayed with him, and after seven days he could put things outside himself. When he had put things outside, I stayed with him, and after nine days he could put life outside himself.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 10: Pure-CSS Zoom Close-Up #4 (P2.6) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p06">
+            <img src="panels/P2_06_Buliang_Yi_3_7_9_Days.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Buliang Yi sitting completely still inside radiating rays of golden-white morning clarity.">
+            <span class="panel-badge">Close-Up · Beat 10 · P2.6</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Morning Clarity · 朝彻</span>
+            <p class="ns-text">“Once he had put life outside, he could break through like the dawn. Breaking through like the dawn, he could see the one and only. Seeing the one and only, he could be without past and present.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: P2.7 (Sparse Solo Pause Beat Plate) -->
+        <div class="panel-card">
+          <div class="panel-frame">
+            <img src="panels/P2_07_Peace_in_Turmoil_Dawn.webp" width="1152" height="864" loading="lazy" alt="A lone robed sage sits calmly on a high stone cliff beneath a pine as rays of morning sunlight break through dark storm clouds over a sea of mist.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Peace Inside Turmoil · 撄宁</span>
+            <p class="ns-text">“Without past and present, he could enter where there is no dying and no being born. Its name is Peace in Turmoil. Peace in Turmoil means that it comes to completion through the turmoil.”</p>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center">
+          It sends everything off and welcomes everything in,<br>
+          breaks everything down and builds everything up.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §6.5 The Nine-Link Lineage -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§6.5 · From Copied Ink to Doubtful Beginning</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 12: P2.8 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">DRIFT</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-nanbo tail-right">
+              <span class="spk">Nanbo Zikui</span>And where did you, of all people, hear this?
+            </div>
+            <div class="fb-bubble bubble-nuyu tail-left">
+              <span class="spk">Nü Yu</span>I heard it from the Son of Copied Ink. The Son of Copied Ink heard it from the Grandson of Recitation.
+            </div>
+          </div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P2_08_Nine_Link_Lineage.webp" width="1493" height="640" loading="lazy" alt="Wide panoramic scroll scene tracing a stream of ink smoke from a bamboo scroll and inkstone on the left through a line of seated sages across cliffs until the final figures dissolve into starry mist on the right.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Nine Steps Beyond Words · §6.5</span>
+            <p class="ns-text">“The Grandson of Recitation heard it from Clear Seeing. Clear Seeing heard it from Whispered Yes. Whispered Yes heard it from Needful Practice. Needful Practice heard it from Humming Song. Humming Song heard it from Dark Mystery.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 13: Pure-CSS Zoom Close-Up #5 (P2.8) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p08">
+            <img src="panels/P2_08_Nine_Link_Lineage.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of the wooden desk holding an unrolled bamboo scroll, inkstone, and curling incense smoke under old pine roots.">
+            <span class="panel-badge">Close-Up · Beat 13 · P2.8</span>
+          </div>
+        </div>
+
+        <!-- Beat 14: P2.9 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-nuyu tail-right">
+              <span class="spk">Nü Yu</span>Dark Mystery heard it from Joining the Void, and Joining the Void heard it from Doubtful Beginning.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep2-impact">
+            <img src="panels/P2_09_Nanbo_Zikui_Bows_Nu_Yu.webp" width="1152" height="864" loading="lazy" alt="On a moonlit cliff overlooking misty peaks and the Dipper stars, Nanbo Zikui bows respectfully with folded hands before white-haired Nü Yu as a luminous jade ribbon of qi curls skyward.">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: UNCLUTTERED DAWN DIPPER FINALE SPLASH P2.10 -->
+    <section class="comic-page" id="p5" aria-label="Part 2 Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Dawn Below the Dipper</span>
+        <span class="page-folio">P2.10</span>
+      </div>
+
+      <!-- Sparse Solo Parchment Pause Beat -->
+      <div class="pause-beat pause-center pause-crimson">
+        It was born before heaven and earth, yet it isn’t ancient;<br>
+        it is older than the oldest times, yet it isn’t old.<br>
+        <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">无始无终 · 疑始</span>
+      </div>
+
+      <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P2.10) -->
+      <div class="ch06-inset-wrap left" style="margin-top: 1.05rem;">
+        <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+          <div class="zoom-cut zoom-ep2-p10">
+            <img src="panels/P2_10_Dawn_Dipper_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of the lone figure standing quietly beside a wind-bent pine on the mountain ledge overlooking dawn clouds.">
+            <span class="panel-badge">Close-Up · Beat 15 · P2.10</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Standing Under the Seven Stars</span>
+            <p class="ns-text">The Dipper got it, and has never strayed since the beginning of time. The sun and moon got it, and have never rested since the beginning of time.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 16: Uncluttered Finale Splash P2.10 -->
+      <div class="panel-card panel-splash" style="margin-top: 1.15rem;">
+        <div class="panel-frame">
+          <img src="panels/P2_10_Dawn_Dipper_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="A lone figure stands beneath a pine tree on a cliff edge overlooking a sea of dawn clouds as the seven stars of the Dipper shine brightly in the fading night sky above.">
+        </div>
+      </div>
+
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Part 2 · Continued in Part 3</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §6.4–6.5</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, the nine-link lineage, and four-character idioms from Chapter 6, Part 2: Nü Yu and the Way.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§6.4–6.5)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§6.4 · The Nature of the Way</div>
+          <p class="zh-line">夫道，有情有信，无为无形；可传而不可受，可得而不可见。</p>
+          <p class="py-line">Fú Dào, yǒu qíng yǒu xìn, wúwéi wúxíng; kě chuán ér bùkě shòu, kě dé ér bùkě jiàn.</p>
+          <p class="en-line">“The Way is real and can be trusted, yet it does nothing and has no form. It can be handed down but not received; it can be gained but not seen.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§6.5 · Three, Seven, and Nine Days</div>
+          <p class="zh-line">参日而后能外天下；已外天下矣，吾又守之七日而后能外物；已外物矣，吾又守之九日而后能外生。</p>
+          <p class="py-line">Sān rì ér hòu néng wài tiānxià; yǐ wài tiānxià yǐ, wú yòu shǒu zhī qī rì ér hòu néng wài wù; yǐ wài wù yǐ, wú yòu shǒu zhī jiǔ rì ér hòu néng wài shēng.</p>
+          <p class="en-line">“After three days he could put the world outside himself. When he had put the world outside, I stayed with him, and after seven days he could put things outside himself. When he had put things outside, I stayed with him, and after nine days he could put life outside himself.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§6.5 · Morning Clarity &amp; Peace in Turmoil</div>
+          <p class="zh-line">已外生矣，而后能朝彻；朝彻，而后能见独；见独，而后能无古今；无古今，而后能入于不死不生。</p>
+          <p class="py-line">Yǐ wài shēng yǐ, ér hòu néng zhāochè; zhāochè, ér hòu néng jiàn dú; jiàn dú, ér hòu néng wú gǔjīn; wú gǔjīn, ér hòu néng rù yú bù sǐ bù shēng.</p>
+          <p class="en-line">“Once he had put life outside, he could break through like the dawn. Breaking through like the dawn, he could see the one and only. Seeing the one and only, he could be without past and present. Without past and present, he could enter where there is no dying and no being born.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (2)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%97%A0%E5%A7%8B%E6%97%A0%E7%BB%88/">无始无终</a>
+            <span class="cy-py">wú shǐ wú zhōng</span>
+            <span class="cy-sec">§6.4</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> no beginning no end</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Without beginning and without end; endless and timeless. In Zhuangzi’s roll call, the Queen Mother of the West attains the Way at Shaoguang, and nobody knows her beginning or end — capturing the timeless nature of the Way itself.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 6 (echoing the Queen Mother of the West at Shaoguang)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            宇宙的变化似乎无始无终，让人心生敬畏。 — <em>Yǔzhòu de biànhuà sìhū wú shǐ wú zhōng, ràng rén xīn shēng jìngwèi.</em><br>
+            “The changes of the cosmos seem to have no beginning and no end, filling the heart with awe.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E9%B9%A4%E5%8F%91%E7%AB%A5%E9%A2%9C/">鹤发童颜</a>
+            <span class="cy-py">hè fà tóng yán</span>
+            <span class="cy-sec">§6.5</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> crane hair child face</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Hair as white as a crane’s feathers, yet a face as fresh and youthful as a child’s. Directly evokes Nanbo Zikui’s stunned greeting to Nü Yu, whose age shows in her hair while her face stays glowing and young.</p>
+          <p class="cy-origin-line">Origin: Classical idiom describing radiant old age, echoing Nü Yu in Zhuangzi, chapter 6</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            这位老先生虽然八十多岁了，依然鹤发童颜。 — <em>Zhè wèi lǎo xiānsheng suīrán bāshí duō suì le, yīrán hè fà tóng yán.</em><br>
+            “Even in his eighties, this elderly gentleman still has crane-white hair and a youthful, glowing face.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">The Nine-Link Lineage (§6.5)</h3>
+      <div class="lineage-chain" aria-label="Nine-link teaching lineage">
+        <span class="lineage-node">Son of Copied Ink (副墨之子 · Fù mò zhī zǐ)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Grandson of Recitation (洛诵之孙 · Luò sòng zhī sūn)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Clear Seeing (瞻明 · Zhān míng)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Whispered Yes (聂许 · Niè xǔ)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Needful Practice (需役 · Xū yì)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Humming Song (於讴 · Wū ōu)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Dark Mystery (玄冥 · Xuán míng)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Joining the Void (参寥 · Cān liáo)</span>
+        <span class="lineage-arrow">→</span>
+        <span class="lineage-node">Doubtful Beginning (疑始 · Yí shǐ)</span>
+      </div>
+
+      <h3 class="ap-sub">Who’s Who, Cosmic Guardians &amp; Sacred Places</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Xiwei</strong><span class="zh">狶韦氏</span><br><span class="py">Xīwéi Shì</span> — Primeval ruler who obtained the Way and held heaven and earth together.</div>
+        <div class="cast-card crimson-bar"><strong>Fu Xi</strong><span class="zh">伏戏氏</span><br><span class="py">Fú Xī Shì</span> — Mythic culture hero who attained the Way and stepped into the mother of qi.</div>
+        <div class="cast-card"><strong>The Dipper</strong><span class="zh">维斗</span><br><span class="py">Wéi Dǒu</span> — The seven-star constellation that stays anchored while the night sky turns.</div>
+        <div class="cast-card crimson-bar"><strong>Kanpi &amp; Kunlun</strong><span class="zh">堪坏 · 昆仑</span><br><span class="py">Kānpī · Kūnlún</span> — Mountain spirit who took hold of the sacred western range of Kunlun.</div>
+        <div class="cast-card"><strong>Feng Yi</strong><span class="zh">冯夷</span><br><span class="py">Féng Yí</span> — Spirit of the Yellow River who wandered freely through the great waters.</div>
+        <div class="cast-card crimson-bar"><strong>Shoulder-Self &amp; Mount Tai</strong><span class="zh">肩吾 · 泰山</span><br><span class="py">Jiānwú · Tài Shān</span> — Sage guardian associated with sacred Mount Tai in the east.</div>
+        <div class="cast-card"><strong>Yellow Emperor</strong><span class="zh">黄帝</span><br><span class="py">Huángdì</span> — Legendary sovereign who rose to ride the clouds above.</div>
+        <div class="cast-card crimson-bar"><strong>Zhuanxu</strong><span class="zh">颛顼</span><br><span class="py">Zhuānxū</span> — Ancient emperor said to dwell in the mysterious dark palace of the north.</div>
+        <div class="cast-card"><strong>Yuqiang</strong><span class="zh">禺强</span><br><span class="py">Yúqiáng</span> — Sea and wind god who took his post at the northern pole of the world.</div>
+        <div class="cast-card crimson-bar"><strong>Queen Mother of the West</strong><span class="zh">西王母</span><br><span class="py">Xī Wángmǔ</span> — Sovereign immortal seated at Shaoguang (少广 · Shǎoguǎng), without beginning or end.</div>
+        <div class="cast-card"><strong>Peng Zu</strong><span class="zh">彭祖</span><br><span class="py">Péng Zǔ</span> — Long-lived sage said to endure from the time of Shun to the Five Lords.</div>
+        <div class="cast-card crimson-bar"><strong>Fu Yue &amp; Wu Ding</strong><span class="zh">傅说 · 武丁</span><br><span class="py">Fù Yuè · Wǔ Dīng</span> — Wise minister who guided Shang king Wu Ding before riding back to the stars.</div>
+        <div class="cast-card"><strong>Nanbo Zikui</strong><span class="zh">南伯子葵</span><br><span class="py">Nánbó Zǐkuí</span> — Elder seeker who asks Nü Yu how she keeps her youthful face.</div>
+        <div class="cast-card crimson-bar"><strong>Nü Yu</strong><span class="zh">女偊</span><br><span class="py">Nǚ Yǔ</span> — White-haired teacher with a child’s face who guides Buliang Yi (卜梁倚 · Bǔliáng Yǐ) through 3, 7, and 9 days.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep01/">&larr; Ch. 6 · Part 1</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep03/">Next: Ch. 6 · Part 3 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 6: Learning from the Great Ancestor · Part 2 of 4: Nü Yu and the Way";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

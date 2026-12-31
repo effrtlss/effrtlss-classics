@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. 应帝王 yìng dì wáng · Ruling Like a Mirror — Part 1: Letting the World Rule Itself | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 7, Part 1 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 7.1–7.4 and 4 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch07-ep1-splash::before {
+  content: "应帝王";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-gnawgap { background: #fbf8ef; border-color: var(--ink); }
+.fb-bubble.bubble-gnawgap .spk { color: #7a5c29; }
+.fb-bubble.bubble-reedcloak { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-reedcloak .spk { color: var(--teal); }
+.fb-bubble.bubble-shoulderself { background: #f2f6fb; border-color: var(--ink); }
+.fb-bubble.bubble-shoulderself .spk { color: #2b4e70; }
+.fb-bubble.bubble-carriage { background: #fff5f2; border-color: var(--ink); }
+.fb-bubble.bubble-carriage .spk { color: var(--crimson); }
+.fb-bubble.bubble-heavensroot { background: #f6f2eb; border-color: var(--ink); }
+.fb-bubble.bubble-heavensroot .spk { color: #5c4b39; }
+.fb-bubble.bubble-nameless { background: #f2f8f4; border-color: var(--ink); }
+.fb-bubble.bubble-nameless .spk { color: #2b5d47; }
+.fb-bubble.bubble-yangziju { background: #f2f6fb; border-color: var(--ink); }
+.fb-bubble.bubble-yangziju .spk { color: #2b4e70; }
+.fb-bubble.bubble-laodan { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-laodan .spk { color: var(--teal); }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep1-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep1-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep1-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P1.2, P1.3, P1.4, P1.5, P1.7, P1.9) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep1-p02 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep1-p02 img {
+  object-position: 26% 42%;
+  transform: scale(1.95);
+}
+.zoom-ep1-p03 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p03 img {
+  object-position: 56% 32%;
+  transform: scale(1.55);
+}
+.zoom-ep1-p04 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p04 img {
+  object-position: 69% 40%;
+  transform: scale(1.95);
+}
+.zoom-ep1-p05 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep1-p05 img {
+  object-position: 84% 78%;
+  transform: scale(2.45);
+}
+.zoom-ep1-p07 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p07 img {
+  object-position: 63% 31%;
+  transform: scale(2.1);
+}
+.zoom-ep1-p09 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep1-p09 img {
+  object-position: 80% 34%;
+  transform: scale(2.1);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch07-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch07-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch07-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch07-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch07-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch07-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch07-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../../ch06/ep04/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep02/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch07-ep1-splash">
+      <p class="kicker">Unpolished Jade · Chapter 7 · Part 1 of 3</p>
+      <h1>Part 1 · Letting the World Rule Itself</h1>
+      <p class="cover-sub">7. 应帝王 yìng dì wáng · Ruling Like a Mirror (§7.1–7.4)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 4 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P1.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Letting the World Rule Itself</span>
+        <span class="page-folio">P1.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P1_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="A calm sage in pale linen robes sits upon a grassy mountain ledge surrounded by jade-and-gold ribbons of clouds and water below soft sunlit peaks.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 7 Opens · §7.1–7.4</span>
+        <p class="ns-text">He stands on what can’t be fathomed, and wanders in what is not there at all.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §7.1 Gnaw-Gap, King Horizon & Master Reed-Cloak -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§7.1 · Calling an Ox or a Horse</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 2: P1.2 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">LEAP!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-reedcloak tail-right">
+              <span class="spk">Master Reed-Cloak</span>So now you understand? Shun was not as good as Lord Tai.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_02_GnawGap_KingHorizon_ReedCloak.webp" width="1344" height="756" loading="eager" alt="Between bamboo groves and a gnarled pine, joyful Gnaw-Gap leaps into the air with arms raised while white-bearded King Horizon sits calmly on a stone and Master Reed-Cloak smiles leaning on his wooden staff in a woven reed cloak.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Gnaw-Gap’s Four Questions · §7.1</span>
+            <p class="ns-text">Gnaw-Gap asked King Horizon four questions, and four times King Horizon said he didn’t know. Gnaw-Gap jumped up with delight and went to tell Master Reed-Cloak.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P1.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P1.2) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-reedcloak tail-left">
+                <span class="spk">Master Reed-Cloak</span>Lord Tai slept peacefully and woke up easy. One moment he took himself for a horse, the next for an ox.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep1-left">
+              <img src="panels/P1_03_LordTai_Ox_Horse_Dream.webp" width="1152" height="864" loading="eager" alt="Lord Tai sleeps peacefully on a woven reed mat beneath a drooping willow tree with a gourd staff beside him, while an ox and a spirited horse drift through pale celadon clouds above.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">呼牛呼马 · Ox One Moment, Horse the Next</span>
+              <p class="ns-text">“His knowledge was real and could be trusted, his virtue was true, and he never got caught up in judging who is and isn’t human.”</p>
+            </div>
+          </div>
+          <div class="ch07-inset-wrap">
+            <div class="ch07-inset-card">
+              <div class="zoom-cut zoom-ep1-p02">
+                <img src="panels/P1_02_GnawGap_KingHorizon_ReedCloak.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Gnaw-Gap leaping skyward with wide eyes and a joyous grin between bamboo stalks.">
+              </div>
+              <div class="ch07-inset-cap">Close-Up · Beat 4 · Pure Delight</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P1.3) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep1-p03">
+              <img src="panels/P1_03_LordTai_Ox_Horse_Dream.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the ox and horse floating effortlessly across pale celadon clouds above the sleeping Lord Tai.">
+              <span class="panel-badge">Close-Up · Beat 5 · P1.3</span>
+            </div>
+            <div class="ch07-inset-cap">呼牛呼马 · Free of Labels, Free of Anxiety</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §7.2 Shoulder-Self, Noonday Start & Carriage-Catcher -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§7.2 · Carriage-Catcher on Ruling</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 6: P1.4 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">HAHA!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-shoulderself tail-left">
+              <span class="spk">Shoulder-Self</span>He told me that a ruler should lay down laws, rules, standards and measures by his own authority, and then who would dare not to obey and be transformed by them?
+            </div>
+            <div class="fb-bubble bubble-carriage tail-right">
+              <span class="spk">Carriage-Catcher</span>That’s fake virtue.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_04_ShoulderSelf_CarriageCatcher.webp" width="1344" height="756" loading="lazy" alt="Beneath a gnarled pine tree along a rocky mountain path, slate-robed Shoulder-Self holds a wooden tablet in surprise while wild-haired Carriage-Catcher in patched green robes leans on a crooked staff and laughs skyward.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Shoulder-Self Visits Carriage-Catcher · §7.2</span>
+            <p class="ns-text">Shoulder-Self went to see the madman Carriage-Catcher. Carriage-Catcher asked, “What did Noonday Start tell you?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 7: Pure-CSS Zoom Close-Up #3 (P1.4) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep1-p04">
+              <img src="panels/P1_04_ShoulderSelf_CarriageCatcher.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Carriage-Catcher laughing openly with windswept gray hair and arms outstretched before mountain crags.">
+              <span class="panel-badge">Close-Up · Beat 7 · P1.4</span>
+            </div>
+            <div class="ch07-inset-cap">Mocking the Rulebook · §7.2</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §7.2 Making a Mosquito Carry a Mountain -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§7.2 · 使蚊负山 · Too Heavy to Bear</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 8: P1.5 (2.35:1 Widescreen Panoramic Strip) -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-carriage tail-right">
+              <span class="spk">Carriage-Catcher</span>Trying to rule the world that way is like wading through the sea to dig a channel for a river, or making a mosquito carry a mountain on its back.
+            </div>
+          </div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_05_Mosquito_Mountain_Strip.webp" width="1493" height="640" loading="lazy" alt="A sweeping widescreen strip contrasts a colossal craggy mountain wrapped in swirling clouds on the left against a tiny delicate mosquito hovering alone across vast cream paper on the right.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">使蚊负山 · Making a Mosquito Carry a Mountain</span>
+            <p class="ns-text">“Besides, a bird knows to fly high to escape the hunter’s corded arrow, and a little mouse knows to burrow deep under the sacred mound to escape being smoked or dug out. Do you know less than these two little creatures?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 9: Pure-CSS Zoom Close-Up #4 (P1.5) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left">
+            <div class="zoom-cut zoom-ep1-p05">
+              <img src="panels/P1_05_Mosquito_Mountain_Strip.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of the tiny mosquito poised midair in pale open space.">
+              <span class="panel-badge">Close-Up · Beat 9 · P1.5</span>
+            </div>
+            <div class="ch07-inset-cap">使蚊负山 · Beyond Its Strength</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §7.3 Heaven's Root & the Nameless Man -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§7.3 · Heaven’s Root &amp; the Nameless Man</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 10: P1.6 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-heavensroot tail-left">
+              <span class="spk">Heaven’s Root</span>May I ask how to run the world?
+            </div>
+            <div class="fb-bubble bubble-nameless tail-right">
+              <span class="spk">Nameless Man</span>Go away! You’re a vulgar man. What a dismal question!
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep1-right">
+            <img src="panels/P1_06_HeavensRoot_NamelessMan_LiaoRiver.webp" width="1344" height="756" loading="lazy" alt="Along a reed-lined river bank, traveler Heaven's Root with a bamboo hat slung on his back gestures eagerly with his staff while the white-robed Nameless Man stands calmly looking across the Liao River with hands clasped behind his back.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">South of Yinyang · Beside the Liao River · §7.3</span>
+            <p class="ns-text">Heaven’s Root was wandering at Yinyang, on the sunny side of Mount Yin. When he came to the Liao River, he happened to meet the Nameless Man. But Heaven’s Root asked again.</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: P1.7 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-nameless tail-left">
+              <span class="spk">Nameless Man</span>Let your mind wander in plainness, and blend your breath with the stillness.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_07_Boundless_Wilds_Natural_Course.webp" width="1152" height="864" loading="lazy" alt="Two cranes soar gracefully through sweeping celadon wind ribbons high above wide misty marshes, swaying river reeds, and tranquil low mountains.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">顺其自然 · Following the Natural Course</span>
+            <p class="ns-text">“Go along with things as they are, and leave no room for your own self. Then the world will be governed.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: Pure-CSS Zoom Close-Up #5 (P1.7) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep1-p07">
+              <img src="panels/P1_07_Boundless_Wilds_Natural_Course.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of two white cranes gliding freely through swirling celadon wind currents in the open sky.">
+              <span class="panel-badge">Close-Up · Beat 12 · P1.7</span>
+            </div>
+            <div class="ch07-inset-cap">顺其自然 · Boundless Wilds, Zero Forcing</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §7.4 Yang Ziju, Lao Dan & Finale -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§7.4 · Merit That Covers the World</span>
+        <span class="page-folio">Page 5 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 13: P1.8 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-yangziju tail-left">
+              <span class="spk">Yang Ziju</span>Suppose there were a man who was quick as an echo, strong and decisive, who saw through things clearly, and who studied the Way tirelessly. Could he be compared with an enlightened king?
+            </div>
+            <div class="fb-bubble bubble-laodan tail-right">
+              <span class="spk">Lao Dan</span>Compared with a sage, a man like that is a clerk shuffling papers, a craftsman tied to his skill, wearing out his body and frightening his mind.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep1-impact">
+            <img src="panels/P1_08_YangZiju_LaoDan_Veranda.webp" width="1344" height="756" loading="lazy" alt="On a wooden veranda beneath a pine tree lit by sunbeams above misty mountains, slate-robed Yang Ziju leans forward questioning across a low tea table while white-bearded Lao Dan sits serene and composed in pale robes.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Yang Ziju Visits Lao Dan · §7.4</span>
+            <p class="ns-text">“Besides, it’s the beauty of the tiger’s and leopard’s spots that brings out the hunters, and the nimbleness of the gibbon and the dog that catches yaks that gets them put on a leash. Could someone like that be compared with an enlightened king?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 14: P1.9 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-laodan tail-left">
+              <span class="spk">Lao Dan</span>When an enlightened king rules, his achievements cover the whole world, yet they seem to have nothing to do with him.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_09_Weary_Magistrate_Crane_Window.webp" width="1152" height="864" loading="lazy" alt="Inside a dim study stacked high with bamboo scroll bundles and documents, an exhausted magistrate slumps over a scroll beside a flickering oil lamp while a lone white crane glides past bright sunlit mountain peaks outside the open lattice window.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">功盖天下 · Unrivaled Merit, Invisible Hand</span>
+            <p class="ns-text">“His transforming power reaches all things, yet the people don’t feel they depend on him.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P1.9) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card">
+            <div class="zoom-cut zoom-ep1-p09">
+              <img src="panels/P1_09_Weary_Magistrate_Crane_Window.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of a white crane gliding freely across sunlit peaks visible through the open lattice window.">
+              <span class="panel-badge">Close-Up · Beat 15 · P1.9</span>
+            </div>
+            <div class="ch07-inset-cap">功盖天下 · Light Touch, Open Sky</div>
+          </div>
+        </div>
+
+        <!-- Beat 16: P1.10 UNCLUTTERED FINALE SPLASH -->
+        <div class="panel-card panel-splash">
+          <div class="panel-frame">
+            <img src="panels/P1_10_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="Terraced hillsides with small thatched huts and gnarled cliffside pines frame a luminous jade river winding calmly toward a rising golden sun beyond misty valleys.">
+          </div>
+        </div>
+        <div class="narration-strip jade">
+          <span class="ns-kicker">End of Part 1 · Next: Part 2 — Shamans, Mirrors &amp; the Mind</span>
+          <p class="ns-text">“He is there, but no one can put a name to him; he lets each thing take delight in itself.”</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §7.1–7.4</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, cast notes, and all four four-character idioms from Chapter 7, Part 1: Letting the World Rule Itself.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§7.1–7.4)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§7.1 · Gnaw-Gap’s Four Questions</div>
+          <p class="zh-line">泰氏，其卧徐徐，其觉于于；一以己为马，一以己为牛。</p>
+          <p class="py-line">Tài shì, qí wò xúxú, qí jué yúyú; yī yǐ jǐ wéi mǎ, yī yǐ jǐ wéi niú.</p>
+          <p class="en-line">“Lord Tai slept peacefully and woke up easy. One moment he took himself for a horse, the next for an ox.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§7.2 · Carriage-Catcher on Ruling</div>
+          <p class="zh-line">其于治天下也，犹涉海凿河而使蚊负山也。</p>
+          <p class="py-line">Qí yú zhì tiānxià yě, yóu shè hǎi záo hé ér shǐ wén fù shān yě.</p>
+          <p class="en-line">“Trying to rule the world that way is like wading through the sea to dig a channel for a river, or making a mosquito carry a mountain on its back.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§7.3 · Heaven’s Root &amp; the Nameless Man</div>
+          <p class="zh-line">汝游心于淡，合气于漠，顺物自然而无容私焉，而天下治矣。</p>
+          <p class="py-line">Rǔ yóu xīn yú dàn, hé qì yú mò, shùn wù zìrán ér wú róng sī yān, ér tiānxià zhì yǐ.</p>
+          <p class="en-line">“Let your mind wander in plainness, and blend your breath with the stillness. Go along with things as they are, and leave no room for your own self. Then the world will be governed.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§7.4 · The Rule of the Enlightened King</div>
+          <p class="zh-line">明王之治：功盖天下而似不自己，化贷万物而民弗恃。</p>
+          <p class="py-line">Míng wáng zhī zhì: gōng gài tiānxià ér sì bù zì jǐ, huà dài wànwù ér mín fú shì.</p>
+          <p class="en-line">“When an enlightened king rules, his achievements cover the whole world, yet they seem to have nothing to do with him. His transforming power reaches all things, yet the people don’t feel they depend on him.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (4)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%91%BC%E7%89%9B%E5%91%BC%E9%A9%AC/">呼牛呼马</a>
+            <span class="cy-py">hū niú hū mǎ</span>
+            <span class="cy-sec">§7.1</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> call ox call horse</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Call me an ox or call me a horse: to be indifferent to what others call you, praise or blame alike.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 13, echoing chapter 7</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            别人怎么评价他，他都任人呼牛呼马，毫不在意。 — <em>Biérén zěnme píngjià tā, tā dōu rèn rén hū niú hū mǎ, háo bù zàiyì.</em><br>
+            “Whatever people say about him, he lets them call him what they like; he doesn't care at all.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E4%BD%BF%E8%9A%8A%E8%B4%9F%E5%B1%B1/">使蚊负山</a>
+            <span class="cy-py">shǐ wén fù shān</span>
+            <span class="cy-sec">§7.2</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> make mosquito carry mountain</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Making a mosquito carry a mountain: giving someone a task far beyond their strength.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 7</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            让一个新手管这么大的项目，简直是使蚊负山。 — <em>Ràng yí gè xīnshǒu guǎn zhème dà de xiàngmù, jiǎnzhí shì shǐ wén fù shān.</em><br>
+            “Putting a beginner in charge of such a huge project is like asking a mosquito to carry a mountain.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E9%A1%BA%E5%85%B6%E8%87%AA%E7%84%B6/">顺其自然</a>
+            <span class="cy-py">shùn qí zì rán</span>
+            <span class="cy-sec">§7.3</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> follow its self so</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To let things take their natural course.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapter 7 · Also in: Wenzi 8.1</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            孩子的兴趣不能强迫，最好顺其自然。 — <em>Háizi de xìngqù bù néng qiǎngpò, zuì hǎo shùn qí zì rán.</em><br>
+            “You can't force a child's interests; it's best to let them develop naturally.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%8A%9F%E7%9B%96%E5%A4%A9%E4%B8%8B/">功盖天下</a>
+            <span class="cy-py">gōng gài tiān xià</span>
+            <span class="cy-sec">§7.4</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> achievement covers heaven under</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Achievements that cover the whole world: unrivaled merit.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 7; also in the Records of the Grand Historian</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他虽然功盖天下，却从不居功自傲。 — <em>Tā suīrán gōng gài tiān xià, què cóng bù jū gōng zì ào.</em><br>
+            “Though his achievements were unrivaled, he never took credit or grew proud.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Places in Part 1</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Gnaw-Gap</strong><span class="zh">啮缺</span><br><span class="py">Nièquē</span> — Curious seeker delighted by King Horizon’s honest “I don’t know.”</div>
+        <div class="cast-card crimson-bar"><strong>King Horizon &amp; Master Reed-Cloak</strong><span class="zh">王倪 · 蒲衣子</span><br><span class="py">Wáng Ní · Púyīzǐ</span> — Teachers who contrast Shun’s striving with Lord Tai’s unbothered ease.</div>
+        <div class="cast-card"><strong>Lord Tai</strong><span class="zh">泰氏</span><br><span class="py">Tài shì</span> — Ancient sovereign who woke gently, indifferent whether called ox or horse.</div>
+        <div class="cast-card crimson-bar"><strong>Shoulder-Self &amp; Carriage-Catcher</strong><span class="zh">肩吾 · 狂接舆</span><br><span class="py">Jiānwú · Kuáng Jiēyú</span> — Scholar citing Noonday Start (日中始) versus the laughing recluse who mocks forced rules.</div>
+        <div class="cast-card"><strong>Heaven’s Root &amp; Nameless Man</strong><span class="zh">天根 · 无名人</span><br><span class="py">Tiāngēn · Wúmíngrén</span> — Traveler and sage meeting south of Yinyang (殷阳) beside the Liao River (蓼水) near the Boundless Wilds.</div>
+        <div class="cast-card crimson-bar"><strong>Yang Ziju &amp; Lao Dan</strong><span class="zh">阳子居 · 老聃</span><br><span class="py">Yáng Zǐjū · Lǎo Dān</span> — Questioner admiring sharp rulers, gently corrected by Lao Dan on effortless merit.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../../ch06/ep04/">&larr; Ch. 6 · Part 4</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep02/">Next: Ch. 7 · Part 2 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 7: Ruling Like a Mirror · Part 1 of 3: Letting the World Rule Itself";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

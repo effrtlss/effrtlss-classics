@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. 德充符 · Signs of Full Virtue — Part 1: The One-Footed Teachers | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 5, Part 1 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 18 woodblock-meets-Xianxia webtoon plates (19 visual beats) covering sections 5.1–5.3 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch05-ep1-splash::before {
+  content: "德充符";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-kongzi { background: #fff9f5; border-color: var(--ink); }
+.fb-bubble.bubble-kongzi .spk { color: var(--crimson); }
+.fb-bubble.bubble-jade { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-jade .spk { color: var(--teal); }
+.fb-bubble.bubble-zichan { background: #f2f5f7; border-color: var(--ink); }
+.fb-bubble.bubble-zichan .spk { color: #2f4858; }
+.fb-bubble.bubble-laozi { background: #f5faf8; border-color: var(--ink); }
+.fb-bubble.bubble-laozi .spk { color: #466e66; }
+.fb-bubble.bubble-notoes { background: #faf6ee; border-color: var(--ink); }
+.fb-bubble.bubble-notoes .spk { color: #7a5c32; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep1-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep1-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+.diag-frame.diag-ep1-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cut (Beat 19) */
+.zoom-ep1-p10 {
+  aspect-ratio: 2.1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+.zoom-ep1-p10 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 48% 36%;
+  transform: scale(1.62);
+  display: block;
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch05-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch05-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch05-inset-card {
+  width: 58%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch05-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch05-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ch05-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch05-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch05-inset-card { width: 80%; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../../ch04/ep03/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep02/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch05-ep1-splash">
+      <p class="kicker">Unpolished Jade · Chapter 5 · Part 1 of 3</p>
+      <h1>The One-Footed Teachers</h1>
+      <p class="cover-sub">5. 德充符 · Signs of Full Virtue — Dé chōng fú (§5.1–5.3)</p>
+      <p class="cover-meta">18 Woodblock-Xianxia Plates · 19 Beats · 3 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P1.1 -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Royal Nag &amp; the Still Basin</span>
+        <span class="page-folio">P1.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P1_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Royal Nag sits calmly on a wooden platform beside his crutch and a dark stone water basin as disciples gather silently inside a misty bamboo grove.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 5 · §5.1–5.3</span>
+        <p class="ns-text">In Lu there was a man named Royal Nag who had lost a foot as a punishment, yet he had as many followers as Confucius.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §5.1 Royal Nag, the One-Footed Teacher -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§5.1 · Royal Nag, the One-Footed Teacher</span>
+        <span class="page-folio">Page 1 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jade tail-right">
+              <span class="spk">Chang Ji</span>Royal Nag is a one-footed ex-convict, yet he and you, Master, split the students of Lu between you. What kind of man is he?
+            </div>
+            <div class="fb-bubble bubble-kongzi tail-left">
+              <span class="spk">Confucius</span>That master is a sage. I’ve just been slow to go and see him. I’ll bring the whole world to follow him.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_02_Chang_Ji_Asks_Confucius.webp" width="1344" height="756" loading="eager" alt="Chang Ji points excitedly across a bamboo fence toward a distant courtyard crowd while Confucius in cinnabar robes listens calmly.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">State of Lu · §5.1</span>
+            <p class="ns-text">“When he stands he doesn’t teach, when he sits he doesn’t discuss; yet people go to him empty and come back full.”</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">WHOOSH</div>
+          <div class="panel-frame">
+            <img src="panels/P1_03_Running_vs_Still_Water.webp" width="1152" height="864" loading="eager" alt="Split ink-and-mist illustration contrasting a rushing mountain torrent with a tranquil stone water basin reflecting bamboo leaves and calm eyes.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">The Still Basin</span>
+            <p class="ns-text">“No one looks for his reflection in running water; we look in still water. Only what is still can bring stillness to all who seek it.”</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">CRACK!</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_04_Unity_vs_Division.webp" width="1493" height="640" loading="lazy" alt="Widescreen triptych contrasting warring red and teal armies divided by a lightning-split chasm against a lone sage seated calmly beneath swirling stars.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">肝胆楚越 · One Side vs. Many</span>
+            <p class="ns-text">“Look at things from where they differ, and even your own liver and gall are as far apart as Chu and Yue. Look at them from where they are the same, and all things are one.”</p>
+          </div>
+        </div>
+
+        <!-- Solo Parchment Pause Beat: P1.5 -->
+        <div class="pause-beat pause-center">
+          To him, losing a foot was like shaking off a clod of dirt.
+        </div>
+
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep1-left">
+              <img src="panels/P1_05_Royal_Nag_Clod_of_Dirt.webp" width="864" height="1152" loading="lazy" alt="Royal Nag sits peacefully on a woven mat beneath a weeping willow with his wooden crutch resting beside him and a small clod of dirt falling away on the ground.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">What Cannot Be Taken</span>
+              <p class="ns-text">“Someone who sees this doesn’t care what pleases his ears and eyes; he lets his mind wander in the harmony of virtue. He sees what things share and doesn’t notice what they’ve lost.”</p>
+            </div>
+          </div>
+          <div class="ch05-inset-wrap">
+            <div class="ch05-inset-card">
+              <img src="panels/P1_03_Running_vs_Still_Water.webp" width="1152" height="864" loading="lazy" style="aspect-ratio:1/1;object-fit:cover;object-position:76% 52%;" alt="Close-up reflection inside the still stone basin beneath bamboo shadows.">
+              <div class="ch05-inset-cap">Mirror · Stillness</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §5.2 Shentu Jia & Prime Minister Zichan -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§5.2 · Shentu Jia &amp; the Prime Minister</span>
+        <span class="page-folio">Page 2 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zichan tail-left">
+              <span class="spk">Zichan</span>If I leave first, you stay behind. If you leave first, I’ll stay behind.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_06_Zichan_Shentu_Study_Hall.webp" width="1344" height="756" loading="lazy" alt="Inside an open timber study hall, Prime Minister Zichan in ornate robes glares across the mats at one-footed Shentu Jia seated calmly near Elder Murky Nobody.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">State of Zheng · §5.2</span>
+            <p class="ns-text">Shentu Jia had lost a foot as a punishment. He and Zichan of Zheng both studied under Elder Murky Nobody.</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-crimson">STEP</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zichan tail-left">
+              <span class="spk">Zichan</span>Now I’m about to leave. Will you stay behind or not? Do you think you’re the equal of a prime minister?
+            </div>
+            <div class="fb-bubble bubble-notoes tail-right">
+              <span class="spk">Shentu Jia</span>In our teacher’s school, is there really any such thing as a prime minister?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_07_Hallway_Confrontation_v2.webp" width="1152" height="864" loading="lazy" alt="Under a hanging lantern in a wooden corridor, Zichan points sternly at one-footed Shentu Jia, who leans quietly on his wooden crutch with a gentle smile.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">The Next Morning</span>
+            <p class="ns-text">“You’re so pleased with being prime minister that you push everyone else behind you.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §5.2 Archer Yi & the Humbled Bow -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§5.2 · Inside the Courtyard &amp; Fate’s Arrows</span>
+        <span class="page-folio">Page 3 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <div class="grid-38-62">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep1-right">
+              <img src="panels/P1_08_Shentu_Calm_Reply.webp" width="1152" height="864" loading="lazy" alt="Close-up portrait of Shentu Jia against swaying bamboo, smiling calmly without anger or shame.">
+            </div>
+          </div>
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-notoes tail-left">
+                <span class="spk">Shentu Jia</span>I’ve heard it said, ‘When a mirror is bright, dust doesn’t settle on it; if dust settles, it isn’t bright.’
+              </div>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">放浪形骸 · Beyond Form &amp; Bones</span>
+              <p class="ns-text">“To know what can’t be helped and accept it as fate: only a person of virtue can do that.”</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-gold">TWANG!</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_09_Yi_Archer_Fate_Arrows.webp" width="1493" height="640" loading="lazy" alt="Four-part widescreen ink sequence showing the legendary archer Yi drawing his great bow and loosing arrows across the sky until they rain down over a crowded courtyard.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">The Middle of Yi’s Target</span>
+            <p class="ns-text">“We are all wandering within range of Yi the archer’s bow. The middle of the target is right where the arrows land. If you don’t get hit, that’s fate.”</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-frame">
+            <img src="panels/P1_10_Zichan_Bows_Humbled.webp" width="864" height="1152" loading="lazy" alt="Beneath golden falling ginkgo leaves, Prime Minister Zichan bows deeply in shame before one-footed Shentu Jia, who stands quietly on his crutch.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Zheng Courtyard</span>
+            <p class="ns-text">“Now you and I are here to study what’s inside the body, and you’re judging me by what’s outside it. Isn’t that wrong?” Zichan shifted uneasily, and his face changed.</p>
+          </div>
+        </div>
+
+        <!-- Beat 19: Pure-CSS Zoom-In Close-Up Reuse Cut (real Unicode · middots) -->
+        <div class="panel-card">
+          <div class="zoom-ep1-p10">
+            <img src="panels/P1_10_Zichan_Bows_Humbled.webp" width="864" height="1152" loading="lazy" alt="Zoomed close-up of Zichan’s humbled bow facing Shentu Jia’s quiet, forgiving expression beneath golden ginkgo leaves.">
+            <span class="panel-badge">Close-Up · Beat 19 · Ch. 5 Part 1</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">No Need to Speak</span>
+            <p class="ns-text">“Please, say no more,” he said.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §5.3 No-Toes Meets Confucius -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§5.3 · No-Toes Visits Confucius</span>
+        <span class="page-folio">Page 4 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-kongzi tail-right">
+              <span class="spk">Confucius</span>You weren’t careful, and you’ve already got yourself into trouble like this. What good will it do to come to me now?
+            </div>
+            <div class="fb-bubble bubble-notoes tail-left">
+              <span class="spk">No-Toes</span>Now I’ve come because something more precious than feet still remains in me, and I’m trying to keep that whole.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_11_No_Toes_Meets_Confucius.webp" width="1344" height="756" loading="lazy" alt="Outside a courtyard gate in Lu, barefoot No-Toes walks calmly on his heels toward Confucius, who raises a hand in hesitation while disciples watch from behind.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Gate of Confucius · §5.3</span>
+            <p class="ns-text">In Lu there was a man named No-Toes, of Uncle Mountain, who had lost part of his foot as a punishment. He came hobbling on his heels to see Confucius.</p>
+          </div>
+        </div>
+
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep1-impact">
+              <img src="panels/P1_12_No_Toes_More_Precious.webp" width="1152" height="864" loading="lazy" alt="Close-up of No-Toes smiling gently against bamboo shadows, gesturing calmly toward his own heart.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">What Heaven Holds</span>
+              <p class="ns-text">“There is nothing heaven doesn’t cover and nothing earth doesn’t hold up. I thought you were like heaven and earth, Master. How was I to know you’d be like this?” Confucius said, “That was crude of me.” But No-Toes left.</p>
+            </div>
+          </div>
+          <div class="ch05-inset-wrap left">
+            <div class="ch05-inset-card tilt-left">
+              <img src="panels/P1_11_No_Toes_Meets_Confucius.webp" width="1344" height="756" loading="lazy" style="aspect-ratio:1/1;object-fit:cover;object-position:28% 58%;" alt="Detail of No-Toes’ weathered cloak and calm stride approaching the gate.">
+              <div class="ch05-inset-cap">Lu · Unbroken</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">HUSH</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-kongzi tail-left">
+              <span class="spk">Confucius</span>Work hard, my students!
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_13_Confucius_Urges_Students.webp" width="1152" height="864" loading="lazy" alt="Inside the study hall, Confucius spreads both arms urgently to his startled seated disciples as No-Toes walks calmly out the open courtyard gate behind him.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Too Late to Learn</span>
+            <p class="ns-text">“No-Toes lost his foot as a punishment, and yet he’s still working to learn and make up for what he did wrong. How much more should those whose virtue is whole!”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §5.3 No-Toes & Lao Dan Over Tea -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§5.3 · Tea With Lao Dan</span>
+        <span class="page-folio">Page 5 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-notoes tail-right">
+              <span class="spk">No-Toes</span>Confucius isn’t a perfect man yet, is he? Doesn’t he know that the perfect man sees fame as handcuffs and fetters?
+            </div>
+            <div class="fb-bubble bubble-laozi tail-left">
+              <span class="spk">Lao Dan</span>Why not just help him see that life and death are one string, and ‘acceptable’ and ‘unacceptable’ one thread?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_14_No_Toes_and_Lao_Dan_Tea.webp" width="1344" height="756" loading="lazy" alt="In a misty mountain pavilion, No-Toes sits relaxed across a low stone tea table from white-robed Lao Dan as fragrant steam drifts upward between them.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">A Quiet Pavilion</span>
+            <p class="ns-text">“Then he’d be freed from his fetters.”</p>
+          </div>
+        </div>
+
+        <div class="grid-38-62">
+          <div class="panel-card">
+            <div class="panel-frame">
+              <img src="panels/P1_15_Lao_Dan_Close_Up.webp" width="1152" height="864" loading="lazy" alt="Close-up of Lao Dan in mist-white and celadon robes, raising one hand gently as mountain clouds drift behind him.">
+            </div>
+          </div>
+          <div class="panel-card">
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">一以贯之 · One Thread Runs Through It</span>
+              <p class="ns-text">“Could you do that?”</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">SNAP!</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_16_Fame_Fetters_vs_Crane.webp" width="1493" height="640" loading="lazy" alt="Widescreen ink illustration showing broken wooden shackles and iron chains drifting into smoke on the left while a white crane soars freely across sunlit mountain peaks on the right.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Fetters of Heaven</span>
+            <p class="ns-text">No-Toes said, “Heaven has punished him. How could he be freed?”</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-frame">
+            <img src="panels/P1_17_No_Toes_Tea_Smile.webp" width="1152" height="864" loading="lazy" alt="No-Toes raises a steaming clay teacup on the mountain veranda, smiling warmly out over distant misty peaks.">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 6: UNCLUTTERED MOONLIT BASIN FINALE SPLASH P1.18 -->
+    <section class="comic-page" id="p6" aria-label="Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Full Moon Over the Still Basin</span>
+        <span class="page-folio">P1.18</span>
+      </div>
+      <div class="pause-beat pause-center pause-crimson">
+        Only what is still can bring stillness to all who seek it.
+      </div>
+      <div class="panel-card panel-splash" style="margin-top: 0.9rem;">
+        <div class="panel-frame">
+          <img src="panels/P1_18_Moonlit_Basin_Splash.webp" width="832" height="1248" loading="lazy" alt="A quiet stone water basin sits beneath tall bamboo stalks under a bright full moon, mirroring the silver moon and dark leaves without a single ripple.">
+        </div>
+      </div>
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Chapter 5 · Part 1</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §5.1–5.3</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, and four-character idioms from Part 1: The One-Footed Teachers.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§5.1–5.3)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§5.1 · Still Water Mirrors</div>
+          <p class="zh-line">人莫鉴于流水而鉴于止水，唯止能止众止。</p>
+          <p class="py-line">Rén mò jiàn yú liú shuǐ ér jiàn yú zhǐ shuǐ, wéi zhǐ néng zhǐ zhòng zhǐ.</p>
+          <p class="en-line">“No one looks for his reflection in running water; we look in still water. Only what is still can bring stillness to all who seek it.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§5.2 · Shentu Jia to Zichan</div>
+          <p class="zh-line">游于羿之彀中。中央者，中地也；然而不中者，命也。</p>
+          <p class="py-line">Yóu yú Yì zhī gòu zhōng. Zhōngyāng zhě, zhòng dì yě; rán’ér bù zhòng zhě, mìng yě.</p>
+          <p class="en-line">“We are all wandering within range of Yi the archer’s bow. The middle of the target is right where the arrows land. If you don’t get hit, that’s fate.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§5.3 · Lao Dan to No-Toes</div>
+          <p class="zh-line">胡不直使彼以死生为一条，以可不可为一贯者，解其桎梏，其可乎？</p>
+          <p class="py-line">Hú bù zhí shǐ bǐ yǐ sǐ shēng wéi yī tiáo, yǐ kě bù kě wéi yī guàn zhě, jiě qí zhì gù, qí kě hū?</p>
+          <p class="en-line">“Why not just help him see that life and death are one string, and ‘acceptable’ and ‘unacceptable’ one thread? Then he’d be freed from his fetters.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (3)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%82%9D%E8%83%86%E6%A5%9A%E8%B6%8A/">肝胆楚越</a>
+            <span class="cy-py">gān dǎn chǔ yuè</span>
+            <span class="cy-sec">§5.1</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> liver / gall / Chu / Yue</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Liver and gall as far apart as Chu and Yue: people who should be close becoming strangers; or how differences look huge from a narrow point of view.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 5</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            兄弟俩为了遗产反目，真是肝胆楚越。 — <em>Xiōngdì liǎ wèile yíchǎn fǎnmù, zhēn shì gān dǎn chǔ yuè.</em><br>
+            “The two brothers fell out over the inheritance; they might as well be strangers.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%94%BE%E6%B5%AA%E5%BD%A2%E9%AA%B8/">放浪形骸</a>
+            <span class="cy-py">fàng làng xíng hái</span>
+            <span class="cy-sec">§5.2</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> let-go / wander / form / bones</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To roam free outside the body’s limits: to throw off convention and live unrestrained.</p>
+          <p class="cy-origin-line">Origin: From Wang Xizhi, Preface to the Orchid Pavilion Poems (353), echoing Zhuangzi, chapter 5</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他辞职后去旅行，放浪形骸，过得十分自在。 — <em>Tā cízhí hòu qù lǚxíng, fàng làng xíng hái, guò de shífēn zìzài.</em><br>
+            “After quitting his job he went traveling, carefree and unconventional, living completely at ease.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E4%B8%80%E4%BB%A5%E8%B4%AF%E4%B9%8B/">一以贯之</a>
+            <span class="cy-py">yī yǐ guàn zhī</span>
+            <span class="cy-sec">§5.3</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> one / by / thread / it</p>
+          <p class="cy-mean"><strong>Meaning:</strong> One thread runs through it all: a single principle that ties everything together, consistently from start to finish.</p>
+          <p class="cy-origin-line">Origin: From the Lunyu of Confucius (also in Kongzi 15.3); echoed in Zhuangzi §5.3</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他的设计理念一以贯之，从建筑到家具都很简约。 — <em>Tā de shèjì lǐniàn yī yǐ guàn zhī, cóng jiànzhù dào jiājù dōu hěn jiǎnyuē.</em><br>
+            “His design philosophy is consistent throughout: everything from the building to the furniture is simple.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Royal Nag</strong><span class="zh">王骀</span><br><span class="py">Wáng Tái</span> — One-footed sage of Lu who teaches without lecturing and draws as many followers as Confucius.</div>
+        <div class="cast-card crimson-bar"><strong>Chang Ji</strong><span class="zh">常季</span><br><span class="py">Cháng Jì</span> — Curious student who questions Confucius about Royal Nag’s silent power.</div>
+        <div class="cast-card"><strong>Confucius / Zhongni</strong><span class="zh">孔子 · 仲尼</span><br><span class="py">Kǒngzǐ · Zhòngní</span> — Master in cinnabar robes who praises Royal Nag, yet hesitates before No-Toes.</div>
+        <div class="cast-card crimson-bar"><strong>Shentu Jia</strong><span class="zh">申徒嘉</span><br><span class="py">Shēntú Jiā</span> — One-footed disciple in Zheng whose calm dignity humbles Prime Minister Zichan.</div>
+        <div class="cast-card"><strong>Zichan</strong><span class="zh">子产</span><br><span class="py">Zǐchǎn</span> — Proud Prime Minister of Zheng who learns not to measure people by rank or limbs.</div>
+        <div class="cast-card crimson-bar"><strong>Elder Murky Nobody</strong><span class="zh">伯昏无人</span><br><span class="py">Bóhūn Wúrén</span> — Reclusive teacher whose courtyard shelters both Zichan and Shentu Jia as equals.</div>
+        <div class="cast-card"><strong>Yi</strong><span class="zh">羿</span><br><span class="py">Yì</span> — Legendary master archer invoked by Shentu Jia to illustrate luck and fate.</div>
+        <div class="cast-card crimson-bar"><strong>No-Toes</strong><span class="zh">叔山无趾</span><br><span class="py">Shūshān Wúzhǐ</span> — Amputee from Lu who seeks what is more precious than a foot and shares tea with Lao Dan.</div>
+        <div class="cast-card"><strong>Lao Dan</strong><span class="zh">老聃</span><br><span class="py">Lǎo Dān</span> — White-robed elder (Laozi) who speaks of treating life and death as one thread.</div>
+        <div class="cast-card crimson-bar"><strong>Lu, Chu, Yue &amp; Zheng</strong><span class="zh">鲁 · 楚 · 越 · 郑</span><br><span class="py">Lǔ · Chǔ · Yuè · Zhèng</span> — Warring States settings of Part 1: Lu (home of Confucius and Royal Nag), distant southern Chu and Yue, and central Zheng.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../../ch04/ep03/">&larr; Ch. 4 · Part 3</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep02/">Next: Ch. 5 · Part 2 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 5: Signs of Full Virtue · Part 1 of 3: The One-Footed Teachers";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

@@ -4,7 +4,7 @@ The site is called effrtlss ONE. effrtlss classics is the book imprint and the h
 
 How every part of effrtlss.one is made, how to rebuild it, and how to move it to another host. The whole site is plain static files: no server code, no database, nothing that runs on a schedule. Anything that can serve files at the root of a domain can host it.
 
-Updated December 29, 2026.
+Updated December 31, 2026.
 
 ## What is where
 
@@ -20,7 +20,7 @@ Updated December 29, 2026.
 | Write chengyu | `/chengyu/write/` | `chengyu/write/index.html`, `chengyu/write/write.js` | Hand-edited. Opens on the chengyu of the week; `?c=<characters>` opens another. Its calendar block is a copy of the one in `chengyu/cy.js`: change both together. |
 | Character parts | tap a character on a chengyu page, a flashcard answer or Write chengyu | `chengyu/parts.json` (with `chengyu/parts/LGPL`), drawn by `chengyu/cyx.js` | `tools/chengyu/parts.py`, from Make Me a Hanzi's `dictionary.txt` (see below) |
 | Chengyu credits | `/chengyu/credits/` | `chengyu/credits/index.html` | Hand-edited; linked from the one-line chengyu footer. |
-| Webtoons | `/webtoons/` and `/webtoons/zhuangzi/ch01/` | `webtoons/` (hub `index.html`, shared `ewu.css`, one folder per chapter with its `panels/` WebP images) | Hand-edited static pages, no scripts. A new chapter goes in its own folder (`webtoons/zhuangzi/ch02/`); then change its row on the hub from "In Production" to a Read link, and the "Coming Soon" pill on the chapter before it to a link. One chapter of the book is one episode, in order. Captions use the wording of the finished translation. |
+| Webtoons | `/webtoons/`, then `/webtoons/zhuangzi/chNN/` (chapters 1–3) and `/webtoons/zhuangzi/chNN/epNN/` (chapters 4–7, in parts) | `webtoons/` (hub `index.html`, shared `ewu.css`, one folder per chapter or part, each with its `panels/` WebP images) | Hand-edited static pages. Joel's artist (Gemini Agent) delivers a deploy zip per chapter or part; speech and captions are then set to the wording of the finished translation. The hub lists every chapter in book order; each page has Previous/Next links and a small script that remembers the reader's place (localStorage `ewu-last`), which the hub shows as "Continue where you left off". When a new book or part goes live, add it to the hub list and to the Previous/Next links of its neighbours. |
 | effrtlss / korean | `/korean/` and `/korean/credits/` | `tools/korean/` (stories, dictionary and idiom builds; see its README) | Rebuild steps in `tools/korean/README.md`; copy its `web/` output into `korean/`. |
 | Search engines | `sitemap.xml`, `robots.txt`, `llms.txt` | Hand-edited; the chengyu pages are added to `sitemap.xml` by the chengyu build | |
 | effrtlss / mandarin | `/mandarin/` (stories `#<id>`, `#dict`, `#write`), `/mandarin/credits/` | `tools/mandarin/` (stories, word lists, sentences, build scripts) plus outside sources listed in its README | `tools/mandarin/README.md`: two commands. Plain files; `mandarin/` keeps its own copies of `cyx.js` (with sharded strokes), `cy.css`, parts and strokes. Saved words share `cy-saved` with Explore Chengyu. |

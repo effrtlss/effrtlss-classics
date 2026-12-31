@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. 德充符 · Signs of Full Virtue — Part 2: Whole Talent, Hidden Virtue | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 5, Part 2 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 13 woodblock-meets-Xianxia webtoon plates (18 visual beats) covering sections 5.4–5.6 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch05-ep2-splash::before {
+  content: "德充符";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-kongzi { background: #fff9f5; border-color: var(--ink); }
+.fb-bubble.bubble-kongzi .spk { color: var(--crimson); }
+.fb-bubble.bubble-duke { background: #f2f5f7; border-color: var(--ink); }
+.fb-bubble.bubble-duke .spk { color: #2f4858; }
+.fb-bubble.bubble-nag { background: #faf6ee; border-color: var(--ink); }
+.fb-bubble.bubble-nag .spk { color: #7a5c32; }
+.fb-bubble.bubble-folk { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-folk .spk { color: var(--teal); }
+.fb-bubble.bubble-min { background: #f5faf8; border-color: var(--ink); }
+.fb-bubble.bubble-min .spk { color: #466e66; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep2-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep2-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+.diag-frame.diag-ep2-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (5 beats: P2.1, P2.5, P2.7, P2.10, P2.12) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep2-p01 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p01 img {
+  object-position: 50% 42%;
+  transform: scale(1.95);
+}
+.zoom-ep2-p05 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p05 img {
+  object-position: 49% 46%;
+  transform: scale(1.85);
+}
+.zoom-ep2-p07 {
+  aspect-ratio: 2.1 / 1;
+}
+.zoom-ep2-p07 img {
+  object-position: 82% 72%;
+  transform: scale(1.92);
+}
+.zoom-ep2-p10 {
+  aspect-ratio: 2.1 / 1;
+}
+.zoom-ep2-p10 img {
+  object-position: 49% 47%;
+  transform: scale(1.78);
+}
+.zoom-ep2-p12 {
+  aspect-ratio: 2.1 / 1;
+}
+.zoom-ep2-p12 img {
+  object-position: 34% 40%;
+  transform: scale(1.72);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch05-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch05-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch05-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch05-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch05-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch05-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch05-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep01/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep03/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch05-ep2-splash">
+      <p class="kicker">Unpolished Jade · Chapter 5 · Part 2 of 3</p>
+      <h1>Whole Talent, Hidden Virtue</h1>
+      <p class="cover-sub">5. 德充符 · Signs of Full Virtue — Dé chōng fú (§5.4–5.6)</p>
+      <p class="cover-meta">13 Woodblock-Xianxia Plates · 18 Beats · 3 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P2.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Sorrowful Nag Tuo in the Autumn Courtyard</span>
+        <span class="page-folio">P2.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P2_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Sorrowful Nag Tuo stands calmly in a patched brown robe at the center of an autumn courtyard while neighbors young and old gather warmly around him under falling leaves.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 5 · §5.4–5.6</span>
+        <p class="ns-text">Duke Ai of Lu asked Confucius, “In Wey there’s an ugly man called Sorrowful Nag Tuo. Men who spend time with him think about him so much they can’t leave him.”</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §5.4 Duke Ai Asks Confucius About Sorrowful Nag Tuo -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§5.4 · The Ugliest Man in Wey</span>
+        <span class="page-folio">Page 1 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 2: P2.2 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-duke tail-right">
+              <span class="spk">Duke Ai of Lu</span>Women who see him beg their parents, ‘I’d rather be his concubine than anyone else’s wife,’ and there have been more than a dozen of them, with no end in sight.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_02_Duke_Ai_Asks_Confucius.webp" width="1344" height="756" loading="eager" alt="Inside an open timber audience hall, Duke Ai of Lu leans earnestly across a low table with bamboo scrolls toward Confucius seated calmly in cinnabar-vermilion robes.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Court of Lu · §5.4</span>
+            <p class="ns-text">“No one has ever heard him take the lead in anything; he just chimes in with others. He has no ruler’s power to save people from death, no stores of wealth to fill their bellies.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P2.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P2.1) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep2-left">
+              <img src="panels/P2_03_Townsfolk_Drawn_to_Nag_Tuo.webp" width="1152" height="864" loading="eager" alt="Sorrowful Nag Tuo walks quietly down a lantern-lit market street in Wey with a cloth bundle over his shoulder while officials and townsfolk turn warmly toward him.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">Through the Streets of Wey</span>
+              <p class="ns-text">“On top of that, he’s ugly enough to frighten the whole world. He chimes in but never leads, and he knows nothing beyond the four borders of his own land.”</p>
+            </div>
+          </div>
+          <div class="ch05-inset-wrap">
+            <div class="ch05-inset-card">
+              <div class="zoom-cut zoom-ep2-p01">
+                <img src="panels/P2_01_Cover_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of Sorrowful Nag Tuo’s calm, weathered face and steady eyes from the cover plate.">
+              </div>
+              <div class="ch05-inset-cap">Close-Up · Beat 4 · Unhurried Calm</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: P2.4 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">HUM</div>
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_04_Tea_House_Chimes_In_v2.webp" width="1152" height="864" loading="lazy" alt="Inside a warm wooden tea house with a steaming kettle on the hearth, Sorrowful Nag Tuo holds a ceramic teacup peacefully as three neighbors lean in enthusiastically talking.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Tea House · Echo Without Force</span>
+            <p class="ns-text">“Yet men and women flock to him. He must have something other people don’t.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §5.4 Declines the Seal & Departs -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§5.4 · Offered the Seal, Walking Away</span>
+        <span class="page-folio">Page 2 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 6: P2.5 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-gold">SWISH</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P2_05_Declines_Seal_Departs.webp" width="1493" height="640" loading="lazy" alt="Three-panel widescreen sequence showing Duke Ai offering an ornate bronze seal box to Sorrowful Nag Tuo, Nag Tuo bowing gently in refusal amidst swirling autumn leaves, and Duke Ai standing alone holding the seal as Nag Tuo walks into the mist.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Ten Days, One Year</span>
+            <p class="ns-text">“But he hadn’t been with me a month before I began to take an interest in the kind of man he was, and before a year was out I trusted him completely. My state had no chief minister, so I offered him the job.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 7: Pure-CSS Zoom Close-Up #2 (P2.5) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p05">
+            <img src="panels/P2_05_Declines_Seal_Departs.webp" width="1493" height="640" loading="lazy" alt="Close-up of Sorrowful Nag Tuo bowing calmly with clasped hands before Duke Ai holding the bronze seal box.">
+            <span class="panel-badge">Close-Up · Beat 7 · P2.5</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Refusing the Throne</span>
+            <p class="ns-text">“He answered slowly, as if he didn’t care, and vaguely, as if declining. I felt embarrassed, but in the end I handed him my state anyway. Not long after, he left me and went away.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 8: Solo Parchment Pause Beat (P2.5) -->
+        <div class="pause-beat pause-center pause-crimson">
+          “I was so upset, <em>as if I’d lost something</em>, as if there was no one left to enjoy my state with.”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">若有所失 · ruò yǒu suǒ shī</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §5.5 The Piglets and Their Mother -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§5.5 · The Piglets &amp; the Hidden Lantern</span>
+        <span class="page-folio">Page 3 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 9: P2.6 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-kongzi tail-right">
+              <span class="spk">Confucius</span>I was once sent on a mission to Chu, and I happened to see some piglets suckling at their dead mother.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_06_Confucius_Tells_Chu_Story.webp" width="1344" height="756" loading="lazy" alt="Inside an open bamboo pavilion, Confucius in cinnabar robes raises one hand calmly while telling Duke Ai of Lu a story across a low tea table.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">A Story From Chu · §5.5</span>
+            <p class="ns-text">“After a little while they started, and all ran away from her.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 10: P2.7 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">SCATTER!</div>
+          <div class="panel-frame diag-frame diag-ep2-impact">
+            <img src="panels/P2_07_Piglets_and_Mother_Sow.webp" width="1152" height="864" loading="lazy" alt="Triptych showing five piglets nursing beside a mother sow in the reeds, pausing startled beside her still body, and fleeing across the grass.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">What They Loved</span>
+            <p class="ns-text">“They no longer saw themselves in her; she was no longer their kind.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: Pure-CSS Zoom Close-Up #3 (P2.7) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p07">
+            <img src="panels/P2_07_Piglets_and_Mother_Sow.webp" width="1152" height="864" loading="lazy" alt="Zoomed close-up of the startled piglets running away from their mother’s still form among the reeds.">
+            <span class="panel-badge">Close-Up · Beat 11 · P2.7</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Form Without Presence</span>
+            <p class="ns-text">“What they loved in their mother was not her body, but what made her body move.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: P2.8 -->
+        <div class="panel-card">
+          <div class="panel-frame">
+            <img src="panels/P2_08_Armor_vs_Hidden_Lantern.webp" width="1152" height="864" loading="lazy" alt="Dramatic contrast between empty gilded armor, spears, and bronze tallies exposed on a sunlit courtyard bench and a warm glowing paper lantern sheltered behind closed lattice doors.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Armor vs. the Hidden Lantern</span>
+            <p class="ns-text">“When men are killed in battle, they are buried without the feathered banners; a man whose feet have been cut off has no reason to care about shoes. In both cases, what those things were for is gone.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §5.6 Whole Talent, Hidden Virtue -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§5.6 · Whole Talent &amp; Hidden Virtue</span>
+        <span class="page-folio">Page 4 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 13: P2.9 -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep2-right">
+              <img src="panels/P2_09_Duke_Ai_Listens_v2.webp" width="864" height="1152" loading="lazy" alt="Tall portrait of Confucius in cinnabar-vermilion robes gesturing softly with swirling qi mist around him as Duke Ai of Lu listens intently beneath his beaded crown.">
+            </div>
+          </div>
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-kongzi tail-left">
+                <span class="spk">Confucius</span>He must be someone whose <strong>talents are whole</strong> and whose <strong>virtue doesn’t show</strong>.
+              </div>
+              <div class="fb-bubble bubble-duke tail-right">
+                <span class="spk">Duke Ai of Lu</span>What do you mean, his talents are whole?
+              </div>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">德才兼备 · Whole &amp; Unseen</span>
+              <p class="ns-text">“Death and life, survival and ruin, failure and success, poverty and wealth, being called worthy or worthless, praise and blame, hunger and thirst, cold and heat: these are the changes of events, the workings of fate.”</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 14: P2.10 -->
+        <div class="panel-card">
+          <div class="panel-frame">
+            <img src="panels/P2_10_Springtime_Garden_v2.webp" width="1344" height="756" loading="lazy" alt="Sorrowful Nag Tuo strolls serenely along a stone path through a blooming springtime courtyard garden filled with pink peach blossoms, a wooden pavilion, an arched stone bridge, ducks on a pond, and relaxed neighbors.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Springtime With All Things</span>
+            <p class="ns-text">“Day and night they replace one another before our eyes, and no one’s knowledge can trace where they begin. So they aren’t enough to disturb your harmony; they shouldn’t be let into the treasury of the spirit.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #4 (P2.10) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep2-p10">
+            <img src="panels/P2_10_Springtime_Garden_v2.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Sorrowful Nag Tuo walking calmly in his patched robe beneath falling pink peach petals.">
+            <span class="panel-badge">Close-Up · Beat 15 · P2.10</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">一团和气 · All Warmth</span>
+            <p class="ns-text">“Let there be no gap in it, day or night, and be like springtime with everything you meet. That’s what I call having your talents whole.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 16: P2.11 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">STILL</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P2_11_Level_Still_Water.webp" width="1493" height="640" loading="lazy" alt="Three-panel widescreen sequence: a scholar carries a bronze water basin down misty bamboo steps, places it carefully on a stone balustrade, and the calm water mirrors distant mountain peaks.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Standard of Still Water</span>
+            <p class="ns-text">“And what do you mean, his virtue doesn’t show?” “Level is the perfection of still water. It can serve as the standard for measuring because it holds still inside and doesn’t ripple on the surface. When virtue doesn’t show, things can’t stay away from it.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §5.6 Duke Ai & Min Ziqian -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§5.6 · Duke Ai &amp; Min Ziqian</span>
+        <span class="page-folio">Page 5 / 6</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 17: P2.12 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-duke tail-right">
+              <span class="spk">Duke Ai of Lu</span>At first I sat facing south as ruler of the land, held the reins of the people and worried about their deaths, and I thought I understood everything.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_12_Duke_Ai_and_Min_Ziqian.webp" width="1344" height="756" loading="lazy" alt="Duke Ai of Lu walks thoughtfully along a pine-shaded stone path gesturing back toward Confucius standing in a timber pavilion, speaking earnestly with his calm disciple Min Ziqian.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Walking Back From the Pavilion</span>
+            <p class="ns-text">“Now that I have heard the words of a perfect man, I’m afraid I had none of the real substance, and I was careless enough to put my state in danger.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 18: Pure-CSS Zoom Close-Up #5 (P2.12) -->
+        <div class="ch05-inset-wrap left">
+          <div class="ch05-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep2-p12">
+              <img src="panels/P2_12_Duke_Ai_and_Min_Ziqian.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Min Ziqian smiling warmly beside Duke Ai of Lu under pine branches.">
+              <span class="panel-badge">Close-Up · Beat 18 · P2.12</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">Friends in Virtue</span>
+              <p class="ns-text">“Confucius and I are not ruler and subject. We are simply friends in virtue.”</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 6: UNCLUTTERED SPRING LOTUS POND FINALE SPLASH P2.13 -->
+    <section class="comic-page" id="p6" aria-label="Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Spring Blossoms Over the Lotus Pond</span>
+        <span class="page-folio">P2.13</span>
+      </div>
+      <div class="pause-beat pause-center">
+        Be like springtime with everything you meet.
+      </div>
+      <div class="panel-card panel-splash" style="margin-top: 0.9rem;">
+        <div class="panel-frame">
+          <img src="panels/P2_13_Spring_Lotus_Pond_Splash.webp" width="832" height="1248" loading="lazy" alt="A blooming pink blossom branch arches gently above a quiet wooden pavilion, stone lantern, distant misty mountains, and a calm lotus pond speckled with floating petals.">
+        </div>
+      </div>
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Chapter 5 · Part 2</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §5.4–5.6</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, and four-character idioms from Part 2: Whole Talent, Hidden Virtue.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§5.4–5.6)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§5.4 · Duke Ai on Sorrowful Nag Tuo Leaving</div>
+          <p class="zh-line">去而寡人恤焉若有亡也，若无与乐是国也。</p>
+          <p class="py-line">Qù ér guǎrén xù yān ruò yǒu wáng yě, ruò wú yǔ lè shì guó yě.</p>
+          <p class="en-line">“Not long after, he left me and went away. I was so upset, as if I’d lost something, as if there was no one left to enjoy my state with.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§5.5 · The Piglets &amp; Their Mother</div>
+          <p class="zh-line">所爱其母者，非爱其形也，爱使其形者也。</p>
+          <p class="py-line">Suǒ ài qí mǔ zhě, fēi ài qí xíng yě, ài shǐ qí xíng zhě yě.</p>
+          <p class="en-line">“What they loved in their mother was not her body, but what made her body move.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§5.6 · Still Water &amp; Hidden Virtue</div>
+          <p class="zh-line">平者，水停之盛也。其可以为法也，内保之而外不荡也。</p>
+          <p class="py-line">Píng zhě, shuǐ tíng zhī shèng yě. Qí kěyǐ wéi fǎ yě, nèi bǎo zhī ér wài bù dàng yě.</p>
+          <p class="en-line">“Level is the perfection of still water. It can serve as the standard for measuring because it holds still inside and doesn’t ripple on the surface.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (3)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%8B%A5%E6%9C%89%E6%89%80%E5%A4%B1/">若有所失</a>
+            <span class="cy-py">ruò yǒu suǒ shī</span>
+            <span class="cy-sec">§5.4</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> as-if / have / [something] / lost</p>
+          <p class="cy-mean"><strong>Meaning:</strong> As if something were missing: feeling empty or at a loss, especially after someone leaves.</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage, echoing Zhuangzi, chapter 5</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            孩子们去上大学了，她整天若有所失。 — <em>Háizimen qù shàng dàxué le, tā zhěngtiān ruò yǒu suǒ shī.</em><br>
+            “With the kids gone to college, she wanders around all day feeling something’s missing.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%BE%B7%E6%89%8D%E5%85%BC%E5%A4%87/">德才兼备</a>
+            <span class="cy-py">dé cái jiān bèi</span>
+            <span class="cy-sec">§5.5</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> virtue / talent / both / complete</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Having both virtue and talent: a person of good character as well as ability.</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage, echoing Zhuangzi, chapter 5</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            我们要选拔德才兼备的人才。 — <em>Wǒmen yào xuǎnbá dé cái jiān bèi de réncái.</em><br>
+            “We should promote people who have both integrity and ability.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E4%B8%80%E5%9B%A2%E5%92%8C%E6%B0%94/">一团和气</a>
+            <span class="cy-py">yī tuán hé qì</span>
+            <span class="cy-sec">§5.6</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> one / mass / gentle / air</p>
+          <p class="cy-mean"><strong>Meaning:</strong> All warmth and friendliness; a gentle, easygoing manner. It can also, more critically, mean keeping the peace at any price.</p>
+          <p class="cy-origin-line">Origin: From the sayings of the Song Confucian Cheng Hao (recorded by his students)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            她待人一团和气，大家都喜欢她。 — <em>Tā dài rén yī tuán hé qì, dàjiā dōu xǐhuan tā.</em><br>
+            “She treats everyone with such warmth that everybody likes her.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Sorrowful Nag Tuo</strong><span class="zh">哀骀它</span><br><span class="py">Āi Tái Tuō</span> — Ordinary-looking man of Wey whose quiet warmth draws everyone near; he declines the seal of Lu and leaves without fuss.</div>
+        <div class="cast-card crimson-bar"><strong>Duke Ai of Lu</strong><span class="zh">鲁哀公</span><br><span class="py">Lǔ Āigōng</span> — Ruler of Lu who questions Confucius about Nag Tuo and learns to see virtue as a friend rather than a servant.</div>
+        <div class="cast-card"><strong>Confucius / Zhongni</strong><span class="zh">孔子 · 仲尼</span><br><span class="py">Kǒngzǐ · Zhòngní</span> — Teacher in cinnabar robes who tells the Chu piglets story and explains whole talent and hidden virtue.</div>
+        <div class="cast-card crimson-bar"><strong>Min Ziqian</strong><span class="zh">闵子骞</span><br><span class="py">Mǐn Zǐqiān</span> — Calm disciple of Confucius who listens as Duke Ai reflects on ruling without arrogance.</div>
+        <div class="cast-card"><strong>Lu, Wey &amp; Chu</strong><span class="zh">鲁 · 卫 · 楚</span><br><span class="py">Lǔ · Wèi · Chǔ</span> — Warring States settings of Part 2: Lu (Duke Ai’s court), Wey (Sorrowful Nag Tuo’s home), and Chu (where Confucius saw the piglets).</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep01/">&larr; Ch. 5 · Part 1</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep03/">Next: Ch. 5 · Part 3 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 5: Signs of Full Virtue · Part 2 of 3: Whole Talent, Hidden Virtue";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

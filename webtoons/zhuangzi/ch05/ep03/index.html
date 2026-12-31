@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. 德充符 · Signs of Full Virtue — Part 3: Human Form, Without Feelings | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 5, Part 3 (Finale) of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 5.7–5.8 and 2 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch05-ep3-splash::before {
+  content: "德充符";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-duke-ling { background: #f2f5f7; border-color: var(--ink); }
+.fb-bubble.bubble-duke-ling .spk { color: #36304c; }
+.fb-bubble.bubble-crookfoot { background: #faf6ee; border-color: var(--ink); }
+.fb-bubble.bubble-crookfoot .spk { color: #7a5c32; }
+.fb-bubble.bubble-duke-huan { background: #f1f6f6; border-color: var(--ink); }
+.fb-bubble.bubble-duke-huan .spk { color: #24535a; }
+.fb-bubble.bubble-jarjug { background: #faf4e8; border-color: var(--ink); }
+.fb-bubble.bubble-jarjug .spk { color: #8c5a2b; }
+.fb-bubble.bubble-zhuangzi { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-zhuangzi .spk { color: var(--teal); }
+.fb-bubble.bubble-huizi { background: #fff6f4; border-color: var(--ink); }
+.fb-bubble.bubble-huizi .spk { color: var(--crimson); }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep3-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep3-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+.diag-frame.diag-ep3-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P3.1, P3.2, P3.3, P3.6, P3.8, P3.10) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep3-p01 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep3-p01 img {
+  object-position: 36% 56%;
+  transform: scale(1.92);
+}
+.zoom-ep3-p02 {
+  aspect-ratio: 2.1 / 1;
+}
+.zoom-ep3-p02 img {
+  object-position: 73% 43%;
+  transform: scale(1.88);
+}
+.zoom-ep3-p03 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep3-p03 img {
+  object-position: 73% 41%;
+  transform: scale(1.9);
+}
+.zoom-ep3-p06 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p06 img {
+  object-position: 73% 46%;
+  transform: scale(1.86);
+}
+.zoom-ep3-p08 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p08 img {
+  object-position: 62% 58%;
+  transform: scale(1.82);
+}
+.zoom-ep3-p10 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p10 img {
+  object-position: 32% 88%;
+  transform: scale(1.85);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch05-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch05-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch05-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch05-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch05-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch05-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch05-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep02/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../../ch06/ep01/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch05-ep3-splash">
+      <p class="kicker">Unpolished Jade · Chapter 5 · Part 3 of 3 (Finale)</p>
+      <h1>Human Form, Without Feelings</h1>
+      <p class="cover-sub">5. 德充符 · Signs of Full Virtue — Dé chōng fú (§5.7–5.8)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 2 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P3.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Beyond the Banners of Rank</span>
+        <span class="page-folio">P3.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P3_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Crookfoot Disjointed No-Lips holding a gnarled wooden staff and Jar-Jug Big-Goiter carrying a small gourd jar stand serenely together on a pine cliff overlooking misty valleys and a distant procession of royal banners.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 5 Finale · §5.7–5.8</span>
+        <p class="ns-text">So where virtue excels, the body is forgotten.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §5.7 Forgetting the Body -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§5.7 · Forgetting the Body</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 2: P3.2 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_02_Duke_Ling_Crookfoot.webp" width="1344" height="756" loading="eager" alt="Inside a courtyard palace pavilion lined with armored guards, Duke Ling of Wey laughs warmly in dark purple embroidered robes while greeting Crookfoot Disjointed No-Lips leaning calmly on a crooked staff.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Court of Wey · §5.7</span>
+            <p class="ns-text">Crookfoot Disjointed No-Lips gave advice to Duke Ling of Wey, and the duke was so delighted with him that when he looked at normal people, their necks seemed skinny and scrawny.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P3.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P3.1) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+            </div>
+            <div class="panel-frame diag-frame diag-ep3-left">
+              <img src="panels/P3_03_Duke_Huan_Big_Goiter.webp" width="1152" height="864" loading="eager" alt="In the palace hall of Qi, Duke Huan sits formally under a beaded crown listening intently as Jar-Jug Big-Goiter kneels peacefully in patched brown robes and gestures gently.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">Court of Qi · §5.7</span>
+              <p class="ns-text">Jar-Jug Big-Goiter gave advice to Duke Huan of Qi, and the duke was so delighted with him that when he looked at normal people, their necks seemed skinny and scrawny.</p>
+            </div>
+          </div>
+          <div class="ch05-inset-wrap">
+            <div class="ch05-inset-card">
+              <div class="zoom-cut zoom-ep3-p01">
+                <img src="panels/P3_01_Cover_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of Crookfoot Disjointed No-Lips and Jar-Jug Big-Goiter standing calmly side by side above the cloud-filled valley.">
+              </div>
+              <div class="ch05-inset-cap">Close-Up · Beat 4 · Above the Crowd</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P3.2) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep3-p02">
+            <img src="panels/P3_02_Duke_Ling_Crookfoot.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Crookfoot Disjointed No-Lips smiling calmly while leaning on his wooden staff in the palace of Wey.">
+            <span class="panel-badge">Close-Up · Beat 5 · P3.2</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Where Virtue Excels</span>
+            <p class="ns-text">When people don’t forget what should be forgotten, but forget what shouldn’t be forgotten, that is true forgetfulness.</p>
+          </div>
+        </div>
+
+        <!-- Beat 6: P3.4 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-gold">FLUTTER</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P3_04_Caged_Phoenix_vs_Wild_Pheasant.webp" width="1493" height="640" loading="lazy" alt="Widescreen contrast between a golden phoenix confined inside a lacquered red cage beside a small seed bowl and a wild pheasant walking freely beside sunlit reeds and a mountain stream.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Gilded Cage vs. Open Stream</span>
+            <p class="ns-text">So the sage has somewhere he wanders, and for him knowledge is a curse, agreements are glue, virtue is a way of winning people over, and skill is salesmanship. Instead of all four, heaven feeds him.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §5.7 Heaven Feeds the Whole -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§5.7 · Forgetting What Can Be Forgotten</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 7 (P3.5) + Beat 8 (Pure-CSS Zoom Close-Up #3: P3.3) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep3-right">
+              <img src="panels/P3_05_Crookfoot_Heaven_Feeds.webp" width="864" height="1152" loading="lazy" alt="Crookfoot Disjointed No-Lips sits barefoot and smiling serenely on a mossy mountain ledge beneath a gnarled pine tree as autumn leaves drift in the swirling clouds.">
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">The Way the Sage Roams</span>
+              <p class="ns-text">He has a human form but not human feelings. Because he has a human form, he lives among people. Because he doesn’t have human feelings, right and wrong can’t get to him.</p>
+            </div>
+          </div>
+          <div class="ch05-inset-wrap">
+            <div class="ch05-inset-card tilt-left">
+              <div class="zoom-cut zoom-ep3-p03">
+                <img src="panels/P3_03_Duke_Huan_Big_Goiter.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Jar-Jug Big-Goiter speaking calmly with an open hand in the court of Qi.">
+              </div>
+              <div class="ch05-inset-cap">Close-Up · Beat 8 · Unbothered Form</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center pause-crimson">
+          “So where virtue excels, the body is forgotten. When people don’t forget what should be forgotten, but forget what shouldn’t be forgotten, that is <em>true forgetfulness</em>.”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">得意忘形 · dé yì wàng xíng</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §5.8 Zhuangzi and Huizi Debate Feelings -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§5.8 · Human Form, Without Feelings</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 9: P3.6 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-crimson">CLACK!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-huizi tail-right">
+              <span class="spk">Huizi</span>Can a person really be <em>without feelings</em>?
+            </div>
+            <div class="fb-bubble bubble-zhuangzi tail-left">
+              <span class="spk">Zhuangzi</span>Yes.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_06_Zhuangzi_and_Huizi_Debate.webp" width="1344" height="756" loading="lazy" alt="Inside a breezy bamboo pavilion, Huizi in blue-grey robes leans eagerly across a low wooden tea table waving a bundle of bamboo slips while Zhuangzi sits barefoot in teal robes pouring hot tea calmly.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Tea Pavilion · §5.8</span>
+            <p class="ns-text">“But if a person has no feelings, how can you call him a person?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 10: Pure-CSS Zoom Close-Up #4 (P3.6) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep3-p06">
+            <img src="panels/P3_06_Zhuangzi_and_Huizi_Debate.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Zhuangzi resting barefoot on the bamboo mat, serenely pouring tea while bamboo leaves drift past.">
+            <span class="panel-badge">Close-Up · Beat 10 · P3.6</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Dao Gives the Face</span>
+            <p class="ns-text">“The Way gave him a face, and heaven gave him a body. How can you not call him a person?” “But if you call him a person, how can he have no feelings?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: P3.7 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zhuangzi tail-left">
+              <span class="spk">Zhuangzi</span>That’s not what I mean by feelings. When I say ‘no feelings,’ I mean not letting likes and dislikes harm you inside.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep3-impact">
+            <img src="panels/P3_07_Zhuangzi_Open_Palm.webp" width="1152" height="864" loading="lazy" alt="Zhuangzi stands with a gentle half-smile in teal robes beneath a gnarled pine branch, holding one open palm upward as pale jade qi mist curls smoothly around him.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Following the Natural Way</span>
+            <p class="ns-text">“Always going along with what is so of itself, and not trying to add anything to life.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §5.8 Hard and White, Sparrow and Mountain -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§5.8 · Splitting Hairs Under the Tree</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch05-page-stack">
+
+        <!-- Beat 12: P3.8 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">ARGUE!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-huizi tail-right">
+              <span class="spk">Huizi</span>If you don’t add anything to life, how can you keep your body going?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_08_Huizi_Hard_and_White.webp" width="1152" height="864" loading="lazy" alt="Huizi stands wide-eyed leaning against a knotted tree beside a bamboo fence, clutching a smooth white stone in one hand and holding up a drifting feather in the other while debating passionately.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Hard &amp; White · Same &amp; Different</span>
+            <p class="ns-text">“The Way gave you a face, and heaven gave you a body. Just don’t let likes and dislikes harm you inside. But look at you! You send your spirit outside yourself and wear out your vital energy.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 13: Pure-CSS Zoom Close-Up #5 (P3.8) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep3-p08">
+            <img src="panels/P3_08_Huizi_Hard_and_White.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Huizi's expressive hands holding the smooth white stone against rough tree bark and pinching the fluttering feather.">
+            <span class="panel-badge">Close-Up · Beat 13 · P3.8 · 坚白同异</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">坚白同异 · Hair-Splitting Logic</span>
+            <p class="ns-text">“You lean against a tree reciting, or slump over your desk and doze off.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 14: P3.9 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">WHOOSH</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P3_09_Sparrow_vs_Misty_Mountains.webp" width="1493" height="640" loading="lazy" alt="Three-panel widescreen sequence: a small sparrow chirps loudly on a bare branch as tied bamboo slips tumble around it, splinters scatter into open parchment mist, and vast silent misty mountain peaks rise undisturbed.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Chirp &amp; Silence</span>
+            <p class="ns-text">“Heaven picked out a body for you, and you use it to chirp about ‘<em>hard and white</em>’!”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: UNCLUTTERED DAWN VALLEY FINALE SPLASH P3.10 -->
+    <section class="comic-page" id="p5" aria-label="Chapter 5 Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Dawn Ridge &amp; Jade Leaf Pool</span>
+        <span class="page-folio">P3.10</span>
+      </div>
+
+      <!-- Sparse Solo Parchment Pause Beat -->
+      <div class="pause-beat pause-center">
+        The Way gave you a face, and heaven gave you a body.<br>
+        Just don’t let likes and dislikes harm you inside.
+      </div>
+
+      <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P3.10 — Jade Leaf Pool) -->
+      <div class="ch05-inset-wrap left" style="margin-top: 1.05rem;">
+        <div class="ch05-inset-card tilt-left" style="width: 100%; transform: none;">
+          <div class="zoom-cut zoom-ep3-p10">
+            <img src="panels/P3_10_Dawn_Valley_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of a single green jade leaf drifting silently across dark rippled mountain pool water.">
+            <span class="panel-badge">Close-Up · Beat 15 · P3.10</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Still Water, Single Leaf</span>
+            <p class="ns-text">How tiny and small is the part of him that belongs to people! How vast and great, the way he completes his heaven all alone!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 16: Uncluttered Finale Splash P3.10 -->
+      <div class="panel-card panel-splash" style="margin-top: 1.15rem;">
+        <div class="panel-frame">
+          <img src="panels/P3_10_Dawn_Valley_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="A sturdy old cliffside tree overlooks layered misty mountain ridges at dawn as a white crane glides across the pale sky above a quiet rock pool holding one floating green leaf.">
+        </div>
+      </div>
+
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Chapter 5 · Signs of Full Virtue Complete</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §5.7–5.8</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, and four-character idioms from Part 3: Human Form, Without Feelings — completing Chapter 5.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§5.7–5.8)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§5.7 · Forgetting What Can Be Forgotten</div>
+          <p class="zh-line">德有所长，而形有所忘。人不忘其所忘，而忘其所不忘，此谓诚忘。</p>
+          <p class="py-line">Dé yǒu suǒ cháng, ér xíng yǒu suǒ wàng. Rén bù wàng qí suǒ wàng, ér wàng qí suǒ bù wàng, cǐ wèi chéng wàng.</p>
+          <p class="en-line">“So where virtue excels, the body is forgotten. When people don’t forget what should be forgotten, but forget what shouldn’t be forgotten, that is true forgetfulness.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§5.8 · Human Form, Without Feelings</div>
+          <p class="zh-line">吾所谓无情者，言人之不以好恶内伤其身，常因自然而不益生也。</p>
+          <p class="py-line">Wú suǒwèi wúqíng zhě, yán rén zhī bù yǐ hǎowù nèi shāng qí shēn, cháng yīn zìrán ér bù yì shēng yě.</p>
+          <p class="en-line">“When I say ‘no feelings,’ I mean not letting likes and dislikes harm you inside: always going along with what is so of itself, and not trying to add anything to life.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§5.8 · Heaven’s Form &amp; Huizi’s Chirping</div>
+          <p class="zh-line">道与之貌，天与之形，无以好恶内伤其身。今子外乎子之神，劳乎子之精。</p>
+          <p class="py-line">Dào yǔ zhī mào, tiān yǔ zhī xíng, wú yǐ hǎowù nèi shāng qí shēn. Jīn zǐ wài hū zǐ zhī shén, láo hū zǐ zhī jīng.</p>
+          <p class="en-line">“The Way gave you a face, and heaven gave you a body. Just don’t let likes and dislikes harm you inside. But look at you! You send your spirit outside yourself and wear out your vital energy.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (2)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%BE%97%E6%84%8F%E5%BF%98%E5%BD%A2/">得意忘形</a>
+            <span class="cy-py">dé yì wàng xíng</span>
+            <span class="cy-sec">§5.7</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> get / wish / forget / form</p>
+          <p class="cy-mean"><strong>Meaning:</strong> So pleased with yourself that you forget your manners: carried away by success. In Zhuangzi’s era and the Jin dynasty, forgetting the body could be praise for spiritual absorption; today it almost always cautions against letting success go to your head.</p>
+          <p class="cy-origin-line">Origin: Based on the History of the Jin Dynasty (648)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他赢了几场比赛就得意忘形了。 — <em>Tā yíngle jǐ chǎng bǐsài jiù dé yì wàng xíng le.</em><br>
+            “He won a few games and got carried away with himself.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%9D%9A%E7%99%BD%E5%90%8C%E5%BC%82/">坚白同异</a>
+            <span class="cy-py">jiān bái tóng yì</span>
+            <span class="cy-sec">§5.8</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> hard / white / same / different</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Hardness and whiteness, sameness and difference: hair-splitting arguments, clever debating with no practical point. Names the famous logical puzzles Zhuangzi teased Huizi and Gongsun Long for.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapters 10 and 17, and the logicians</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他们整个下午都在讨论坚白同异，什么结论也没得出。 — <em>Tāmen zhěnggè xiàwǔ dōu zài tǎolùn jiān bái tóng yì, shénme jiélùn yě méi déchū.</em><br>
+            “They spent the whole afternoon splitting hairs and reached no conclusion at all.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Crookfoot Disjointed No-Lips</strong><span class="zh">闉跂支离无脤</span><br><span class="py">Yīnqí Zhīlí Wúchén</span> — Bent and lipless sage admired by Duke Ling of Wey, whose inner fullness makes ordinary courtiers fade beside him.</div>
+        <div class="cast-card crimson-bar"><strong>Duke Ling of Wey</strong><span class="zh">卫灵公</span><br><span class="py">Wèi Línggōng</span> — Ruler of Wey who prefers Crookfoot’s company to every straight-backed official in his hall.</div>
+        <div class="cast-card"><strong>Jar-Jug Big-Goiter</strong><span class="zh">甕大瘿</span><br><span class="py">Wèng À Dàyǐng</span> — Man with a massive goiter favored by Duke Huan of Qi, proving outer shape vanishes beside steady virtue.</div>
+        <div class="cast-card crimson-bar"><strong>Duke Huan of Qi</strong><span class="zh">齐桓公</span><br><span class="py">Qí Huángōng</span> — Ruler of Qi who listens closely to Jar-Jug Big-Goiter rather than chasing polished titles.</div>
+        <div class="cast-card"><strong>Zhuangzi</strong><span class="zh">庄子</span><br><span class="py">Zhuāngzǐ</span> — Relaxed thinker sipping tea who defines “without feelings” as refusing to let likes and dislikes harm the self inside.</div>
+        <div class="cast-card crimson-bar"><strong>Huizi</strong><span class="zh">惠子</span><br><span class="py">Huìzǐ</span> — Sharp-tongued logician friend who argues fiercely about feelings, hardness, whiteness, and fine distinctions.</div>
+        <div class="cast-card"><strong>Wey &amp; Qi</strong><span class="zh">卫 · 齐</span><br><span class="py">Wèi · Qí</span> — Warring States courts where Crookfoot Disjointed No-Lips and Jar-Jug Big-Goiter turn royal assumptions upside down.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep02/">&larr; Ch. 5 · Part 2</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../../ch06/ep01/">Next: Ch. 6 · Part 1 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 5: Signs of Full Virtue · Part 3 of 3: Human Form, Without Feelings";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

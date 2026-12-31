@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. 人间世 · In the World of People — Part 1: The Fasting of the Mind | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 4, Part 1 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 19 woodblock-meets-Xianxia webtoon plates covering sections 4.1–4.3 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+
+.cover-splash.ch04-splash::before {
+  content: "人间世";
+  font-size: clamp(5.2rem, 21vw, 8.8rem);
+}
+.narration-strip.crimson {
+  border-left-color: var(--crimson);
+}
+.narration-strip.jade {
+  border-left-color: var(--teal);
+}
+.fb-bubble.bubble-kongzi {
+  background: #fff9f5;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-kongzi .spk {
+  color: var(--crimson);
+}
+.fb-bubble.bubble-yanhui {
+  background: #f5faf8;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-yanhui .spk {
+  color: var(--teal);
+}
+/* Diagonal clip-path cuts for dramatic dual plates P1.6 & P1.7 */
+.diag-frame.diag-ch04-left {
+  clip-path: polygon(0 0, 100% 2%, 97% 100%, 0 98%);
+}
+.diag-frame.diag-ch04-right {
+  clip-path: polygon(3% 0, 100% 0, 100% 98%, 0 100%);
+}
+/* Targeted pure-CSS zoom-in close-up reuse cuts */
+.zoom-ch04-p02 { aspect-ratio: 2.35 / 1; }
+.zoom-ch04-p02 img { object-position: 36% 36%; transform: scale(1.62); }
+.zoom-ch04-p12 { aspect-ratio: 2.25 / 1; }
+.zoom-ch04-p12 img { object-position: 50% 42%; transform: scale(1.55); }
+.zoom-ch04-p15 { aspect-ratio: 2.35 / 1; }
+.zoom-ch04-p15 img { object-position: 52% 40%; transform: scale(1.55); }
+/* Tilted corner insets — ALWAYS positive vertical clearance on mobile and desktop */
+.ch04-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.9rem;
+  margin-bottom: 0.55rem;
+}
+.ch04-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch04-inset-card {
+  width: 56%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch04-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch04-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ch04-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+/* Asymmetric grid helpers */
+.grid-38-62 {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 0.85rem;
+  align-items: start;
+}
+.ch04-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar {
+  border-left-color: var(--crimson);
+}
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.16rem 0.5rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+@media (max-width: 560px) {
+  .grid-38-62 { grid-template-columns: 1fr; }
+  .cast-grid { grid-template-columns: 1fr; }
+  .ch04-inset-card { width: 78%; margin-top: 0.2rem; }
+}
+
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../../ch03/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep02/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <section class="cover-splash ch04-splash">
+      <p class="ewu-part">Chapter 4 · Part 1 of 3</p>
+      <p class="kicker">Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters</p>
+      <h1>In the World of People</h1>
+      <p class="cover-sub">Chapter 4 &middot; 4. 人间世 (<em>rén jiān shì</em>) &mdash; Part 1: The Fasting of the Mind</p>
+      <p class="cover-meta">19 Plates &middot; Sections 4.1&ndash;4.3 &middot; 3 Chengyu</p>
+    </section>
+
+    <!-- P1.1 COVER SPLASH — completely uncluttered -->
+    <div class="panel-card panel-splash" id="P1-01" style="margin-bottom: 1.5rem;">
+      <div class="panel-frame">
+        <img src="panels/P1_01_Cover_Splash.webp" alt="Plate P1.1 — Cover Splash — Confucius and Yan Hui beneath curling golden-jade qi rising from a bamboo scroll" width="832" height="1248" loading="eager" decoding="async">
+      </div>
+    </div>
+
+    <!-- PAGE 01 — §4.1 Yan Hui Wants to Go to Wey -->
+    <article class="comic-page" id="page-01">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.1 &middot; Yan Hui Wants to Go to Wey</span>
+        <span class="page-folio">Page 01 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P1-02">
+          <div class="fb-gutter fb-left">
+            <div class="fb-bubble bubble-yanhui">
+              <span class="spk">Yan Hui</span>
+              To Wey.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_02_Yan_Hui_Asks_to_Go.webp" alt="Plate P1.2 — Yan Hui bows low in a bamboo courtyard before Confucius seated on a wooden veranda" width="840" height="560" loading="eager" decoding="async">
+            <span class="panel-badge">P1.2</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Yan Hui went to see Confucius and asked permission to leave. &ldquo;Where are you going?&rdquo;</span>
+          </div>
+        </div>
+
+        <div class="offset-left">
+          <div class="zoom-strip zoom-ch04-p02" aria-label="Close-Up · The Bow">
+            <img src="panels/P1_02_Yan_Hui_Asks_to_Go.webp" alt="Close-up on Yan Hui bowing before Confucius" width="840" height="560" loading="lazy" decoding="async">
+            <span class="zoom-label jade">Close-Up · Yan Hui&rsquo;s Bow</span>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P1-03">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P1_03_The_State_of_Wey.webp" alt="Plate P1.3 — Panoramic view of the troubled state of Wey beneath dark storm clouds" width="1040" height="446" loading="eager" decoding="async">
+            <div class="sfx-burst sfx-top-right" aria-hidden="true">RUMBLE...</div>
+            <span class="panel-badge">P1.3</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">I hear that the ruler of Wey is young and headstrong. He runs his state carelessly and cannot see his own mistakes. He throws away his people&rsquo;s lives carelessly too: the dead lie all over the country like reeds in a marsh, and the people have nowhere to turn.</span>
+          </div>
+        </div>
+
+        <div class="grid-65-35">
+          <div class="panel-card" id="P1-04">
+            <div class="fb-gutter fb-left">
+              <div class="fb-bubble bubble-yanhui">
+                <span class="spk">Yan Hui</span>
+                I once heard you say, Master, &lsquo;Leave a state that is well governed, and go to a state in chaos: there are always plenty of sick people at a doctor&rsquo;s door.&rsquo;
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P1_04_The_Doctors_Door.webp" alt="Plate P1.4 — Crowds gathering outside the doctor's door in a troubled town" width="840" height="630" loading="lazy" decoding="async">
+              <span class="panel-badge">P1.4</span>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-text">I want to use what I have learned from you to work out what to do. Perhaps that state can still be cured.</span>
+            </div>
+          </div>
+
+          <div class="panel-card" id="P1-05">
+            <div class="fb-gutter fb-right">
+              <div class="fb-bubble bubble-kongzi">
+                <span class="spk">Confucius</span>
+                Ah! You will probably go there and get yourself executed.
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P1_05_Fame_and_Cleverness.webp" alt="Plate P1.5 — Shadows of fame and cleverness clashing like weapons" width="840" height="560" loading="lazy" decoding="async">
+              <span class="panel-badge">P1.5</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">Virtue is worn away by fame, and cleverness comes from competition. Fame is people crushing each other; cleverness is a weapon for the fight. Both are deadly weapons, not things to live by.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 02 — §4.1 Fire, Water, and Ancient Warnings -->
+    <article class="comic-page" id="page-02">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.1 &middot; Fire, Water &amp; Ancient Warnings</span>
+        <span class="page-folio">Page 02 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="grid-2col-v9">
+          <div class="panel-card" id="P1-06">
+            <div class="diag-outer">
+              <div class="diag-frame diag-ch04-left">
+                <img src="panels/P1_06_Fire_and_Water.webp" alt="Plate P1.6 — Roaring flames clashing beside surging ocean waves" width="840" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="sfx-burst sfx-top-left" aria-hidden="true">ROAR!</div>
+              <span class="panel-badge">P1.6</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">That&rsquo;s using fire to fight fire, and water to fight water. It&rsquo;s called making things worse. Once you start giving in, there will be no end to it.</span>
+            </div>
+          </div>
+
+          <div class="panel-card" id="P1-07">
+            <div class="diag-outer">
+              <div class="diag-frame diag-ch04-right">
+                <img src="panels/P1_07_Guan_Longpang_and_Bigan.webp" alt="Plate P1.7 — Dual court scene: Guan Longpang facing the axe of Jie, and Prince Bigan before tyrant Zhou in flames" width="840" height="560" loading="lazy" decoding="async">
+              </div>
+              <div class="sfx-burst sfx-top-right" aria-hidden="true">CLANG!</div>
+              <span class="panel-badge">P1.7</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">Long ago Jie killed Guan Longpang, and Zhou killed Prince Bigan. Both men had cultivated themselves, and as mere subjects they cared for their ruler&rsquo;s people, defying their superiors from below. So their rulers used that very goodness to bring them down.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P1-08">
+          <div class="fb-gutter fb-left">
+            <div class="fb-bubble bubble-kongzi">
+              <span class="spk">Confucius</span>
+              Long ago Yao attacked Congzhi and Xu&rsquo;ao, and Yu attacked Youhu. They were all after fame and gain.
+            </div>
+          </div>
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P1_08_Yao_and_Yus_Campaigns.webp" alt="Plate P1.8 — Panoramic ancient military campaigns of Yao against Congzhi and Xu'ao and Yu marching onward" width="1040" height="446" loading="lazy" decoding="async">
+            <div class="sfx-burst sfx-bottom-right" aria-hidden="true">MARCH!</div>
+            <span class="panel-badge">P1.8</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">Haven&rsquo;t you heard? Even sages can&rsquo;t overcome fame and gain, let alone you! Still, you must have some plan. Try telling me what it is.</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 03 — §4.2 Straight Inside, Bending Outside -->
+    <article class="comic-page" id="page-03">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.2 &middot; Straight Inside, Bending Outside</span>
+        <span class="page-folio">Page 03 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="grid-38-62">
+          <div class="panel-card" id="P1-09">
+            <div class="fb-gutter fb-left">
+              <div class="fb-bubble bubble-yanhui">
+                <span class="spk">Yan Hui</span>
+                Then I will be straight inside and bend on the outside, and I&rsquo;ll present my ideas in the words of the ancients.
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P1_09_Plan_1_Upright_Inside.webp" alt="Plate P1.9 — Plan One: upright pillar within, bowing bamboo shell outside" width="840" height="560" loading="lazy" decoding="async">
+              <span class="panel-badge">P1.9</span>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-text">Being straight inside, I will be a companion of Heaven. Bending on the outside, I will be a companion of people.</span>
+            </div>
+          </div>
+
+          <div class="panel-card" id="P1-10">
+            <div class="fb-gutter fb-right">
+              <div class="fb-bubble bubble-kongzi">
+                <span class="spk">Confucius</span>
+                No! How could that do? Too many strategies, and none of them fit the situation. You are still taking your own mind as your teacher.
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P1_10_Plan_2_Three_Companions.webp" alt="Plate P1.10 — Plan Two: three companions of Heaven, humanity, and antiquity" width="840" height="560" loading="lazy" decoding="async">
+              <span class="panel-badge">P1.10</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">It&rsquo;s a stubborn plan, but at least it might keep you out of trouble. That&rsquo;s all, though. How could it ever change him?</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ch04-inset-wrap left">
+          <div class="ch04-inset-card tilt-left">
+            <img src="panels/P1_11_Poor_Family_Fasting.webp" alt="Plate P1.11 — A poor family fasting beside humble bowls with calm resolve" width="840" height="560" loading="lazy" decoding="async">
+            <div class="ch04-inset-cap">P1.11 &middot; The Fast of a Poor House</div>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P1-11">
+          <div class="fb-gutter fb-right">
+            <div class="fb-bubble bubble-yanhui">
+              <span class="spk">Yan Hui</span>
+              I have nothing more to offer. May I ask what to do?
+            </div>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Confucius said, &ldquo;Fast, and I will tell you.&rdquo; Yan Hui said, &ldquo;My family is poor. For months I haven&rsquo;t drunk wine or eaten meat or strong-smelling vegetables. Does that count as fasting?&rdquo;</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 04 — §4.3 The Fasting of the Mind -->
+    <article class="comic-page" id="page-04">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.3 &middot; The Fasting of the Mind</span>
+        <span class="page-folio">Page 04 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P1-12">
+          <div class="fb-gutter fb-center">
+            <div class="fb-bubble bubble-kongzi">
+              <span class="spk">Confucius</span>
+              That&rsquo;s the kind of fasting you do before a sacrifice. It isn&rsquo;t the fasting of the mind.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_12_Fasting_of_the_Mind.webp" alt="Plate P1.12 — Tall vertical plate of Confucius seated calmly as luminous qi rises around him" width="840" height="1120" loading="lazy" decoding="async">
+            <span class="panel-badge">P1.12</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Do you think it&rsquo;s easy to do things with a mind already full? If you think it&rsquo;s easy, bright Heaven will not approve.</span>
+          </div>
+        </div>
+
+        <div class="offset-right">
+          <div class="zoom-strip zoom-ch04-p12" aria-label="Close-Up · Stillness">
+            <img src="panels/P1_12_Fasting_of_the_Mind.webp" alt="Close-up of luminous stillness around Confucius" width="840" height="1120" loading="lazy" decoding="async">
+            <span class="zoom-label jade">Close-Up · 心斋 (xīn zhāi)</span>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P1-13">
+          <div class="fb-gutter fb-left">
+            <div class="fb-bubble bubble-yanhui">
+              <span class="spk">Yan Hui</span>
+              May I ask what the fasting of the mind is?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_13_Yan_Hui_Asks_How.webp" alt="Plate P1.13 — Yan Hui leaning forward earnestly across a low wooden table with Confucius" width="840" height="560" loading="lazy" decoding="async">
+            <span class="panel-badge">P1.13</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Confucius said, &ldquo;Gather your will into one.&rdquo;</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 05 — §4.3 Ear, Heart, and Qi -->
+    <article class="comic-page" id="page-05">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.3 &middot; Listen with the Qi</span>
+        <span class="page-folio">Page 05 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P1-14">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P1_14_Ear_Heart_Qi_Triptych.webp" alt="Plate P1.14 — Triptych moving from the ear, to the heart-mind, to luminous empty qi" width="1040" height="446" loading="lazy" decoding="async">
+            <span class="panel-badge">P1.14</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Don&rsquo;t listen with your ears; listen with your mind. Don&rsquo;t listen with your mind; listen with your qi, your vital breath.</span>
+          </div>
+        </div>
+
+        <div class="pause-beat pause-center">
+          <p>Hearing stops at the ears; the mind stops at matching things to its ideas. But qi is empty, and waits for whatever comes. The Way gathers only in emptiness. That emptiness is the fasting of the mind.</p>
+        </div>
+
+        <div class="panel-card" id="P1-15">
+          <div class="fb-gutter fb-left">
+            <div class="fb-bubble bubble-yanhui">
+              <span class="spk">Yan Hui</span>
+              Before I was able to do this, I was full of being Hui. Now that I&rsquo;ve done it, there has never been any Hui at all. Is that what you mean by empty?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_15_No_Hui_At_All.webp" alt="Plate P1.15 — Confucius smiles gently with his hand over his heart as jade mist curls softly upward" width="840" height="630" loading="lazy" decoding="async">
+            <span class="panel-badge">P1.15</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">&ldquo;That&rsquo;s it exactly.&rdquo;</span>
+          </div>
+        </div>
+
+        <div class="offset-left">
+          <div class="zoom-strip zoom-ch04-p15" aria-label="Close-Up · No Hui at All">
+            <img src="panels/P1_15_No_Hui_At_All.webp" alt="Close-up on Confucius smiling as jade mist rises from his palm" width="840" height="630" loading="lazy" decoding="async">
+            <span class="zoom-label jade">Close-Up · Emptiness</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 06 — §4.3 Entering the Cage & Four Ancient Sages -->
+    <article class="comic-page" id="page-06">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.3 &middot; Entering the Cage</span>
+        <span class="page-folio">Page 06 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="grid-65-35">
+          <div class="panel-card" id="P1-16">
+            <div class="panel-frame">
+              <img src="panels/P1_16_Entering_the_Cage.webp" alt="Plate P1.16 — Yan Hui standing calmly before the open carved gate of a wooden cage as jade mist flows around him" width="840" height="560" loading="lazy" decoding="async">
+              <span class="panel-badge">P1.16</span>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-text">Let me tell you: now you can go into his cage and wander around in it without being moved by its glory. If he listens, sing; if he doesn&rsquo;t, stop. Have no door to guard and no remedy to sell.</span>
+            </div>
+          </div>
+
+          <div class="ch04-inset-wrap">
+            <div class="ch04-inset-card" style="width: 100%; transform: rotate(0.9deg);">
+              <img src="panels/P1_17_Stillness_vs_Motion.webp" alt="Plate P1.17 — Top panel: frantic runner among startled crows; bottom panel: a single green leaf resting on mirror-still water" width="840" height="1120" loading="lazy" decoding="async">
+              <div class="ch04-inset-cap">P1.17 &middot; Stillness vs. Motion</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="narration-strip jade" id="P1-17">
+          <span class="ns-text">It&rsquo;s easy to stop leaving footprints; the hard part is walking without touching the ground. When people send you on a mission it&rsquo;s easy to fake it; when Heaven sends you, it&rsquo;s hard to fake.</span>
+        </div>
+
+        <div class="panel-card" id="P1-18">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P1_18_Four_Ancient_Sages.webp" alt="Plate P1.18 — Four ancient sages standing on a stone bridge above swirling clouds under a starry night sky" width="1040" height="446" loading="lazy" decoding="async">
+            <span class="panel-badge">P1.18</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">This is how all things are transformed. It was the secret hinge for Yu and Shun, and what Fu Xi and Ji Qu practiced all their lives. How much more for the rest of us!</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 07 — FINALE SPLASH (P1.19 completely uncluttered) -->
+    <article class="comic-page" id="page-07">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.3 &middot; The Empty Room Fills with Light</span>
+        <span class="page-folio">Page 07 / 07</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card panel-splash" id="P1-19">
+          <div class="panel-frame">
+            <img src="panels/P1_19_Empty_Room_Light_Splash.webp" alt="Plate P1.19 — Pure golden light pouring through open lattice doors into an empty timber hall as jade mist curls inward" width="832" height="1248" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="pause-beat pause-center">
+          <p>Look at that empty space: the empty room fills with light, and good fortune comes to rest in stillness.</p>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX (always expanded) -->
+    <section class="appendix" id="appendix" aria-labelledby="appendix-title">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Notes &amp; Glossary</p>
+        <h2 id="appendix-title">Chapter 4, Part 1 &mdash; Study Notes &amp; Chengyu</h2>
+        <p class="ap-intro">Key classical lines with Simplified Chinese, toned pinyin, and plain-English translations, followed by the <em>chengyu</em> entries from sections 4.1&ndash;4.3.</p>
+      </div>
+
+      <h3 class="ap-sub">Section Highlights (&sect;4.1&ndash;&sect;4.3)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.1 &middot; Yan Hui Wants to Go to Wey</div>
+          <p class="zh-line">德荡乎名，知出乎争。</p>
+          <p class="py-line">Dé dàng hū míng, zhī chū hū zhēng.</p>
+          <p class="en-line">&ldquo;Virtue is worn away by fame, and cleverness comes from competition.&rdquo;</p>
+          <p class="cy-phrases-line">Core warning: <a class="cy-link" href="/chengyu/%E4%BB%A5%E7%81%AB%E6%95%91%E7%81%AB/"><strong>以火救火</strong></a> (<em>yǐ huǒ jiù huǒ</em>, &ldquo;using fire to put out fire&rdquo; &mdash; a cure that makes the trouble worse).</p>
+        </div>
+
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.2 &middot; Straight Inside, Bending Outside</div>
+          <p class="zh-line">犹师心者也。</p>
+          <p class="py-line">Yóu shī xīn zhě yě.</p>
+          <p class="en-line">&ldquo;You are still taking your own mind as your teacher.&rdquo;</p>
+          <p class="cy-phrases-line">Core phrase: <a class="cy-link" href="/chengyu/%E5%B8%88%E5%BF%83%E8%87%AA%E7%94%A8/"><strong>师心自用</strong></a> (<em>shī xīn zì yòng</em>, &ldquo;using only one&rsquo;s own mind as teacher&rdquo; &mdash; opinionated and unwilling to take advice).</p>
+        </div>
+
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.3 &middot; The Fasting of the Mind</div>
+          <p class="zh-line">虚室生白，吉祥止止。</p>
+          <p class="py-line">Xū shì shēng bái, jí xiáng zhǐ zhǐ.</p>
+          <p class="en-line">&ldquo;&hellip;the empty room fills with light, and good fortune comes to rest in stillness.&rdquo;</p>
+          <p class="cy-phrases-line">Key practice: <strong>心斋</strong> (<em>xīn zhāi</em>, &ldquo;the fasting of the mind&rdquo;) &middot; <strong>气</strong> (<em>qì</em>, &ldquo;breath / vital energy&rdquo;).</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu (3 Entries &middot; &sect;4.1&ndash;&sect;4.3)</h3>
+      <div class="ap-cy-list">
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E4%BB%A5%E7%81%AB%E6%95%91%E7%81%AB/">以火救火</a>
+            <span class="cy-py">yǐ huǒ jiù huǒ</span>
+            <span class="cy-sec">&sect;4.1</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> with / fire / save / fire</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Using fire to put out fire: trying to fix a problem in a way that only makes it worse.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            用加税来解决经济衰退，无异于以火救火。 &mdash; <em>Yòng jiā shuì lái jiějué jīngjì shuāituì, wúyì yú yǐ huǒ jiù huǒ.</em><br>
+            &ldquo;Raising taxes to cure a recession only pours oil on the fire.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%B8%88%E5%BF%83%E8%87%AA%E7%94%A8/">师心自用</a>
+            <span class="cy-py">shī xīn zì yòng</span>
+            <span class="cy-sec">&sect;4.2</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> teacher / mind / self / use</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To take your own mind as your teacher and act on it alone: to be opinionated and stubborn, refusing advice.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他总是师心自用，从不听取别人的意见。 &mdash; <em>Tā zǒngshì shī xīn zì yòng, cóng bù tīngqǔ biérén de yìjiàn.</em><br>
+            &ldquo;He always goes by his own ideas and never listens to anyone else.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%99%9A%E5%AE%A4%E7%94%9F%E7%99%BD/">虚室生白</a>
+            <span class="cy-py">xū shì shēng bái</span>
+            <span class="cy-sec">&sect;4.3</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> empty / room / produce / white</p>
+          <p class="cy-mean"><strong>Meaning:</strong> The empty room fills with light: a clear, calm mind sees truth by itself.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            静坐片刻，虚室生白，烦恼都消散了。 &mdash; <em>Jìngzuò piànkè, xū shì shēng bái, fánnǎo dōu xiāosàn le.</em><br>
+            &ldquo;After sitting quietly for a while, my mind cleared, and all my worries melted away.&rdquo;
+          </div>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Who&rsquo;s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card crimson-bar"><strong>Confucius</strong><span class="zh">孔子</span><br><span class="py">Kǒngzǐ</span> &mdash; The master who warns Yan Hui against charging into Wey on cleverness alone, and teaches the fasting of the mind.</div>
+        <div class="cast-card"><strong>Yan Hui</strong><span class="zh">颜回</span><br><span class="py">Yán Huí</span> &mdash; Confucius&rsquo;s devoted disciple, eager to reform the troubled state of Wey.</div>
+        <div class="cast-card crimson-bar"><strong>Wey</strong><span class="zh">卫</span><br><span class="py">Wèi</span> &mdash; A small state ruled by a reckless young prince whose people suffer while he ignores his faults.</div>
+        <div class="cast-card crimson-bar"><strong>Guan Longpang</strong><span class="zh">关龙逄</span><br><span class="py">Guān Lóngpáng</span> &mdash; Loyal minister executed by the tyrant Jie for standing up for the people.</div>
+        <div class="cast-card crimson-bar"><strong>Jie</strong><span class="zh">桀</span><br><span class="py">Jié</span> &mdash; The infamous last ruler of the Xia dynasty who struck down Guan Longpang.</div>
+        <div class="cast-card crimson-bar"><strong>Prince Bigan</strong><span class="zh">王子比干</span><br><span class="py">Wángzǐ Bǐgān</span> &mdash; Loyal minister and uncle of tyrant Zhou, executed for his frank counsel.</div>
+        <div class="cast-card crimson-bar"><strong>Zhou</strong><span class="zh">纣</span><br><span class="py">Zhòu</span> &mdash; The cruel last king of the Shang dynasty who executed Prince Bigan.</div>
+        <div class="cast-card"><strong>Yao</strong><span class="zh">尧</span><br><span class="py">Yáo</span> &mdash; Legendary sage-king cited by Confucius for his military campaigns in pursuit of order and renown.</div>
+        <div class="cast-card"><strong>Congzhi &amp; Xu&rsquo;ao</strong><span class="zh">丛枝、胥敖</span><br><span class="py">Cóngzhī, Xū&rsquo;áo</span> &mdash; Small ancient states attacked by Yao in Confucius&rsquo;s warning about fame.</div>
+        <div class="cast-card"><strong>Yu</strong><span class="zh">禹</span><br><span class="py">Yǔ</span> &mdash; Sage-king who tamed the floods and attacked Youhu; one of the four ancient sages of &sect;4.3.</div>
+        <div class="cast-card"><strong>Shun</strong><span class="zh">舜</span><br><span class="py">Shùn</span> &mdash; Ancient sage-king praised alongside Yu for moving in harmony with the world.</div>
+        <div class="cast-card"><strong>Fu Xi</strong><span class="zh">伏羲</span><br><span class="py">Fú Xī</span> &mdash; Mythic culture hero of high antiquity who walked by stillness from beginning to end.</div>
+        <div class="cast-card"><strong>Ji Qu</strong><span class="zh">几蘧</span><br><span class="py">Jī Qú</span> &mdash; An ancient sage named alongside Fu Xi as walking the same effortless path.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../../ch03/">&larr; Ch. 3</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep02/">Next: Ch. 4 · Part 2 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics &middot; Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 4: In the World of People · Part 1 of 3: The Fasting of the Mind";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

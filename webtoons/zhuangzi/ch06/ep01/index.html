@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. 大宗师 · Learning from the Great Ancestor — Part 1: The True Person of Old | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 6, Part 1 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (18 visual beats) covering sections 6.1–6.3 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch06-ep1-splash::before {
+  content: "大宗师";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-sage { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-sage .spk { color: var(--teal); }
+.fb-bubble.bubble-crowd { background: #f6f1eb; border-color: var(--ink); }
+.fb-bubble.bubble-crowd .spk { color: #5f4c3d; }
+.fb-bubble.bubble-voice { background: #fff6f4; border-color: var(--ink); }
+.fb-bubble.bubble-voice .spk { color: var(--crimson); }
+.fb-bubble.bubble-carp { background: #f1f6f8; border-color: var(--ink); }
+.fb-bubble.bubble-carp .spk { color: #24535a; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep1-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep1-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep1-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (8 beats: P1.1, P1.2, P1.3, P1.5, P1.4, P1.6, P1.7, P1.10) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep1-p01 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep1-p01 img {
+  object-position: 34% 67%;
+  transform: scale(2.15);
+}
+.zoom-ep1-p02 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p02 img {
+  object-position: 78% 42%;
+  transform: scale(1.9);
+}
+.zoom-ep1-p03 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep1-p03 img {
+  object-position: 50% 38%;
+  transform: scale(2.0);
+}
+.zoom-ep1-p05 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p05 img {
+  object-position: 68% 36%;
+  transform: scale(1.85);
+}
+.zoom-ep1-p04 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p04 img {
+  object-position: 82% 52%;
+  transform: scale(2.15);
+}
+.zoom-ep1-p06 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p06 img {
+  object-position: 56% 58%;
+  transform: scale(2.05);
+}
+.zoom-ep1-p07 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p07 img {
+  object-position: 50% 62%;
+  transform: scale(1.95);
+}
+.zoom-ep1-p10 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep1-p10 img {
+  object-position: 35% 84%;
+  transform: scale(1.9);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch06-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch06-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch06-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch06-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch06-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch06-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch06-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../../ch05/ep03/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep02/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch06-ep1-splash">
+      <p class="kicker">Unpolished Jade · Chapter 6 · Part 1 of 4</p>
+      <h1>The True Person of Old</h1>
+      <p class="cover-sub">6. 大宗师 · Learning from the Great Ancestor — Dà zōng shī (§6.1–6.3)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 18 Beats · 3 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P1.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · First the True Person</span>
+        <span class="page-folio">P1.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P1_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="A white-haired True Person in jade-trimmed robes stands barefoot on a cliff edge beside a gnarled pine as pale mist coils upward from his heels over a winding emerald river gorge.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 6 Opens · §6.1–6.3</span>
+        <p class="ns-text">To know what heaven does and to know what human beings do: that is as far as knowing can go. That is knowledge at its fullest.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §6.1 The True Person of Old -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§6.1 · Breathing from the Heels</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 2: P1.2 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">EXHALE</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-sage tail-left">
+              <span class="spk">Zhuangzi</span>The True Person breathes from his heels; ordinary people breathe from their throats.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_02_Breathing_from_Heels.webp" width="1344" height="756" loading="eager" alt="On the left, huddled anxious figures choke in swirling dark smoke and gasp at their throats; on the right, a serene sage sits cross-legged barefoot beneath a pine as pale mist rises smoothly from his heels toward the sky.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Throats vs. Heels · §6.1</span>
+            <p class="ns-text">People who have been beaten down choke out their words as if they were retching. The deeper people’s cravings go, the shallower the springs of heaven in them.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P1.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P1.1) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-sage tail-left">
+                <span class="spk">Zhuangzi</span>They are chilly as autumn and warm as spring.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep1-left">
+              <img src="panels/P1_03_Autumn_and_Spring.webp" width="1152" height="864" loading="eager" alt="A white-haired sage with eyes gently closed sits centered between a snow-dusted winter pine branch swirling with frost on the left and a sunlit pink cherry blossom branch on the right.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">Chilly as Autumn, Warm as Spring · §6.2</span>
+              <p class="ns-text">People like that have settled minds, calm faces and broad, open foreheads. They fit in with everything, and no one knows where they end.</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card">
+              <div class="zoom-cut zoom-ep1-p01">
+                <img src="panels/P1_01_Cover_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of the True Person's bare feet rooted on the cliff rock as pale white mist coils upward from his heels.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 4 · Breath of the Heels</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P1.2) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep1-p02">
+            <img src="panels/P1_02_Breathing_from_Heels.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of the seated sage smiling softly beneath the pine while pale mist rises around his shoulders.">
+            <span class="panel-badge">Close-Up · Beat 5 · P1.2</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">真知灼见 · True Knowledge</span>
+            <p class="ns-text">How do I know that what I call heaven isn’t really human, or that what I call human isn’t really heaven? First there must be a True Person; only then can there be true knowledge.</p>
+          </div>
+        </div>
+
+        <!-- Beat 6: P1.4 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-crimson">ROAR!</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_04_Ice_Torrent_Embers.webp" width="1493" height="640" loading="lazy" alt="Three-panel widescreen sequence: a bamboo-hatted sage walks steadily across an icy mountain ridge, wades calmly across a foaming crimson river torrent, and stands relaxed beside a crackling night campfire.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Heights, Water &amp; Fire · §6.1</span>
+            <p class="ns-text">People like that could climb heights without trembling, go into water without getting wet, go into fire without being burned. That is how far knowledge can climb when it climbs all the way up to the Way.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §6.1 Dreamless Sleep -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§6.1 · Sleep Without Dreams</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 7 (P1.5) + Beat 8 (Pure-CSS Zoom Close-Up #3: P1.3) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="panel-frame diag-frame diag-ep1-right">
+              <img src="panels/P1_05_Dreamless_Sleep.webp" width="864" height="1152" loading="lazy" alt="The white-haired True Person sleeps deeply on a simple woven straw mat beside a low oil lamp as morning mist drifts through an open lattice window lined with small sparrows.">
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-kicker">Empty Mind, Steady Rest</span>
+              <p class="ns-text">The True People of old slept without dreaming and woke without worries. Their food had no special sweetness, and their breathing went deep, deep down.</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card tilt-left">
+              <div class="zoom-cut zoom-ep1-p03">
+                <img src="panels/P1_03_Autumn_and_Spring.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the True Person's peaceful face framed symmetrically between icy winter pine needles and spring cherry blossoms.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 8 · Autumn &amp; Spring</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center pause-crimson">
+          “First there must be a True Person; only then can there be true knowledge.”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">有真人而后有真知 · 真知灼见</span>
+        </div>
+
+        <!-- Beat 9: Pure-CSS Zoom Close-Up #4 (P1.5) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep1-p05">
+            <img src="panels/P1_05_Dreamless_Sleep.webp" width="864" height="1152" loading="lazy" alt="Close-up zoom of the open lattice window overlooking misty pine ridges with small birds resting calmly on the sill and branch.">
+            <span class="panel-badge">Close-Up · Beat 9 · P1.5</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Window Open to Dawn</span>
+            <p class="ns-text">The True People of old did not know how to love life or how to hate death. They came out into the world without delight and went back in without resistance.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §6.2 The Ancient Martyrs Ridge -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§6.2 · Suited to Others, Lost to Themselves</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 10: P1.6 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-voice tail-right">
+              <span class="spk">Zhuangzi</span>Someone who throws his life away for something false will never be anyone’s master.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_06_Ancient_Martyrs_Ridge.webp" width="1344" height="756" loading="lazy" alt="Six austere ancient figures carrying bamboo scroll packs and wooden staffs walk single-file toward the sheer edge of a cloud-swept mountain ridge.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Martyrs of Old · §6.2</span>
+            <p class="ns-text">Hu Buxie, Wu Guang, Bo Yi and Shu Qi, Jizi, Xu Yu, Ji Tuo and Shentu Di all served what other people served and suited what suited other people, but never suited what suited themselves.</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: Pure-CSS Zoom Close-Up #5 (P1.4) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep1-p04">
+            <img src="panels/P1_04_Ice_Torrent_Embers.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of the calm wanderer standing unhurried beside glowing orange campfire embers against dark mountain cliffs.">
+            <span class="panel-badge">Close-Up · Beat 11 · P1.4</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Fire Without Panic</span>
+            <p class="ns-text">Free and easy they went, free and easy they came, and that was all. They took what they were given and enjoyed it, forgot about it and gave it back.</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: Pure-CSS Zoom Close-Up #6 (P1.6) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep1-p06">
+            <img src="panels/P1_06_Ancient_Martyrs_Ridge.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of the two leading figures in crimson and sage robes standing at the sharp edge of the foggy cliff.">
+            <span class="panel-badge">Close-Up · Beat 12 · P1.6 · 自得其乐</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">自得其乐 · Finding Your Own Joy</span>
+            <p class="ns-text">Someone who can’t see past gain and loss is no gentleman. Someone who chases a name and loses himself is no true scholar.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §6.3 Fish on Dry Land & The Hidden Boat -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§6.3 · Fish on Dry Land &amp; The Hidden Boat</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 13: P1.7 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">GASP!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-voice tail-left">
+              <span class="spk">Zhuangzi</span>They breathe damp breath on each other and wet each other with spit…
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep1-impact">
+            <img src="panels/P1_07_Fish_on_Dry_Land.webp" width="1152" height="864" loading="lazy" alt="Two silver carp stranded on cracked dry riverbed mud face nose-to-nose, blowing sparkling drops of foam and saliva to keep each other damp.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Dried Springs · §6.3</span>
+            <p class="ns-text">When the spring dries up, the fish are left together on the dry ground.</p>
+          </div>
+        </div>
+
+        <!-- Beat 14: P1.8 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">SPLASH!</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P1_08_Fish_Forgetting_in_Rivers.webp" width="1493" height="640" loading="lazy" alt="Four-panel widescreen sequence: two silver carp glide effortlessly through winding turquoise rivers, then a single carp leaps high over sunlit waves into open water.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">相忘于江湖 · Deep Water</span>
+            <p class="ns-text">…but it would be better for them to forget each other in the rivers and lakes.</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #7 (P1.7) -->
+        <div class="panel-card">
+          <div class="zoom-cut zoom-ep1-p07">
+            <img src="panels/P1_07_Fish_on_Dry_Land.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the two stranded carp exchanging sparkling water bubbles across the cracked dry mud.">
+            <span class="panel-badge">Close-Up · Beat 15 · P1.7 · 相濡以沫</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">相濡以沫 · Two Ways to Read It</span>
+            <p class="ns-text">Death and life are fate, as constant as night and day: that is heaven. There are things human beings cannot take part in; that is simply how things are.</p>
+          </div>
+        </div>
+
+        <!-- Beat 16: P1.9 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-sage tail-left">
+              <span class="spk">Zhuangzi</span>You hide a boat in a ravine, or a mountain in a marsh, and think it is safe.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P1_09_Hidden_Boat_in_Ravine.webp" width="1344" height="756" loading="lazy" alt="Split cosmic woodblock illustration: on the left, a shadowy giant figure lifts a misty mountain ravine holding a small boat with a sleeping traveler; on the right, a glowing crystal globe containing mountains and rivers floats inside ringed starlight space.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Where Nothing Can Escape · §6.3</span>
+            <p class="ns-text">But in the middle of the night someone strong comes and carries it off on his back, and the sleepers never know. But if you hide the world in the world, there is nowhere for it to slip away to.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: UNCLUTTERED DAWN LAKE CARP FINALE SPLASH P1.10 -->
+    <section class="comic-page" id="p5" aria-label="Part 1 Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Lone Silver Carp at Dawn</span>
+        <span class="page-folio">P1.10</span>
+      </div>
+
+      <!-- Sparse Solo Parchment Pause Beat -->
+      <div class="pause-beat pause-center">
+        Rather than praise Yao and condemn Jie,<br>
+        it would be better to forget them both and be transformed into the Way.
+      </div>
+
+      <!-- Beat 17: Pure-CSS Zoom Close-Up #8 (P1.10) -->
+      <div class="ch06-inset-wrap left" style="margin-top: 1.05rem;">
+        <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+          <div class="zoom-cut zoom-ep1-p10">
+            <img src="panels/P1_10_Dawn_Lake_Carp_Splash.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of a single silver carp gliding quietly through soft dawn ripples on the lake surface.">
+            <span class="panel-badge">Close-Up · Beat 17 · P1.10</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">No Stranding, No Rescue</span>
+            <p class="ns-text">So the sage wanders where nothing can slip away and everything remains. He is at home with dying young and with growing old, with the beginning and with the end.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 18: Uncluttered Finale Splash P1.10 -->
+      <div class="panel-card panel-splash" style="margin-top: 1.15rem;">
+        <div class="panel-frame">
+          <img src="panels/P1_10_Dawn_Lake_Carp_Splash.webp" width="832" height="1248" loading="lazy" alt="A lone silver carp swims gently through tranquil dawn lake water reflecting misty pine cliffs and layered mountain peaks.">
+        </div>
+      </div>
+
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Part 1 · Continued in Part 2</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §6.1–6.3</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, and four-character idioms from Chapter 6, Part 1: The True Person of Old.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§6.1–6.3)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§6.1 · Breathing from the Heels</div>
+          <p class="zh-line">古之真人，其寝不梦，其觉无忧，其食不甘，其息深深。真人之息以踵，众人之息以喉。</p>
+          <p class="py-line">Gǔ zhī zhēnrén, qí qǐn bù mèng, qí jué wú yōu, qí shí bù gān, qí xī shēnshēn. Zhēnrén zhī xī yǐ zhǒng, zhòngrén zhī xī yǐ hóu.</p>
+          <p class="en-line">“The True People of old slept without dreaming and woke without worries. Their food had no special sweetness, and their breathing went deep, deep down. The True Person breathes from his heels; ordinary people breathe from their throats.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§6.2 · Suited to Others</div>
+          <p class="zh-line">适人之适而不自适其适者也。</p>
+          <p class="py-line">Shì rén zhī shì ér bù zì shì qí shì zhě yě.</p>
+          <p class="en-line">“…suited what suited other people, but never suited what suited themselves.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§6.3 · Fish on Dry Land &amp; Forgetting in Rivers</div>
+          <p class="zh-line">泉涸，鱼相与处于陆，相呴以湿，相濡以沫，不如相忘于江湖。与其誉尧而非桀也，不如两忘而化其道。</p>
+          <p class="py-line">Quán hé, yú xiāng yǔ chǔ yú lù, xiāng xǔ yǐ shī, xiāng rú yǐ mò, bùrú xiāng wàng yú jiānghú. Yǔqí yù Yáo ér fēi Jié yě, bùrú liǎng wàng ér huà qí Dào.</p>
+          <p class="en-line">“When the spring dries up, the fish are left together on the dry ground. They breathe damp breath on each other and wet each other with spit; but it would be better for them to forget each other in the rivers and lakes. Rather than praise Yao and condemn Jie, it would be better to forget them both and be transformed into the Way.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (3)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E7%9C%9F%E7%9F%A5%E7%81%BC%E8%A7%81/">真知灼见</a>
+            <span class="cy-py">zhēn zhī zhuó jiàn</span>
+            <span class="cy-sec">§6.1</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> true knowledge burning view</p>
+          <p class="cy-mean"><strong>Meaning:</strong> True knowledge and brilliant insight: real understanding, as opposed to borrowed opinions. Echoes Zhuangzi’s phrase “First there must be a True Person; only then can there be true knowledge” (有真人而后有真知 — yǒu zhēnrén ér hòu yǒu zhēn zhī).</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage, echoing Zhuangzi’s 真知 (true knowledge)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            这本书里有不少真知灼见，值得细读。 — <em>Zhè běn shū li yǒu bù shǎo zhēn zhī zhuó jiàn, zhídé xì dú.</em><br>
+            “This book is full of genuine insight; it deserves a careful reading.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%87%AA%E5%BE%97%E5%85%B6%E4%B9%90/">自得其乐</a>
+            <span class="cy-py">zì dé qí lè</span>
+            <span class="cy-sec">§6.2</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> self get one’s joy</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To find one’s own pleasure; to be content and happy in one’s own way, without needing anyone else.</p>
+          <p class="cy-origin-line">Origin: From Tao Zongyi, Notes Written While Resting from the Plow (Yuan dynasty)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            退休以后，他种花钓鱼，自得其乐。 — <em>Tuìxiū yǐhòu, tā zhòng huā diào yú, zì dé qí lè.</em><br>
+            “After he retired he grew flowers and went fishing, perfectly happy in his own way.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E7%9B%B8%E6%BF%A1%E4%BB%A5%E6%B2%AB/">相濡以沫</a>
+            <span class="cy-py">xiāng rú yǐ mò</span>
+            <span class="cy-sec">§6.3</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> each-other moisten with spittle</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Wetting each other with spit: helping each other through hard times with what little you have. Modern Chinese uses it tenderly for devoted couples, while Zhuangzi contrasts it sharply with 相忘于江湖 (xiāng wàng yú jiānghú — forgetting each other in the rivers and lakes).</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 6</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他们结婚五十年，一直相濡以沫。 — <em>Tāmen jiéhūn wǔshí nián, yīzhí xiāng rú yǐ mò.</em><br>
+            “They’ve been married fifty years and have always stood by each other through thick and thin.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Ancient Names</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Hu Buxie</strong><span class="zh">狐不偕</span><br><span class="py">Hú Bùxié</span> — Legendary hermit listed among the ancient worthies who followed rigid duty to the point of death.</div>
+        <div class="cast-card crimson-bar"><strong>Wu Guang</strong><span class="zh">务光</span><br><span class="py">Wù Guāng</span> — Austere sage said to have refused a throne and drowned himself with a stone rather than take office.</div>
+        <div class="cast-card"><strong>Bo Yi &amp; Shu Qi</strong><span class="zh">伯夷 · 叔齐</span><br><span class="py">Bó Yí · Shū Qí</span> — Famous brothers who starved on Mount Shouyang rather than compromise their loyalty.</div>
+        <div class="cast-card crimson-bar"><strong>Jizi</strong><span class="zh">箕子</span><br><span class="py">Jīzǐ</span> — Royal advisor of the Shang court who feigned madness to survive a tyrant’s reign.</div>
+        <div class="cast-card"><strong>Xu Yu</strong><span class="zh">胥余</span><br><span class="py">Xū Yú</span> — Who he was is uncertain. Sima Biao, an early commentator, says Xu Yu was Jizi’s personal name; others think he was some other loyal minister who died for his advice.</div>
+        <div class="cast-card crimson-bar"><strong>Ji Tuo</strong><span class="zh">纪他</span><br><span class="py">Jì Tuō</span> — Ancient scholar cited beside Xu Yu for plunging into a river to avoid worldly entanglements.</div>
+        <div class="cast-card"><strong>Shentu Di</strong><span class="zh">申徒狄</span><br><span class="py">Shēntú Dí</span> — Upright critic of the Shang court who weighed himself down with stones rather than serve.</div>
+        <div class="cast-card crimson-bar"><strong>Yao &amp; Jie</strong><span class="zh">尧 · 桀</span><br><span class="py">Yáo · Jié</span> — Archetypal sage king and cruel tyrant; Zhuangzi says forgetting both beats praising one and condemning the other.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../../ch05/ep03/">&larr; Ch. 5 · Part 3</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep02/">Next: Ch. 6 · Part 2 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 6: Learning from the Great Ancestor · Part 1 of 4: The True Person of Old";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

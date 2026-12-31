@@ -40,7 +40,7 @@ const buyBtn = (id, cls = "btn solid") => {
   return b.live ? `<a class="${cls}" href="${esc(b.href)}" target="_blank" rel="noopener">${b.label}</a>`
                 : `<span class="${cls.replace("solid", "")} ghost" aria-disabled="true">${b.label}</span>`;
 };
-const WEBTOON = {"zz-1": {href: "/webtoons/zhuangzi/ch01/", note: "Chapter 1, free"}};
+const WEBTOON = {"zz-1": {href: "/webtoons/", note: "All 7 chapters, free"}};
 const webtoonBtn = id => { const w = WEBTOON[id]; return w ? `<a class="btn" href="${w.href}">Read it as a webtoon<small>${w.note}</small></a>` : ""; };
 const fullTitle = m => `${m.title}${m.vol ? ", " + m.vol : ""}`;
 

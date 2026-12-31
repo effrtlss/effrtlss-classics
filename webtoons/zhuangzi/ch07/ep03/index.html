@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. 应帝王 yìng dì wáng · Ruling Like a Mirror — Part 3: The Mirror and Hundun | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 7, Part 3 (Volume I Finale) of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 7.7–7.8 and 2 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch07-ep3-splash::before {
+  content: "应帝王";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+.narration-strip.gold { border-left-color: #b4832c; background: #fbf6eb; }
+
+.fb-bubble.bubble-sage { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-sage .spk { color: var(--teal); }
+.fb-bubble.bubble-swift { background: #fff4ef; border-color: var(--ink); }
+.fb-bubble.bubble-swift .spk { color: #b53d24; }
+.fb-bubble.bubble-sudden { background: #f1f5fa; border-color: var(--ink); }
+.fb-bubble.bubble-sudden .spk { color: #2b4e70; }
+.fb-bubble.bubble-hundun { background: #fcf9ef; border-color: var(--ink); }
+.fb-bubble.bubble-hundun .spk { color: #8c6a1f; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep3-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep3-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep3-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P3.2, P3.3, P3.5, P3.6, P3.7, P3.8) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep3-p02 { aspect-ratio: 2.15 / 1; }
+.zoom-ep3-p02 img { object-position: 63% 56%; transform: scale(1.95); }
+
+.zoom-ep3-p03 { aspect-ratio: 1 / 1; }
+.zoom-ep3-p03 img { object-position: 35% 47%; transform: scale(2.05); }
+
+.zoom-ep3-p05 { aspect-ratio: 2.15 / 1; }
+.zoom-ep3-p05 img { object-position: 52% 40%; transform: scale(1.9); }
+
+.zoom-ep3-p06 { aspect-ratio: 2.15 / 1; }
+.zoom-ep3-p06 img { object-position: 51% 67%; transform: scale(2.15); }
+
+.zoom-ep3-p07 { aspect-ratio: 1 / 1; }
+.zoom-ep3-p07 img { object-position: 50% 34%; transform: scale(1.95); }
+
+.zoom-ep3-p08 { aspect-ratio: 2.15 / 1; }
+.zoom-ep3-p08 img { object-position: 50% 56%; transform: scale(1.78); }
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch07-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch07-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch07-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch07-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch07-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch07-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Volume I Completion Callout */
+.vol1-finale-box {
+  margin-top: 1.25rem;
+  padding: 1.15rem 1.1rem;
+  background: #fbf6eb;
+  border: 2.5px solid var(--ink);
+  border-left: 6px solid #b4832c;
+  box-shadow: 5px 5px 0 rgba(26, 24, 22, 0.85);
+}
+.vol1-finale-box .kicker {
+  color: #8c6a1f;
+  margin-bottom: 0.35rem;
+}
+.vol1-finale-box h3 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin: 0 0 0.45rem;
+}
+.vol1-finale-box p {
+  margin: 0 0 0.5rem;
+  font-size: 0.94rem;
+  line-height: 1.52;
+  color: var(--ink);
+}
+.vol1-finale-box p:last-child { margin-bottom: 0; }
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-card.gold-bar { border-left-color: #b4832c; }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cy-note-box {
+  margin-top: 0.4rem;
+  padding: 0.45rem 0.65rem;
+  background: #f5ede0;
+  border-left: 3px solid var(--crimson);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card.gold-bar { border-left-color: #b4832c; }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.95rem;
+  padding: 0.22rem 0.6rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch07-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep02/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch07-ep3-splash">
+      <p class="kicker">Unpolished Jade · Chapter 7 · Part 3 of 3 · Volume I Finale</p>
+      <h1>Part 3 · The Mirror and Hundun</h1>
+      <p class="cover-sub">7. 应帝王 yìng dì wáng · Ruling Like a Mirror (§7.7–7.8)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 2 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P3.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · The Mirror and Hundun</span>
+        <span class="page-folio">P3.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P3_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="An ornate bronze dragon-rimmed mirror hovers above a tranquil celadon mountain river framed by gnarled pines and misty peaks, reflecting drifting golden clouds and trees without holding a ripple.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Grand Finale · Volume I: The Inner Chapters · §7.7–7.8</span>
+        <p class="ns-text">The Perfect Person uses his mind like a mirror. It doesn’t send anything off or welcome anything in. It responds, but it doesn’t store anything up. So he can handle all things, and nothing harms him.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §7.7 The Four Don'ts -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§7.7 · The Four Don’ts &amp; Roaming Without a Trace</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 2: P3.2 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-sage tail-left">
+              <span class="spk">Zhuangzi</span>Don’t be a stand-in for fame. Don’t be a storehouse of schemes. Don’t take on the burden of affairs. Don’t be the master of knowledge.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_02_Four_Donts_Sage.webp" width="1344" height="756" loading="eager" alt="A serene white-robed sage walks steadily down a stone mountain path with a wooden staff as faded banners, tied bamboo scroll bundles, and bronze official seals dissolve into drifting white mist behind him.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Four Things to Refuse · §7.7</span>
+            <p class="ns-text">Use up all that you received from heaven, but don’t show that you have gained anything.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3: Pure-CSS Zoom Close-Up #1 (P3.2) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p02">
+              <img src="panels/P3_02_Four_Donts_Sage.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of tied bamboo scrolls, imperial bronze seals, and fluttering banners dissolving into mountain mist.">
+              <span class="panel-badge">Close-Up · Beat 3 · P3.2</span>
+            </div>
+            <div class="ch07-inset-cap">Fame, Schemes, Seals · Turning to Mist</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §7.7 The Mirror — 明镜高悬 -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§7.7 · 明镜高悬 · Using the Mind Like a Mirror</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 4 (P3.3) + Beat 5 (Pure-CSS Zoom Close-Up #2: P3.3) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-sage tail-right">
+                <span class="spk">Zhuangzi</span>It doesn’t send anything off or welcome anything in. It responds, but it doesn’t store anything up.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep3-left">
+              <img src="panels/P3_03_Bronze_Mirror_Cranes.webp" width="1152" height="864" loading="eager" alt="A round bronze mirror resting on a carved wooden stand beside an open timber lattice window cleanly reflects two white cranes soaring through golden clouds.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">The Perfect Person’s Mind · §7.7 · 明镜高悬</span>
+              <p class="ns-text">So he can handle all things, and nothing harms him.</p>
+            </div>
+          </div>
+          <div class="ch07-inset-wrap">
+            <div class="ch07-inset-card">
+              <div class="zoom-cut zoom-ep3-p03">
+                <img src="panels/P3_03_Bronze_Mirror_Cranes.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of two white cranes reflected crisply in the polished bronze mirror face.">
+              </div>
+              <div class="ch07-inset-cap">Close-Up · Beat 5 · Reflected, Never Kept</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 6: P3.4 (2.35:1 Widescreen Panoramic Strip) -->
+        <div class="panel-card">
+          <div class="panel-frame wide-235">
+            <img src="panels/P3_04_Still_Lake_Mirror_Strip.webp" width="1493" height="640" loading="lazy" alt="A sweeping widescreen woodblock panorama of a glassy mountain lake mirroring twisted shore pines and misty crags in total stillness.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">明镜高悬 · Clear Because It Holds Nothing</span>
+            <p class="ns-text">Just be empty, that’s all.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §7.8 Swift, Sudden, and Hundun -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§7.8 · The Emperors of the Southern &amp; Northern Seas</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 7: P3.5 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_05_Swift_Sudden_Hundun_Tea.webp" width="1344" height="756" loading="lazy" alt="Swift in crimson-gold robes and Sudden in deep slate-blue robes bow respectfully on either side of a low wooden table while Hundun, clad in white-and-gold robes with a radiant featureless orb for a head, pours steaming tea beneath pine trees and swirling clouds.">
+          </div>
+          <div class="narration-strip gold">
+            <span class="ns-kicker">A Meeting in the Center · §7.8</span>
+            <p class="ns-text">The god of the Southern Sea was Swift, the god of the Northern Sea was Sudden, and the god of the Center was Hundun. Swift and Sudden often met in Hundun’s land, and Hundun treated them very well.</p>
+          </div>
+        </div>
+
+        <!-- Beat 8: Pure-CSS Zoom Close-Up #3 (P3.5) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p05">
+              <img src="panels/P3_05_Swift_Sudden_Hundun_Tea.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Hundun's glowing featureless orb surrounded by swirling clouds while gently pouring hot tea.">
+              <span class="panel-badge">Close-Up · Beat 8 · P3.5</span>
+            </div>
+            <div class="ch07-inset-cap">Whole Without a Face · §7.8</div>
+          </div>
+        </div>
+
+        <!-- Beat 9: P3.6 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-swift tail-left">
+              <span class="spk">Swift</span>All people have seven openings, for seeing, hearing, eating and breathing, but he alone has none.
+            </div>
+            <div class="fb-bubble bubble-sudden tail-right">
+              <span class="spk">Sudden</span>Let’s try boring some for him.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep3-right">
+            <img src="panels/P3_06_Swift_Sudden_Plotting.webp" width="1152" height="864" loading="lazy" alt="Swift in crimson-gold robes holds up a slender jade chisel while Sudden in blue-slate dragon robes grips a wooden mallet, leaning close together with earnest, scheming expressions beneath windblown pines.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Fatal Kindness · §7.8</span>
+            <p class="ns-text">Swift and Sudden talked about how they could repay his kindness.</p>
+          </div>
+        </div>
+
+        <!-- Beat 10: Pure-CSS Zoom Close-Up #4 (P3.6) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p06">
+              <img src="panels/P3_06_Swift_Sudden_Plotting.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Swift's fingers holding the green jade chisel and Sudden's hand gripping the wooden mallet.">
+              <span class="panel-badge">Close-Up · Beat 10 · P3.6</span>
+            </div>
+            <div class="ch07-inset-cap">A Jade Chisel &amp; a Wooden Mallet · §7.8</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §7.8 Carving the Seven Openings -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§7.8 · 七窍生烟 · One Opening Every Day</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 11: P3.7 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">CARVE!</div>
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame diag-frame diag-ep3-impact">
+            <img src="panels/P3_07_Carving_Seven_Openings.webp" width="1344" height="756" loading="lazy" alt="Hundun sits serenely cross-legged atop a cloud-rimmed lotus pedestal on a mountain cliff while Swift and Sudden stand on either side holding fine chisels, carving small openings into his radiant featureless head as golden vapor streams outward.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Seven Days · §7.8 · 七窍生烟</span>
+            <p class="ns-text">Every day they bored one hole…</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: Pure-CSS Zoom Close-Up #5 (P3.7) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card">
+            <div class="zoom-cut zoom-ep3-p07">
+              <img src="panels/P3_07_Carving_Seven_Openings.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of luminous white-gold qi curling outward from small carved openings in Hundun's glowing orb.">
+              <span class="panel-badge">Close-Up · Beat 12 · P3.7</span>
+            </div>
+            <div class="ch07-inset-cap">日凿一窍 · One Opening a Day</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §7.8 The Seventh Day & Volume I Finale -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§7.8 · The Seventh Day &amp; Volume I Finale</span>
+        <span class="page-folio">Page 5 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 13: P3.8 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_08_Seventh_Day_Empty_Robes.webp" width="1152" height="864" loading="lazy" alt="Inside an open timber pavilion, empty white-and-gold robes lie folded across a low wooden bed while a luminous golden cloud drifts upward through the rafters; Swift and Sudden kneel stricken on either side beside their dropped awl, chisels, and hammer.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">On the Seventh Day · §7.8</span>
+            <p class="ns-text">…and on the seventh day Hundun died.</p>
+          </div>
+        </div>
+
+        <!-- Beat 14: Pure-CSS Zoom Close-Up #6 (P3.8) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p08">
+              <img src="panels/P3_08_Seventh_Day_Empty_Robes.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the empty white-and-gold robes on the wooden bed with translucent mist rising from the collar.">
+              <span class="panel-badge">Close-Up · Beat 14 · P3.8</span>
+            </div>
+            <div class="ch07-inset-cap">七日而浑沌死 · Empty Robes, Rising Mist</div>
+          </div>
+        </div>
+
+        <!-- Beat 15: P3.9 (2.35:1 Widescreen Panoramic Strip) -->
+        <div class="panel-card">
+          <div class="panel-frame wide-235">
+            <img src="panels/P3_09_Mist_Dispersing_Sea_Strip.webp" width="1493" height="640" loading="lazy" alt="A sweeping widescreen woodblock seascape of soft white mist ribbons drifting away over deep slate-blue waves toward misty distant hills.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Beyond the Seven Chapters</span>
+            <p class="ns-text">“Whoever acts on it ruins it.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 16: P3.10 UNCLUTTERED VOLUME I FINALE SPLASH -->
+        <div class="panel-card panel-splash">
+          <div class="panel-frame">
+            <img src="panels/P3_10_Volume1_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="At golden dawn above a sweeping river valley flanked by pine-clad mountain peaks, a bronze mirror rests quietly on a mossy cliff ledge reflecting the brightening morning sky.">
+          </div>
+        </div>
+        <div class="narration-strip gold">
+          <span class="ns-kicker">End of Chapter 7 · Volume I: The Inner Chapters Complete</span>
+          <p class="ns-text">Embody to the full what has no end, and wander where there is no trace.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §7.7–7.8 · Volume I Finale</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, cast notes, and both four-character idioms from Chapter 7, Part 3: The Mirror and Hundun.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§7.7–7.8)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§7.7 · The Four Don’ts &amp; Roaming Without a Trace</div>
+          <p class="zh-line">无为名尸，无为谋府；无为事任，无为知主。体尽无穷，而游无朕；尽其所受乎天，而无见得，亦虚而已。</p>
+          <p class="py-line">Wú wéi míng shī, wú wéi móu fǔ; wú wéi shì rèn, wú wéi zhī zhǔ. Tǐ jìn wúqióng, ér yóu wú zhèn; jìn qí suǒ shòu hū tiān, ér wú jiàn dé, yì xū éryǐ.</p>
+          <p class="en-line">“Don’t be a stand-in for fame. Don’t be a storehouse of schemes. Don’t take on the burden of affairs. Don’t be the master of knowledge. Embody to the full what has no end, and wander where there is no trace. Use up all that you received from heaven, but don’t show that you have gained anything. Just be empty, that’s all.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§7.7 · The Mirror</div>
+          <p class="zh-line">至人之用心若镜，不将不迎，应而不藏，故能胜物而不伤。</p>
+          <p class="py-line">Zhìrén zhī yòng xīn ruò jìng, bù jiāng bù yíng, yìng ér bù cáng, gù néng shèng wù ér bù shāng.</p>
+          <p class="en-line">“The Perfect Person uses his mind like a mirror. It doesn’t send anything off or welcome anything in. It responds, but it doesn’t store anything up. So he can handle all things, and nothing harms him.”</p>
+        </div>
+        <div class="ap-card gold-bar">
+          <div class="ap-sec">§7.8 · The Death of Hundun</div>
+          <p class="zh-line">人皆有七窍以视听食息，此独无有，尝试凿之。日凿一窍，七日而浑沌死。</p>
+          <p class="py-line">Rén jiē yǒu qī qiào yǐ shì tīng shí xī, cǐ dú wú yǒu, chángshì záo zhī. Rì záo yí qiào, qī rì ér húndùn sǐ.</p>
+          <p class="en-line">“All people have seven openings, for seeing, hearing, eating and breathing,” they said, “but he alone has none. Let’s try boring some for him.” Every day they bored one hole, and on the seventh day Hundun died.</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (2)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%98%8E%E9%95%9C%E9%AB%98%E6%82%AC/">明镜高悬</a>
+            <span class="cy-py">míng jìng gāo xuán</span>
+            <span class="cy-sec">§7.7</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> bright mirror high hang</p>
+          <p class="cy-mean"><strong>Meaning:</strong> A bright mirror hung high: a judge or official who sees everything clearly and decides fairly.</p>
+          <p class="cy-origin-line">Origin: From the Miscellaneous Records of the Western Capital (compiled by the 6th century)</p>
+          <div class="cy-note-box">
+            <strong>Story Link:</strong> From that legend comes 明镜高悬, “a bright mirror hung high.” For centuries the words were carved on plaques above the judge’s bench in Chinese courtrooms. Zhuangzi’s mirror is fair for a deeper reason: it holds on to nothing.
+          </div>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            百姓都盼着有一位明镜高悬的清官。 — <em>Bǎixìng dōu pàn zhe yǒu yí wèi míng jìng gāo xuán de qīngguān.</em><br>
+            “The common people all longed for an honest official who would see clearly and judge fairly.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E4%B8%83%E7%AA%8D%E7%94%9F%E7%83%9F/">七窍生烟</a>
+            <span class="cy-py">qī qiào shēng yān</span>
+            <span class="cy-sec">§7.8</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> seven holes produce smoke</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Smoke pouring from all seven openings: to be furious, beside oneself with rage.</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage, built on the 七窍 of Zhuangzi, chapter 7</p>
+          <div class="cy-note-box">
+            <strong>Story Link:</strong> The seven openings that killed Hundun became a stock phrase for the face and senses, and later for the whole person. This idiom, from later fiction, pictures someone so enraged that smoke billows from every one of them. Its cousin 七窍玲珑, “seven openings bright and clear,” describes a quick, clever mind. Hundun, with no openings at all, could never lose his temper.
+          </div>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他听到这个消息，气得七窍生烟。 — <em>Tā tīngdào zhège xiāoxi, qì de qī qiào shēng yān.</em><br>
+            “When he heard the news, he was so angry that smoke practically came out of his ears.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Places in Part 3</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Swift</strong><span class="zh">儵</span><br><span class="py">Shū</span> — God of the Southern Sea, warm and eager to act, who helps bore seven openings into Hundun out of misguided gratitude.</div>
+        <div class="cast-card crimson-bar"><strong>Sudden</strong><span class="zh">忽</span><br><span class="py">Hū</span> — God of the Northern Sea, Swift’s hurried companion who joins him in carving the uncarved center.</div>
+        <div class="cast-card gold-bar"><strong>Hundun</strong><span class="zh">浑沌</span><br><span class="py">Húndùn</span> — God of the Center, radiant and featureless primal wholeness, who welcomes his guests graciously until kindness undoes him.</div>
+        <div class="cast-card"><strong>Perfect Person</strong><span class="zh">至人</span><br><span class="py">Zhìrén</span> — Zhuangzi’s ideal ruler and sage whose mind stays open, responsive, and unburdened like a clear bronze mirror.</div>
+      </div>
+
+      <div class="vol1-finale-box">
+        <p class="kicker">Series Milestone · Volume I Complete</p>
+        <h3>All Seven Inner Chapters — Complete</h3>
+        <p>With <strong>Chapter 7, Part 3: The Mirror and Hundun</strong>, the complete first volume of <em>Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters</em> is finished in the Effrtlss Webtoon Universe — spanning <strong>Chapters 1–7</strong> from <em>Free and Unfettered Roaming</em> to <em>Ruling Like a Mirror</em>.</p>
+        <p>Thank you for reading along on warm cotton paper and sumi ink. Every chapter remains free to revisit in the Series Hub — and every full annotated edition waits at <strong>effrtlss.one</strong>.</p>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep02/">&larr; Ch. 7 · Part 2</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill" href="../../ch01/">Start again: Ch. 1</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe · Volume I: The Inner Chapters</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 7: Ruling Like a Mirror · Part 3 of 3: The Mirror and Hundun";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

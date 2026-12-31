@@ -174,3 +174,12 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Quiz finish: a check mark that draws itself, a soft two-note chime (the same as Korean's), the score, any seal earned, "N of 20 stories read" with a bar, and buttons for the next story or the next reading mode.
 - Library: a progress line with a bar ("N of 20 stories read") and a ✓ Read mark on finished stories.
 
+## 2026-12-31: The whole of Zhuangzi Vol. I as a webtoon
+
+- Joel: the full Vol. I webtoon is finished (art by his artist, Gemini Agent; 17 deploy zips in Drive, "Zhuangzi Vol 1 - Webtoon Deploy ZIPs (Ch 01-07)"). All seven chapters now read in book order at `/webtoons/`: chapters 1–3 as single pages, chapters 4–7 in parts (3, 3, 4 and 3).
+- Chapter 1 stays the version Joel approved on Dec 29 (the new zip's chapter 1 was the earlier draft).
+- Every speech bubble, caption and appendix quote in chapters 2–7 was set to the wording of the Vol. I translation and its names (lines with no counterpart in the book were removed). Panel codes, production notes and tech labels hidden or removed.
+- Each page: Previous / All chapters / Next links at top and bottom, a "Pick up where you left off" button when you come back to a page, and the hub's "Continue where you left off" link (kept only in the visitor's browser). Chengyu in the notes link to Explore Chengyu where a page exists.
+- Phones: text size adjustment is off on the webtoon pages too, so iOS no longer enlarges the header and bubbles.
+- Reading room: Unpolished Jade Vol. I's "Read it as a webtoon" button now opens the series (all 7 chapters). Sitemap lists every part.
+

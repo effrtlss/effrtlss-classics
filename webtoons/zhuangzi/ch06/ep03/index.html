@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. 大宗师 dà zōng shī · Learning from the Great Ancestor — Part 3: Friends Beyond the Bounds | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 6, Part 3 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 6.6–6.8 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch06-ep3-splash::before {
+  content: "大宗师";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-sage { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-sage .spk { color: var(--teal); }
+.fb-bubble.bubble-ziyu { background: #f2f8f4; border-color: var(--ink); }
+.fb-bubble.bubble-ziyu .spk { color: #2b5d47; }
+.fb-bubble.bubble-zili { background: #f3f5fa; border-color: var(--ink); }
+.fb-bubble.bubble-zili .spk { color: #2f4b6e; }
+.fb-bubble.bubble-confucius { background: #fff5f2; border-color: var(--ink); }
+.fb-bubble.bubble-confucius .spk { color: var(--crimson); }
+.fb-bubble.bubble-zigong { background: #f6f2eb; border-color: var(--ink); }
+.fb-bubble.bubble-zigong .spk { color: #5c4b39; }
+.fb-bubble.bubble-yanhui { background: #fbf8ef; border-color: var(--ink); }
+.fb-bubble.bubble-yanhui .spk { color: #7a5c29; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep3-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep3-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep3-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P3.2, P3.4, P3.5, P3.6, P3.8, P3.9) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep3-p02 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep3-p02 img {
+  object-position: 56% 52%;
+  transform: scale(1.95);
+}
+.zoom-ep3-p04 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p04 img {
+  object-position: 70% 38%;
+  transform: scale(2.05);
+}
+.zoom-ep3-p05 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p05 img {
+  object-position: 82% 45%;
+  transform: scale(2.15);
+}
+.zoom-ep3-p06 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p06 img {
+  object-position: 84% 38%;
+  transform: scale(2.2);
+}
+.zoom-ep3-p08 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p08 img {
+  object-position: 58% 58%;
+  transform: scale(2.05);
+}
+.zoom-ep3-p09 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep3-p09 img {
+  object-position: 52% 36%;
+  transform: scale(2.1);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch06-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch06-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch06-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch06-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch06-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch06-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch06-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep02/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep04/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch06-ep3-splash">
+      <p class="kicker">Unpolished Jade · Chapter 6 · Part 3 of 4</p>
+      <h1>Part 3 · Friends Beyond the Bounds</h1>
+      <p class="cover-sub">6. 大宗师 dà zōng shī · Learning from the Great Ancestor (§6.6–6.8)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 3 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P3.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · The Four Friends</span>
+        <span class="page-folio">P3.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P3_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="The four aging friends Zisi, Ziyu, Zili, and Zilai stand arm in arm smiling beneath gnarled pines and bamboo as pale jade mist curls across distant mountain peaks.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 6 Continues · §6.6–6.8</span>
+        <p class="ns-text">Zisi, Ziyu, Zili and Zilai were talking together. “Who can take nothingness as his head, life as his spine and death as his rump?”</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §6.6 The Four Friends & Ziyu's Illness -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§6.6 · Smiling With No Resistance</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 2: P3.2 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">HA! HA!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-sage tail-left">
+              <span class="spk">The Four Friends</span>Who knows that death and life, staying and passing away, are all one body? We’ll be friends with him.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_02_Four_Friends_Courtyard.webp" width="1344" height="756" loading="eager" alt="Zisi, Ziyu, Zili, and Zilai sit laughing around a stone tea table beneath an ancient twisted pine with misty mountain peaks towering behind them.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">莫逆之交 · No Disagreement in the Heart</span>
+            <p class="ns-text">The four of them looked at each other and laughed. There was no disagreement in their hearts, and so they became friends.</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P3.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P3.2) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-ziyu tail-right">
+                <span class="spk">Ziyu</span>How great the Maker of Things is! Look how it’s twisting me all up!
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep3-left">
+              <img src="panels/P3_03_Ziyu_Well_Reflection.webp" width="832" height="1248" loading="eager" alt="Bent and frail in a patched green robe, Ziyu leans gently over a moss-covered stone well framed by bamboo, smiling down at his reflection in the rippling water.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">Ziyu at the Well · §6.6</span>
+              <p class="ns-text">Suddenly Ziyu fell ill, and Zisi went to see how he was. He hobbled over to a well, looked at his reflection and said, “Ah! The Maker of Things is twisting me all up again!”</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card">
+              <div class="zoom-cut zoom-ep3-p02">
+                <img src="panels/P3_02_Four_Friends_Courtyard.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Ziyu and Zili laughing across the steaming teapot in the mountain courtyard.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 4 · 莫逆之交</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: P3.4 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-ziyu tail-right">
+              <span class="spk">Ziyu</span>Suppose it gradually turns my left arm into a rooster: then I’ll use it to call out the hours of the night.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_04_Ziyu_Window_Transformations.webp" width="1152" height="864" loading="lazy" alt="Seated on a woven mat inside a simple wooden room, Ziyu raises his open palm toward an open lattice window where a white crane, a bow, and a spinning wooden wheel drift across twilight clouds.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Calm Wonder at Transformation</span>
+            <p class="ns-text">“Do you hate it?” asked Zisi. “No, why should I hate it? Suppose it gradually turns my rump into wheels and my spirit into a horse: then I’ll ride on it. I’ll never need another carriage!”</p>
+          </div>
+        </div>
+
+        <!-- Beat 6: Pure-CSS Zoom Close-Up #2 (P3.4) -->
+        <div class="ch06-inset-wrap left">
+          <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p04">
+              <img src="panels/P3_04_Ziyu_Window_Transformations.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the white crane, arched bow, and carriage wheel drifting through soft cloudlight outside Ziyu's window.">
+              <span class="panel-badge">Close-Up · Beat 6 · P3.4</span>
+            </div>
+            <div class="ch06-inset-cap">Everything Borrowed, Everything Passing</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §6.6 Zilai's Deathbed -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§6.6 · Hushing the Family</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 7: P3.5 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">HUSH!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zili tail-left">
+              <span class="spk">Zili</span>Shoo! Get away! Don’t disturb the change!
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep3-right">
+            <img src="panels/P3_05_Zilai_Deathbed_Zili_Doorway.webp" width="1344" height="756" loading="lazy" alt="Inside a dim lamp-lit room, Zilai lies peacefully dying on a straw mat surrounded by his weeping wife and children while Zili leans against the open doorway raising a calm hand to hush them.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Zilai’s Final Night · §6.6</span>
+            <p class="ns-text">Suddenly Zilai fell ill. He was gasping, close to death, and his wife and children stood around him in a circle, weeping. Zili came to see him. Then he leaned against the doorway and talked with him.</p>
+          </div>
+        </div>
+
+        <!-- Beat 8: Pure-CSS Zoom Close-Up #3 (P3.5) -->
+        <div class="ch06-inset-wrap">
+          <div class="ch06-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p05">
+              <img src="panels/P3_05_Zilai_Deathbed_Zili_Doorway.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Zili leaning peacefully in the doorway against night mist with one hand lifted in a quiet hush.">
+              <span class="panel-badge">Close-Up · Beat 8 · P3.5</span>
+            </div>
+            <div class="ch06-inset-cap">“Will It Make You a Rat’s Liver? Will It Make You a Bug’s Leg?”</div>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center pause-crimson">
+          “Yin and yang are more to a person than father and mother.<br>
+          If they bring me close to death and I refuse to obey, I am the one being defiant; what fault is it of theirs?”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--teal);font-style:normal;">唯命是从 · 大冶铸金</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §6.7 Singing Beside the Corpse & Fish in the Rivers -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§6.7 · Singing Beside the Corpse</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 9: P3.6 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">SHOCK!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zigong tail-left">
+              <span class="spk">Zigong</span>May I ask whether it is proper to sing beside a corpse?
+            </div>
+            <div class="fb-bubble bubble-sage tail-right">
+              <span class="spk">Meng Zifan &amp; Ziqin Zhang</span>Hey, Sang Hu! Hey, Sang Hu! You’ve already gone back to what’s real, but we’re still human, ah!
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_06_Zisang_Hu_Funeral_Song.webp" width="1344" height="756" loading="lazy" alt="Inside a wooden hut beside Zisang Hu's shrouded body, Meng Zifan and Ziqin Zhang sit laughing and strumming a qin zither as Zigong freezes in stunned shock at the bright doorway.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Zisang Hu’s Funeral · §6.7</span>
+            <p class="ns-text">After a quiet while Zisang Hu died. Before he was buried, Confucius heard of it and sent Zigong to help with the funeral. Zigong found one friend making up a song and the other playing the zither, and they sang together.</p>
+          </div>
+        </div>
+
+        <!-- Beat 10: Pure-CSS Zoom Close-Up #4 (P3.6) -->
+        <div class="ch06-inset-wrap">
+          <div class="ch06-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p06">
+              <img src="panels/P3_06_Zisang_Hu_Funeral_Song.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Zigong frozen in the open doorway, hands raised in astonishment against misty bamboo hills.">
+              <span class="panel-badge">Close-Up · Beat 10 · P3.6</span>
+            </div>
+            <div class="ch06-inset-cap">Caught Between Ritual and Freedom</div>
+          </div>
+        </div>
+
+        <!-- Beat 11: P3.7 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zigong tail-right">
+              <span class="spk">Zigong</span>What kind of men are they? They don’t cultivate proper conduct at all, and they treat their bodies as if they were outside them.
+            </div>
+            <div class="fb-bubble bubble-confucius tail-left">
+              <span class="spk">Confucius</span>They are men who roam beyond the bounds; I am a man who roams within them.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep3-impact">
+            <img src="panels/P3_07_Confucius_Zigong_Veranda.webp" width="1152" height="864" loading="lazy" alt="On an open wooden veranda overlooking sunlit pine mountains, Confucius in crimson robes gestures calmly while kneeling Zigong listens earnestly with clasped hands.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">附赘悬疣 · Outside vs. Within the Bounds</span>
+            <p class="ns-text">“They have become companions of the Maker of Things and wander in the one breath of heaven and earth. To them life is a tumor or a dangling wart, and death is the bursting of a pimple or the draining of a boil.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: P3.8 Widescreen 2.35:1 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">GLIDE</div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P3_08_Fish_Forget_Rivers_Lakes.webp" width="1493" height="640" loading="lazy" alt="Wide panoramic woodblock illustration of graceful fish swimming freely through swirling teal river currents lined with reeds and lotus pads.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">相忘于江湖 · Forgetting Each Other in the Waters</span>
+            <p class="ns-text">“Fish thrive together in water; people thrive together in the Way. So it is said: fish forget each other in the rivers and lakes, and people forget each other in the arts of the Way.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 13: Pure-CSS Zoom Close-Up #5 (P3.8) -->
+        <div class="ch06-inset-wrap left">
+          <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p08">
+              <img src="panels/P3_08_Fish_Forget_Rivers_Lakes.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of silver fish turning effortlessly through swirling emerald river currents.">
+              <span class="panel-badge">Close-Up · Beat 13 · P3.8</span>
+            </div>
+            <div class="ch06-inset-cap">Wide Water, No Clinging</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §6.8 Mengsun Cai Mourns His Mother -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§6.8 · Mourning Without Tears</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 14: P3.9 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-yanhui tail-right">
+              <span class="spk">Yan Hui</span>When Mengsun Cai’s mother died, he wailed without shedding tears, felt no grief in his heart, and was not sad through the time of mourning.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_09_Mengsun_Cai_Mourning.webp" width="1152" height="864" loading="lazy" alt="In the courtyard of a Lu ancestral hall filled with weeping mourners in white headbands, Mengsun Cai stands serenely before a bronze incense burner with curling smoke swirling around him.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Mengsun Cai in Lu · §6.8</span>
+            <p class="ns-text">Confucius said, “Mengsun did it perfectly; he has gone beyond knowledge. Mengsun doesn’t know why he lives or why he dies. He has changed into whatever thing he has become, and waits for the changes he can’t yet know, that’s all.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P3.9) -->
+        <div class="ch06-inset-wrap">
+          <div class="ch06-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep3-p09">
+              <img src="panels/P3_09_Mengsun_Cai_Mourning.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Mengsun Cai's calm, composed face standing peacefully amid drifting incense smoke.">
+              <span class="panel-badge">Close-Up · Beat 15 · P3.9</span>
+            </div>
+            <div class="ch06-inset-cap">Changing Houses Without Fear</div>
+          </div>
+        </div>
+
+        <!-- Sparse Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center">
+          “Maybe you and I are the ones who are dreaming<br>
+          and haven’t yet begun to wake up!”<br>
+          <span style="font-size:0.86rem;letter-spacing:0.06em;color:var(--crimson);font-style:normal;">如梦初醒 · 方且梦也</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: UNCLUTTERED DAWN WALK FINALE SPLASH P3.10 -->
+    <section class="comic-page" id="p5" aria-label="Part 3 Finale Splash">
+      <div class="page-head">
+        <span class="page-sec">Finale Plate · Walking Into Morning</span>
+        <span class="page-folio">P3.10</span>
+      </div>
+
+      <!-- Beat 16: Uncluttered Finale Splash P3.10 -->
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P3_10_Dawn_Walk_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="Confucius and young Yan Hui walk peacefully side by side along a stone path lined with weeping willows beside a misty river glowing under soft golden dawn light.">
+        </div>
+      </div>
+
+      <div class="narration-strip jade" style="margin-top: 1.05rem;">
+        <span class="ns-kicker">Just Waking From a Dream · 如梦初醒</span>
+        <p class="ns-text">“You dream you’re a bird and soar up to the sky; you dream you’re a fish and dive into the depths. I don’t even know whether the person saying these words now is awake or dreaming.”</p>
+      </div>
+
+      <div class="end-banner" style="margin-top: 1.15rem;">
+        <span class="end-stamp">End of Part 3 · Continued in Part 4</span>
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §6.6–6.8</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, cast notes, and all three four-character idioms from Chapter 6, Part 3: Friends Beyond the Bounds.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§6.6–6.8)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§6.6 · The Four Friends</div>
+          <p class="zh-line">四人相视而笑，莫逆于心，遂相与为友。</p>
+          <p class="py-line">Sì rén xiāng shì ér xiào, mò nì yú xīn, suì xiāng yǔ wéi yǒu.</p>
+          <p class="en-line">“The four of them looked at each other and laughed. There was no disagreement in their hearts, and so they became friends.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§6.7 · Wandering Outside the Bounds &amp; Fish in the Waters</div>
+          <p class="zh-line">彼游方之外者也，而丘游方之内者也……鱼相忘乎江湖，人相忘乎道术。</p>
+          <p class="py-line">Bǐ yóu fāng zhī wài zhě yě, ér Qiū yóu fāng zhī nèi zhě yě… Yú xiāng wàng hū jiānghú, rén xiāng wàng hū dàoshù.</p>
+          <p class="en-line">“They are men who roam beyond the bounds; I am a man who roams within them… fish forget each other in the rivers and lakes, and people forget each other in the arts of the Way.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§6.8 · Dreaming and Waking</div>
+          <p class="zh-line">且汝梦为鸟而厉乎天，梦为鱼而没于渊。不识今之言者，其觉者乎？其梦者乎？</p>
+          <p class="py-line">Qiě rǔ mèng wéi niǎo ér lì hū tiān, mèng wéi yú ér mò yú yuān. Bù shí jīn zhī yán zhě, qí jué zhě hū? Qí mèng zhě hū?</p>
+          <p class="en-line">“You dream you’re a bird and soar up to the sky; you dream you’re a fish and dive into the depths. I don’t even know whether the person saying these words now is awake or dreaming.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (3)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%8E%AB%E9%80%86%E4%B9%8B%E4%BA%A4/">莫逆之交</a>
+            <span class="cy-py">mò nì zhī jiāo</span>
+            <span class="cy-sec">§6.6</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> none resist [’s] friendship</p>
+          <p class="cy-mean"><strong>Meaning:</strong> A friendship with no disagreement in the heart: a perfect understanding between close friends.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapter 6</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他俩从小一起长大，是莫逆之交。 — <em>Tā liǎ cóngxiǎo yīqǐ zhǎngdà, shì mò nì zhī jiāo.</em><br>
+            “The two of them grew up together and are the closest of friends.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E9%99%84%E8%B5%98%E6%82%AC%E7%96%A3/">附赘悬疣</a>
+            <span class="cy-py">fù zhuì xuán yóu</span>
+            <span class="cy-sec">§6.7</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> attached lump hanging wart</p>
+          <p class="cy-mean"><strong>Meaning:</strong> A growth stuck on and a wart hanging off: something superfluous and useless.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapters 6 and 8</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            这篇文章的最后两段是附赘悬疣，应该删掉。 — <em>Zhè piān wénzhāng de zuìhòu liǎng duàn shì fù zhuì xuán yóu, yīnggāi shān diào.</em><br>
+            “The last two paragraphs of this essay are dead weight; they should be cut.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%A6%82%E6%A2%A6%E5%88%9D%E9%86%92/">如梦初醒</a>
+            <span class="cy-py">rú mèng chū xǐng</span>
+            <span class="cy-sec">§6.8</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> as-if dream just wake</p>
+          <p class="cy-mean"><strong>Meaning:</strong> As if just waking from a dream: suddenly coming to see the truth of a situation.</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage (echoing Zhuangzi, chapters 2 &amp; 6)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            听了老师的解释，他如梦初醒。 — <em>Tīngle lǎoshī de jiěshì, tā rú mèng chū xǐng.</em><br>
+            “After the teacher’s explanation, it was as if he had suddenly woken up.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Places in Part 3</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Zisi</strong><span class="zh">子祀</span><br><span class="py">Zǐsì</span> — One of the four friends who visits Ziyu at the well during his illness.</div>
+        <div class="cast-card crimson-bar"><strong>Ziyu</strong><span class="zh">子舆</span><br><span class="py">Zǐyú</span> — Friend who marvels calmly as illness twists his body into new shapes.</div>
+        <div class="cast-card"><strong>Zili</strong><span class="zh">子犁</span><br><span class="py">Zǐlí</span> — Friend who stands in the doorway hushing Zilai’s weeping family.</div>
+        <div class="cast-card crimson-bar"><strong>Zilai</strong><span class="zh">子来</span><br><span class="py">Zǐlái</span> — Dying friend who trusts yin and yang like obediently obeying parents.</div>
+        <div class="cast-card"><strong>Zisang Hu</strong><span class="zh">子桑户</span><br><span class="py">Zǐsāng Hù</span> — Deceased friend whose companions sing cheerfully beside his corpse.</div>
+        <div class="cast-card crimson-bar"><strong>Meng Zifan &amp; Ziqin Zhang</strong><span class="zh">孟子反 · 子琴张</span><br><span class="py">Mèng Zǐfǎn · Zǐqín Zhāng</span> — Two friends who weave frames and play the <em>qin</em> at Zisang Hu’s funeral.</div>
+        <div class="cast-card"><strong>Zigong</strong><span class="zh">子贡</span><br><span class="py">Zǐgòng</span> — Confucius’s disciple, shocked by the joyful singing until Confucius explains wandering outside the bounds.</div>
+        <div class="cast-card crimson-bar"><strong>Mengsun Cai &amp; Lu</strong><span class="zh">孟孙才 · 鲁</span><br><span class="py">Mèngsūn Cái · Lǔ</span> — Mourner in the state of Lu praised for wailing without tears or inner turmoil.</div>
+        <div class="cast-card"><strong>Confucius</strong><span class="zh">孔子</span><br><span class="py">Kǒngzǐ</span> — Speaks of fish forgetting each other in rivers and lakes and asks who is truly awake.</div>
+        <div class="cast-card crimson-bar"><strong>Yan Hui</strong><span class="zh">颜回</span><br><span class="py">Yán Huí</span> — Confucius’s devoted student who asks how Mengsun Cai can mourn so calmly.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep02/">&larr; Ch. 6 · Part 2</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep04/">Next: Ch. 6 · Part 4 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 6: Learning from the Great Ancestor · Part 3 of 4: Friends Beyond the Bounds";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../ewu.css?v=2">
+  <link rel="stylesheet" href="../../ewu.css?v=3">
 </head>
 <body>
 
@@ -24,6 +24,7 @@
       <a href="#page4">P4</a>
       <a href="#page5">P5</a>
       <a href="#page6">P6</a>
+      <a href="../ch02/">Next &rarr;</a>
     </nav>
   </header>
 
@@ -416,9 +417,9 @@
     </section>
 
 <footer class="book-footer">
-      <nav class="chapter-nav" aria-label="Chapter navigation">
-        <a class="nav-pill" href="../../">&larr; All Webtoons</a>
-        <span class="nav-pill disabled" aria-disabled="true">Ch. 2 Coming Soon &rarr;</span>
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../../">All chapters</a>
+        <a class="nav-pill next" href="../ch02/">Next: Ch. 2 &rarr;</a>
       </nav>
       <p class="kicker">Next Chapter · 2. 齐物论 (Qí wù lùn) · The Equality of Things</p>
       <h2>Keep Wandering</h2>
@@ -432,5 +433,26 @@
 
   </main>
 
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 1: Free and Unfettered Roaming";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
 </body>
 </html>

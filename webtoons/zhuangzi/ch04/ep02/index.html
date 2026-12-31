@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. 人间世 · In the World of People — Part 2: Serving the Tiger | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 4, Part 2 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 18 woodblock-meets-Xianxia webtoon plates covering sections 4.4–4.6 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch04-ep2-splash::before {
+  content: "人间世";
+  font-size: clamp(5.2rem, 21vw, 8.8rem);
+}
+.narration-strip.crimson {
+  border-left-color: var(--crimson);
+}
+.narration-strip.jade {
+  border-left-color: var(--teal);
+}
+.fb-bubble.bubble-kongzi {
+  background: #fff9f5;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-kongzi .spk { color: var(--crimson); }
+.fb-bubble.bubble-zigao {
+  background: #f4f7fa;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-zigao .spk { color: #2f5573; }
+.fb-bubble.bubble-yanhe {
+  background: #f5faf8;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-yanhe .spk { color: var(--teal); }
+.fb-bubble.bubble-quboyu {
+  background: #faf7f0;
+  border-color: var(--ink);
+}
+.fb-bubble.bubble-quboyu .spk { color: #6e5a37; }
+
+/* Diagonal clip-path cuts on P2.7, P2.10, P2.14 */
+.diag-frame.diag-ep2-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep2-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+.diag-frame.diag-ep2-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts */
+.zoom-ep2-p03 { aspect-ratio: 2.3 / 1; }
+.zoom-ep2-p03 img { object-position: 50% 42%; transform: scale(1.62); }
+.zoom-ep2-p12 { aspect-ratio: 2.2 / 1; }
+.zoom-ep2-p12 img { object-position: 50% 35%; transform: scale(1.58); }
+.zoom-ep2-p13 { aspect-ratio: 2.35 / 1; }
+.zoom-ep2-p13 img { object-position: 62% 38%; transform: scale(1.55); }
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch04-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch04-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch04-inset-card {
+  width: 56%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch04-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch04-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ch04-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch04-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.grid-38-62 {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 0.85rem;
+  align-items: start;
+}
+
+/* Appendix styling matching Part 1 cleanly */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.26rem;
+}
+.zh-line {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.48;
+}
+.py-line {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.24rem;
+}
+.en-line {
+  font-size: 0.96rem;
+  line-height: 1.42;
+  color: var(--ink);
+  background: rgba(244, 237, 224, 0.72);
+  border-left: 3px solid var(--teal);
+  padding: 0.3rem 0.6rem;
+}
+.cy-zh {
+  font-family: "EB Garamond", "Songti SC", "Noto Serif CJK SC", serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 560px) {
+  .grid-38-62 { grid-template-columns: 1fr; }
+  .cast-grid { grid-template-columns: 1fr; }
+  .ch04-inset-card { width: 78%; margin-top: 0.2rem; }
+}
+</style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep01/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep03/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <section class="cover-splash ch04-ep2-splash">
+      <p class="ewu-part">Chapter 4 · Part 2 of 3</p>
+      <p class="kicker">Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters</p>
+      <h1>Serving the Tiger</h1>
+      <p class="cover-sub">Chapter 4 &middot; 4. 人间世 (<em>rén jiān shì</em>) &mdash; Part 2: Serving the Tiger</p>
+      <p class="cover-meta">18 Plates &middot; Sections 4.4&ndash;4.6 &middot; 3 Chengyu</p>
+    </section>
+
+    <!-- P2.1 COVER SPLASH — completely uncluttered -->
+    <div class="panel-card panel-splash" id="P2-01" style="margin-bottom: 1.5rem;">
+      <div class="panel-frame">
+        <img src="panels/P2_01_Cover_Splash.webp" alt="Plate P2.1 — Cover Splash — An envoy holding a bamboo tablet stands on a cliff edge before a towering tiger wreathed in fire and ink clouds" width="832" height="1248" loading="eager" decoding="async">
+      </div>
+    </div>
+
+    <!-- PAGE 01 — §4.4 The Duke of She's Mission -->
+    <article class="comic-page" id="page-01">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.4 &middot; The Duke of She&rsquo;s Mission</span>
+        <span class="page-folio">Page 01 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P2-02">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zigao tail-right">
+              <span class="spk">Duke of She</span>
+              The king has given me a very weighty mission. The way Qi treats envoys, they will be extremely polite, and in no hurry at all.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_02_Zigao_Seeks_Counsel.webp" alt="Plate P2.2 — Zigao, Duke of She, clasps his hands anxiously across a low table from Confucius as incense drifts between them" width="1248" height="832" loading="eager" decoding="async">
+            <span class="panel-badge">P2.2</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Zigao, the Duke of She, was about to set out on a mission to Qi.</span>
+          </div>
+        </div>
+
+        <div class="grid-65-35">
+          <div class="panel-card" id="P2-03">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-zigao tail-left">
+                <span class="spk">Duke of She</span>
+                I got my orders this morning, and by evening I was drinking ice water. I must be burning up inside!
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P2_03_Morning_Orders_Ice_Water.webp" alt="Plate P2.3 — Zigao sweats furiously against rising red flames while holding a steaming bowl of ice water" width="1152" height="864" loading="eager" decoding="async">
+              <div class="sfx-burst sfx-top-right" aria-hidden="true">SIZZLE!</div>
+              <span class="panel-badge">P2.3</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">If you fail, you will be punished by men. If you succeed, you will suffer from yin and yang, worn down by the strain. Only a person of virtue can come through without trouble, whether he succeeds or fails.</span>
+            </div>
+          </div>
+
+          <div class="col-side-v9">
+            <div class="zoom-strip zoom-ep2-p03" aria-label="Close-Up · Ice Water in the Fire">
+              <img src="panels/P2_03_Morning_Orders_Ice_Water.webp" alt="Close-up on Zigao staring wide-eyed through the heat" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="zoom-label">Close-Up · Heat Inside</span>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-text">Confucius said, &ldquo;In this world there are two great commandments. One is <strong>fate</strong>, the other is <strong>duty</strong>.&rdquo;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P2-04">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P2_04_Fate_and_Duty.webp" alt="Plate P2.4 — A lone traveler crosses a stone bridge over mist between a star-engraved pillar of fate and an armored pillar of duty" width="1493" height="640" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.4</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">A child&rsquo;s love for its parents is <strong>fate</strong>: it can&rsquo;t be untied from the heart. A subject&rsquo;s service to his ruler is <strong>duty</strong>: wherever you go there is a ruler, and there&rsquo;s nowhere between heaven and earth to escape.</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 02 — §4.4–§4.5 Passing On Words -->
+    <article class="comic-page" id="page-02">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.4&ndash;&sect;4.5 &middot; Nowhere to Escape &amp; Passing On Words</span>
+        <span class="page-folio">Page 02 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P2-05">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-kongzi tail-left">
+              <span class="spk">Confucius</span>
+              To serve your own heart, so that grief and joy can&rsquo;t easily push you around, knowing what can&rsquo;t be helped and accepting it as fate: that is the height of virtue.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_05_Nowhere_to_Escape.webp" alt="Plate P2.5 — Confucius gestures calmly across the wooden table as Zigao listens quietly in profile" width="1248" height="832" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.5</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Anyone who serves as a subject or a child will meet things that can&rsquo;t be helped. Just do what the job really needs and forget about yourself. Then what time would you have for loving life and hating death? Go ahead, sir. You&rsquo;ll be fine!</span>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P2-06">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-kongzi tail-right">
+              <span class="spk">Confucius</span>
+              In all relations between states, neighbors bind each other with trust, while distant states must pledge good faith in words, and someone has to carry those words.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_06_Passing_On_Words.webp" alt="Plate P2.6 — Two envoys in blue and red robes hand a tied bamboo scroll across a stone bridge flanked by armored guards" width="1248" height="832" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.6</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">Carrying words between two sides who are pleased or angry with each other is the hardest thing in the world.</span>
+          </div>
+        </div>
+
+        <div class="panel-card offset-right" id="P2-07">
+          <div class="diag-outer">
+            <div class="diag-frame diag-ep2-left">
+              <img src="panels/P2_07_Flattery_vs_Abuse.webp" alt="Plate P2.7 — Split woodblock panel contrasting a bowing flatterer surrounded by gold ribbons with two enraged officials pounding a table" width="1152" height="864" loading="lazy" decoding="async">
+            </div>
+            <div class="sfx-burst sfx-top-right" aria-hidden="true">SLAM!</div>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">When both are pleased, there will be <strong>too much flattery</strong>; when both are angry, <strong>too much abuse</strong>. Anything overblown is false; when it&rsquo;s false no one believes it; and when no one believes it, the messenger is in trouble.</span>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 03 — §4.5 Wind, Waves, and the Dying Beast -->
+    <article class="comic-page" id="page-03">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.5 &middot; Wind, Waves &amp; the Snarling Beast</span>
+        <span class="page-folio">Page 03 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P2-08">
+          <div class="panel-frame">
+            <img src="panels/P2_08_Ritual_Wine_Turns_Wild.webp" alt="Plate P2.8 — A formal banquet hall erupts as cups overturn, wine arcs through the air, and guests scatter in alarm" width="1248" height="832" loading="lazy" decoding="async">
+            <div class="sfx-burst sfx-top-left" aria-hidden="true">CRASH!</div>
+            <span class="panel-badge">P2.8</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">When people drink wine with proper ceremony, they start out orderly and often end in chaos; at its height, the fun gets wild. It&rsquo;s the same with everything.</span>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P2-09">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P2_09_Wind_and_Waves.webp" alt="Plate P2.9 — Blank white scrolls whip through swirling black storm clouds above crashing coastal waves as a lone figure stands on the cliff" width="1493" height="640" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.9</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Words are like wind and waves; actions can win or lose. Wind and waves are easily stirred up, and winning and losing easily turn dangerous.</span>
+          </div>
+        </div>
+
+        <div class="panel-card offset-left" id="P2-10">
+          <div class="diag-outer">
+            <div class="diag-frame diag-ep2-impact">
+              <img src="panels/P2_10_Snarling_Dying_Beast.webp" alt="Plate P2.10 — A cornered wolf snarls violently amid thorns as jagged white and crimson lines burst from its jaws" width="1248" height="832" loading="lazy" decoding="async">
+            </div>
+            <div class="sfx-burst sfx-bottom-right" aria-hidden="true">SNARL!</div>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">When a beast is dying, it doesn&rsquo;t care what noise it makes: it pants and snarls, and something vicious rises in its heart. Push a man too hard and something nasty in him will rise to meet you, without his even knowing why.</span>
+          </div>
+        </div>
+
+        <div class="pause-beat pause-center pause-crimson">
+          <p>Nothing beats simply delivering the message you were given. That&rsquo;s the hard part.</p>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 04 — §4.6 Yan He and Qu Boyu -->
+    <article class="comic-page" id="page-04">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.6 &middot; Yan He &amp; Qu Boyu</span>
+        <span class="page-folio">Page 04 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card" id="P2-11">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-yanhe tail-left">
+              <span class="spk">Yan He</span>
+              Here is a man who is murderous by nature. What should I do with someone like that?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_11_Yan_He_and_Qu_Boyu.webp" alt="Plate P2.11 — Young Yan He in jade robes leans nervously across a tea table as silver-haired Qu Boyu calmly pours tea" width="1248" height="832" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.11</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">Yan He was about to become tutor to the crown prince, the son of Duke Ling of Wey.</span>
+          </div>
+        </div>
+
+        <div class="grid-38-62">
+          <div class="col-side-v9">
+            <div class="zoom-strip zoom-ep2-p12" aria-label="Close-Up · The Prince's Gaze">
+              <img src="panels/P2_12_Crown_Prince_of_Wey.webp" alt="Close-up on the crown prince of Wey staring coldly from the throne" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="zoom-label">Close-Up · Cold Resolve</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">If I let him do as he likes, he will endanger our state. If I hold him to rules, he will endanger me.</span>
+            </div>
+          </div>
+
+          <div class="panel-card" id="P2-12">
+            <div class="panel-frame">
+              <img src="panels/P2_12_Crown_Prince_of_Wey.webp" alt="Plate P2.12 — The young crown prince of Wey sits on a gilded dragon throne holding an unsheathed blade across his knees" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="panel-badge">P2.12</span>
+            </div>
+            <div class="narration-strip crimson">
+              <span class="ns-text">He&rsquo;s clever enough to see other people&rsquo;s faults, but not to see why they make them.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P2-13">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-quboyu tail-right">
+              <span class="spk">Qu Boyu</span>
+              A good question! Be on guard, be careful, and above all keep yourself straight. Don&rsquo;t you know about the tiger keeper?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_13_The_Tiger_Keeper.webp" alt="Plate P2.13 — A kneeling keeper calmly slides a wooden bowl of food toward a massive tiger wreathed in flames inside a cavern" width="1248" height="832" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.13</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">He doesn&rsquo;t dare give the tiger live animals, for fear of the fury it would work up killing them. He doesn&rsquo;t dare give it whole carcasses, for fear of the fury it would work up tearing them apart. He times its hunger and its fullness, and understands its fury.</span>
+          </div>
+        </div>
+
+        <div class="ch04-inset-wrap">
+          <div class="ch04-inset-card">
+            <img src="panels/P2_13_The_Tiger_Keeper.webp" alt="Detail inset of the tiger keeper watching the beast's eyes" width="1248" height="832" loading="lazy" decoding="async">
+            <div class="ch04-inset-cap">Read the Mood &middot; Never Force the Beast</div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 05 — §4.6 The Horsefly & The Path -->
+    <article class="comic-page" id="page-05">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.6 &middot; The Horse Lover &amp; Walking Along the Path</span>
+        <span class="page-folio">Page 05 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card offset-right" id="P2-14">
+          <div class="diag-outer">
+            <div class="diag-frame diag-ep2-right">
+              <img src="panels/P2_14_Horse_Lover_Horsefly.webp" alt="Plate P2.14 — A startled horse rears and spills water buckets as its owner tumbles backward after swatting at a horsefly" width="1152" height="864" loading="lazy" decoding="async">
+            </div>
+            <div class="sfx-burst sfx-top-left" aria-hidden="true">WHOA!</div>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-text">There was a man who loved his horse so much that he caught its dung in a basket and its urine in a fine seashell. One day a horsefly landed on the horse, and he slapped at it out of the blue.</span>
+          </div>
+        </div>
+
+        <div class="panel-card" id="P2-15">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-quboyu tail-right">
+              <span class="spk">Qu Boyu</span>
+              The horse broke its bit, smashed the man&rsquo;s head and crushed his chest. He meant well, but his love missed the mark.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_15_Follow_Along_the_Path.webp" alt="Plate P2.15 — Qu Boyu gestures gently across the steaming teacups while Yan He listens with quiet concentration" width="1248" height="832" loading="lazy" decoding="async">
+            <span class="panel-badge">P2.15</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-text">If he wants to be a baby, be a baby with him. If he wants to throw off all bounds, throw them off with him. If he wants to go wild, go wild with him. Lead him through it that way, and you&rsquo;ll both come out unharmed.</span>
+          </div>
+        </div>
+
+        <div class="grid-38-62">
+          <div class="panel-card" id="P2-16">
+            <div class="panel-frame">
+              <img src="panels/P2_16_Yan_Hes_Resolve.webp" alt="Plate P2.16 — Yan He stands beneath a stone courtyard gate bowing in quiet resolve as the roofs of Wey stretch into the misty valley" width="864" height="1152" loading="lazy" decoding="async">
+              <span class="panel-badge">P2.16</span>
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-text">Outwardly, nothing is better than going along with him; inwardly, nothing is better than staying in harmony with him. Even so, both have their dangers.</span>
+            </div>
+          </div>
+
+          <div class="col-side-v9">
+            <div class="panel-card" id="P2-17">
+              <div class="panel-frame letterbox-frame">
+                <img src="panels/P2_17_Bending_Reeds_vs_Stone.webp" alt="Plate P2.17 — Green reeds bend smoothly before a black storm gale while a towering pillar of stone cracks and sheds fragments" width="1493" height="640" loading="lazy" decoding="async">
+                <span class="panel-badge">P2.17</span>
+              </div>
+              <div class="narration-strip crimson">
+                <span class="ns-text">Go along with him, but don&rsquo;t get drawn in; stay in harmony, but don&rsquo;t let it show. If you go along and get drawn in, you will fall and be ruined, collapse and stumble.</span>
+              </div>
+            </div>
+
+            <div class="ch04-inset-wrap left">
+              <div class="ch04-inset-card tilt-left">
+                <img src="panels/P2_17_Bending_Reeds_vs_Stone.webp" alt="Detail inset of the cracking stone pillar" width="1493" height="640" loading="lazy" decoding="async">
+                <div class="ch04-inset-cap">Rigid Stone &middot; Cracks Under Storm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PAGE 06 — FINALE SPLASH (P2.18 completely uncluttered) -->
+    <article class="comic-page" id="page-06">
+      <div class="page-head">
+        <span class="page-sec">&sect;4.6 &middot; The Praying Mantis &amp; the Chariot Wheel</span>
+        <span class="page-folio">Page 06 / 06</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card panel-splash" id="P2-18">
+          <div class="panel-frame">
+            <img src="panels/P2_18_Praying_Mantis_Wheel_Splash.webp" alt="Plate P2.18 — A tiny green praying mantis raises its forelegs directly beneath a colossal wooden chariot wheel thundering forward in dust and crimson bursts" width="832" height="1248" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="pause-beat pause-center pause-crimson">
+          <p>Don&rsquo;t you know about the praying mantis? It waves its arms in fury to stop an oncoming cart, not knowing the job is too big for it, because it thinks so highly of its own talents.</p>
+        </div>
+
+        <div class="end-banner">End of Chapter 4, Part 2 &mdash; Serving the Tiger</div>
+
+      </div>
+    </article>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX (always expanded) -->
+    <section class="appendix" id="appendix" aria-labelledby="appendix-title">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Notes &amp; Glossary</p>
+        <h2 id="appendix-title">Chapter 4, Part 2 &mdash; Study Notes &amp; Chengyu</h2>
+        <p class="ap-intro">Key classical lines with Simplified Chinese, toned pinyin, and plain-English translations, followed by the <em>chengyu</em> entries from sections 4.4&ndash;4.6.</p>
+      </div>
+
+      <h3 class="ap-sub">Section Highlights (&sect;4.4&ndash;&sect;4.6)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.4 &middot; The Duke of She&rsquo;s Mission</div>
+          <p class="zh-line">知其不可奈何而安之若命，德之至也。</p>
+          <p class="py-line">Zhī qí bù kě nài hé ér ān zhī ruò mìng, dé zhī zhì yě.</p>
+          <p class="en-line">&ldquo;&hellip;knowing what can&rsquo;t be helped and accepting it as fate: that is the height of virtue.&rdquo;</p>
+        </div>
+
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">&sect;4.5 &middot; Passing On Words</div>
+          <p class="zh-line">无迁令，无劝成。</p>
+          <p class="py-line">Wú qiān lìng, wú quàn chéng.</p>
+          <p class="en-line">&ldquo;Don&rsquo;t change your orders. Don&rsquo;t push for success.&rdquo;</p>
+        </div>
+
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.6 &middot; Yan He and Qu Boyu</div>
+          <p class="zh-line">汝不知夫螳螂乎？怒其臂以当车辙，不知其不胜任也。</p>
+          <p class="py-line">Rǔ bù zhī fū táng láng hū? Nù qí bì yǐ dāng chē zhé, bù zhī qí bù shèng rèn yě.</p>
+          <p class="en-line">&ldquo;Don&rsquo;t you know about the praying mantis? It waves its arms in fury to stop an oncoming cart, not knowing the job is too big for it&hellip;&rdquo;</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu (3 Entries &middot; &sect;4.4&ndash;&sect;4.6)</h3>
+      <div class="ap-cy-list">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%AE%89%E4%B9%8B%E8%8B%A5%E5%91%BD/">安之若命</a>
+            <span class="cy-py">ān zhī ruò mìng</span>
+            <span class="cy-sec">&sect;4.4</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> rest / it / like / fate</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Accept it as fate: face what you cannot change calmly and without complaint.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            失业以后，他没有抱怨，而是安之若命，重新开始。 &mdash; <em>Shīyè yǐhòu, tā méiyǒu bàoyuàn, ér shì ān zhī ruò mìng, chóngxīn kāishǐ.</em><br>
+            &ldquo;After losing his job he didn&rsquo;t complain; he accepted it and started over.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%BA%A2%E7%BE%8E%E4%B9%8B%E8%BE%9E/">溢美之辞</a>
+            <span class="cy-py">yì měi zhī cí</span>
+            <span class="cy-sec">&sect;4.5</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> overflowing / praise / &rsquo;s / words</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Words of praise that overflow the truth: exaggerated praise, flattery.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            这篇评论没有溢美之辞，写得很客观。 &mdash; <em>Zhè piān pínglùn méiyǒu yì měi zhī cí, xiě de hěn kèguān.</em><br>
+            &ldquo;This review has no gushing praise; it&rsquo;s very objective.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%9E%B3%E8%87%82%E5%BD%93%E8%BD%A6/">螳臂当车</a>
+            <span class="cy-py">táng bì dāng chē</span>
+            <span class="cy-sec">&sect;4.6</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> mantis / arm / block / cart</p>
+          <p class="cy-mean"><strong>Meaning:</strong> A mantis trying to stop a chariot with its arms: overrating yourself and taking on a force far too great for you, sure to fail.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            想用一个人的力量对抗整个公司，简直是螳臂当车。 &mdash; <em>Xiǎng yòng yī gè rén de lìliàng duìkàng zhěnggè gōngsī, jiǎnzhí shì táng bì dāng chē.</em><br>
+            &ldquo;Trying to take on the whole company single-handed is like a mantis trying to stop a cart.&rdquo;
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who&rsquo;s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card crimson-bar"><strong>Confucius</strong><span class="zh">孔子</span><br><span class="py">Kǒngzǐ</span> &mdash; The master who teaches Zigao the balance of fate, duty, and plain speech on a dangerous diplomatic mission.</div>
+        <div class="cast-card"><strong>Zigao / Duke of She</strong><span class="zh">子高 / 叶公</span><br><span class="py">Zǐgāo / Shè Gōng</span> &mdash; An envoy sent by the king of Chu on a high-stakes mission to Qi.</div>
+        <div class="cast-card crimson-bar"><strong>Qi</strong><span class="zh">齐</span><br><span class="py">Qí</span> &mdash; A powerful eastern state known for greeting envoys with ceremony while dragging its feet on decisions.</div>
+        <div class="cast-card"><strong>Yan He</strong><span class="zh">颜阖</span><br><span class="py">Yán Hé</span> &mdash; A thoughtful scholar appointed to tutor the volatile crown prince of Wey.</div>
+        <div class="cast-card crimson-bar"><strong>Duke Ling of Wey</strong><span class="zh">卫灵公</span><br><span class="py">Wèi Línggōng</span> &mdash; Ruler of Wey, whose reckless crown prince Yan He is tasked with teaching.</div>
+        <div class="cast-card"><strong>Qu Boyu</strong><span class="zh">蘧伯玉</span><br><span class="py">Qú Bóyù</span> &mdash; A wise elder of Wey who teaches Yan He the lessons of the tiger keeper, the horsefly, and the praying mantis.</div>
+        <div class="cast-card crimson-bar"><strong>Wey</strong><span class="zh">卫</span><br><span class="py">Wèi</span> &mdash; A small state caught in court turbulence, also the setting of Part 1.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep01/">&larr; Ch. 4 · Part 1</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep03/">Next: Ch. 4 · Part 3 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics &middot; Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 4: In the World of People · Part 2 of 3: Serving the Tiger";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

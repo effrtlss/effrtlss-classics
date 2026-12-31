@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. 应帝王 yìng dì wáng · Ruling Like a Mirror — Part 2: The Four Faces of Master Gourd | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 7, Part 2 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 7.5–7.6 and 2 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch07-ep2-splash::before {
+  content: "应帝王";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-jixian { background: #fff5f2; border-color: var(--ink); }
+.fb-bubble.bubble-jixian .spk { color: var(--crimson); }
+.fb-bubble.bubble-liezi { background: #f2f6fb; border-color: var(--ink); }
+.fb-bubble.bubble-liezi .spk { color: #2b4e70; }
+.fb-bubble.bubble-gourd { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-gourd .spk { color: var(--teal); }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep2-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep2-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep2-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P2.2, P2.3, P2.4, P2.5, P2.6, P2.9) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep2-p02 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p02 img {
+  object-position: 52% 38%;
+  transform: scale(2.0);
+}
+.zoom-ep2-p03 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p03 img {
+  object-position: 30% 48%;
+  transform: scale(1.75);
+}
+.zoom-ep2-p04 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p04 img {
+  object-position: 69% 40%;
+  transform: scale(1.95);
+}
+.zoom-ep2-p05 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p05 img {
+  object-position: 38% 36%;
+  transform: scale(1.95);
+}
+.zoom-ep2-p06 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep2-p06 img {
+  object-position: 73% 62%;
+  transform: scale(1.85);
+}
+.zoom-ep2-p09 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep2-p09 img {
+  object-position: 57% 57%;
+  transform: scale(2.25);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch07-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch07-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch07-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch07-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch07-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch07-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cy-note-box {
+  margin-top: 0.4rem;
+  padding: 0.45rem 0.65rem;
+  background: #f5ede0;
+  border-left: 3px solid var(--crimson);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch07-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep01/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../ep03/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch07-ep2-splash">
+      <p class="kicker">Unpolished Jade · Chapter 7 · Part 2 of 3</p>
+      <h1>Part 2 · The Four Faces of Master Gourd</h1>
+      <p class="cover-sub">7. 应帝王 yìng dì wáng · Ruling Like a Mirror (§7.5–7.6)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 2 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P2.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · The Four Faces of Master Gourd</span>
+        <span class="page-folio">P2.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P2_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Master Gourd sits serenely cross-legged on a woven mat beside his calabash gourd beneath a gnarled pine tree, framed by concentric halo rings of muted slate, celadon, and warm ochre ink against cotton paper.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 7 Continues · §7.5–7.6</span>
+        <p class="ns-text">In Zheng there was a shaman with godlike powers named Ji Xian. He could tell whether people would live or die, survive or perish, have good luck or bad, a long life or a short one, and he could name the year, the month, the week and the day, as if he were a god. When the people of Zheng saw him coming, they all dropped what they were doing and ran.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §7.5 The Shaman of Zheng & First Visit (Earth's Pattern) -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§7.5 · The Shaman Reads Master Gourd</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 2: P2.2 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-liezi tail-right">
+              <span class="spk">Liezi</span>I used to think your Way was the highest, Master, but now I’ve found something even higher.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_02_Zheng_Market_JiXian_Liezi.webp" width="1344" height="756" loading="eager" alt="Under timber eaves in a bustling Zheng market street, dark-cloaked shaman Ji Xian holds divination stalks and touches a nervous townsman's forehead while wide-eyed young Liezi watches holding a bamboo scroll.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Shaman Ji Xian in Zheng · §7.5</span>
+            <p class="ns-text">Master Gourd said, “I’ve taught you the outward forms but not yet the substance, and you think you’ve got the Way? With a flock of hens and no rooster, how are you going to get eggs? Try bringing him here, and let him read me.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P2.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P2.2) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="sfx sfx-top-right sfx-crimson">DOOM!</div>
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-jixian tail-right">
+                <span class="spk">Ji Xian</span>Alas! Your master is dying! He won’t live. He hasn’t got ten days left. I saw something uncanny: I saw wet ashes.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep2-left">
+              <img src="panels/P2_03_First_Visit_Earth_Pattern.webp" width="1152" height="864" loading="eager" alt="Inside a timber room, Master Gourd sits motionless on a reed mat with eyes closed beside his gourd while dark-cloaked Ji Xian points accusingly at him and Liezi gasps behind the sliding lattice door.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">First Visit · Earth’s Pattern (地文) · 死灰复燃</span>
+              <p class="ns-text">Liezi went in, weeping so that his tears soaked his collar, and told Master Gourd. Master Gourd said, “Just now I showed him the pattern of the earth: a sprouting that neither moves nor stands up. He probably saw me blocking the springs of my virtue. Try bringing him again.”</p>
+            </div>
+          </div>
+          <div class="ch07-inset-wrap">
+            <div class="ch07-inset-card">
+              <div class="zoom-cut zoom-ep2-p02">
+                <img src="panels/P2_02_Zheng_Market_JiXian_Liezi.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of shaman Ji Xian's intense scowl and slender divination stalks in the Zheng marketplace.">
+              </div>
+              <div class="ch07-inset-cap">Close-Up · Beat 4 · Piercing Gaze</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P2.3) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep2-p03">
+              <img src="panels/P2_03_First_Visit_Earth_Pattern.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Master Gourd seated in rock-like stillness beside his gourd with eyes peacefully shut.">
+              <span class="panel-badge">Close-Up · Beat 5 · P2.3</span>
+            </div>
+            <div class="ch07-inset-cap">死灰复燃 · Quiet as Wet Ashes Before the Fire</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §7.5 Second Visit (Heaven's Root) -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§7.5 · Second Visit: Heaven’s Root</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 6: P2.4 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jixian tail-right">
+              <span class="spk">Ji Xian</span>Lucky for your master that he met me! He’s getting better. He’s fully alive! I could see the blockage shifting.
+            </div>
+            <div class="fb-bubble bubble-gourd tail-left">
+              <span class="spk">Master Gourd</span>Just now I showed him heaven over the earth. No names or things got in, but a spark rose up from my heels.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_04_Second_Visit_Heavens_Root.webp" width="1152" height="864" loading="lazy" alt="In a quiet stone courtyard beneath pines and bamboo, faint pale green qi ribbons rise around meditating Master Gourd while stunned Ji Xian clutches his cloak across a low wooden tea table.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Second Visit · Stirring Sap · §7.5</span>
+            <p class="ns-text">“He probably saw the springs of my goodness. Try bringing him again.” The next day he brought him to see Master Gourd again.</p>
+          </div>
+        </div>
+
+        <!-- Beat 7: Pure-CSS Zoom Close-Up #3 (P2.4) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep2-p04">
+              <img src="panels/P2_04_Second_Visit_Heavens_Root.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of shaman Ji Xian wide-eyed and clutching his cloak in astonishment across the tea table.">
+              <span class="panel-badge">Close-Up · Beat 7 · P2.4</span>
+            </div>
+            <div class="ch07-inset-cap">Caught Off Guard · §7.5</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §7.6 Third Visit (Grand Balance) -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§7.6 · Third Visit: Grand Balance</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 8: P2.5 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jixian tail-right">
+              <span class="spk">Ji Xian</span>Your master won’t hold steady. I can’t read his face. Let him settle down, and I’ll read him again.
+            </div>
+            <div class="fb-bubble bubble-gourd tail-left">
+              <span class="spk">Master Gourd</span>Just now I showed him the great void where nothing prevails. He probably saw the springs of my breath in perfect balance.
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep2-right">
+            <img src="panels/P2_05_Third_Visit_Grand_Balance.webp" width="1152" height="864" loading="lazy" alt="On a simple wooden platform against sweeping mountain ridges and warm ochre-celadon clouds, Master Gourd sits in patched pale robes in serene equilibrium while Ji Xian stands leaning on a feathered wooden staff, squinting in confusion.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Third Visit · Balanced Breath · §7.6</span>
+            <p class="ns-text">“Where a whale circles, the water gathers into a deep pool; where water is still, it gathers into a deep pool; where water flows, it gathers into a deep pool. There are nine kinds of deep pool, and I’ve shown him three. Try bringing him again.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 9: Pure-CSS Zoom Close-Up #4 (P2.5) -->
+        <div class="ch07-inset-wrap left">
+          <div class="ch07-inset-card tilt-left">
+            <div class="zoom-cut zoom-ep2-p05">
+              <img src="panels/P2_05_Third_Visit_Grand_Balance.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Master Gourd's tranquil face and patched robe framed against soft swirling mountain clouds.">
+              <span class="panel-badge">Close-Up · Beat 9 · P2.5</span>
+            </div>
+            <div class="ch07-inset-cap">衡气机 · Neither Pushing Nor Pulling</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §7.6 Fourth Visit — Yielding Waves & Chase -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§7.6 · 虚与委蛇 · Endless Yielding Waves</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 10: P2.6 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-crimson">FLEE!</div>
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame diag-frame diag-ep2-impact">
+            <img src="panels/P2_06_Fourth_Visit_Yielding_Waves.webp" width="1344" height="756" loading="lazy" alt="Before a courtyard hall, immense swirling celadon water-waves surge outward from calmly seated Master Gourd, tossing Ji Xian's wooden divination stalks through the air as the terrified shaman stumbles backward out the open gate.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Fourth Visit · Not Yet Emerged from My Ancestor · §7.6</span>
+            <p class="ns-text">The next day he brought him to see Master Gourd again. Before the shaman had even settled on his feet, he lost his nerve and ran. “After him!” said Master Gourd.</p>
+          </div>
+        </div>
+
+        <!-- Beat 11: P2.7 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-teal">WHOOSH!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-liezi tail-left">
+              <span class="spk">Liezi</span>He’s vanished, he’s gone, I couldn’t catch him.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_07_Liezi_Chases_JiXian_Lane.webp" width="1344" height="756" loading="lazy" alt="Young Liezi sprints past a wooden courtyard gate along a dirt village lane framed by bamboo and thatched cottages, chasing a distant swirling dust cloud left by the fleeing dark-cloaked shaman.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Lost in the Lane · §7.6</span>
+            <p class="ns-text">Liezi ran after him but couldn’t catch him.</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: P2.8 (2.35:1 Widescreen Panoramic Strip) -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-gourd tail-left">
+              <span class="spk">Master Gourd</span>Just now I showed him what has not yet come out of my source. I met him empty and winding, so that he couldn’t tell who or what I was.
+            </div>
+          </div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P2_08_Yielding_Water_Strip.webp" width="1493" height="640" loading="lazy" alt="A sweeping widescreen woodblock strip shows translucent celadon waves curving endlessly around dark river rocks with white foam curling smoothly without fixed shape.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">虚与委蛇 · Reading <em>wēi yí</em> · Flowing Without a Hold</span>
+            <p class="ns-text">“To him I seemed to be bending in the wind and flowing with the waves, and so he ran away.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 13: Pure-CSS Zoom Close-Up #5 (P2.6) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep2-p06">
+              <img src="panels/P2_06_Fourth_Visit_Yielding_Waves.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of shaman Ji Xian tumbling backward in terror as divination stalks spin wildly through swirling celadon mist.">
+              <span class="panel-badge">Close-Up · Beat 13 · P2.6</span>
+            </div>
+            <div class="ch07-inset-cap">Scattered Stalks · Certainty Undone</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §7.6 Plain Living & Three Quiet Years -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§7.6 · Back to the Plain &amp; Quiet</span>
+        <span class="page-folio">Page 5 / 5</span>
+      </div>
+      <div class="ch07-page-stack">
+
+        <!-- Beat 14: P2.9 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P2_09_Liezi_Cooking_Wife.webp" width="1152" height="864" loading="lazy" alt="Inside a cozy timber kitchen hung with dried herbs and garlic, Liezi ladles hot porridge from a clay pot over a hearth fire and hands a steaming bowl to his smiling wife.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Three Quiet Years · §7.6</span>
+            <p class="ns-text">After that Liezi decided that he had never really begun to learn anything, and went home. For three years he did not go out. He cooked for his wife and fed the pigs as if he were feeding people. He played no favorites in anything.</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P2.9) -->
+        <div class="ch07-inset-wrap">
+          <div class="ch07-inset-card">
+            <div class="zoom-cut zoom-ep2-p09">
+              <img src="panels/P2_09_Liezi_Cooking_Wife.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Liezi's hands gently passing a steaming ceramic bowl of porridge to his wife's outstretched palms.">
+              <span class="panel-badge">Close-Up · Beat 15 · P2.9</span>
+            </div>
+            <div class="ch07-inset-cap">Carved Back to Plain Wood · §7.6</div>
+          </div>
+        </div>
+
+        <!-- Beat 16: P2.10 UNCLUTTERED FINALE SPLASH -->
+        <div class="panel-card panel-splash">
+          <div class="panel-frame">
+            <img src="panels/P2_10_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="Outside a modest thatched cottage beneath sunlit hills and drifting mist, Liezi smiles gently while pouring grain from a woven basket into a wooden trough for two pigs as chickens peck nearby.">
+          </div>
+        </div>
+        <div class="narration-strip jade">
+          <span class="ns-kicker">End of Part 2 · Next: Part 3 — The Mirror &amp; Hundun</span>
+          <p class="ns-text">He carved and polished himself back to the uncarved block, and stood there alone in his own body, like a lump of earth. Amid all the tangle he stayed sealed and whole, and he went on that way to the end.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §7.5–7.6</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, cast notes, and both four-character idioms from Chapter 7, Part 2: The Four Faces of Master Gourd.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§7.5–7.6)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§7.5 · The Shaman Reads Master Gourd</div>
+          <p class="zh-line">吾见杜德机也……湿灰也。</p>
+          <p class="py-line">Wú jiàn dù dé jī yě… shī huī yě.</p>
+          <p class="en-line">“He probably saw me blocking the springs of my virtue.” … “I saw wet ashes.”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§7.6 · The Fourth Visit — Empty &amp; Winding</div>
+          <p class="zh-line">吾与之虚而委蛇，不知其谁何，因以为弟靡，因以为波流，故逃也。</p>
+          <p class="py-line">Wú yǔ zhī xū ér wēi yí, bùzhī qí shuí hé, yīn yǐwéi tuímǐ, yīn yǐwéi bōliú, gù táo yě.</p>
+          <p class="en-line">“I met him empty and winding, so that he couldn’t tell who or what I was. To him I seemed to be bending in the wind and flowing with the waves, and so he ran away.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§7.6 · Liezi’s Three Quiet Years</div>
+          <p class="zh-line">三年不出，为其妻爨，食豕如食人。雕琢复朴，块然独以其形立。</p>
+          <p class="py-line">Sān nián bù chū, wèi qí qī cuàn, sì shǐ rú sì rén. Diāozhuó fù pǔ, kuàirán dú yǐ qí xíng lì.</p>
+          <p class="en-line">“For three years he did not go out. He cooked for his wife and fed the pigs as if he were feeding people. … He carved and polished himself back to the uncarved block, and stood there alone in his own body, like a lump of earth.”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (2)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%AD%BB%E7%81%B0%E5%A4%8D%E7%87%83/">死灰复燃</a>
+            <span class="cy-py">sǐ huī fù rán</span>
+            <span class="cy-sec">§7.5</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> dead ashes again burn</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Dead ashes catching fire again: something thought finished coming back to life, usually something bad.</p>
+          <p class="cy-origin-line">Origin: From the Records of the Grand Historian; compare Zhuangzi, chapters 2 and 7</p>
+          <div class="cy-note-box">
+            <strong>Story Link:</strong> The shaman sees “wet ashes” in Master Gourd’s face and declares him as good as dead — yet the next day the fire is stirring again. Today the idiom is mostly used for bad things revived: old abuses, crimes, or diseases.
+          </div>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            要防止这种歪风死灰复燃。 — <em>Yào fángzhǐ zhè zhǒng wāifēng sǐ huī fù rán.</em><br>
+            “We must keep this bad practice from flaring up again.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%99%9A%E4%B8%8E%E5%A7%94%E8%9B%87/">虚与委蛇</a>
+            <span class="cy-py">xū yǔ wēi yí</span>
+            <span class="cy-sec">§7.6</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> empty with twist turn</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To meet someone empty and winding: to deal with someone politely but insincerely, going through the motions without real commitment.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 7</p>
+          <div class="cy-note-box">
+            <strong>Pronunciation Note:</strong> <strong>委蛇</strong> here is read <em>wēi yí</em>, <strong>not</strong> <em>wěi shé</em> — a common trap even for native speakers. In Zhuangzi it describes the highest spiritual state (flowing with nothing fixed to read), while in modern Chinese it softened into paying lip service or stalling politely.
+          </div>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他对上司的建议只是虚与委蛇，并不打算真去执行。 — <em>Tā duì shàngsi de jiànyì zhǐshì xū yǔ wēi yí, bìng bù dǎsuàn zhēn qù zhíxíng.</em><br>
+            “He just went through the motions with his boss’s suggestions; he had no intention of actually carrying them out.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Places in Part 2</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Ji Xian</strong><span class="zh">季咸</span><br><span class="py">Jì Xián</span> — Celebrated spirit-shaman in Zheng who predicts people’s fates down to the day, defeated by nothing to read.</div>
+        <div class="cast-card crimson-bar"><strong>Liezi</strong><span class="zh">列子</span><br><span class="py">Lièzǐ</span> — Eager disciple bowled over by Ji Xian’s tricks until Master Gourd sends him home to cook in quiet simplicity.</div>
+        <div class="cast-card"><strong>Master Gourd</strong><span class="zh">壶子</span><br><span class="py">Húzǐ</span> — Liezi’s serene teacher who displays four progressively deeper faces of stillness: the pattern of the earth, heaven over the earth, the great void where nothing prevails, and what has not yet come out of his source.</div>
+        <div class="cast-card crimson-bar"><strong>State of Zheng</strong><span class="zh">郑</span><br><span class="py">Zhèng</span> — Bustling market town where Ji Xian walks the streets and villagers scatter in fear at his forecasts.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep01/">&larr; Ch. 7 · Part 1</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../ep03/">Next: Ch. 7 · Part 3 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 7: Ruling Like a Mirror · Part 2 of 3: The Four Faces of Master Gourd";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

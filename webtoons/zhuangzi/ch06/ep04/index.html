@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. 大宗师 dà zōng shī · Learning from the Great Ancestor — Part 4: Sitting and Forgetting | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 6, Part 4 (Chapter Finale) of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 10 woodblock-meets-Xianxia webtoon plates (16 visual beats) covering sections 6.9–6.11 and 3 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch06-ep4-splash::before {
+  content: "大宗师";
+  font-size: clamp(4.8rem, 20vw, 8.2rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-xuyou { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-xuyou .spk { color: var(--teal); }
+.fb-bubble.bubble-yierzi { background: #f2f6fb; border-color: var(--ink); }
+.fb-bubble.bubble-yierzi .spk { color: #2b4e70; }
+.fb-bubble.bubble-confucius { background: #fff5f2; border-color: var(--ink); }
+.fb-bubble.bubble-confucius .spk { color: var(--crimson); }
+.fb-bubble.bubble-yanhui { background: #fbf8ef; border-color: var(--ink); }
+.fb-bubble.bubble-yanhui .spk { color: #7a5c29; }
+.fb-bubble.bubble-ziyu { background: #f2f8f4; border-color: var(--ink); }
+.fb-bubble.bubble-ziyu .spk { color: #2b5d47; }
+.fb-bubble.bubble-zisang { background: #f6f2eb; border-color: var(--ink); }
+.fb-bubble.bubble-zisang .spk { color: #5c4b39; }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep4-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep4-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+.diag-frame.diag-ep4-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+
+/* Widescreen 2.35:1 letterbox strip enforcement */
+.wide-235 {
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+}
+.wide-235 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts (6 beats: P4.2, P4.3, P4.4, P4.5, P4.8, P4.9) */
+.zoom-cut {
+  overflow: hidden;
+  position: relative;
+}
+.zoom-cut img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-ep4-p02 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep4-p02 img {
+  object-position: 47% 46%;
+  transform: scale(1.95);
+}
+.zoom-ep4-p03 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep4-p03 img {
+  object-position: 50% 44%;
+  transform: scale(1.85);
+}
+.zoom-ep4-p04 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep4-p04 img {
+  object-position: 69% 46%;
+  transform: scale(2.05);
+}
+.zoom-ep4-p05 {
+  aspect-ratio: 1 / 1;
+}
+.zoom-ep4-p05 img {
+  object-position: 53% 43%;
+  transform: scale(1.95);
+}
+.zoom-ep4-p08 {
+  aspect-ratio: 2.15 / 1;
+}
+.zoom-ep4-p08 img {
+  object-position: 33% 56%;
+  transform: scale(1.95);
+}
+.zoom-ep4-p09 {
+  aspect-ratio: 2.35 / 1;
+}
+.zoom-ep4-p09 img {
+  object-position: 54% 58%;
+  transform: scale(1.85);
+}
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch06-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch06-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch06-inset-card {
+  width: 100%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch06-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch06-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch06-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.28rem;
+}
+.zh-line {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.py-line {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--teal);
+  margin-bottom: 0.22rem;
+}
+.en-line {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cy-zh {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch06-inset-card { width: 82%; margin: 0 auto; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep03/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../../ch07/ep01/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch06-ep4-splash">
+      <p class="kicker">Unpolished Jade · Chapter 6 · Part 4 of 4 · Finale</p>
+      <h1>Part 4 · Sitting and Forgetting</h1>
+      <p class="cover-sub">6. 大宗师 dà zōng shī · Learning from the Great Ancestor (§6.9–6.11)</p>
+      <p class="cover-meta">10 Woodblock-Xianxia Plates · 16 Beats · 3 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P4.1 (Beat 1) -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Sitting and Forgetting</span>
+        <span class="page-folio">P4.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P4_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Yan Hui sits calmly in cross-legged meditation atop a rocky ledge beneath a gnarled pine tree as pale jade and gold wisps of qi drift around his shoulders above misty mountain clouds.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 6 Finale · §6.9–6.11</span>
+        <p class="ns-text">Yi’erzi went to see Xu You. Xu You asked, “What did Yao give you?”</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §6.9 Yi'erzi & Xu You (Branded with Goodness) -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§6.9 · Branded with Goodness</span>
+        <span class="page-folio">Page 1 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 2: P4.2 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-xuyou tail-left">
+              <span class="spk">Xu You</span>Yao has already tattooed your face with kindness and righteousness and cut off your nose with right and wrong.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P4_02_YiErzi_XuYou_Stream.webp" width="1344" height="756" loading="eager" alt="Beside a rushing mountain stream framed by pine trees and distant crags, white-robed Xu You holding a gourd speaks across mossy boulders to Yi'erzi, who listens with hands clasped in respect.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Yi’erzi Visits Xu You · §6.9</span>
+            <p class="ns-text">Yi’erzi said, “Yao told me, ‘You must practice kindness and righteousness yourself, and speak out clearly about right and wrong.’” Xu You said, “Then why have you come here?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 3 (P4.3) + Beat 4 (Pure-CSS Zoom Close-Up #1: P4.2) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="sfx sfx-top-right sfx-teal">REFORM!</div>
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-yierzi tail-right">
+                <span class="spk">Yi’erzi</span>How do you know the Maker of Things won’t heal my tattoo and give me back my nose, so that I can ride on a whole body again and follow you, sir?
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep4-left">
+              <img src="panels/P4_03_Restored_Celadon_Bowl.webp" width="1152" height="864" loading="eager" alt="A lotus-carved celadon bowl floats above misty mountain peaks, its fractures joined by glowing golden seams as jade-and-gold currents swirl around it.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">息黥补劓 · Healing the Scar</span>
+              <p class="ns-text">Xu You said, “Ah! That’s something no one can know. But I’ll give you a rough idea. My teacher! My teacher! It grinds the ten thousand things to dust, but doesn’t call it justice. Its blessings reach ten thousand generations, but it doesn’t call it kindness.”</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card">
+              <div class="zoom-cut zoom-ep4-p02">
+                <img src="panels/P4_02_YiErzi_XuYou_Stream.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Yi'erzi clasping his hands earnestly while facing Xu You beside the mountain stream.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 4 · Earnest Plea</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5: Pure-CSS Zoom Close-Up #2 (P4.3) -->
+        <div class="ch06-inset-wrap left">
+          <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep4-p03">
+              <img src="panels/P4_03_Restored_Celadon_Bowl.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of the glowing gold seams restoring the cracked lotus celadon bowl amid drifting jade mist.">
+              <span class="panel-badge">Close-Up · Beat 5 · P4.3</span>
+            </div>
+            <div class="ch06-inset-cap">息黥补劓 · Undoing Past Harm, Starting Anew</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 2: §6.10 Yan Hui's First & Second Visits -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§6.10 · Letting Go, Step by Step</span>
+        <span class="page-folio">Page 2 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 6: P4.4 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-yanhui tail-right">
+              <span class="spk">Yan Hui</span>I’m making progress. I’ve forgotten kindness and righteousness.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P4_04_Confucius_YanHui_Visits.webp" width="1344" height="756" loading="lazy" alt="On a wooden veranda overlooking a bamboo courtyard, Confucius in crimson robes raises one finger while instructing Yan Hui, who kneels calmly with bamboo scroll cylinders on woven mats.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">Three Visits to Confucius · §6.10</span>
+            <p class="ns-text">“Good, but you’re not there yet.” Another day Yan Hui came to see him again. “I’m making progress.” “What do you mean?” “I’ve forgotten ritual and music.” “Good, but you’re not there yet.”</p>
+          </div>
+        </div>
+
+        <!-- Beat 7: Pure-CSS Zoom Close-Up #3 (P4.4) -->
+        <div class="ch06-inset-wrap">
+          <div class="ch06-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep4-p04">
+              <img src="panels/P4_04_Confucius_YanHui_Visits.webp" width="1344" height="756" loading="lazy" alt="Close-up zoom of Yan Hui bowing his head in calm stillness on the woven mat before the bamboo courtyard.">
+              <span class="panel-badge">Close-Up · Beat 7 · P4.4</span>
+            </div>
+            <div class="ch06-inset-cap">Two Lessons Set Down — One Deeper Step Ahead</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: §6.10 Sitting and Forgetting (Zuowang) -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§6.10 · Sitting and Forgetting (坐忘)</span>
+        <span class="page-folio">Page 3 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 8 (P4.5) + Beat 9 (Pure-CSS Zoom Close-Up #4: P4.5) -->
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-yanhui tail-left">
+                <span class="spk">Yan Hui</span>I sit and forget.
+              </div>
+            </div>
+            <div class="panel-frame diag-frame diag-ep4-right">
+              <img src="panels/P4_05_YanHui_Sitting_Forgetting.webp" width="832" height="1248" loading="lazy" alt="Yan Hui sits cross-legged on a woven mat beneath a thatched mountain pavilion with eyes closed as swirling ribbons of pale mist rise and dissolve around his robes.">
+            </div>
+            <div class="narration-strip jade">
+              <span class="ns-kicker">坐忘 · Zuò Wàng</span>
+              <p class="ns-text">Yan Hui said, “I let my limbs and body drop away, dismiss my hearing and sight, leave my form behind and throw away knowledge, and become one with the great thoroughfare. That is what I mean by sitting and forgetting.”</p>
+            </div>
+          </div>
+          <div class="ch06-inset-wrap">
+            <div class="ch06-inset-card tilt-left">
+              <div class="zoom-cut zoom-ep4-p05">
+                <img src="panels/P4_05_YanHui_Sitting_Forgetting.webp" width="832" height="1248" loading="lazy" alt="Close-up zoom of Yan Hui's serene, eyes-closed face as translucent mist curls past his shoulder.">
+              </div>
+              <div class="ch06-inset-cap">Close-Up · Beat 9 · 超然物外</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 10: P4.6 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-left sfx-crimson">STUNNED!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-confucius tail-left">
+              <span class="spk">Confucius</span>If you are one with it, you have no likes and dislikes; if you have changed, you have nothing fixed.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P4_06_Confucius_Stunned_Humble.webp" width="1152" height="864" loading="lazy" alt="Inside a timber study lit by sunbeams pouring through an open lattice window, red-robed Confucius clasps his hands in startled humility leaning toward calm Yan Hui seated across a low wooden desk.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Teacher Becomes the Student</span>
+            <p class="ns-text">“You really are a worthy man! Please let me follow behind you.”</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: §6.11 Ziyu & Zisang in Ten Days of Rain -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§6.11 · Ten Days of Rain</span>
+        <span class="page-folio">Page 4 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 11: P4.7 -->
+        <div class="panel-card">
+          <div class="sfx sfx-top-right sfx-teal">POUR!</div>
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-ziyu tail-left">
+              <span class="spk">Ziyu</span>Zisang must be sick by now!
+            </div>
+          </div>
+          <div class="panel-frame diag-frame diag-ep4-impact">
+            <img src="panels/P4_07_Ziyu_Ten_Days_Rain.webp" width="1344" height="756" loading="lazy" alt="Wearing a wide bamboo rain hat and dark billowing cloak, Ziyu splashes down a muddy village road in heavy slanting rain, shielding a cloth-wrapped bundle of rice against his chest.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">The Final Tale · §6.11</span>
+            <p class="ns-text">Ziyu and Zisang were friends. Once it rained steadily for ten days… He wrapped up some rice and took it to feed him.</p>
+          </div>
+        </div>
+
+        <!-- Beat 12: P4.8 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zisang tail-left">
+              <span class="spk">Zisang</span>Father? Mother? Heaven? Humans?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P4_08_Zisang_Hut_Lute_Rice.webp" width="1152" height="864" loading="lazy" alt="Inside a humble thatched hut with rain pouring past the open door, frail Zisang in patched robes softly plucks a wooden qin across his lap while Ziyu kneels to place the cloth bundle of rice on the floor.">
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">An Off-Key Song in the Storm</span>
+            <p class="ns-text">When he reached Zisang’s gate, he heard something between singing and wailing. His voice was too weak to carry the tune, and he rushed through the words. Ziyu went in and said, “Why are you singing a song like that?”</p>
+          </div>
+        </div>
+
+        <!-- Beat 13: Pure-CSS Zoom Close-Up #5 (P4.8) -->
+        <div class="ch06-inset-wrap left">
+          <div class="ch06-inset-card tilt-left" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep4-p08">
+              <img src="panels/P4_08_Zisang_Hut_Lute_Rice.webp" width="1152" height="864" loading="lazy" alt="Close-up zoom of Zisang's weathered hands resting gently across the strings of his wooden lute inside the rain-swept hut.">
+              <span class="panel-badge">Close-Up · Beat 13 · P4.8</span>
+            </div>
+            <div class="ch06-inset-cap">Weak Voice, Steady Strings, Zero Blame</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 5: §6.11 Heaven Covers, Earth Bears & Chapter 6 Finale -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§6.11 · Fate — Chapter 6 Finale</span>
+        <span class="page-folio">Page 5 / 5</span>
+      </div>
+      <div class="ch06-page-stack">
+
+        <!-- Beat 14: P4.9 (2.35:1 Widescreen Panoramic Strip) -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-zisang tail-right">
+              <span class="spk">Zisang</span>Would my father and mother want me to be poor? Heaven covers all things and has no favorites; earth holds up all things and has no favorites.
+            </div>
+          </div>
+          <div class="panel-frame wide-235">
+            <img src="panels/P4_09_Heaven_Covers_Earth_Bears.webp" width="1493" height="640" loading="lazy" alt="A sweeping panoramic landscape shows heavy indigo storm clouds parting to reveal pale golden light over misty mountain valleys and distant waterfalls.">
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">天覆地载 · Heaven Covers All, Earth Bears All</span>
+            <p class="ns-text">“Why would heaven and earth single me out to be poor? I look for whoever did it, and I can’t find anyone. And yet here I am, at the end of the road. It must be fate!”</p>
+          </div>
+        </div>
+
+        <!-- Beat 15: Pure-CSS Zoom Close-Up #6 (P4.9) -->
+        <div class="ch06-inset-wrap">
+          <div class="ch06-inset-card" style="width: 100%; transform: none;">
+            <div class="zoom-cut zoom-ep4-p09">
+              <img src="panels/P4_09_Heaven_Covers_Earth_Bears.webp" width="1493" height="640" loading="lazy" alt="Close-up zoom of the warm golden clearing between dark storm clouds and mist-filled mountain valleys.">
+              <span class="panel-badge">Close-Up · Beat 15 · P4.9</span>
+            </div>
+            <div class="ch06-inset-cap">No Favorites, No Grudge — Just the Turning of Heaven and Earth</div>
+          </div>
+        </div>
+
+        <!-- Beat 16: P4.10 UNCLUTTERED CHAPTER FINALE SPLASH -->
+        <div class="panel-card panel-splash">
+          <div class="panel-frame">
+            <img src="panels/P4_10_Chapter_Finale_Splash.webp" width="832" height="1248" loading="lazy" alt="A luminous jade-and-gold river winds far into towering mountain valleys framed by gnarled cliffside pines as storm clouds drift apart above a bright horizon.">
+          </div>
+        </div>
+        <div class="narration-strip crimson">
+          <span class="ns-kicker">End of Chapter 6 · 6. 大宗师 dà zōng shī · Learning from the Great Ancestor</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BACK-OF-ISSUE APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="ap-heading">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue Appendix · §6.9–6.11</p>
+        <h2 id="ap-heading">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical quotes, accurate toned pinyin, plain-English translations, cast notes, and all three four-character idioms from Chapter 6, Part 4: Sitting and Forgetting.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (§6.9–6.11)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">§6.9 · Branded with Goodness</div>
+          <p class="zh-line">庸讵知夫造物者之不息我黥而补我劓，使我乘成以随先生邪？</p>
+          <p class="py-line">Yōng jù zhī fū Zàowùzhě zhī bù xī wǒ qíng ér bǔ wǒ yì, shǐ wǒ chéng chéng yǐ suí xiānshēng yé?</p>
+          <p class="en-line">“How do you know the Maker of Things won’t heal my tattoo and give me back my nose, so that I can ride on a whole body again and follow you, sir?”</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">§6.10 · Sitting and Forgetting</div>
+          <p class="zh-line">堕肢体，黜聪明，离形去知，同于大通，此谓坐忘。</p>
+          <p class="py-line">Duò zhītǐ, chù cōngmíng, lí xíng qù zhī, tóng yú dà tōng, cǐ wèi zuò wàng.</p>
+          <p class="en-line">“I let my limbs and body drop away, dismiss my hearing and sight, leave my form behind and throw away knowledge, and become one with the great thoroughfare. That is what I mean by sitting and forgetting.”</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">§6.11 · Fate</div>
+          <p class="zh-line">天无私覆，地无私载，天地岂私贫我哉？求其为之者而不得也。然而至此极者，命也夫！</p>
+          <p class="py-line">Tiān wú sī fù, dì wú sī zài, tiāndì qǐ sī pín wǒ zāi? Qiú qí wéi zhī zhě ér bù dé yě. Rán’ér zhì cǐ jí zhě, mìng yě fū!</p>
+          <p class="en-line">“Heaven covers all things and has no favorites; earth holds up all things and has no favorites. Why would heaven and earth single me out to be poor? I look for whoever did it, and I can’t find anyone. And yet here I am, at the end of the road. It must be fate!”</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (3)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%81%AF%E9%BB%A5%E8%A1%A5%E5%8A%93/">息黥补劓</a>
+            <span class="cy-py">xī qíng bǔ yì</span>
+            <span class="cy-sec">§6.9</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> heal tattoo mend cut-nose</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To heal the tattoo and restore the nose: to undo past harm and make a fresh start.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 6</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他出狱后努力工作，希望能息黥补劓，重新做人。 — <em>Tā chūyù hòu nǔlì gōngzuò, xīwàng néng xī qíng bǔ yì, chóngxīn zuò rén.</em><br>
+            “After leaving prison he worked hard, hoping to repair his past and start his life over.”
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%B6%85%E7%84%B6%E7%89%A9%E5%A4%96/">超然物外</a>
+            <span class="cy-py">chāo rán wù wài</span>
+            <span class="cy-sec">§6.10</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> beyond so things outside</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Above and beyond the world of things: detached, untroubled by worldly cares. Today it can also mean standing aloof from what one ought to deal with.</p>
+          <p class="cy-origin-line">Origin: From Su Shi’s “Record of the Terrace of Transcendence” and Ye Mengde’s Remarks on Poetry (Song dynasty)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他晚年隐居山中，超然物外。 — <em>Tā wǎnnián yǐnjū shān zhōng, chāo rán wù wài.</em><br>
+            “In his old age he lived hidden in the mountains, far above worldly cares.”
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%A4%A9%E8%A6%86%E5%9C%B0%E8%BD%BD/">天覆地载</a>
+            <span class="cy-py">tiān fù dì zài</span>
+            <span class="cy-sec">§6.11</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> heaven cover earth carry</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Heaven covers everything and earth carries everything: vast and all-embracing. It was also used in praise of a ruler’s boundless kindness.</p>
+          <p class="cy-origin-line">Origin: Built on Zhuangzi, chapter 6 (天无私覆，地无私载) and the Zhongyong</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            父母的爱就像天覆地载，无所不包。 — <em>Fùmǔ de ài jiù xiàng tiān fù dì zài, wú suǒ bù bāo.</em><br>
+            “Parents’ love is like heaven and earth, covering and carrying everything.”
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Who’s Who &amp; Places in Part 4</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Yi’erzi</strong><span class="zh">意而子</span><br><span class="py">Yì’érzǐ</span> — Seeker taught by Yao who longs for the Maker of Things to heal his scars.</div>
+        <div class="cast-card crimson-bar"><strong>Xu You</strong><span class="zh">许由</span><br><span class="py">Xǔ Yóu</span> — Reclusive sage who compares Yao’s rigid moral labels to tattooing and nose-cutting.</div>
+        <div class="cast-card"><strong>Confucius</strong><span class="zh">孔子</span><br><span class="py">Kǒngzǐ</span> — Teacher stunned by Yan Hui’s <em>zuowang</em> who humbly asks to follow his own student.</div>
+        <div class="cast-card crimson-bar"><strong>Yan Hui</strong><span class="zh">颜回</span><br><span class="py">Yán Huí</span> — Devoted disciple who lets go of goodness, rites, form, and knowledge in “sitting and forgetting.”</div>
+        <div class="cast-card"><strong>Ziyu</strong><span class="zh">子舆</span><br><span class="py">Zǐyú</span> — Loyal friend who carries rice through ten days of rain to check on Zisang.</div>
+        <div class="cast-card crimson-bar"><strong>Zisang</strong><span class="zh">子桑</span><br><span class="py">Zǐsāng</span> — Impoverished friend who plays an off-key lute in his leaking hut and calls his hardship Fate.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep03/">&larr; Ch. 6 · Part 3</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../../ch07/ep01/">Next: Ch. 7 · Part 1 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics · Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU)</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 6: Learning from the Great Ancestor · Part 4 of 4: Sitting and Forgetting";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

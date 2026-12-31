@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. 人间世 · In the World of People — Part 3: The Use of Being Useless | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Chapter 4, Part 3 (Finale) of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters. 18 woodblock-meets-Xianxia webtoon plates covering sections 4.7–4.10 and 4 chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=3">
+  <style>
+.cover-splash.ch04-ep3-splash::before {
+  content: "无用之用";
+  font-size: clamp(4.6rem, 19vw, 8rem);
+}
+.narration-strip.crimson { border-left-color: var(--crimson); }
+.narration-strip.jade { border-left-color: var(--teal); }
+
+.fb-bubble.bubble-stone { background: #f4f7f8; border-color: var(--ink); }
+.fb-bubble.bubble-stone .spk { color: #3a5566; }
+.fb-bubble.bubble-oak { background: #f4faf7; border-color: var(--ink); }
+.fb-bubble.bubble-oak .spk { color: var(--teal); }
+.fb-bubble.bubble-shu { background: #faf6ee; border-color: var(--ink); }
+.fb-bubble.bubble-shu .spk { color: #7a5c32; }
+.fb-bubble.bubble-jieyu { background: #fff9f5; border-color: var(--ink); }
+.fb-bubble.bubble-jieyu .spk { color: var(--crimson); }
+
+/* Diagonal clip-path action & impact cuts */
+.diag-frame.diag-ep3-left {
+  clip-path: polygon(0 0, 100% 2.5%, 97.5% 100%, 0 97.5%);
+}
+.diag-frame.diag-ep3-impact {
+  clip-path: polygon(0 2%, 98.5% 0, 100% 97%, 2% 100%);
+}
+.diag-frame.diag-ep3-right {
+  clip-path: polygon(2.5% 0, 100% 0, 100% 97.5%, 0 100%);
+}
+
+/* Pure-CSS zoom-in close-up reuse cuts */
+.zoom-ep3-p03 { aspect-ratio: 2.25 / 1; }
+.zoom-ep3-p03 img { object-position: 42% 34%; transform: scale(1.58); }
+.zoom-ep3-p11 { aspect-ratio: 2.0 / 1; }
+.zoom-ep3-p11 img { object-position: 54% 30%; transform: scale(1.55); }
+.zoom-ep3-p16 { aspect-ratio: 2.25 / 1; }
+.zoom-ep3-p16 img { object-position: 40% 34%; transform: scale(1.62); }
+
+/* Tilted corner insets — ALWAYS positive vertical clearance below narration strips */
+.ch04-inset-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.95rem;
+  margin-bottom: 0.55rem;
+}
+.ch04-inset-wrap.left {
+  justify-content: flex-start;
+}
+.ch04-inset-card {
+  width: 56%;
+  background: var(--paper-card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  overflow: hidden;
+  transform: rotate(1.4deg);
+}
+.ch04-inset-card.tilt-left {
+  transform: rotate(-1.4deg);
+}
+.ch04-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ch04-inset-cap {
+  padding: 0.35rem 0.55rem;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: #faf6ed;
+  border-top: 1.5px solid var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.ch04-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+/* Back-of-Issue Appendix */
+.appendix {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(26, 24, 22, 0.88);
+  padding: 1.5rem 1.2rem 1.4rem;
+  margin-bottom: 2.1rem;
+}
+.ap-head {
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.15rem;
+  text-align: center;
+}
+.ap-head .kicker { color: var(--crimson); }
+.ap-head h2 {
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: clamp(1.7rem, 5.8vw, 2.25rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.ap-intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+}
+.ap-sub {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 1.15rem 0 0.6rem;
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--border);
+}
+.ap-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.ap-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 5px solid var(--teal);
+  padding: 0.7rem 0.9rem;
+}
+.ap-card.crimson-bar { border-left-color: var(--crimson); }
+.ap-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.26rem;
+}
+.zh-line {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.48;
+}
+.py-line {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.24rem;
+}
+.en-line {
+  font-size: 0.96rem;
+  line-height: 1.42;
+  color: var(--ink);
+  background: rgba(244, 237, 224, 0.72);
+  border-left: 3px solid var(--teal);
+  padding: 0.3rem 0.6rem;
+}
+.cy-zh {
+  font-family: "EB Garamond", "Songti SC", "Noto Serif CJK SC", serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cy-sec {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--teal);
+  padding: 0.14rem 0.44rem;
+  border-radius: 2px;
+}
+.cy-mean {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: var(--ink);
+  margin-top: 0.22rem;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+.cast-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--border);
+  border-left: 3px solid var(--teal);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.38;
+}
+.cast-card.crimson-bar { border-left-color: var(--crimson); }
+.cast-card strong {
+  color: var(--ink);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.cast-card .zh { color: var(--crimson); font-weight: 700; margin-left: 0.2rem; }
+.cast-card .py { color: var(--ink-muted); font-style: italic; font-size: 0.78rem; }
+.ep-pill-note {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #f0e6d2;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+
+@media (max-width: 560px) {
+  .ch04-inset-card { width: 78%; }
+  .cast-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <a class="brand" href="../../../">
+      <span class="brand-seal" aria-hidden="true"></span>
+      <span>effrtlss Webtoons</span>
+    </a>
+    <nav class="page-jump" aria-label="Chapter navigation">
+      <a href="../ep02/">&larr; Prev</a>
+      <a href="../../../">All</a>
+      <a href="#appendix">Notes</a>
+      <a href="../../ch05/ep01/">Next &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <!-- COVER SPLASH -->
+    <section class="cover-splash ch04-ep3-splash">
+      <p class="kicker">Unpolished Jade · Chapter 4 · Part 3 of 3 (Arc Finale)</p>
+      <h1>The Use of Being Useless</h1>
+      <p class="cover-sub">4. 人间世 · In the World of People — Rén jiān shì (§4.7–4.10)</p>
+      <p class="cover-meta">18 Woodblock-Xianxia Plates · 4 Chengyu</p>
+    </section>
+
+    <!-- UNCLUTTERED COVER ART PLATE P3.1 -->
+    <section class="comic-page" aria-label="Cover Art">
+      <div class="page-head">
+        <span class="page-sec">Cover Plate · Crooked Shaft Shrine Oak</span>
+        <span class="page-folio">P3.1</span>
+      </div>
+      <div class="panel-card panel-splash">
+        <div class="panel-frame">
+          <img src="panels/P3_01_Cover_Splash.webp" width="832" height="1248" loading="eager" alt="Carpenter Stone stands small with an axe before the towering gnarled shrine oak of Crooked Shaft as mist curls around its roots.">
+        </div>
+      </div>
+      <div class="narration-strip jade">
+        <span class="ns-kicker">Chapter 4 Finale · §4.7–4.10</span>
+        <p class="ns-text">So they never live out the years Heaven gave them, but die young, halfway there, under the axe. That&rsquo;s the trouble with being good timber.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 1: §4.7 Carpenter Stone & the Shrine Oak -->
+    <section class="comic-page" id="p1">
+      <div class="page-head">
+        <span class="page-sec">§4.7 · Carpenter Stone &amp; the Shrine Oak</span>
+        <span class="page-folio">Page 1 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jade tail-right">
+              <span class="spk">Apprentice</span>Ever since I took up my axe and followed you, Master, I have never seen timber as fine as this. But you won&rsquo;t even look at it, you just keep walking. Why?
+            </div>
+            <div class="fb-bubble bubble-stone tail-left">
+              <span class="spk">Carpenter Stone</span>Enough. Don&rsquo;t talk about it. It&rsquo;s useless wood.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_02_Carpenter_Stone_Road.webp" width="1344" height="756" loading="eager" alt="Carpenter Stone strides down the mountain road past a village gate while his apprentice points back in awe at the giant banner-hung oak tree.">
+            <span class="panel-badge">P3.2</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">On the Road to Qi</span>
+            <p class="ns-text">When he came to <strong>Crooked Shaft</strong>, he saw the oak tree at the village shrine. It was big enough to shade several thousand oxen. People crowded around it as if it were a market, but the master carpenter didn&rsquo;t even glance at it.</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-stone tail-left">
+              <span class="spk">Carpenter Stone</span>Make a boat of it and it would sink; a coffin, and it would soon rot; tools, and they would soon break. There&rsquo;s no use for it at all, and that is how it has lived so long.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_03_Inside_Crooked_Shaft_Oak.webp" width="1152" height="864" loading="eager" alt="Inside the cavernous knotted hollow of the oak, Carpenter Stone gestures bluntly with his chisel while his apprentice listens holding a wooden ruler.">
+            <span class="panel-badge">P3.3</span>
+          </div>
+        </div>
+
+        <!-- Pure-CSS Zoom Reuse Cut (Unicode middot) -->
+        <div class="panel-card offset-center">
+          <div class="zoom-strip zoom-ep3-p03">
+            <span class="zoom-label jade">Zoom · Carpenter Stone&rsquo;s Verdict</span>
+            <img src="panels/P3_03_Inside_Crooked_Shaft_Oak.webp" width="1152" height="864" loading="eager" alt="Close-up of Carpenter Stone raising his hand in dismissal inside the gnarled oak.">
+          </div>
+        </div>
+
+        <!-- Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center">
+          <p>After Carpenter Stone got home, the shrine oak appeared to him in a dream.</p>
+        </div>
+
+        <div class="panel-card offset-center">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-oak tail-left">
+              <span class="spk">Shrine Oak</span>What are you comparing me to? Those fine, useful trees?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_04_Oak_Spirit_Dream.webp" width="864" height="1152" loading="lazy" alt="The colossal bearded spirit of the shrine oak rises in moonlit mist above Carpenter Stone sleeping peacefully on a woven mat beside his woodworking tools.">
+            <span class="panel-badge">P3.4</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">The Dream at Midnight</span>
+            <p class="ns-text">Look at the hawthorns, pears, oranges and pomelos, and all the other fruit trees and melon vines.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · §4.7</span>
+        <span>Page 1</span>
+      </div>
+    </section>
+
+    <!-- PAGE 2: §4.7 The Orchard vs. the Bitter Oak -->
+    <section class="comic-page" id="p2">
+      <div class="page-head">
+        <span class="page-sec">§4.7 · The Dream of the Bitter Oak</span>
+        <span class="page-folio">Page 2 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <!-- 2.35:1 Widescreen Letterbox Strip on P3.5 -->
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-oak tail-right">
+              <span class="spk">Shrine Oak</span>As soon as their fruit is ripe, they&rsquo;re stripped and abused. Their big branches are broken, their little ones torn off. Their talents make their lives bitter.
+            </div>
+          </div>
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P3_05_Orchard_vs_Bitter_Oak.webp" width="1493" height="640" loading="lazy" alt="Widescreen contrast: on the left, woodcutters hack down fruit-laden orchard trees; on the right, birds nest calmly in the gnarled bitter oak under a crescent moon.">
+            <span class="panel-badge">P3.5</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Oak&rsquo;s Argument</span>
+            <p class="ns-text">&ldquo;As for me, I&rsquo;ve been trying to be useless for a long time. I nearly died before I managed it, but now I have, and it is of <strong>great use</strong> to me. If I had been useful, would I ever have grown this big?&rdquo;</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-stone tail-left">
+              <span class="spk">Shrine Oak</span>Besides, you and I are both just things. Why should one thing pass judgment on another? You&rsquo;re a useless man about to die. What would you know about a useless tree?
+            </div>
+            <div class="fb-bubble bubble-jade tail-right">
+              <span class="spk">Apprentice</span>If it wants so much to be useless, why is it serving as a shrine tree?
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_06_Stone_Awakes_Humbled.webp" width="1152" height="864" loading="lazy" alt="By morning window light, Carpenter Stone kneels humbled on his mat recounting the oak spirit's dream to his wide-eyed apprentice.">
+            <span class="panel-badge">P3.6</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Morning After</span>
+            <p class="ns-text">&ldquo;Hush! Don&rsquo;t say that! It&rsquo;s only lodging there, letting people who don&rsquo;t understand it say what they like about it. Even if it weren&rsquo;t a shrine tree, would anyone cut it down?&rdquo;</p>
+          </div>
+        </div>
+
+        <!-- Tilted corner inset — POSITIVE vertical clearance below narration strip -->
+        <div class="ch04-inset-wrap">
+          <div class="ch04-inset-card">
+            <img src="panels/P3_04_Oak_Spirit_Dream.webp" width="864" height="1152" loading="lazy" alt="Detail of the oak spirit emerging from swirling mist above Carpenter Stone.">
+            <div class="ch04-inset-cap">Detail · The Dreamer&rsquo;s Awakening (§4.7)</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · §4.7</span>
+        <span>Page 2</span>
+      </div>
+    </section>
+
+    <!-- PAGE 3: §4.8 The Great Tree on Shang Hill -->
+    <section class="comic-page" id="p3">
+      <div class="page-head">
+        <span class="page-sec">§4.8 · The Great Tree on Shang Hill</span>
+        <span class="page-folio">Page 3 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="grid-65-35">
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-jade tail-left">
+                <span class="spk">Ziqi of South Earl</span>What tree is this? It must be extraordinary timber!
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P3_07_Shang_Hill_Tree.webp" width="1344" height="756" loading="lazy" alt="Nanguo Ziqi stands beside a weathered stone marker gazing up at an immense spreading tree sheltering horses, carts, and travelers on Shang Hill.">
+              <span class="panel-badge">P3.7</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="fb-gutter">
+              <div class="fb-bubble bubble-oak tail-right">
+                <span class="spk">Ziqi of South Earl</span>So this really is worthless timber, and that&rsquo;s how it grew so big. Ah, this is how the spirit people stay worthless too!
+              </div>
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P3_08_Shang_Hill_Bark_Sap.webp" width="1152" height="864" loading="lazy" alt="Close study of the Shang Hill tree's twisted bark oozing amber sap, draped with frayed red and yellow ribbons amid pale mist.">
+              <span class="panel-badge">P3.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="narration-strip jade">
+          <span class="ns-kicker">Shang Hill · Whole Body, Far from Harm</span>
+          <p class="ns-text">When he looked up at its smaller branches, they were twisted and crooked, no good for beams or rafters. When he looked down at its great roots, they were split open at the core, no good for coffins. Lick one of its leaves, and your mouth would blister and burn.</p>
+        </div>
+
+        <div class="grid-asym-left-v9">
+          <div class="panel-card">
+            <div class="fb-gutter">
+            </div>
+            <div class="diag-outer">
+              <div class="diag-frame diag-ep3-left">
+                <img src="panels/P3_09_River_Sacrifice_Rite.webp" width="1344" height="756" loading="lazy" alt="A priest in crimson robes raises a ritual tablet beside a rushing river, inspecting a black-and-white ox and a small pig near smoking bronze tripods.">
+                <span class="panel-badge">P3.9</span>
+              </div>
+              <span class="sfx-burst sfx-top-right">UNFIT!</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-frame">
+              <img src="panels/P3_10_Spared_Ox_and_Pig.webp" width="864" height="1152" loading="lazy" alt="In the foreground, the spared brown ox and spotted pig walk safely along the willow-shaded path while the decked-out prized bull crosses a stone bridge toward the altar.">
+              <span class="panel-badge">P3.10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="narration-strip crimson">
+          <span class="ns-kicker">The River Sacrifice</span>
+          <p class="ns-text">That is why, in the rites to ward off evil, oxen with white foreheads, pigs with turned-up snouts, and men with piles cannot be offered to the River. The shamans and priests all know this: they consider such things unlucky. But this is exactly what the spirit people consider the greatest luck of all.</p>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · §4.8</span>
+        <span>Page 3</span>
+      </div>
+    </section>
+
+    <!-- PAGE 4: §4.9 Disjointed Shu -->
+    <section class="comic-page" id="p4">
+      <div class="page-head">
+        <span class="page-sec">§4.9 · Disjointed Shu</span>
+        <span class="page-folio">Page 4 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="grid-38-62">
+          <div class="panel-card">
+            <div class="panel-frame">
+              <img src="panels/P3_11_Disjointed_Shu_Portrait.webp" width="864" height="1152" loading="lazy" alt="Portrait of Disjointed Shu in patched cream robes, hunchbacked and smiling warmly while leaning on his crooked wooden staff.">
+              <span class="panel-badge">P3.11</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="fb-gutter">
+            </div>
+            <div class="panel-frame">
+              <img src="panels/P3_12_Conscription_Gate.webp" width="1344" height="756" loading="lazy" alt="At the stone city gate, an armored officer waves away Disjointed Shu holding his bowl while soldiers march bound young conscripts beneath red banners.">
+              <span class="panel-badge">P3.12</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="narration-strip crimson">
+          <span class="ns-kicker">Exempt from War &amp; Labor</span>
+          <p class="ns-text"><strong>Disjointed Shu</strong>&rsquo;s chin was buried in his navel, his shoulders stuck up higher than the top of his head, his topknot pointed at the sky. When the government called up soldiers, Disjointed Shu strolled among them waving his arms. When the government had big labor projects, Disjointed Shu was let off because of his chronic illness.</p>
+        </div>
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_13_Shu_Weaving_Winnowing.webp" width="1152" height="864" loading="lazy" alt="Disjointed Shu sits peacefully in his sunlit courtyard beside stacked firewood and a grain jar, threading string and winnowing millet.">
+            <span class="panel-badge">P3.13</span>
+          </div>
+        </div>
+
+        <!-- 2.35:1 Widescreen Letterbox Strip on P3.14 -->
+        <div class="panel-card">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P3_14_Shu_Tea_at_Dusk.webp" width="1493" height="640" loading="lazy" alt="Three-panel dusk triptych: misty terraced hills under soaring cranes, Disjointed Shu seated at a stone table with a clay kettle, and Shu smiling as he pours warm tea.">
+            <span class="panel-badge">P3.14</span>
+          </div>
+          <div class="narration-strip jade">
+            <span class="ns-kicker">Living Out the Years</span>
+            <p class="ns-text">By sewing and washing clothes, he earned enough to fill his mouth; by winnowing and sifting grain, he earned enough to feed ten people. If a man whose <em>body</em> is disjointed can still support himself and live out the years Heaven gave him, how much more a man whose <strong>virtue</strong> is disjointed!</p>
+          </div>
+        </div>
+
+        <!-- Tilted corner inset — POSITIVE vertical clearance below narration strip -->
+        <div class="ch04-inset-wrap left">
+          <div class="ch04-inset-card tilt-left">
+            <div class="zoom-strip zoom-ep3-p11">
+              <span class="zoom-label">Close-Up · Unfit for the Army</span>
+              <img src="panels/P3_11_Disjointed_Shu_Portrait.webp" width="864" height="1152" loading="lazy" alt="Close-up of Disjointed Shu's calm, smiling face.">
+            </div>
+            <div class="ch04-inset-cap">Spared the draft, given the firewood (§4.9)</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · §4.9</span>
+        <span>Page 4</span>
+      </div>
+    </section>
+
+    <!-- PAGE 5: §4.10 The Madman of Chu -->
+    <section class="comic-page" id="p5">
+      <div class="page-head">
+        <span class="page-sec">§4.10 · The Madman of Chu</span>
+        <span class="page-folio">Page 5 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jieyu bubble-shout tail-right">
+              <span class="spk">Carriage-Catcher · Madman of Chu</span>Phoenix, oh phoenix, how your virtue has declined!
+            </div>
+          </div>
+          <div class="diag-outer">
+            <div class="diag-frame diag-ep3-impact">
+              <img src="panels/P3_15_Madman_of_Chu_Gate.webp" width="1344" height="756" loading="lazy" alt="Confucius in cinnabar-vermilion robes steps out beside his ox cart and disciples at the gate of Chu as barefoot, wild-haired Jieyu strides past singing with outstretched arms.">
+              <span class="panel-badge">P3.15</span>
+            </div>
+            <span class="sfx-burst sfx-top-left">PHOENIX!</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">At the Border of Chu</span>
+            <p class="ns-text">When <strong>Confucius</strong> went to Chu, <strong>Carriage-Catcher</strong>, the madman of Chu, wandered past his gate singing.</p>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="fb-gutter">
+            <div class="fb-bubble bubble-jieyu tail-left">
+              <span class="spk">Carriage-Catcher</span>The future can&rsquo;t be waited for; the past can&rsquo;t be chased after. When the world has lost the Way, the sage just survives.
+            </div>
+          </div>
+          <div class="panel-frame">
+            <img src="panels/P3_16_Phoenix_Song_Closeup.webp" width="1152" height="864" loading="lazy" alt="Intense close-up of Jieyu weeping and shouting through swirling wind and autumn leaves as he reaches outward.">
+            <span class="panel-badge">P3.16</span>
+          </div>
+        </div>
+
+        <!-- Pure-CSS Zoom Reuse Cut (Unicode middot) -->
+        <div class="panel-card offset-right">
+          <div class="zoom-strip zoom-ep3-p16">
+            <span class="zoom-label">Close-Up · A Song for a Broken Age</span>
+            <img src="panels/P3_16_Phoenix_Song_Closeup.webp" width="1152" height="864" loading="lazy" alt="Tight close-up on Jieyu's windblown face and tears.">
+          </div>
+        </div>
+
+        <!-- 2.35:1 Widescreen Letterbox Strip on P3.17 -->
+        <div class="panel-card">
+          <div class="panel-frame letterbox-frame">
+            <img src="panels/P3_17_Self_Consuming_Usefulness.webp" width="1493" height="640" loading="lazy" alt="Four-scene widescreen montage: mountain timber felled by axes, lamp oil burning itself out in a bronze burner, cinnamon bark stripped bare, and lacquer tree slashed for sap.">
+            <span class="panel-badge">P3.17</span>
+          </div>
+          <div class="narration-strip crimson">
+            <span class="ns-kicker">The Cost of Being Useful</span>
+            <p class="ns-text">The trees of the mountain bring the axe on themselves; the fat in the lamp burns itself up. The cinnamon tree is good to eat, so it gets cut down; the lacquer tree is useful, so it gets slashed.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · §4.10</span>
+        <span>Page 5</span>
+      </div>
+    </section>
+
+    <!-- PAGE 6: Finale Splash — Uncluttered P3.18 -->
+    <section class="comic-page" id="p6">
+      <div class="page-head">
+        <span class="page-sec">Finale · The Use of the Useless</span>
+        <span class="page-folio">Page 6 / 6</span>
+      </div>
+      <div class="ch04-page-stack">
+
+        <!-- Solo Parchment Pause Beat -->
+        <div class="pause-beat pause-center">
+          <p>Everyone knows the use of being useful, but no one knows the use of being useless.</p>
+        </div>
+
+        <!-- COMPLETELY UNCLUTTERED FINALE SPLASH P3.18 -->
+        <div class="panel-card panel-splash">
+          <div class="panel-frame">
+            <img src="panels/P3_18_Moonlit_Gnarled_Trees_Splash.webp" width="832" height="1248" loading="lazy" alt="Moonlit mist drifting over mountain peaks while two gnarled trees cling peacefully to a high cliff edge and a single leaf floats in the night air.">
+          </div>
+        </div>
+
+        <div class="narration-strip jade">
+          <span class="ns-kicker">Closing Line · 人间世</span>
+          <p class="ns-text">人皆知有用之用，而莫知无用之用也。 &mdash; Everyone knows the use of being useful, but no one knows the use of being useless.</p>
+        </div>
+
+        <div style="text-align: center;">
+          <span class="end-stamp">End of Chapter 4</span>
+        </div>
+
+      </div>
+      <div class="page-foot">
+        <span>Ch. 4 Part 3 · Complete</span>
+        <span>Page 6</span>
+      </div>
+    </section>
+
+    <div class="end-banner">End of Chapter 4 &middot; In the World of People</div>
+
+    <!-- BACK-OF-ISSUE NOTES & CHENGYU APPENDIX -->
+    <section class="appendix" id="appendix" aria-labelledby="appendix-title">
+      <div class="ap-head">
+        <p class="kicker">Back-of-Issue · Study Companion</p>
+        <h2 id="appendix-title">Notes &amp; Chengyu Appendix</h2>
+        <p class="ap-intro">Classical lines from &sect;4.7&ndash;4.10 with Simplified Chinese, toned pinyin, plain-English translations, and 4 idioms from the EFFRTLSS Chengyu Archive.</p>
+      </div>
+
+      <h3 class="ap-sub">Key Classical Quotes (&sect;4.7&ndash;4.10)</h3>
+      <div class="ap-cards">
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.7 · Carpenter Stone &amp; the Shrine Oak</div>
+          <p class="zh-line">是不材之木也，无所可用，故能若是之寿。</p>
+          <p class="py-line">Shì bù cái zhī mù yě, wú suǒ kě yòng, gù néng ruò shì zhī shòu.</p>
+          <p class="en-line">&ldquo;It&rsquo;s a worthless tree. There&rsquo;s no use for it at all, and that is how it has lived so long.&rdquo;</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">&sect;4.8 · The Great Tree on Shang Hill</div>
+          <p class="zh-line">此木以不材得终其天年。</p>
+          <p class="py-line">Cǐ mù yǐ bù cái dé zhōng qí tiānnián.</p>
+          <p class="en-line">&ldquo;So this really is worthless timber, and that&rsquo;s how it grew so big.&rdquo;</p>
+        </div>
+        <div class="ap-card">
+          <div class="ap-sec">&sect;4.9 · Disjointed Shu</div>
+          <p class="zh-line">夫支离其形者，犹足以养其身，终其天年，又况支离其德者乎！</p>
+          <p class="py-line">Fú zhī lí qí xíng zhě, yóu zú yǐ yǎng qí shēn, zhōng qí tiānnián, yòu kuàng zhī lí qí dé zhě hū!</p>
+          <p class="en-line">&ldquo;If a man whose body is disjointed can still support himself and live out the years Heaven gave him, how much more a man whose virtue is disjointed!&rdquo;</p>
+        </div>
+        <div class="ap-card crimson-bar">
+          <div class="ap-sec">&sect;4.10 · The Madman of Chu</div>
+          <p class="zh-line">山木自寇也，膏火自煎也。桂可食，故伐之；漆可用，故割之。人皆知有用之用，而莫知无用之用也。</p>
+          <p class="py-line">Shān mù zì kòu yě, gāo huǒ zì jiān yě. Guì kě shí, gù fá zhī; qī kě yòng, gù gē zhī. Rén jiē zhī yǒu yòng zhī yòng, ér mò zhī wú yòng zhī yòng yě.</p>
+          <p class="en-line">&ldquo;The trees of the mountain bring the axe on themselves; the fat in the lamp burns itself up. The cinnamon tree is good to eat, so it gets cut down; the lacquer tree is useful, so it gets slashed. Everyone knows the use of being useful, but no one knows the use of being useless.&rdquo;</p>
+        </div>
+      </div>
+
+      <h3 class="ap-sub">Chengyu from This Episode (4)</h3>
+      <div class="ap-cards">
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%A8%97%E6%A0%8E%E5%BA%B8%E6%9D%90/">樗栎庸材</a>
+            <span class="cy-py">chū lì yōng cái</span>
+            <span class="cy-sec">&sect;4.7</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> tree-of-heaven / oak / ordinary / timber</p>
+          <p class="cy-mean"><strong>Meaning:</strong> As useless as the tree-of-heaven and the oak: a modest way of calling yourself untalented, of no great use.</p>
+          <p class="cy-origin-line">Origin: Based on Zhuangzi, chapters 1 and 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            在下樗栎庸材，承蒙您如此看重，实在惭愧。 &mdash; <em>Zài xià chū lì yōng cái, chéngméng nín rúcǐ kànzhòng, shízài cánkuì.</em><br>
+            &ldquo;I am of no great talent, and I&rsquo;m truly embarrassed that you think so highly of me.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E5%85%A8%E8%BA%AB%E8%BF%9C%E5%AE%B3/">全身远害</a>
+            <span class="cy-py">quán shēn yuǎn hài</span>
+            <span class="cy-sec">&sect;4.8</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> whole / body / far / harm</p>
+          <p class="cy-mean"><strong>Meaning:</strong> To keep oneself whole by staying far from harm: to survive dangerous times by keeping out of the way.</p>
+          <p class="cy-origin-line">Origin: From the Preface to the Book of Odes (paired with Zhuangzi &sect;4.8)</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            乱世之中，他隐居山林，只求全身远害。 &mdash; <em>Luànshì zhī zhōng, tā yǐnjū shānlín, zhǐ qiú quán shēn yuǎn hài.</em><br>
+            &ldquo;In those troubled times he lived hidden in the mountains, wanting only to stay alive and out of harm&rsquo;s way.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E6%94%AF%E7%A6%BB%E7%A0%B4%E7%A2%8E/">支离破碎</a>
+            <span class="cy-py">zhī lí pò suì</span>
+            <span class="cy-sec">&sect;4.9</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> scattered / apart / broken / smashed</p>
+          <p class="cy-mean"><strong>Meaning:</strong> Scattered and broken to pieces: fragmented, disjointed, incoherent.</p>
+          <p class="cy-origin-line">Origin: From later Chinese usage, echoing Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            这篇文章写得支离破碎，看不出要说什么。 &mdash; <em>Zhè piān wénzhāng xiě de zhī lí pò suì, kàn bù chū yào shuō shénme.</em><br>
+            &ldquo;This essay is so disjointed you can&rsquo;t tell what it&rsquo;s trying to say.&rdquo;
+          </div>
+        </div>
+
+        <div class="cy-card archive">
+          <div class="cy-top">
+            <a class="cy-zh cy-link" href="/chengyu/%E8%86%8F%E7%81%AB%E8%87%AA%E7%85%8E/">膏火自煎</a>
+            <span class="cy-py">gāo huǒ zì jiān</span>
+            <span class="cy-sec">&sect;4.10</span>
+          </div>
+          <p class="cy-lit"><strong>Literal:</strong> grease / fire / self / burns</p>
+          <p class="cy-mean"><strong>Meaning:</strong> The lamp oil burns itself up: talent or wealth that brings ruin on its owner.</p>
+          <p class="cy-origin-line">Origin: From Zhuangzi, chapter 4</p>
+          <div class="cy-example-box">
+            <span class="ex-kicker">Everyday Example</span><br>
+            他才华出众却锋芒毕露，结果膏火自煎，招来了许多嫉妒。 &mdash; <em>Tā cáihuá chūzhòng què fēngmáng bìlù, jiéguǒ gāo huǒ zì jiān, zhāolái le xǔduō jídù.</em><br>
+            &ldquo;He was brilliant but showed it off, and his talent became his undoing: he attracted a great deal of envy.&rdquo;
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="ap-sub">Classic Closing Line Note</h3>
+      <div class="ap-card">
+        <div class="ap-sec">无用之用 · wú yòng zhī yòng</div>
+        <p class="cy-mean"><strong>&ldquo;The use of the useless&rdquo;</strong> &mdash; the celebrated closing phrase of Chapter 4 (&sect;4.10). What looks useless to the axe, the army, or the market is often what preserves life itself. (In the EWU archive, this concept also anchors Chapter 1&rsquo;s <em>大而无当</em> commentary.)</p>
+      </div>
+
+      <h3 class="ap-sub">Who&rsquo;s Who &amp; Where</h3>
+      <div class="cast-grid">
+        <div class="cast-card"><strong>Carpenter Stone</strong><span class="zh">匠石</span><br><span class="py">Jiàng Shí</span> &mdash; Master carpenter traveling to Qi who dismisses the giant shrine oak before meeting it in a dream.</div>
+        <div class="cast-card crimson-bar"><strong>Crooked Shaft</strong><span class="zh">曲辕</span><br><span class="py">Qūyuán</span> &mdash; The roadside village where the massive shrine oak stood untouched for generations.</div>
+        <div class="cast-card"><strong>Qi</strong><span class="zh">齐</span><br><span class="py">Qí</span> &mdash; The powerful eastern state toward which Carpenter Stone and his apprentice travel.</div>
+        <div class="cast-card crimson-bar"><strong>Shang Hill</strong><span class="zh">商之丘</span><br><span class="py">Shāng zhī qiū</span> &mdash; The hilltop where the giant, bitter-sapped tree shelters a thousand horse-teams.</div>
+        <div class="cast-card"><strong>Ziqi of South Earl</strong><span class="zh">南伯子綦</span><br><span class="py">Nánbó Zǐqí</span> &mdash; Wanderer who inspects the Shang Hill tree and discovers its secret to surviving unharmed.</div>
+        <div class="cast-card crimson-bar"><strong>Disjointed Shu</strong><span class="zh">支离疏</span><br><span class="py">Zhīlí Shū</span> &mdash; A crooked villager exempted from war conscription and labor who thrives peacefully on sewing, winnowing, and relief grain.</div>
+        <div class="cast-card"><strong>Confucius</strong><span class="zh">孔子</span><br><span class="py">Kǒngzǐ</span> &mdash; Visiting the state of Chu in cinnabar robes when the Madman passes his gate singing.</div>
+        <div class="cast-card crimson-bar"><strong>Chu</strong><span class="zh">楚</span><br><span class="py">Chǔ</span> &mdash; The great southern kingdom, setting for the final song of Chapter 4.</div>
+        <div class="cast-card" style="grid-column: 1 / -1;"><strong>Carriage-Catcher / Madman of Chu</strong><span class="zh">接舆 · 楚狂</span><br><span class="py">Jiēyú · Chǔ Kuáng</span> &mdash; The wild-haired sage who sings the &ldquo;Phoenix&rdquo; warning outside Confucius&rsquo;s gate against burning yourself out to serve a broken age.</div>
+      </div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter links">
+        <a class="nav-pill" href="../ep02/">&larr; Ch. 4 · Part 2</a>
+        <a class="nav-pill" href="../../../">All chapters</a>
+        <a class="nav-pill next" href="../../ch05/ep01/">Next: Ch. 5 · Part 1 &rarr;</a>
+      </nav>
+      <p class="kicker">effrtlss classics &middot; Milwaukee</p>
+      <h2>Explore the Books</h2>
+      <p>Read the full annotated print and ebook editions behind every webtoon issue at <strong>effrtlss.one</strong> and on Amazon.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="colophon">Effrtlss Webtoon Universe</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last", here = location.pathname, me = "Chapter 4: In the World of People · Part 3 of 3: The Use of Being Useless";
+  const pages = [...document.querySelectorAll(".comic-page[id], main section[id], main article[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+  let old = null; try { old = JSON.parse(localStorage.getItem(KEY + ":" + here) || "null"); } catch (e) {}
+  addEventListener("pagehide", () => { try { localStorage.setItem(KEY + ":" + here, JSON.stringify({s: cur})); } catch (e) {} });
+  if (old && old.s && !location.hash && old.s !== (pages[0] && pages[0].id)) {
+    const b = document.createElement("a");
+    b.className = "ewu-resume"; b.href = "#" + old.s; b.textContent = "Pick up where you left off ↓";
+    b.addEventListener("click", () => setTimeout(() => b.remove(), 50));
+    document.body.appendChild(b); setTimeout(() => b.remove(), 12000);
+  }
+}
+</script>
+</body>
+</html>

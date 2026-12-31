@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Effrtlss Webtoon Universe (EWU) — Shared Zero-JS Stylesheet (ewu.css)
+   Effrtlss Webtoon Universe (EWU) — Shared Stylesheet (ewu.css)
    Aesthetic: Carved woodblock-meets-Xianxia graphic novel on warm cotton paper
-   Mobile-first max-width: 680px · Zero JavaScript required
+   Mobile-first max-width: 680px · Static HTML & CSS
    ========================================================================== */
 
 :root {
@@ -770,6 +770,391 @@ a { color: inherit; }
   .ch-item { padding: 0.75rem 0.8rem; }
 }
 
+/* ==========================================================================
+   EWU v9 Hybrid + Ch. 2 v2 Dynamic Comic Layout Classes
+   Appended cleanly — 100% backwards-compatible with Ch. 1 classes above
+   ========================================================================== */
+
+.cover-splash.ch02-splash::before {
+  content: "齐物论";
+  font-size: clamp(5.5rem, 23vw, 9.5rem);
+}
+
+.ch02-page-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+/* Asymmetric Multi-Panel Comic Grids */
+.grid-2col-v9 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.72rem;
+  align-items: start;
+}
+
+.grid-asym-left-v9 {
+  display: grid;
+  grid-template-columns: 1.32fr 1fr;
+  gap: 0.72rem;
+  align-items: start;
+}
+
+.grid-asym-right-v9 {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 0.72rem;
+  align-items: start;
+}
+
+.grid-65-35 {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 0.72rem;
+  align-items: start;
+}
+
+.grid-38-62 {
+  display: grid;
+  grid-template-columns: 1fr 1.63fr;
+  gap: 0.72rem;
+  align-items: start;
+}
+
+.col-side-v9 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Offset Margin Breathing on Warm Cotton Paper */
+.offset-left { width: 93%; margin-right: auto; }
+.offset-right { width: 93%; margin-left: auto; }
+.offset-center { width: 90%; margin: 0 auto; }
+
+/* Panel Card + Frame-Breaking Speech Bubbles in Open Parchment Gutter */
+.panel-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.fb-gutter {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: -10px;
+  padding: 0 4px;
+  position: relative;
+  z-index: 24;
+}
+
+.fb-bubble {
+  position: relative;
+  background: #fffdf8;
+  border: 2.2px solid var(--ink);
+  border-radius: 14px;
+  padding: 6px 11px;
+  font-family: "Comic Neue", "Trebuchet MS", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 0.82rem;
+  line-height: 1.28;
+  color: var(--ink);
+  max-width: 92%;
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+}
+
+.fb-bubble .spk {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-style: normal;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.fb-bubble.bubble-crimson .spk { color: var(--crimson); }
+.fb-bubble.bubble-jade { background: #f8fcfb; }
+.fb-bubble.bubble-crimson { background: #fff9f7; }
+
+.fb-bubble.bubble-thought {
+  border-style: dashed;
+  border-radius: 18px;
+  background: var(--paper-card);
+  color: #2f2a25;
+}
+
+.fb-bubble.bubble-shout {
+  background: #fff6dc;
+  border-width: 2.5px;
+  font-size: 0.85rem;
+  box-shadow: 3px 3px 0 var(--crimson);
+}
+
+.fb-bubble.tail-left { align-self: flex-start; }
+.fb-bubble.tail-right { align-self: flex-end; }
+
+.fb-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  border-right: 2.2px solid var(--ink);
+  border-bottom: 2.2px solid var(--ink);
+  transform: rotate(45deg);
+}
+
+.fb-bubble.tail-left::after { left: 18px; }
+.fb-bubble.tail-right::after { right: 18px; }
+
+.fb-bubble.bubble-thought::after {
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  border: 2px dashed var(--ink);
+  bottom: -7px;
+  transform: none;
+}
+
+/* Artwork Frame (overflow: visible allows border-crossing SFX) */
+.panel-frame {
+  position: relative;
+  border: 2.8px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 3px 3px 0 rgba(26, 24, 22, 0.18);
+  overflow: visible;
+  line-height: 0;
+}
+
+.panel-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.panel-splash .panel-frame {
+  border-width: 3.5px;
+  box-shadow: 5px 5px 0 rgba(26, 24, 22, 0.22);
+}
+
+.panel-badge {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  z-index: 25;
+  background: rgba(26, 24, 22, 0.82);
+  color: var(--paper);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  padding: 2px 5px;
+  line-height: 1.1;
+  pointer-events: none;
+}
+
+/* Narrow Widescreen Letterbox Strip */
+.letterbox-frame {
+  overflow: hidden;
+  aspect-ratio: 2.35 / 1;
+}
+
+.letterbox-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+}
+
+/* Diagonal clip-path Action / Impact Cuts with Strong Ink Border Effect */
+.diag-outer {
+  position: relative;
+  filter: drop-shadow(4px 4px 0 var(--ink));
+}
+
+.diag-frame {
+  position: relative;
+  background: var(--ink);
+  padding: 4px;
+  border: none;
+  box-shadow: none;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.diag-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diag-slash-right {
+  clip-path: polygon(0 0, 100% 3.5%, 97% 100%, 2.5% 96.5%);
+}
+
+.diag-slash-left {
+  clip-path: polygon(2.5% 3.5%, 100% 0, 97.5% 97%, 0 100%);
+}
+
+.diag-speed {
+  clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 100%);
+}
+
+.diag-impact {
+  clip-path: polygon(0 2.5%, 98% 0, 100% 96%, 2% 100%);
+}
+
+.diag-wedge {
+  clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%);
+}
+
+/* Dramatic Pure-CSS Zoom-In Close-Up Reaction Strips */
+.zoom-strip {
+  position: relative;
+  border: 2.8px solid var(--ink);
+  background: var(--ink);
+  box-shadow: 4px 4px 0 rgba(26, 24, 22, 0.85);
+  overflow: hidden;
+  line-height: 0;
+}
+
+.zoom-strip img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center;
+}
+
+.zoom-label {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 20;
+  background: var(--crimson);
+  color: #fff;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  line-height: 1.1;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.zoom-label.jade { background: var(--teal); }
+
+/* Targeted pure-CSS close-up crop presets */
+.zoom-p02 { aspect-ratio: 2.2 / 1; }
+.zoom-p02 img { object-position: 50% 42%; transform: scale(1.48); }
+
+.zoom-p26 { aspect-ratio: 1.9 / 1; }
+.zoom-p26 img { object-position: 50% 24%; transform: scale(1.45); }
+
+.zoom-p29 { aspect-ratio: 1.85 / 1; }
+.zoom-p29 img { object-position: 50% 34%; transform: scale(1.52); }
+
+.zoom-p45 { aspect-ratio: 2.1 / 1; }
+.zoom-p45 img { object-position: 50% 68%; transform: scale(1.62); }
+
+.zoom-p46 { aspect-ratio: 2.0 / 1; }
+.zoom-p46 img { object-position: 50% 22%; transform: scale(1.72); }
+
+/* Overlapping Inset Cutaway & Reaction Panels */
+.inset-stage {
+  position: relative;
+  margin-bottom: 0.65rem;
+}
+
+.inset-corner {
+  width: 44%;
+  position: relative;
+  z-index: 28;
+  margin-top: -3.2rem;
+  transform: rotate(1.8deg);
+  filter: drop-shadow(4px 4px 0 var(--ink));
+}
+
+.inset-corner.left {
+  margin-left: 0.35rem;
+  margin-right: auto;
+  transform: rotate(-1.8deg);
+}
+
+.inset-corner.right {
+  margin-left: auto;
+  margin-right: 0.35rem;
+  transform: rotate(1.8deg);
+}
+
+.inset-corner .panel-frame {
+  border: 3px solid var(--ink);
+  box-shadow: none;
+}
+
+/* Border-Crossing Kinetic SFX */
+.sfx-burst {
+  position: absolute;
+  z-index: 30;
+  font-family: "Bangers", "Impact", "Arial Black", sans-serif;
+  font-size: 1.32rem;
+  letter-spacing: 0.07em;
+  color: #f7c948;
+  -webkit-text-stroke: 1.5px var(--ink);
+  paint-order: stroke fill;
+  text-shadow: 2.5px 2.5px 0 var(--ink);
+  line-height: 1;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.sfx-top-right { top: -12px; right: 8px; transform: rotate(4deg); }
+.sfx-top-left { top: -12px; left: 8px; transform: rotate(-4deg); }
+.sfx-bottom-right { bottom: -11px; right: 28px; transform: rotate(-3deg); }
+.sfx-bottom-left { bottom: -11px; left: 10px; transform: rotate(3deg); }
+
+/* Solo Parchment Pause Beats (sparingly before major reveals) */
+.pause-beat {
+  padding: 1.7rem 1.4rem;
+  background: var(--paper);
+  display: flex;
+}
+
+.pause-beat p {
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.22rem;
+  letter-spacing: 0.015em;
+  color: var(--ink);
+  border-bottom: 1.5px solid var(--teal);
+  padding-bottom: 4px;
+}
+
+.pause-beat.pause-crimson p { border-bottom-color: var(--crimson); }
+.pause-left { justify-content: flex-start; }
+.pause-right { justify-content: flex-end; }
+.pause-center { justify-content: center; text-align: center; }
+
+/* Appendix Utility Lines */
+.cy-origin-line { font-size: 0.78rem; font-style: italic; color: var(--ink-muted); margin-top: 0.25rem; }
+.cy-example-box { margin-top: 0.45rem; padding-top: 0.4rem; border-top: 1px dashed var(--border); font-size: 0.84rem; line-height: 1.4; }
+.cy-example-box .ex-kicker { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--teal); }
+.cy-phrases-line { margin-top: 0.4rem; font-size: 0.8rem; color: var(--ink-muted); }
+
+@media (max-width: 560px) {
+  .grid-2col-v9, .grid-asym-left-v9, .grid-asym-right-v9, .grid-65-35, .grid-38-62 { grid-template-columns: 1fr; }
+  .offset-left, .offset-right, .offset-center { width: 100%; }
+  .inset-corner { width: 68%; margin-top: -1.4rem; }
+  .fb-bubble { font-size: 0.78rem; max-width: 96%; }
+  .sfx-burst { font-size: 1.06rem; }
+}
 /* Caption strips: lines that sit above or below the art, never over it */
 .cap {
   line-height: 1.3;
@@ -808,3 +1193,20 @@ a.cy-link:hover, a.cy-link:focus-visible { color: var(--crimson); }
 .cy-hint { font-size: 0.95rem; font-style: italic; color: var(--ink-muted); margin: -0.2rem 0 0.9rem; }
 .cy-hint a { color: var(--teal); }
 
+/* effrtlss.one site additions (Dec 31) */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.panel-badge, .panel-tag { display: none !important; }
+.fb-gutter:empty { display: none; }
+.page-jump { flex-wrap: wrap; justify-content: flex-end; }
+.ewu-part { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
+.chapter-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+.nav-pill.next { background: var(--teal); color: #fff; border-color: var(--teal); }
+.ewu-resume { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 120; background: var(--ink); color: var(--paper); font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.9rem; letter-spacing: 0.06em; padding: 0.7rem 1.1rem; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.25); white-space: nowrap; }
+.ewu-continue { display: block; margin: 0 0 1.4rem; padding: 0.85rem 1rem; background: var(--teal); color: #fff; border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); text-decoration: none; }
+.ewu-continue small { display: block; font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; }
+.ewu-continue b { font-family: "EB Garamond", Georgia, serif; font-size: 1.08rem; }
+.ch-parts { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: flex-end; }
+@media (max-width: 560px) {
+  .ch-item { flex-wrap: wrap; }
+  .ch-parts { justify-content: flex-start; width: 100%; margin-top: 0.4rem; }
+}
