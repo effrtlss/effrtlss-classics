@@ -1,0 +1,2110 @@
+{
+ "id": "hsk3-001",
+ "lang": "zh-Hans",
+ "zh": "红色的伞",
+ "en": "The Red Umbrella",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 5,
+ "summary": "On a rainy Monday, Lin Fang leaves her grandmother's red umbrella on the subway. The story follows the umbrella through the day instead.",
+ "surprise": "Passed from hand to hand, it ends the day by the door of Lin Fang's own office, with a note on it.",
+ "exceptions": [
+  "林芳"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Monday morning, it was pouring with rain.",
+   "t": [
+    {
+     "z": "星期一",
+     "p": "xīng qī yī",
+     "d": "xīngqīyì",
+     "g": "Monday"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "外面",
+     "p": "wài mian",
+     "d": "wàimian",
+     "g": "outside"
+    },
+    {
+     "z": "下着",
+     "p": "xià zhe",
+     "d": "xià zhe",
+     "g": "falling"
+    },
+    {
+     "z": "大雨",
+     "p": "dà yǔ",
+     "d": "dà yǔ",
+     "g": "heavy rain"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Lin Fang took the subway to work. She had a red umbrella with her.",
+   "t": [
+    {
+     "z": "林芳",
+     "p": "Lín Fāng",
+     "d": "Lín Fāng",
+     "g": "Lin Fang (a name)"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "地铁",
+     "p": "dì tiě",
+     "d": "dìtiě",
+     "g": "subway"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "上班",
+     "p": "shàng bān",
+     "d": "shàngbān",
+     "g": "go to work"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "带",
+     "p": "dài",
+     "d": "dài",
+     "g": "bring"
+    },
+    {
+     "z": "着",
+     "p": "zhe",
+     "d": "zhe",
+     "g": "(-ing)"
+    },
+    {
+     "z": "一把",
+     "p": "yì bǎ",
+     "d": "yì bǎ",
+     "g": "an (umbrella)"
+    },
+    {
+     "z": "红色",
+     "p": "hóng sè",
+     "d": "hóngsè",
+     "g": "red"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "It was a gift from her grandmother. She'd had it for ten years.",
+   "t": [
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "送给",
+     "p": "sòng gěi",
+     "d": "sòng gěi",
+     "g": "give (as a gift)"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "礼物",
+     "p": "lǐ wù",
+     "d": "lǐwù",
+     "g": "gift",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "已经",
+     "p": "yǐ jīng",
+     "d": "yǐjīng",
+     "g": "already"
+    },
+    {
+     "z": "用",
+     "p": "yòng",
+     "d": "yòng",
+     "g": "use",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "十年",
+     "p": "shí nián",
+     "d": "shí nián",
+     "g": "ten years"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "When she got to the office, she found her umbrella was gone!",
+   "t": [
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "发现",
+     "p": "fā xiàn",
+     "d": "fāxiàn",
+     "g": "discover",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "不见",
+     "p": "bú jiàn",
+     "d": "bújiàn",
+     "g": "be missing",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "She was very worried and called the subway station, but nobody had seen it.",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "着急",
+     "p": "zháo jí",
+     "d": "zháojí",
+     "g": "worried",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "地铁站",
+     "p": "dì tiě zhàn",
+     "d": "dìtiězhàn",
+     "g": "subway station"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "not have; did not"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people, anyone"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "So where was the umbrella?",
+   "t": [
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "那把",
+     "p": "nà bǎ",
+     "d": "nà bǎ",
+     "g": "that (umbrella)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "哪儿",
+     "p": "nǎ r",
+     "d": "nǎr",
+     "g": "where"
+    },
+    {
+     "z": "呢",
+     "p": "ne",
+     "d": "ne",
+     "g": "(asks where something is)"
+    },
+    {
+     "z": "？"
+    }
+   ]
+  },
+  {
+   "en": "It was still on the subway. A middle school student spotted it.",
+   "t": [
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "地铁",
+     "p": "dì tiě",
+     "d": "dìtiě",
+     "g": "subway"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "中学生",
+     "p": "zhōng xué shēng",
+     "d": "zhōngxuéshēng",
+     "g": "middle school student"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The student got off the subway. The rain outside was heavy.",
+   "t": [
+    {
+     "z": "中学生",
+     "p": "zhōng xué shēng",
+     "d": "zhōngxuéshēng",
+     "g": "middle school student"
+    },
+    {
+     "z": "下",
+     "p": "xià",
+     "d": "xià",
+     "g": "get off"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "地铁",
+     "p": "dì tiě",
+     "d": "dìtiě",
+     "g": "subway"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "外面",
+     "p": "wài mian",
+     "d": "wàimian",
+     "g": "outside"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "雨",
+     "p": "yǔ",
+     "d": "yǔ",
+     "g": "rain"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He thought: \"I'll borrow it for now and take it back to the station tomorrow.\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "先",
+     "p": "xiān",
+     "d": "xiān",
+     "g": "first, for now"
+    },
+    {
+     "z": "用一下",
+     "p": "yòng yí xià",
+     "d": "yòng yíxià",
+     "g": "borrow for a while"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "送回",
+     "p": "sòng huí",
+     "d": "sòng huí",
+     "g": "take back"
+    },
+    {
+     "z": "地铁站",
+     "p": "dì tiě zhàn",
+     "d": "dìtiězhàn",
+     "g": "subway station"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "On the way, he saw an old man standing at a bus stop with no umbrella. He gave the umbrella to the old man.",
+   "t": [
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "路上",
+     "p": "lù shang",
+     "d": "lùshang",
+     "g": "on the way"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "老人",
+     "p": "lǎo rén",
+     "d": "lǎorén",
+     "g": "old man"
+    },
+    {
+     "z": "站",
+     "p": "zhàn",
+     "d": "zhàn",
+     "g": "stand"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "车站",
+     "p": "chē zhàn",
+     "d": "chēzhàn",
+     "g": "bus stop"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "not have; did not"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "把",
+     "p": "bǎ",
+     "d": "bǎ",
+     "g": "(measure word for umbrellas); (puts the object first)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "老人",
+     "p": "lǎo rén",
+     "d": "lǎorén",
+     "g": "old man"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The old man took the umbrella home. In the afternoon, he went to the hospital to visit his wife.",
+   "t": [
+    {
+     "z": "老人",
+     "p": "lǎo rén",
+     "d": "lǎorén",
+     "g": "old man"
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "win, get"
+    },
+    {
+     "z": "着",
+     "p": "zhe",
+     "d": "zhe",
+     "g": "(-ing)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "下午",
+     "p": "xià wǔ",
+     "d": "xiàwǔ",
+     "g": "afternoon"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "妻子",
+     "p": "qī zi",
+     "d": "qīzi",
+     "g": "wife"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "At the hospital entrance, he saw a young mother with her child.",
+   "t": [
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "年轻",
+     "p": "nián qīng",
+     "d": "niánqīng",
+     "g": "young"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "带着",
+     "p": "dài zhe",
+     "d": "dài zhe",
+     "g": "with (someone)"
+    },
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The child had a fever, and they had no umbrella. The old man gave the umbrella to her.",
+   "t": [
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child"
+    },
+    {
+     "z": "发烧",
+     "p": "fā shāo",
+     "d": "fāshāo",
+     "g": "have a fever",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他们",
+     "p": "tā men",
+     "d": "tāmen",
+     "g": "they"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "not have; did not"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "老人",
+     "p": "lǎo rén",
+     "d": "lǎorén",
+     "g": "old man"
+    },
+    {
+     "z": "把",
+     "p": "bǎ",
+     "d": "bǎ",
+     "g": "(measure word for umbrellas); (puts the object first)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "After seeing the doctor, the young mother took her child home.",
+   "t": [
+    {
+     "z": "年轻",
+     "p": "nián qīng",
+     "d": "niánqīng",
+     "g": "young"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "看完",
+     "p": "kàn wán",
+     "d": "kàn wán",
+     "g": "finish seeing (a doctor)"
+    },
+    {
+     "z": "病",
+     "p": "bìng",
+     "d": "bìng",
+     "g": "illness"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "带",
+     "p": "dài",
+     "d": "dài",
+     "g": "bring"
+    },
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "In the evening, the rain eased. She thought: \"This umbrella isn't mine. I should give it back.\"",
+   "t": [
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "雨",
+     "p": "yǔ",
+     "d": "yǔ",
+     "g": "rain"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "light"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "这把",
+     "p": "zhè bǎ",
+     "d": "zhè bǎ",
+     "g": "this (umbrella)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "还给",
+     "p": "huán gěi",
+     "d": "huán gěi",
+     "g": "give back"
+    },
+    {
+     "z": "别人",
+     "p": "bié rén",
+     "d": "biérén",
+     "g": "other people; its owner",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "But she didn't know whose it was.",
+   "t": [
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "whoever"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The next day, she took the umbrella to where she worked. It was an office.",
+   "t": [
+    {
+     "z": "第二天",
+     "p": "dì èr tiān",
+     "d": "dì èr tiān",
+     "g": "the second day; the next day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "把",
+     "p": "bǎ",
+     "d": "bǎ",
+     "g": "(measure word for umbrellas); (puts the object first)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "带到",
+     "p": "dài dào",
+     "d": "dài dào",
+     "g": "take to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "work"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "地方",
+     "p": "dì fang",
+     "d": "dìfang",
+     "g": "place"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She left the umbrella by the door, with a note: \"If you need an umbrella, please use it.\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "把",
+     "p": "bǎ",
+     "d": "bǎ",
+     "g": "(measure word for umbrellas); (puts the object first)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "放",
+     "p": "fàng",
+     "d": "fàng",
+     "g": "put"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一张",
+     "p": "yì zhāng",
+     "d": "yì zhāng",
+     "g": "a (sheet of)"
+    },
+    {
+     "z": "纸",
+     "p": "zhǐ",
+     "d": "zhǐ",
+     "g": "paper",
+     "k": 1
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "whoever"
+    },
+    {
+     "z": "需要",
+     "p": "xū yào",
+     "d": "xūyào",
+     "g": "need",
+     "k": 1
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "请",
+     "p": "qǐng",
+     "d": "qǐng",
+     "g": "please"
+    },
+    {
+     "z": "用",
+     "p": "yòng",
+     "d": "yòng",
+     "g": "use",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "That office was Lin Fang's office.",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then, just"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "林芳",
+     "p": "Lín Fāng",
+     "d": "Lín Fāng",
+     "g": "Lin Fang (a name)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "When she was leaving work that evening, Lin Fang reached the door and saw the red umbrella.",
+   "t": [
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "下班",
+     "p": "xià bān",
+     "d": "xiàbān",
+     "g": "finish work"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "moment, time"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "林芳",
+     "p": "Lín Fāng",
+     "d": "Lín Fāng",
+     "g": "Lin Fang (a name)"
+    },
+    {
+     "z": "走到",
+     "p": "zǒu dào",
+     "d": "zǒu dào",
+     "g": "walk to"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "那把",
+     "p": "nà bǎ",
+     "d": "nà bǎ",
+     "g": "that (umbrella)"
+    },
+    {
+     "z": "红色",
+     "p": "hóng sè",
+     "d": "hóngsè",
+     "g": "red"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She picked it up and looked. It was her grandmother's umbrella!",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "win, get"
+    },
+    {
+     "z": "起",
+     "p": "qǐ",
+     "d": "qǐ",
+     "g": "verb suffix, to start"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "She had no idea where the umbrella had been in those two days, or whom it had helped.",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这把",
+     "p": "zhè bǎ",
+     "d": "zhè bǎ",
+     "g": "this (umbrella)"
+    },
+    {
+     "z": "伞",
+     "p": "sǎn",
+     "d": "sǎn",
+     "g": "umbrella",
+     "k": 1
+    },
+    {
+     "z": "两",
+     "p": "liǎng",
+     "d": "liǎng",
+     "g": "two"
+    },
+    {
+     "z": "天",
+     "p": "tiān",
+     "d": "tiān",
+     "g": "sky"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "哪里",
+     "p": "nǎ lǐ",
+     "d": "nǎlǐ",
+     "g": "where"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "帮助",
+     "p": "bāng zhù",
+     "d": "bāngzhù",
+     "g": "help"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "whoever"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "But she thought that if Grandma knew, she would be very happy.",
+   "t": [
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一定",
+     "p": "yí dìng",
+     "d": "yídìng",
+     "g": "surely, definitely"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "伞": {
+   "py": "sǎn",
+   "en": "umbrella",
+   "lit": [
+    [
+     "伞",
+     "umbrella, parasol, parachute"
+    ]
+   ],
+   "p": "sǎn",
+   "hsk": "3"
+  },
+  "礼物": {
+   "py": "lǐwù",
+   "en": "gift",
+   "lit": [
+    [
+     "礼",
+     "courtesy, manners, social customs"
+    ],
+    [
+     "物",
+     "thing, substance, matter"
+    ]
+   ],
+   "p": "lǐ wù",
+   "hsk": "3"
+  },
+  "用": {
+   "py": "yòng",
+   "en": "to use, use",
+   "lit": [
+    [
+     "用",
+     "to use, to employ, to apply"
+    ]
+   ],
+   "p": "yòng",
+   "hsk": "3"
+  },
+  "发现": {
+   "py": "fāxiàn",
+   "en": "to discover, find",
+   "lit": [
+    [
+     "发",
+     "to issue, to dispatch, to send out"
+    ],
+    [
+     "现",
+     "to appear, to manifest"
+    ]
+   ],
+   "p": "fā xiàn",
+   "hsk": "3"
+  },
+  "不见": {
+   "py": "bújiàn",
+   "en": "to have disappeared",
+   "lit": [
+    [
+     "不",
+     "no, not, un-"
+    ],
+    [
+     "见",
+     "to see, to observe, to meet, to appear"
+    ]
+   ],
+   "p": "bú jiàn",
+   "hsk": "3"
+  },
+  "着急": {
+   "py": "zháojí",
+   "en": "to worry",
+   "lit": [
+    [
+     "着",
+     "to make a move, to take action"
+    ],
+    [
+     "急",
+     "anxious, worried"
+    ]
+   ],
+   "p": "zháo jí",
+   "hsk": "3"
+  },
+  "发烧": {
+   "py": "fāshāo",
+   "en": "to have a high temperature (from illness)",
+   "lit": [
+    [
+     "发",
+     "to issue, to dispatch, to send out"
+    ],
+    [
+     "烧",
+     "to burn, to bake"
+    ]
+   ],
+   "p": "fā shāo",
+   "hsk": "3"
+  },
+  "别人": {
+   "py": "biérén",
+   "en": "other people",
+   "lit": [
+    [
+     "别",
+     "to separate, to distinguish, to classify"
+    ],
+    [
+     "人",
+     "man, person"
+    ]
+   ],
+   "p": "bié rén",
+   "hsk": "3"
+  },
+  "纸": {
+   "py": "zhǐ",
+   "en": "paper",
+   "lit": [
+    [
+     "纸",
+     "paper"
+    ]
+   ],
+   "p": "zhǐ",
+   "hsk": "3"
+  },
+  "需要": {
+   "py": "xūyào",
+   "en": "to need",
+   "lit": [
+    [
+     "需",
+     "to need, to require"
+    ],
+    [
+     "要",
+     "essential, necessary"
+    ]
+   ],
+   "p": "xū yào",
+   "hsk": "3"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "The journey of a lost umbrella",
+    "Lin Fang's grandmother",
+    "A rainy day at the hospital"
+   ],
+   "ok": 0,
+   "why": "伞还在地铁上。"
+  },
+  {
+   "type": "detail",
+   "q": "Who gave Lin Fang the umbrella?",
+   "a": [
+    "Her grandmother",
+    "Her boss",
+    "A student"
+   ],
+   "ok": 0,
+   "why": "那是奶奶送给她的礼物。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did she lose it?",
+   "a": [
+    "On the subway",
+    "At the office",
+    "At the hospital"
+   ],
+   "ok": 0,
+   "why": "伞还在地铁上。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the student plan to do?",
+   "a": [
+    "Borrow it and return it to the station",
+    "Keep it",
+    "Sell it"
+   ],
+   "ok": 0,
+   "why": "我先用一下，明天送回地铁站。"
+  },
+  {
+   "type": "detail",
+   "q": "Who did the student give it to?",
+   "a": [
+    "An old man at a bus stop",
+    "A young mother",
+    "Lin Fang"
+   ],
+   "ok": 0,
+   "why": "他把伞给了老人。"
+  },
+  {
+   "type": "detail",
+   "q": "Why was the old man at the hospital?",
+   "a": [
+    "To visit his wife",
+    "He was sick",
+    "To work"
+   ],
+   "ok": 0,
+   "why": "他去医院看他的妻子。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 发烧 means…",
+   "a": [
+    "have a fever",
+    "catch the bus",
+    "feel cold"
+   ],
+   "ok": 0,
+   "why": "孩子发烧了。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened last?",
+   "a": [
+    "The young mother left it by an office door",
+    "The old man got the umbrella",
+    "The student found it"
+   ],
+   "ok": 0,
+   "why": "她把伞放在门口。"
+  },
+  {
+   "type": "inference",
+   "q": "Why is the ending a surprise?",
+   "a": [
+    "The mother works in Lin Fang's office",
+    "The umbrella was broken",
+    "Grandma found it"
+   ],
+   "ok": 0,
+   "why": "那个公司，就是林芳的公司。"
+  },
+  {
+   "type": "vocab",
+   "q": "还给别人 means…",
+   "a": [
+    "give it back to its owner",
+    "give it to someone else as well",
+    "keep it for others"
+   ],
+   "ok": 0,
+   "why": "我要还给别人。"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 3,
+ "audio": false
+}

@@ -249,3 +249,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: HSK 1 stories 11 (哥哥的女朋友) and 12 (一百块钱), about 300 characters each, 10-question quizzes.
 
 - Dec 31: HSK 2 stories 1 (跑步) and 2 (左边还是右边), 10-question quizzes.
+
+- Dec 31: HSK 3 story 1, 红色的伞, 10-question quiz.
