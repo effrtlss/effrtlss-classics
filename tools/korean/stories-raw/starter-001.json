@@ -1,0 +1,250 @@
+{
+ "id": "starter-001",
+ "order": 1,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "친구를 기다려요",
+ "en": "Waiting for a Friend",
+ "summary": "Jiu waits for Minsu, and waits, and waits. A phone call explains why.",
+ "surprise": "Each friend is waiting at the other's house.",
+ "names": {
+  "민수": "Minsu (a name)",
+  "지우": "Jiu (a name)"
+ },
+ "exceptions": [
+  "씨"
+ ],
+ "key": [
+  "기다려요",
+  "친구",
+  "전화해요"
+ ],
+ "sentences": [
+  {
+   "ko": "저는 지금 친구를 기다려요.",
+   "en": "I'm waiting for my friend now.",
+   "g": [
+    "I (topic)",
+    "now",
+    "friend (object)",
+    "wait"
+   ]
+  },
+  {
+   "ko": "제 이름은 지우예요.",
+   "en": "My name is Jiu.",
+   "g": [
+    "my",
+    "name (topic)",
+    "is Jiu"
+   ]
+  },
+  {
+   "ko": "친구 이름은 민수예요.",
+   "en": "My friend's name is Minsu.",
+   "g": [
+    "friend",
+    "name (topic)",
+    "is Minsu"
+   ]
+  },
+  {
+   "ko": "민수는 아직 안 와요.",
+   "en": "Minsu still isn't here.",
+   "g": [
+    "Minsu (topic)",
+    "still",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "한 시간, 두 시간…",
+   "en": "One hour, two hours…",
+   "g": [
+    "one",
+    "hour",
+    "two",
+    "hours"
+   ]
+  },
+  {
+   "ko": "저는 민수 씨한테 전화해요.",
+   "en": "I call Minsu.",
+   "g": [
+    "I (topic)",
+    "Minsu",
+    "(polite) to",
+    "phone"
+   ]
+  },
+  {
+   "ko": "“민수 씨, 어디예요?”",
+   "en": "“Minsu, where are you?”",
+   "g": [
+    "Minsu",
+    "(polite)",
+    "where is it?"
+   ]
+  },
+  {
+   "ko": "“저는 지금 친구 집에 있어요. 친구를 기다려요.”",
+   "en": "“I'm at my friend's house now. I'm waiting for my friend.”",
+   "g": [
+    "I (topic)",
+    "now",
+    "friend",
+    "house (at)",
+    "am",
+    "friend (object)",
+    "wait"
+   ]
+  },
+  {
+   "ko": "“누구 집이에요?”",
+   "en": "“Whose house?”",
+   "g": [
+    "whose",
+    "house is it?"
+   ]
+  },
+  {
+   "ko": "“지우 씨 집이에요!”",
+   "en": "“Your house, Jiu!”",
+   "g": [
+    "Jiu",
+    "(polite)",
+    "it's the house"
+   ]
+  },
+  {
+   "ko": "저는 민수 집에 있어요. 그리고 민수는 우리 집에 있어요!",
+   "en": "I'm at Minsu's house. And Minsu is at my house!",
+   "g": [
+    "I (topic)",
+    "Minsu",
+    "house (at)",
+    "am",
+    "and",
+    "Minsu (topic)",
+    "our",
+    "house (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“저 지금 집에 가요!” “저도 지금 집에 가요!”",
+   "en": "“I'm going home now!” “I'm going home now too!”",
+   "g": [
+    "I",
+    "now",
+    "home (to)",
+    "go",
+    "I too",
+    "now",
+    "home (to)",
+    "go"
+   ]
+  },
+  {
+   "ko": "그래서 우리는 또 못 만나요.",
+   "en": "So once again, we don't meet.",
+   "g": [
+    "so",
+    "we (topic)",
+    "again",
+    "can't",
+    "meet"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who is Jiu waiting for?",
+   "a": [
+    "Minsu",
+    "Mom",
+    "A teacher",
+    "A dog"
+   ],
+   "ok": 0,
+   "why": "친구 이름은 민수예요.",
+   "type": "detail"
+  },
+  {
+   "q": "How long does Jiu wait?",
+   "a": [
+    "Hours",
+    "A minute",
+    "All week",
+    "No time at all"
+   ],
+   "ok": 0,
+   "why": "한 시간, 두 시간…",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Minsu?",
+   "a": [
+    "At Jiu's house",
+    "At school",
+    "At his own house",
+    "On a bus"
+   ],
+   "ok": 0,
+   "why": "민수는 우리 집에 있어요!",
+   "type": "detail"
+  },
+  {
+   "q": "Why can't they meet at the end?",
+   "a": [
+    "They both go home at the same time",
+    "Minsu is sick",
+    "Jiu falls asleep",
+    "The phone breaks"
+   ],
+   "ok": 0,
+   "why": "“저도 지금 집에 가요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 기다려요 mean?",
+   "a": [
+    "wait",
+    "call",
+    "come",
+    "meet"
+   ],
+   "ok": 0,
+   "why": "저는 지금 친구를 기다려요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 또 mean?",
+   "a": [
+    "again",
+    "now",
+    "still",
+    "and"
+   ],
+   "ok": 0,
+   "why": "그래서 우리는 또 못 만나요.",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "한": [
+   [
+    "한",
+    "MM"
+   ]
+  ],
+  "저": [
+   [
+    "저",
+    "NP"
+   ]
+  ]
+ }
+}

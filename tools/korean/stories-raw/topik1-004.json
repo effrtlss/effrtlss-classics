@@ -1,0 +1,241 @@
+{
+ "id": "topik1-004",
+ "order": 4,
+ "level": "TOPIK 1",
+ "track": "Small surprises",
+ "minutes": 3,
+ "title": "할머니의 김밥",
+ "en": "Grandma's Gimbap",
+ "summary": "Everyone wants to know how Grandma makes the best gimbap in the family.",
+ "surprise": "Grandma buys her famous gimbap from the shop.",
+ "key": [
+  "할머니",
+  "김밥",
+  "가게"
+ ],
+ "forms": {
+  "마!”": [
+   [
+    "말",
+    "VX"
+   ],
+   [
+    "아",
+    "EF"
+   ]
+  ],
+  "마": [
+   [
+    "말",
+    "VX"
+   ],
+   [
+    "아",
+    "EF"
+   ]
+  ],
+  "만드세요": [
+   [
+    "만들",
+    "VV"
+   ],
+   [
+    "시",
+    "EP"
+   ],
+   [
+    "어요",
+    "EF"
+   ]
+  ],
+  "그": [
+   [
+    "그",
+    "MM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "우리 할머니는 요리를 정말 잘하세요.",
+   "en": "My grandma is a really good cook.",
+   "g": [
+    "our",
+    "Grandma (topic)",
+    "cooking (object)",
+    "really",
+    "does well (respect)"
+   ]
+  },
+  {
+   "ko": "할머니 음식은 다 맛있어요.",
+   "en": "All of Grandma's food is delicious.",
+   "g": [
+    "Grandma",
+    "food (topic)",
+    "all",
+    "is delicious"
+   ]
+  },
+  {
+   "ko": "그리고 할머니 김밥이 최고예요.",
+   "en": "And Grandma's gimbap is the very best.",
+   "g": [
+    "and",
+    "Grandma",
+    "gimbap (subject)",
+    "is the best"
+   ]
+  },
+  {
+   "ko": "사람들이 자주 물어봐요. “어떻게 만드세요?”",
+   "en": "People often ask her, “How do you make it?”",
+   "g": [
+    "people (subject)",
+    "often",
+    "ask",
+    "how",
+    "make (respect)?"
+   ]
+  },
+  {
+   "ko": "할머니는 웃고 아무 말도 안 하세요.",
+   "en": "Grandma just smiles and says nothing.",
+   "g": [
+    "Grandma (topic)",
+    "smiles and",
+    "any",
+    "word even",
+    "not",
+    "does (respect)"
+   ]
+  },
+  {
+   "ko": "어느 날, 저는 길을 걸어요.",
+   "en": "One day, I'm walking down the street.",
+   "g": [
+    "one",
+    "day",
+    "I (topic)",
+    "street (object)",
+    "walk"
+   ]
+  },
+  {
+   "ko": "그때 할머니가 김밥 가게에서 나오세요.",
+   "en": "Just then, Grandma comes out of a gimbap shop.",
+   "g": [
+    "then",
+    "Grandma (subject)",
+    "gimbap",
+    "from the shop",
+    "comes out (respect)"
+   ]
+  },
+  {
+   "ko": "할머니 손에 김밥이 많이 있어요!",
+   "en": "Grandma's hands are full of gimbap!",
+   "g": [
+    "Grandma",
+    "hand (in)",
+    "gimbap (subject)",
+    "a lot",
+    "there is"
+   ]
+  },
+  {
+   "ko": "“할머니? 그 김밥…”",
+   "en": "“Grandma? That gimbap…”",
+   "g": [
+    "Grandma?",
+    "that",
+    "gimbap"
+   ]
+  },
+  {
+   "ko": "할머니가 웃으세요. “아무한테도 말하지 마!”",
+   "en": "Grandma smiles. “Don't tell anyone!”",
+   "g": [
+    "Grandma (subject)",
+    "smiles (respect)",
+    "to anyone",
+    "speak",
+    "don't"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What is Grandma's best dish?",
+   "a": [
+    "Gimbap",
+    "Noodles",
+    "Soup",
+    "Bread"
+   ],
+   "ok": 0,
+   "why": "그리고 할머니 김밥이 최고예요.",
+   "type": "detail"
+  },
+  {
+   "q": "What do people often ask Grandma?",
+   "a": [
+    "How she makes it",
+    "Where she lives",
+    "How old she is",
+    "What time it is"
+   ],
+   "ok": 0,
+   "why": "“어떻게 만드세요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Where does the narrator see Grandma?",
+   "a": [
+    "Coming out of a gimbap shop",
+    "In her kitchen",
+    "On a bus",
+    "At school"
+   ],
+   "ok": 0,
+   "why": "그때 할머니가 김밥 가게에서 나오세요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is Grandma's secret?",
+   "a": [
+    "She buys the gimbap",
+    "She uses a special rice",
+    "She has a helper",
+    "She makes it at night"
+   ],
+   "ok": 0,
+   "why": "할머니 손에 김밥이 많이 있어요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 가게 mean?",
+   "a": [
+    "shop",
+    "market",
+    "hand",
+    "food"
+   ],
+   "ok": 0,
+   "why": "그때 할머니가 김밥 가게에서 나오세요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 자주 mean?",
+   "a": [
+    "often",
+    "quietly",
+    "really",
+    "all"
+   ],
+   "ok": 0,
+   "why": "사람들이 자주 물어봐요.",
+   "type": "vocab"
+  }
+ ]
+}

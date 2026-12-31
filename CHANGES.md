@@ -157,3 +157,12 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dictionary: All is the default (it was "In the stories"). It is now complete: every HSK 3.0 word and character, our 728 chengyu (marked Chengyu, each linked to its Explore Chengyu page; a Chengyu chip lists them), and the rest of CC-CEDICT, about 98,000 more entries ("Beyond HSK"), in `mandarin/data/cedict.json`, loaded the first time someone searches.
 - Write: two modes. Practice takes each character through Watch, Trace, With hints and From memory. Test keeps the exam style, with a choice of help: With outline, With hints or On your own.
 
+## 2026-12-31: effrtlss / korean
+
+- Joel: "Put it live." The Korean reader, built and previewed with him round by round on his phone (Dec 30–31), is now at `/korean/`.
+- For a day-one learner: ten Hangul lessons with stroke order for all 40 letters, then 3 Starter and 5 TOPIK 1 stories, every dictionary word checked against its level's list (Starter 150 and the NIKL 2003 grade A words).
+- Yoonkyung (ElevenLabs) reads the story sentences, lesson words and grammar examples (`korean/audio/`, map in `korean/data/audio.json`); single dictionary words use the device's Korean voice.
+- Also: Grammar tab, word inspector (parts, sound changes, Hanja roots linked to `/mandarin/#dict`), the whole Basic Korean Dictionary with 사자성어, 속담 and 관용어 filters (사자성어 in Explore Chengyu link to their pages), Write (letters and whole words, Practice and a test), Cards with Meaning and Dictation, library progress and finish moments.
+- `/korean/credits/` lists every source and licence; adapted dictionary data is shared under CC BY-SA 2.0 KR (CC BY-SA 4.0 for the frequency and Chinese readings).
+- Menu: "Korean readers" dropdown after Mandarin readers on every page with the site menu (also `chengyu/index.html`, which the chengyu build copies). Home page: an "effrtlss / korean" door after the Mandarin one. Both pages in `sitemap.xml`; a line in `llms.txt`.
+- Build tools and our source files in `tools/korean/` (see its README).

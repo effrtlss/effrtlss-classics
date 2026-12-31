@@ -1,0 +1,221 @@
+{
+ "id": "topik1-001",
+ "order": 1,
+ "level": "TOPIK 1",
+ "track": "Small surprises",
+ "minutes": 3,
+ "title": "생일 선물",
+ "en": "The Birthday Present",
+ "summary": "It's Jiu's birthday, and nobody seems to remember. Then the lights come on.",
+ "surprise": "The big present moves: inside is a kitten in a tiny hat.",
+ "names": {
+  "지우": "Jiu (a name)"
+ },
+ "key": [
+  "생일",
+  "선물",
+  "고양이"
+ ],
+ "sentences": [
+  {
+   "ko": "오늘은 제 생일이에요.",
+   "en": "Today is my birthday.",
+   "g": [
+    "today (topic)",
+    "my",
+    "is the birthday"
+   ]
+  },
+  {
+   "ko": "그런데 아침부터 아무도 전화하지 않아요.",
+   "en": "But since this morning, nobody has called.",
+   "g": [
+    "but",
+    "from the morning",
+    "nobody",
+    "call (not)",
+    "do not"
+   ]
+  },
+  {
+   "ko": "엄마도, 친구들도 조용해요.",
+   "en": "Mom is quiet, and so are my friends.",
+   "g": [
+    "Mom too",
+    "friends too",
+    "are quiet"
+   ]
+  },
+  {
+   "ko": "저는 조금 슬퍼요.",
+   "en": "I'm a little sad.",
+   "g": [
+    "I (topic)",
+    "a little",
+    "am sad"
+   ]
+  },
+  {
+   "ko": "저녁에 집에 들어가요.",
+   "en": "In the evening I go home.",
+   "g": [
+    "in the evening",
+    "home (to)",
+    "go in"
+   ]
+  },
+  {
+   "ko": "집이 아주 조용해요.",
+   "en": "The house is very quiet.",
+   "g": [
+    "house (subject)",
+    "very",
+    "is quiet"
+   ]
+  },
+  {
+   "ko": "그때 갑자기 불이 들어와요.",
+   "en": "Then, all of a sudden, the lights come on.",
+   "g": [
+    "then",
+    "suddenly",
+    "light (subject)",
+    "comes in"
+   ]
+  },
+  {
+   "ko": "“생일 축하해요!”",
+   "en": "“Happy birthday!”",
+   "g": [
+    "birthday",
+    "congratulate"
+   ]
+  },
+  {
+   "ko": "엄마하고 친구들이 다 여기 있어요.",
+   "en": "Mom and my friends are all here.",
+   "g": [
+    "Mom and",
+    "friends (subject)",
+    "all",
+    "here",
+    "are"
+   ]
+  },
+  {
+   "ko": "친구가 큰 선물을 줘요.",
+   "en": "A friend gives me a big present.",
+   "g": [
+    "friend (subject)",
+    "big",
+    "present (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "그런데 선물이 움직여요!",
+   "en": "But the present moves!",
+   "g": [
+    "but",
+    "present (subject)",
+    "moves"
+   ]
+  },
+  {
+   "ko": "선물 안에 작은 고양이가 있어요.",
+   "en": "Inside the present is a little cat.",
+   "g": [
+    "present",
+    "inside (at)",
+    "small",
+    "cat (subject)",
+    "there is"
+   ]
+  },
+  {
+   "ko": "고양이 머리 위에 모자도 있어요!",
+   "en": "And on the cat's head there's even a hat!",
+   "g": [
+    "cat",
+    "head",
+    "top (at)",
+    "hat too",
+    "there is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Why is Jiu sad?",
+   "a": [
+    "Nobody calls on her birthday",
+    "She lost her cat",
+    "It's raining",
+    "She is ill"
+   ],
+   "ok": 0,
+   "why": "그런데 아침부터 아무도 전화하지 않아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is the house like when Jiu gets home?",
+   "a": [
+    "Very quiet",
+    "Very loud",
+    "Very cold",
+    "Very bright"
+   ],
+   "ok": 0,
+   "why": "집이 아주 조용해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is inside the present?",
+   "a": [
+    "A small cat",
+    "A hat only",
+    "A cake",
+    "A phone"
+   ],
+   "ok": 0,
+   "why": "선물 안에 작은 고양이가 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why was everyone quiet all day?",
+   "a": [
+    "They were planning a surprise",
+    "They were angry",
+    "They forgot",
+    "They were away"
+   ],
+   "ok": 0,
+   "why": "엄마하고 친구들이 다 여기 있어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 선물 mean?",
+   "a": [
+    "present",
+    "hat",
+    "cat",
+    "light"
+   ],
+   "ok": 0,
+   "why": "친구가 큰 선물을 줘요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 조용해요 mean?",
+   "a": [
+    "it's quiet",
+    "it's dark",
+    "it's big",
+    "it's sad"
+   ],
+   "ok": 0,
+   "why": "집이 아주 조용해요.",
+   "type": "vocab"
+  }
+ ]
+}

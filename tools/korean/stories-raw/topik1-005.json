@@ -1,0 +1,250 @@
+{
+ "id": "topik1-005",
+ "order": 5,
+ "level": "TOPIK 1",
+ "track": "Small surprises",
+ "minutes": 3,
+ "title": "옆에서 들리는 노래",
+ "en": "The Song from Next Door",
+ "summary": "Every night, singing from next door keeps Minsu awake. Tonight he goes to complain.",
+ "surprise": "The noisy neighbor is Minsu's favorite singer.",
+ "names": {
+  "민수": "Minsu (a name)"
+ },
+ "key": [
+  "노래",
+  "가수"
+ ],
+ "sentences": [
+  {
+   "ko": "지난주에 우리 집 옆에 새 사람이 왔어요.",
+   "en": "Last week, someone new moved in next to us.",
+   "g": [
+    "last week",
+    "our",
+    "house",
+    "beside (at)",
+    "new",
+    "person (subject)",
+    "came"
+   ]
+  },
+  {
+   "ko": "매일 밤 옆에서 노래 소리가 들려요.",
+   "en": "Every night, singing comes from next door.",
+   "g": [
+    "every",
+    "night",
+    "from beside",
+    "song",
+    "sound (subject)",
+    "is heard"
+   ]
+  },
+  {
+   "ko": "민수는 잠을 못 자요.",
+   "en": "Minsu can't sleep.",
+   "g": [
+    "Minsu (topic)",
+    "sleep (object)",
+    "can't",
+    "sleeps"
+   ]
+  },
+  {
+   "ko": "오늘 밤, 민수는 그 집 문 앞에 가요.",
+   "en": "Tonight, Minsu goes to their door.",
+   "g": [
+    "today",
+    "night",
+    "Minsu (topic)",
+    "that",
+    "house",
+    "door",
+    "front (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "“저기요, 소리가 너무 커요!”",
+   "en": "“Excuse me, it's too loud!”",
+   "g": [
+    "excuse me",
+    "sound (subject)",
+    "too",
+    "is big"
+   ]
+  },
+  {
+   "ko": "그때 그 집 사람이 나와요.",
+   "en": "Just then, the neighbor comes out.",
+   "g": [
+    "then",
+    "that",
+    "house",
+    "person (subject)",
+    "comes out"
+   ]
+  },
+  {
+   "ko": "그리고 민수는 아무 말도 못 해요.",
+   "en": "And Minsu can't say a word.",
+   "g": [
+    "and",
+    "Minsu (topic)",
+    "any",
+    "word even",
+    "can't",
+    "does"
+   ]
+  },
+  {
+   "ko": "민수가 가장 좋아하는 가수예요!",
+   "en": "It's Minsu's favorite singer!",
+   "g": [
+    "Minsu (subject)",
+    "most",
+    "liking",
+    "is the singer"
+   ]
+  },
+  {
+   "ko": "“아, 미안해요. 다음 주에 시험이 있어서 매일 연습해요.”",
+   "en": "“Oh, I'm sorry. I have an audition next week, so I practice every day.”",
+   "g": [
+    "oh",
+    "I'm sorry",
+    "next",
+    "week (in)",
+    "exam (subject)",
+    "there is, so",
+    "every day",
+    "practice"
+   ]
+  },
+  {
+   "ko": "“괜찮아요! 계속 노래하세요!”",
+   "en": "“That's fine! Please keep singing!”",
+   "g": [
+    "it's fine",
+    "continuously",
+    "please sing"
+   ]
+  },
+  {
+   "ko": "그날 밤, 민수는 창문을 열고 노래를 들어요.",
+   "en": "That night, Minsu opens his window and listens to the songs.",
+   "g": [
+    "that day",
+    "night",
+    "Minsu (topic)",
+    "window (object)",
+    "opens and",
+    "song (object)",
+    "listens"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What keeps Minsu awake?",
+   "a": [
+    "Singing from next door",
+    "A barking dog",
+    "His phone",
+    "Rain"
+   ],
+   "ok": 0,
+   "why": "매일 밤 옆집에서 노래 소리가 들려요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Minsu go next door?",
+   "a": [
+    "To say it's too loud",
+    "To borrow something",
+    "To sing",
+    "To say hello"
+   ],
+   "ok": 0,
+   "why": "“저기요, 소리가 너무 커요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Why is the neighbor singing every night?",
+   "a": [
+    "To practice for an audition",
+    "For a party",
+    "To annoy Minsu",
+    "For a birthday"
+   ],
+   "ok": 0,
+   "why": "다음 주에 시험이 있어서 매일 연습해요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Minsu feel at the end?",
+   "a": [
+    "Happy to hear the songs",
+    "Still angry",
+    "Tired and sad",
+    "Bored"
+   ],
+   "ok": 0,
+   "why": "민수는 창문을 열고 노래를 들어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 가수 mean?",
+   "a": [
+    "singer",
+    "neighbor",
+    "window",
+    "door"
+   ],
+   "ok": 0,
+   "why": "민수가 가장 좋아하는 가수예요!",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 연습해요 mean?",
+   "a": [
+    "practice",
+    "sing",
+    "sleep",
+    "open"
+   ],
+   "ok": 0,
+   "why": "매일 연습해요.",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "자요.": [
+   [
+    "자",
+    "VV"
+   ],
+   [
+    "아요",
+    "EF"
+   ]
+  ],
+  "자요": [
+   [
+    "자",
+    "VV"
+   ],
+   [
+    "아요",
+    "EF"
+   ]
+  ],
+  "그": [
+   [
+    "그",
+    "MM"
+   ]
+  ]
+ }
+}

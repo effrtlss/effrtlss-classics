@@ -1,0 +1,208 @@
+{
+ "id": "starter-002",
+ "order": 2,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "이름이 뭐예요?",
+ "en": "What's Your Name?",
+ "summary": "Jiu meets a quiet child, and names turn out to be more alike than anyone expects.",
+ "surprise": "The child, and then the child's mother, are also named Jiu.",
+ "names": {
+  "지우": "Jiu (a name)"
+ },
+ "key": [
+  "이름",
+  "같아요"
+ ],
+ "sentences": [
+  {
+   "ko": "여기 아이가 하나 있어요.",
+   "en": "There's a child here.",
+   "g": [
+    "here",
+    "child (subject)",
+    "one",
+    "there is"
+   ]
+  },
+  {
+   "ko": "저는 아이한테 말해요.",
+   "en": "I speak to the child.",
+   "g": [
+    "I (topic)",
+    "to the child",
+    "speak"
+   ]
+  },
+  {
+   "ko": "“이름이 뭐예요?”",
+   "en": "“What's your name?”",
+   "g": [
+    "name (subject)",
+    "what is it?"
+   ]
+  },
+  {
+   "ko": "아이는 말을 안 해요.",
+   "en": "The child doesn't say a word.",
+   "g": [
+    "child (topic)",
+    "words (object)",
+    "not",
+    "does"
+   ]
+  },
+  {
+   "ko": "“괜찮아요. 저는 지우예요.”",
+   "en": "“That's okay. I'm Jiu.”",
+   "g": [
+    "it's okay",
+    "I (topic)",
+    "am Jiu"
+   ]
+  },
+  {
+   "ko": "아이가 저를 봐요.",
+   "en": "The child looks at me.",
+   "g": [
+    "child (subject)",
+    "me (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그리고 말해요. “저도 지우예요.”",
+   "en": "Then the child says, “I'm Jiu too.”",
+   "g": [
+    "and",
+    "says",
+    "I too",
+    "am Jiu"
+   ]
+  },
+  {
+   "ko": "우리는 이름이 같아요!",
+   "en": "We have the same name!",
+   "g": [
+    "we (topic)",
+    "name (subject)",
+    "are the same"
+   ]
+  },
+  {
+   "ko": "지금 아이 엄마가 와요.",
+   "en": "Just then the child's mother comes.",
+   "g": [
+    "now",
+    "child",
+    "mother (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“저는 지우 엄마예요. 제 이름도 지우예요.”",
+   "en": "“I'm Jiu's mother. My name is Jiu too.”",
+   "g": [
+    "I (topic)",
+    "Jiu",
+    "am the mother",
+    "my",
+    "name too",
+    "is Jiu"
+   ]
+  },
+  {
+   "ko": "여기 지우가 정말 많아요!",
+   "en": "There are so many Jius here!",
+   "g": [
+    "here",
+    "Jiu (subject)",
+    "really",
+    "are many"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child do first?",
+   "a": [
+    "Says nothing",
+    "Laughs",
+    "Runs away",
+    "Sings"
+   ],
+   "ok": 0,
+   "why": "아이는 말을 안 해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is the child's name?",
+   "a": [
+    "Jiu",
+    "Minsu",
+    "Mom",
+    "We never learn it"
+   ],
+   "ok": 0,
+   "why": "“저도 지우예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who comes at the end?",
+   "a": [
+    "The child's mother",
+    "A teacher",
+    "Jiu's father",
+    "A friend"
+   ],
+   "ok": 0,
+   "why": "지금 아이 엄마가 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "How many people named Jiu are there?",
+   "a": [
+    "Three",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "ok": 0,
+   "why": "여기 지우가 정말 많아요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 같아요 mean?",
+   "a": [
+    "are the same",
+    "are many",
+    "are good",
+    "look"
+   ],
+   "ok": 0,
+   "why": "우리는 이름이 같아요!",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 이름 mean?",
+   "a": [
+    "name",
+    "child",
+    "mother",
+    "word"
+   ],
+   "ok": 0,
+   "why": "“이름이 뭐예요?”",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ]
+ }
+}

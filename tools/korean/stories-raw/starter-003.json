@@ -1,0 +1,198 @@
+{
+ "id": "starter-003",
+ "order": 3,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "누구 전화예요?",
+ "en": "Who's Calling?",
+ "summary": "Dad keeps calling with questions. Where is he calling from?",
+ "surprise": "Dad has been at home all along.",
+ "key": [
+  "전화해요",
+  "어디"
+ ],
+ "sentences": [
+  {
+   "ko": "또 전화가 와요.",
+   "en": "The phone rings again.",
+   "g": [
+    "again",
+    "call (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "아빠예요.",
+   "en": "It's Dad.",
+   "g": [
+    "it's Dad"
+   ]
+  },
+  {
+   "ko": "“지금 어디예요?”",
+   "en": "“Where are you now?”",
+   "g": [
+    "now",
+    "where is it?"
+   ]
+  },
+  {
+   "ko": "“집이에요.”",
+   "en": "“At home.”",
+   "g": [
+    "it's home"
+   ]
+  },
+  {
+   "ko": "아빠가 또 전화해요.",
+   "en": "Dad calls again.",
+   "g": [
+    "Dad (subject)",
+    "again",
+    "phones"
+   ]
+  },
+  {
+   "ko": "“뭐 필요해요?”",
+   "en": "“Do you need anything?”",
+   "g": [
+    "what",
+    "need?"
+   ]
+  },
+  {
+   "ko": "“다 있어요.”",
+   "en": "“I have everything.”",
+   "g": [
+    "all",
+    "there is"
+   ]
+  },
+  {
+   "ko": "아빠가 또 전화해요. “지금 와요!”",
+   "en": "Dad calls again. “Come now!”",
+   "g": [
+    "Dad (subject)",
+    "again",
+    "phones",
+    "now",
+    "come"
+   ]
+  },
+  {
+   "ko": "저는 생각해요. 아빠는 어디 있어요?",
+   "en": "I think: where is Dad?",
+   "g": [
+    "I (topic)",
+    "think",
+    "Dad (topic)",
+    "where",
+    "is?"
+   ]
+  },
+  {
+   "ko": "그리고 바로 알아요.",
+   "en": "And then I know.",
+   "g": [
+    "and",
+    "right away",
+    "know"
+   ]
+  },
+  {
+   "ko": "아빠는 바로 여기, 우리 집에 있어요!",
+   "en": "Dad is right here, in our house!",
+   "g": [
+    "Dad (topic)",
+    "right",
+    "here",
+    "our",
+    "house (at)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who keeps calling?",
+   "a": [
+    "Dad",
+    "Mom",
+    "A friend",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "아빠예요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the narrator?",
+   "a": [
+    "At home",
+    "At school",
+    "On a bus",
+    "At a friend's house"
+   ],
+   "ok": 0,
+   "why": "“집이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Dad say in his last call?",
+   "a": [
+    "Come now!",
+    "Where are you?",
+    "Do you need anything?",
+    "Goodbye"
+   ],
+   "ok": 0,
+   "why": "“지금 와요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Why is the ending funny?",
+   "a": [
+    "Dad was calling from inside the same house",
+    "Dad was on holiday",
+    "The calls were from a stranger",
+    "Nobody answered"
+   ],
+   "ok": 0,
+   "why": "아빠는 바로 여기, 우리 집에 있어요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 어디 mean?",
+   "a": [
+    "where",
+    "what",
+    "now",
+    "who"
+   ],
+   "ok": 0,
+   "why": "“지금 어디예요?”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 알아요 mean?",
+   "a": [
+    "know",
+    "come",
+    "need",
+    "think"
+   ],
+   "ok": 0,
+   "why": "그리고 바로 알아요.",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "뭐": [
+   [
+    "뭐",
+    "NP"
+   ]
+  ]
+ }
+}

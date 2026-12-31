@@ -1,0 +1,253 @@
+{
+ "id": "topik1-002",
+ "order": 2,
+ "level": "TOPIK 1",
+ "track": "Small surprises",
+ "minutes": 3,
+ "title": "버스에서 찾은 핸드폰",
+ "en": "The Phone on the Bus",
+ "summary": "Minsu finds a phone on the bus, and a call from “Mom” sets up a strange meeting.",
+ "surprise": "The phone belongs to a classmate, and “Mom” is their teacher.",
+ "names": {
+  "민수": "Minsu (a name)"
+ },
+ "key": [
+  "핸드폰",
+  "주인"
+ ],
+ "sentences": [
+  {
+   "ko": "민수는 매일 버스를 타요.",
+   "en": "Minsu takes the bus every day.",
+   "g": [
+    "Minsu (topic)",
+    "every day",
+    "bus (object)",
+    "rides"
+   ]
+  },
+  {
+   "ko": "오늘 버스에서 핸드폰을 하나 찾았어요.",
+   "en": "Today he found a phone on the bus.",
+   "g": [
+    "today",
+    "on the bus",
+    "phone (object)",
+    "one",
+    "found"
+   ]
+  },
+  {
+   "ko": "민수 핸드폰이 아니에요.",
+   "en": "It isn't Minsu's phone.",
+   "g": [
+    "Minsu",
+    "phone (subject)",
+    "is not"
+   ]
+  },
+  {
+   "ko": "그때 그 핸드폰에 전화가 와요.",
+   "en": "Just then, a call comes in on that phone.",
+   "g": [
+    "then",
+    "that",
+    "phone (on)",
+    "call (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“엄마” 전화예요.",
+   "en": "It's a call from “Mom”.",
+   "g": [
+    "Mom",
+    "is a call"
+   ]
+  },
+  {
+   "ko": "민수는 전화를 받아요. “여보세요?”",
+   "en": "Minsu answers. “Hello?”",
+   "g": [
+    "Minsu (topic)",
+    "call (object)",
+    "receives",
+    "hello?"
+   ]
+  },
+  {
+   "ko": "“우리 아들 핸드폰이에요. 지금 어디에 있어요?”",
+   "en": "“That's my son's phone. Where are you now?”",
+   "g": [
+    "our",
+    "son",
+    "is the phone",
+    "now",
+    "where (at)",
+    "are you?"
+   ]
+  },
+  {
+   "ko": "“학교 앞 버스에 있어요.”",
+   "en": "“I'm on the bus in front of the school.”",
+   "g": [
+    "school",
+    "front",
+    "bus (on)",
+    "am"
+   ]
+  },
+  {
+   "ko": "“그럼 내일 학교에서 주세요. 고마워요!”",
+   "en": "“Then please give it to him at school tomorrow. Thank you!”",
+   "g": [
+    "then",
+    "tomorrow",
+    "at school",
+    "please give",
+    "thank you"
+   ]
+  },
+  {
+   "ko": "그런데 그 사람 말이 조금 이상해요. 아주 잘 아는 사람이에요.",
+   "en": "But something about the way she talks is strange. It's someone he knows very well.",
+   "g": [
+    "but",
+    "that",
+    "person",
+    "speech (subject)",
+    "a little",
+    "is strange",
+    "very",
+    "well",
+    "known",
+    "is a person"
+   ]
+  },
+  {
+   "ko": "다음 날, 민수는 학교에 가요.",
+   "en": "The next day, Minsu goes to school.",
+   "g": [
+    "next",
+    "day",
+    "Minsu (topic)",
+    "school (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "핸드폰 주인은 민수 반 친구예요.",
+   "en": "The phone's owner is a friend from Minsu's class.",
+   "g": [
+    "phone",
+    "owner (topic)",
+    "Minsu",
+    "class",
+    "is a friend"
+   ]
+  },
+  {
+   "ko": "그리고 그 엄마는 우리 선생님이에요!",
+   "en": "And that “Mom” is our teacher!",
+   "g": [
+    "and",
+    "that",
+    "Mom (topic)",
+    "our",
+    "is the teacher"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where does Minsu find the phone?",
+   "a": [
+    "On the bus",
+    "At school",
+    "At home",
+    "In a shop"
+   ],
+   "ok": 0,
+   "why": "오늘 버스에서 핸드폰을 하나 찾았어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who calls the phone?",
+   "a": [
+    "“Mom”",
+    "Minsu's father",
+    "A friend",
+    "The bus driver"
+   ],
+   "ok": 0,
+   "why": "“엄마” 전화예요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the caller ask Minsu to do?",
+   "a": [
+    "Bring the phone to school tomorrow",
+    "Call the police",
+    "Keep the phone",
+    "Get off the bus"
+   ],
+   "ok": 0,
+   "why": "“그럼 내일 학교에서 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the caller seem familiar?",
+   "a": [
+    "It's his teacher's voice",
+    "It's his mother's voice",
+    "It's on the radio",
+    "It's his own voice"
+   ],
+   "ok": 0,
+   "why": "그리고 그 “엄마”는 우리 선생님이에요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 주인 mean?",
+   "a": [
+    "owner",
+    "son",
+    "voice",
+    "class"
+   ],
+   "ok": 0,
+   "why": "핸드폰 주인은 민수 반 친구예요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 이상해요 mean?",
+   "a": [
+    "is strange",
+    "is kind",
+    "is new",
+    "is far"
+   ],
+   "ok": 0,
+   "why": "그런데 그 사람 말이 조금 이상해요.",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "그": [
+   [
+    "그",
+    "MM"
+   ]
+  ],
+  "아는": [
+   [
+    "알",
+    "VV"
+   ],
+   [
+    "는",
+    "ETM"
+   ]
+  ]
+ }
+}

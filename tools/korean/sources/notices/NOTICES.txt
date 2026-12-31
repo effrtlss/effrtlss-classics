@@ -1,0 +1,6 @@
+libhangul data/hanja/hanja.txt: Copyright (c) 2005,2006 Choe Hwanjin. BSD 3-clause licence.
+Basic Korean Dictionary (NIKL): CC BY-SA 2.0 KR, https://creativecommons.org/licenses/by-sa/2.0/kr/
+FrequencyWords: content CC BY-SA 4.0 (OpenSubtitles).
+Kiwi: Apache License 2.0.
+CC-CEDICT: CC BY-SA 4.0.
+NIKL Korean Learning Vocabulary List 2003: KOGL Type 1.

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-site="https://effrtlss.one" data-zh="/mandarin/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>effrtlss / korean · effrtlss ONE</title>
+<meta name="description" content="Learn to read Korean from day one, free: a ten-lesson Hangul course with stroke order, Starter and TOPIK 1 stories checked word by word, read aloud sentence by sentence, with a grammar guide and the whole Basic Korean Dictionary.">
+<link rel="canonical" href="https://effrtlss.one/korean/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="effrtlss ONE">
+<meta property="og:title" content="effrtlss / korean · effrtlss ONE">
+<meta property="og:description" content="Free Korean from the first letter: Hangul lessons, graded stories read aloud, grammar and a full dictionary.">
+<meta property="og:url" content="https://effrtlss.one/korean/">
+<meta property="og:image" content="https://effrtlss.one/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="claude:search" content="An interactive Korean graded reader for a day-one learner, effrtlss / korean: a ten-lesson Hangul course with stroke order, then Starter and TOPIK 1 stories checked word by word, and the whole Basic Korean Dictionary with Hanja roots, on ivory paper with an Oswald wordmark. Tap any word to see its syllable blocks, its letters, how it is really said, its particles and endings, and its Chinese characters.">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+TC:wght@500&display=swap">
+<link rel="stylesheet" href="cy.css?v=1">
+<link rel="stylesheet" href="reader.css?v=1">
+<link rel="stylesheet" href="ko.css?v=1">
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <p class="crumbs"><a class="home" href="https://effrtlss.one/">effrtlss ONE</a><span>›</span><a class="home" href="#">korean</a></p>
+  <div class="mark"><h1 id="wm">effrtlss<span>/</span>korean</h1><span class="hsk" id="lvl">Hangul to TOPIK 1</span></div>
+  <p class="sub">Learn to read Korean from the first letter: syllable blocks, sound changes, Hanja roots &amp; sentence audio</p>
+  <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+ </div>
+</header>
+
+<div class="wrap tabwrap">
+ <nav class="tabs" id="tabs" aria-label="Sections"><a href="#hangul" data-tab="hangul" aria-label="Hangul"><svg class="tl" viewBox="0 -10.5 45.6 13.5" width="45.6" height="13.5" aria-hidden="true"><text textLength="44.4" lengthAdjust="spacingAndGlyphs">HANGUL</text></svg></a><a href="#stories" data-tab="stories" aria-label="Stories"><svg class="tl" viewBox="0 -10.5 47.3 13.5" width="47.3" height="13.5" aria-hidden="true"><text textLength="46.099999999999994" lengthAdjust="spacingAndGlyphs">STORIES</text></svg></a><a href="#grammar" data-tab="grammar" aria-label="Grammar"><svg class="tl" viewBox="0 -10.5 57.5 13.5" width="57.5" height="13.5" aria-hidden="true"><text textLength="56.3" lengthAdjust="spacingAndGlyphs">GRAMMAR</text></svg></a><a href="#dict" data-tab="dict" aria-label="Dictionary"><svg class="tl" viewBox="0 -10.5 68.9 13.5" width="68.9" height="13.5" aria-hidden="true"><text textLength="67.7" lengthAdjust="spacingAndGlyphs">DICTIONARY</text></svg></a><a href="#write" data-tab="write" aria-label="Write"><svg class="tl" viewBox="0 -10.5 34.9 13.5" width="34.9" height="13.5" aria-hidden="true"><text textLength="33.699999999999996" lengthAdjust="spacingAndGlyphs">WRITE</text></svg></a><a href="#cards" data-tab="cards" aria-label="Cards"><svg class="tl" viewBox="0 -10.5 38.1 13.5" width="38.1" height="13.5" aria-hidden="true"><text textLength="36.9" lengthAdjust="spacingAndGlyphs">CARDS</text></svg></a></nav>
+</div>
+
+<div class="rbar" id="bar" hidden>
+ <div class="wrap">
+  <nav class="backrow" aria-label="Sections"><a class="backlib" href="#stories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Stories</a><a class="backlib" href="#dict">Dictionary</a><a class="backlib" href="#hangul">Hangul</a></nav>
+  <div class="player">
+   <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
+   <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
+   <span class="pos">Sentence <span id="pos">0 / 0</span></span>
+   <button type="button" class="rsetb" id="rsetb" aria-expanded="false" aria-controls="rset" aria-label="Reading settings">Aa</button>
+   <button type="button" class="rate" id="rate" aria-label="Reading speed" aria-expanded="false" aria-controls="speeds">1x</button>
+  </div>
+  <div class="rset" id="rset" hidden>
+  <div class="rseg" role="group" aria-label="How to read">
+   <button type="button" data-mode="li" aria-pressed="false">Listening Only</button><button type="button" data-mode="ko" aria-pressed="false">Hangul Only</button><button type="button" data-mode="ro" aria-pressed="false">Guided Romanization</button><button type="button" data-mode="bi" aria-pressed="true">Bilingual</button>
+  </div>
+  <div class="row2">
+   <button type="button" class="tg" id="tg-ro" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Romanization <span class="st">On</span></button>
+   <button type="button" class="tg" id="tg-gl" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Gloss <span class="st">On</span></button>
+  </div>
+   <div class="rsrow"><span class="vlab">Text size</span><span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller text">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Text size"><button type="button" class="lnk" id="zs+" aria-label="Larger text">A+</button></span></div>
+  </div>
+  <div class="speeds" id="speeds" role="group" aria-label="Reading speed" hidden><span>Speed</span><button type="button" data-rate="0" aria-label="Word by word, slowest">Word by word</button><button type="button" data-rate="0.25" class="q25" aria-label="Quarter speed">¼x</button><button type="button" data-rate="0.5" aria-label="Half speed">½x</button><button type="button" data-rate="0.75" aria-label="Three-quarter speed">¾x</button><button type="button" data-rate="1" aria-label="Normal speed">1x</button><button type="button" data-rate="2" aria-label="Double speed">2x</button></div>
+ </div>
+</div>
+
+<main class="wrap">
+
+ <section id="hangul" hidden aria-labelledby="hangul-h"></section>
+ <section id="grammar" hidden aria-labelledby="grammar-h"></section>
+
+ <section id="stories" hidden aria-labelledby="lib-h">
+  <div class="libhead"><div><p class="eyebrow">Library</p><h2 id="lib-h" class="libh">Graded stories</h2></div><span class="libn" id="libn"></span></div>
+  <div class="frow" id="lvchips" role="group" aria-label="Level"></div>
+  <p class="miles" id="miles" aria-label="Your progress"></p>
+  <p class="listnote">Every dictionary word in every story is on its level's list, checked word by word: Starter stories use 150 first words, TOPIK 1 stories about a thousand.</p>
+  <ul class="shelf" id="shelf"></ul>
+ </section>
+
+ <section id="dict" hidden aria-labelledby="dict-h">
+  <div class="libhead"><div><p class="eyebrow">Dictionary</p><h2 id="dict-h" class="libh">Look up a word</h2></div><span class="libn" id="dn"></span></div>
+  <label class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.6 10.8l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input id="dq" type="search" placeholder="Hangul, romanization (hakgyo) or English" aria-label="Search the dictionary" autocomplete="off" autocapitalize="off"><button type="button" class="sclear" id="dclear" hidden aria-label="Clear the search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button></label>
+  <div class="frow dchiprow" id="dchips" role="group" aria-label="Which words"></div>
+  <p class="dnote dkind" id="dnote2" hidden></p>
+  <ul class="dres" id="dres"><li class="empty">Loading the dictionary…</li></ul>
+  <p class="dmore"><button type="button" class="fbtn" id="dmore" hidden>Show more</button></p>
+ </section>
+
+ <section id="write" hidden aria-labelledby="write-h"></section>
+ <section id="cards" hidden aria-labelledby="cards-h"></section>
+
+ <div id="rd" hidden>
+  <article class="story" id="story"><p class="hint">Loading the story…</p></article>
+  <section class="rbox" aria-labelledby="q-h">
+   <div class="qhead"><div><p class="eyebrow">Check understanding</p><h3 id="q-h">Comprehension Quiz</h3></div>
+   <div class="score"><span>Score: <b id="score">0</b> / <b id="of">3</b></span><button type="button" class="lnk" id="qreset">Try another set</button></div></div>
+   <div class="ladder" id="ladder"></div>
+   <div id="quiz"></div>
+  </section>
+  <section class="rbox" aria-labelledby="l-h">
+   <div class="qhead"><div><p class="eyebrow k">Story words</p><h3 id="l-h"><b id="lexn">0</b> dictionary words</h3></div></div>
+   <ul class="lex" id="lex"></ul>
+  </section>
+ </div>
+
+ <section id="credits" hidden aria-labelledby="cr-h">
+  <p class="crback"><a href="#hangul">‹ Back to Hangul</a></p>
+  <p class="eyebrow">Credits</p><h2 id="cr-h" class="libh">Sources &amp; licences</h2>
+  <p class="lead">Stories, the Hangul course, grammar notes, the sound-change rules and the stroke order of all 40 letters were written for effrtlss. Story sentences, lesson words and grammar examples are read by Yoonkyung, an AI voice made with ElevenLabs; single dictionary words use your device's own Korean voice. The rest stands on these open sources, all free for commercial use with credit.</p>
+  <ul class="crlist"><li><div class="cr-h"><b>Basic Korean Dictionary</b><span>한국어기초사전 · National Institute of Korean Language</span></div><p>Every word, meaning, pronunciation and Hanja origin, and the beginner, intermediate and advanced grades, from its June 2026 download. Our changed dictionary data is shared under the same licence.</p><p class="cr-l"><a href="https://krdict.korean.go.kr/" target="_blank" rel="noopener">krdict.korean.go.kr</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noopener">CC BY-SA 2.0 KR</a></p></li><li><div class="cr-h"><b>Korean Learning Vocabulary List</b><span>National Institute of Korean Language, 2003</span></div><p>The grade A words that form level 1 and the 150 Starter words. This work used the list by the National Institute of Korean Language, under KOGL Type 1.</p><p class="cr-l"><a href="https://www.kogl.or.kr/info/licenseType1.do" target="_blank" rel="noopener">KOGL Type 1</a></p></li><li><div class="cr-h"><b>FrequencyWords</b><span>Hermit Dave, from OpenSubtitles</span></div><p>How often each word is said in film and TV subtitles, used to order words within a level.</p><p class="cr-l"><a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener">GitHub</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></li><li><div class="cr-h"><b>Kiwi</b><span>bab2min</span></div><p>The word splitter that counts words for each dictionary entry and splits every story word into its parts.</p><p class="cr-l"><a href="https://github.com/bab2min/Kiwi" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache 2.0</a></p></li><li><div class="cr-h"><b>libhangul</b><span>Copyright © 2005, 2006 Choe Hwanjin</span></div><p>Hanja meanings and sounds (훈음) and which Hanja spell each word.</p><p class="cr-l"><a href="https://github.com/libhangul/libhangul" target="_blank" rel="noopener">GitHub</a> · BSD 3-clause, notice below</p></li><li><div class="cr-h"><b>CC-CEDICT</b><span>MDBG and contributors</span></div><p>The Chinese readings and meanings shown beside each Hanja.</p><p class="cr-l"><a href="https://cc-cedict.org/" target="_blank" rel="noopener">cc-cedict.org</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></li><li><div class="cr-h"><b>Oswald</b><span>Vernon Adams and contributors</span></div><p>The display type.</p><p class="cr-l"><a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1</a></p></li><li><div class="cr-h"><b>Noto Sans KR</b><span>Google</span></div><p>The Korean type, from Google Fonts.</p><p class="cr-l"><a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1</a></p></li></ul>
+  <p class="crnote">Levels are effrtlss's own bands aligned with TOPIK, not official TOPIK lists.</p>
+  <details class="crbsd"><summary>libhangul licence notice</summary><p>Copyright (c) 2005, 2006 Choe Hwanjin. All rights reserved.</p><p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. 3. Neither the name of the author nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.</p><p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</p></details>
+ </section>
+
+ <footer class="kfoot"><a href="#credits">Sources &amp; credits</a><span>·</span><span>effrtlss / korean</span></footer>
+</main>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Word Inspector">
+ <div class="sh-box"><div class="sh-top"><p id="sh-h">Word Inspector</p><button type="button" class="wr-x" id="sh-x" aria-label="Close">×</button></div><div id="sh-body"></div></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="nowbar" id="nowbar" hidden role="region" aria-label="Playing">
+ <button type="button" class="nb-pp" id="nb-pp"></button>
+ <span class="nb-t" id="nb-t" aria-live="polite"></span>
+ <button type="button" class="nb-x" id="nb-x" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<script src="hangul.js?v=1"></script>
+<script src="strokes.js?v=1"></script>
+<script src="grammar.js?v=1"></script>
+<script src="course.js?v=1"></script>
+<script src="reader-ko.js?v=1"></script>
+</body>
+</html>

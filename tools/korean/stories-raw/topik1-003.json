@@ -1,0 +1,228 @@
+{
+ "id": "topik1-003",
+ "order": 3,
+ "level": "TOPIK 1",
+ "track": "Small surprises",
+ "minutes": 3,
+ "title": "비 오는 아침",
+ "en": "A Rainy Morning",
+ "summary": "No umbrella, ten minutes to the office, and a kind stranger.",
+ "surprise": "The stranger with the umbrella is Jiu's new boss.",
+ "names": {
+  "지우": "Jiu (a name)"
+ },
+ "key": [
+  "우산",
+  "사장님",
+  "친절해요"
+ ],
+ "sentences": [
+  {
+   "ko": "아침에 비가 많이 와요.",
+   "en": "In the morning it rains hard.",
+   "g": [
+    "in the morning",
+    "rain (subject)",
+    "a lot",
+    "comes"
+   ]
+  },
+  {
+   "ko": "그런데 지우는 우산이 없어요.",
+   "en": "But Jiu has no umbrella.",
+   "g": [
+    "but",
+    "Jiu (topic)",
+    "umbrella (subject)",
+    "there isn't"
+   ]
+  },
+  {
+   "ko": "회사까지 걸어서 십 분이에요.",
+   "en": "It's ten minutes on foot to the office.",
+   "g": [
+    "to the office",
+    "walking",
+    "ten",
+    "is minutes"
+   ]
+  },
+  {
+   "ko": "그때 옆에 있는 남자가 말해요.",
+   "en": "Then the man next to her speaks.",
+   "g": [
+    "then",
+    "beside (at)",
+    "being",
+    "man (subject)",
+    "speaks"
+   ]
+  },
+  {
+   "ko": "“우산 같이 쓸까요?”",
+   "en": "“Shall we share my umbrella?”",
+   "g": [
+    "umbrella",
+    "together",
+    "shall we use?"
+   ]
+  },
+  {
+   "ko": "두 사람은 같이 회사 앞까지 걸어요.",
+   "en": "The two of them walk together to the front of the office.",
+   "g": [
+    "two",
+    "people (topic)",
+    "together",
+    "office",
+    "as far as the front",
+    "walk"
+   ]
+  },
+  {
+   "ko": "남자는 아주 친절해요.",
+   "en": "The man is very kind.",
+   "g": [
+    "man (topic)",
+    "very",
+    "is kind"
+   ]
+  },
+  {
+   "ko": "지우는 “감사합니다!” 하고 회사에 들어가요.",
+   "en": "Jiu says “Thank you!” and goes into the office.",
+   "g": [
+    "Jiu (topic)",
+    "thank you",
+    "says and",
+    "office (to)",
+    "goes in"
+   ]
+  },
+  {
+   "ko": "오후에 새 사장님이 와요.",
+   "en": "In the afternoon, the new boss arrives.",
+   "g": [
+    "in the afternoon",
+    "new",
+    "boss (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "사장님이 지우를 보고 웃어요.",
+   "en": "The boss looks at Jiu and smiles.",
+   "g": [
+    "boss (subject)",
+    "Jiu (object)",
+    "looks and",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "아침에 만난 그 남자예요!",
+   "en": "It's the man she met this morning!",
+   "g": [
+    "in the morning",
+    "met",
+    "that",
+    "is the man"
+   ]
+  },
+  {
+   "ko": "“지우 씨, 오늘 저녁에도 우산 같이 쓸까요?”",
+   "en": "“Jiu, shall we share the umbrella again this evening?”",
+   "g": [
+    "Jiu",
+    "(polite)",
+    "today",
+    "in the evening too",
+    "umbrella",
+    "together",
+    "shall we use?"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What is Jiu's problem this morning?",
+   "a": [
+    "She has no umbrella",
+    "She is late",
+    "She lost her phone",
+    "The bus didn't come"
+   ],
+   "ok": 0,
+   "why": "그런데 지우는 우산이 없어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How far is the office?",
+   "a": [
+    "Ten minutes on foot",
+    "Two hours by bus",
+    "Right next door",
+    "One minute by car"
+   ],
+   "ok": 0,
+   "why": "회사까지 걸어서 십 분이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who comes in the afternoon?",
+   "a": [
+    "The new boss",
+    "Jiu's mother",
+    "A friend",
+    "A customer"
+   ],
+   "ok": 0,
+   "why": "오후에 새 사장님이 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the boss smile at Jiu?",
+   "a": [
+    "He is the man with the umbrella",
+    "She is his daughter",
+    "She is late",
+    "He likes the rain"
+   ],
+   "ok": 0,
+   "why": "아침에 만난 그 남자예요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 우산 mean?",
+   "a": [
+    "umbrella",
+    "rain",
+    "office",
+    "boss"
+   ],
+   "ok": 0,
+   "why": "“우산 같이 쓸까요?”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 친절해요 mean?",
+   "a": [
+    "is kind",
+    "is new",
+    "is quiet",
+    "is tired"
+   ],
+   "ok": 0,
+   "why": "남자는 아주 친절해요.",
+   "type": "vocab"
+  }
+ ],
+ "forms": {
+  "그": [
+   [
+    "그",
+    "MM"
+   ]
+  ]
+ }
+}
