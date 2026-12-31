@@ -750,7 +750,7 @@ function route() {
   if (!e) { library(); scrollTo(0, 0); return; }
   const go = st => { S = st; loaded[st.id] = st; renderStory(); scrollTo(0, 0); };
   if (loaded[e.id]) go(loaded[e.id]);
-  else { $("story").innerHTML = `<p class="hint">Loading the story…</p>`; fetch(RD + e.path).then(r => r.json()).then(go).catch(() => { $("story").innerHTML = `<p class="hint">The story could not load just now. Please try again in a moment.</p>`; }); }
+  else { $("story").innerHTML = `<p class="hint">Loading the story…</p>`; fetch(RD + e.path, {cache: "no-cache"}).then(r => r.json()).then(go).catch(() => { $("story").innerHTML = `<p class="hint">The story could not load just now. Please try again in a moment.</p>`; }); }
 }
 addEventListener("hashchange", route);
 /* The wordmark stays on one line at any width and any text size the phone sets: shrink it until it fits. */
@@ -1022,6 +1022,6 @@ $("write").addEventListener("click", ev => {
     wwr.animateCharacter({onComplete: () => { if (g !== wgen) return; setTimeout(() => { if (g !== wgen) return; wwr.hideCharacter(); wmsg("Now write it over the outline."); wquiz(wcur, j, g, {hint: 1}); }, 400); }});
   }
 });
-fetch(RD + "data/stories-index.json").then(r => r.json()).then(d => { IDX = d; count(); route(); })
+fetch(RD + "data/stories-index.json", {cache: "no-cache"}).then(r => r.json()).then(d => { IDX = d; count(); route(); })
   .catch(e => { $("shelf").innerHTML = `<li class="empty">The library could not load just now. Please try again in a moment.</li>`; console.error(e); });
 }

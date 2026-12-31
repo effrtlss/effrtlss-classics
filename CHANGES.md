@@ -215,3 +215,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: The Bookshop Cat chapters 2 (书书来了, 515 characters) and 3 (李老师), every word on the HSK 1 list, 10-question quizzes.
 
 - Dec 31: The Bookshop Cat chapters 4 (他在哪儿) and 5 (星期六上午, the last), HSK 1, 10-question quizzes. A serial's last chapter says it is the end.
+
+- Dec 31: HSK 2 opens with Home for New Year (回家过年), an HSK 2 serial. Chapter 1, 飞机不飞了 (532 characters, every word on the HSK 1–2 lists). The reader now asks for the story list fresh each visit, so new stories show at once.

@@ -1,0 +1,2546 @@
+{
+ "id": "hsk2-home-01",
+ "lang": "zh-Hans",
+ "zh": "飞机不飞了",
+ "en": "The Plane Isn't Flying",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Home for New Year",
+ "genre": "Home for New Year",
+ "minutes": 6,
+ "summary": "Three days before New Year, Chen Tian heads to the airport with gifts for his family, and the snow is coming down hard.",
+ "surprise": "Every flight is grounded, and a stranger who knows his flight number has a plan he isn't sure he should follow.",
+ "exceptions": [
+  "北京",
+  "陈天",
+  "小方",
+  "长沙",
+  "方方"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "There were three days left until New Year.",
+   "t": [
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "三",
+     "sān",
+     "three"
+    ],
+    [
+     "天",
+     "tiān",
+     "day(s)"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "过年",
+     "guònián",
+     "celebrate the New Year",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian works in Beijing. His home is far away: three hours by plane.",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "远",
+     "yuǎn",
+     "far",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "三个小时",
+     "sān gè xiǎoshí",
+     "three hours"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He hadn't been home for a year.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already",
+     1
+    ],
+    [
+     "一年",
+     "yì nián",
+     "a year"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "His mom called him every day: \"When are you coming home?\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment, time"
+    ],
+    [
+     "回来",
+     "huílai",
+     "come back"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian said: \"Mom, I've already bought my ticket. It's the ten o'clock plane on Friday morning.\"",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already",
+     1
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "机票",
+     "jīpiào",
+     "plane ticket",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "十点",
+     "shí diǎn",
+     "ten o'clock"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "His mom was delighted: \"Wonderful! I'll make your favourite fish.\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "太好了",
+     "tài hǎo le",
+     "great"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "做",
+     "zuò",
+     "do"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "最",
+     "zuì",
+     "most"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "鱼",
+     "yú",
+     "fish"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "On Friday morning, Chen Tian was up by six.",
+   "t": [
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "六点",
+     "liù diǎn",
+     "six o'clock"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "起床",
+     "qǐchuáng",
+     "get up"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He carried a big bag. Inside were things for his family.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "拿",
+     "ná",
+     "carry, hold"
+    ],
+    [
+     "着",
+     "zhe",
+     "(-ing)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "大包",
+     "dà bāo",
+     "big bag"
+    ],
+    [
+     "，"
+    ],
+    [
+     "包",
+     "bāo",
+     "bag"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "家人",
+     "jiārén",
+     "family"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things, food"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Tea for his dad, a watch for his mom, and clothes for his grandma.",
+   "t": [
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "茶",
+     "chá",
+     "tea"
+    ],
+    [
+     "，"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "手表",
+     "shǒubiǎo",
+     "watch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "奶奶",
+     "nǎinai",
+     "grandma"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Outside, heavy snow was falling. He took the subway to the airport.",
+   "t": [
+    [
+     "外面",
+     "wàimian",
+     "outside"
+    ],
+    [
+     "下着",
+     "xià zhe",
+     "falling"
+    ],
+    [
+     "大雪",
+     "dà xuě",
+     "heavy snow"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "地铁",
+     "dìtiě",
+     "subway",
+     1
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The subway was crowded. Everyone carried big bags. Everyone was going home for New Year.",
+   "t": [
+    [
+     "地铁",
+     "dìtiě",
+     "subway",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on; go to (university)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "多",
+     "duō",
+     "more than; many"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "拿",
+     "ná",
+     "carry, hold"
+    ],
+    [
+     "着",
+     "zhe",
+     "(-ing)"
+    ],
+    [
+     "大包",
+     "dà bāo",
+     "big bag"
+    ],
+    [
+     "，"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "过年",
+     "guònián",
+     "celebrate the New Year",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At the airport, he saw lots of people standing around. Nobody was smiling.",
+   "t": [
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "站",
+     "zhàn",
+     "stand"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "那里",
+     "nàlǐ",
+     "there"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "笑",
+     "xiào",
+     "smile, laugh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "A girl said: \"The snow is too heavy. None of the planes are flying.\"",
+   "t": [
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "女孩儿",
+     "nǚháir",
+     "girl"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "雪",
+     "xuě",
+     "snow"
+    ],
+    [
+     "太",
+     "tài",
+     "too"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "飞",
+     "fēi",
+     "fly"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian went to ask the airport staff.",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The airport staff said: \"Sorry, no planes are flying today. Maybe not tomorrow either.\"",
+   "t": [
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对不起",
+     "duìbuqǐ",
+     "sorry"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "飞",
+     "fēi",
+     "fly"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "maybe",
+     1
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "飞",
+     "fēi",
+     "fly"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian thought: \"Then how do I get home?\"",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "那",
+     "nà",
+     "then; that"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "He called his mom. He didn't tell her the planes weren't flying, because he didn't want to upset her.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "飞",
+     "fēi",
+     "fly"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "因为",
+     "yīnwèi",
+     "because",
+     1
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "让",
+     "ràng",
+     "let, make"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"Mom, I might be a little late.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "maybe",
+     1
+    ],
+    [
+     "晚",
+     "wǎn",
+     "late"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "a little"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "His mom said: \"That's fine, we'll wait for you. Grandma asks about you every day.\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "没关系",
+     "méi guānxi",
+     "it doesn't matter"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "等",
+     "děng",
+     "wait for",
+     1
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "。"
+    ],
+    [
+     "奶奶",
+     "nǎinai",
+     "grandma"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian sat on a chair in the airport, watching the snow outside.",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair"
+    ],
+    [
+     "上",
+     "shàng",
+     "on; go to (university)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看着",
+     "kàn zhe",
+     "watching"
+    ],
+    [
+     "外面",
+     "wàimian",
+     "outside"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "雪",
+     "xuě",
+     "snow"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "There were lots of little children in the airport. They were tired, and some were already asleep.",
+   "t": [
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "小孩儿",
+     "xiǎoháir",
+     "little children"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "they"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "累",
+     "lèi",
+     "tired"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有的",
+     "yǒude",
+     "some"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already",
+     1
+    ],
+    [
+     "睡",
+     "shuì",
+     "sleep"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian looked at his watch. It was already eleven.",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "手表",
+     "shǒubiǎo",
+     "watch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already",
+     1
+    ],
+    [
+     "十一点",
+     "shíyī diǎn",
+     "eleven o'clock"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At that moment, the girl walked over. She was in her twenties, and tall.",
+   "t": [
+    [
+     "这个时候",
+     "zhège shíhou",
+     "at that moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "女孩儿",
+     "nǚháir",
+     "girl"
+    ],
+    [
+     "走过来",
+     "zǒu guòlai",
+     "walk over"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "二十多",
+     "èrshí duō",
+     "twenty-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "个子",
+     "gèzi",
+     "height"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高",
+     "gāo",
+     "tall"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "\"Are you going to Changsha too?\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "长沙",
+     "Chángshā",
+     "Changsha (a city)"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian said: \"Yes! How did you know?\"",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The girl smiled: \"I saw your ticket. I was on that plane too. I'm Xiao Fang.\"",
+   "t": [
+    [
+     "女孩儿",
+     "nǚháir",
+     "girl"
+    ],
+    [
+     "笑",
+     "xiào",
+     "smile, laugh"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "机票",
+     "jīpiào",
+     "plane ticket",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "plane"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "小方",
+     "Xiǎo Fāng",
+     "Xiao Fang (a name)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"I know how to get home. By train! The trains are still running.\"",
+   "t": [
+    [
+     "小方",
+     "Xiǎo Fāng",
+     "Xiao Fang (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "。"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "火车",
+     "huǒchē",
+     "train"
+    ],
+    [
+     "！"
+    ],
+    [
+     "火车",
+     "huǒchē",
+     "train"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "开",
+     "kāi",
+     "leave (a train); run"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian opened his phone and looked. Tonight's train tickets were already gone.",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "打开",
+     "dǎkāi",
+     "open"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "。"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "火车票",
+     "huǒchēpiào",
+     "train ticket"
+    ],
+    [
+     "，"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already",
+     1
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"Stop looking at your phone. Let's go to the station! If someone doesn't travel, there'll be a ticket.\"",
+   "t": [
+    [
+     "小方",
+     "Xiǎo Fāng",
+     "Xiao Fang (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "别",
+     "bié",
+     "don't"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "火车站",
+     "huǒchēzhàn",
+     "train station",
+     1
+    ],
+    [
+     "！"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "票",
+     "piào",
+     "ticket(s)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Chen Tian thought: \"I don't know her. Why should I go with her?\"",
+   "t": [
+    [
+     "陈天",
+     "Chén Tiān",
+     "Chen Tian (a name)"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "know, recognize"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "为什么",
+     "wèishénme",
+     "why"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "跟",
+     "gēn",
+     "follow, with"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "But he still took his big bag and went with her.",
+   "t": [
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still"
+    ],
+    [
+     "拿",
+     "ná",
+     "carry, hold"
+    ],
+    [
+     "着",
+     "zhe",
+     "(-ing)"
+    ],
+    [
+     "大包",
+     "dà bāo",
+     "big bag"
+    ],
+    [
+     "，"
+    ],
+    [
+     "跟",
+     "gēn",
+     "follow, with"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "They left the airport and walked out into the heavy snow.",
+   "t": [
+    [
+     "他们",
+     "tāmen",
+     "they"
+    ],
+    [
+     "出",
+     "chū",
+     "go out of"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "走进",
+     "zǒu jìn",
+     "walk into"
+    ],
+    [
+     "大雪",
+     "dà xuě",
+     "heavy snow"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At the train station, there were even more people than at the airport.",
+   "t": [
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "火车站",
+     "huǒchēzhàn",
+     "train station",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "那里",
+     "nàlǐ",
+     "there"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "比",
+     "bǐ",
+     "than"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "airport",
+     1
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "多",
+     "duō",
+     "more than; many"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "过年": {
+   "py": "guònián",
+   "en": "to celebrate the (Chinese) New Year",
+   "lit": [
+    [
+     "过",
+     "pass"
+    ],
+    [
+     "年",
+     "year"
+    ]
+   ]
+  },
+  "远": {
+   "py": "yuǎn",
+   "en": "far",
+   "lit": [
+    [
+     "远",
+     "distant, remote, far"
+    ]
+   ]
+  },
+  "已经": {
+   "py": "yǐjīng",
+   "en": "already",
+   "lit": [
+    [
+     "已",
+     "already"
+    ],
+    [
+     "经",
+     "the classics"
+    ]
+   ]
+  },
+  "机票": {
+   "py": "jīpiào",
+   "en": "plane ticket",
+   "lit": [
+    [
+     "机",
+     "desk"
+    ],
+    [
+     "票",
+     "bank note"
+    ]
+   ]
+  },
+  "机场": {
+   "py": "jīchǎng",
+   "en": "airport",
+   "lit": [
+    [
+     "机",
+     "desk"
+    ],
+    [
+     "场",
+     "field, open space"
+    ]
+   ]
+  },
+  "地铁": {
+   "py": "dìtiě",
+   "en": "underground railway",
+   "lit": [
+    [
+     "地",
+     "earth, ground, soil"
+    ],
+    [
+     "铁",
+     "iron"
+    ]
+   ]
+  },
+  "可能": {
+   "py": "kěnéng",
+   "en": "might (happen)",
+   "lit": [
+    [
+     "可",
+     "may, can, -able"
+    ],
+    [
+     "能",
+     "can, may"
+    ]
+   ]
+  },
+  "因为": {
+   "py": "yīnwèi",
+   "en": "because",
+   "lit": [
+    [
+     "因",
+     "cause, reason"
+    ],
+    [
+     "为",
+     "to do, to act"
+    ]
+   ]
+  },
+  "等": {
+   "py": "děng",
+   "en": "to wait (for)",
+   "lit": [
+    [
+     "等",
+     "rank, grade"
+    ]
+   ]
+  },
+  "火车站": {
+   "py": "huǒchēzhàn",
+   "en": "train station",
+   "lit": [
+    [
+     "火",
+     "fire, flame"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ],
+    [
+     "站",
+     "stand, station"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Chen Tian trying to get home when the flights stop",
+    "Chen Tian starting a new job",
+    "A family dinner at New Year"
+   ],
+   "ok": 0,
+   "why": "雪太大了，飞机都不飞了。"
+  },
+  {
+   "type": "detail",
+   "q": "How long had Chen Tian been away from home?",
+   "a": [
+    "A year",
+    "Three days",
+    "Three years"
+   ],
+   "ok": 0,
+   "why": "他已经一年没有回家了。"
+  },
+  {
+   "type": "detail",
+   "q": "What will his mom cook for him?",
+   "a": [
+    "Fish",
+    "Dumplings",
+    "Noodles"
+   ],
+   "ok": 0,
+   "why": "我给你做你最喜欢的鱼。"
+  },
+  {
+   "type": "detail",
+   "q": "What is in his bag for his grandma?",
+   "a": [
+    "Clothes",
+    "A watch",
+    "Tea"
+   ],
+   "ok": 0,
+   "why": "还有给奶奶的衣服。"
+  },
+  {
+   "type": "detail",
+   "q": "How did he get to the airport?",
+   "a": [
+    "By subway",
+    "By taxi",
+    "On foot"
+   ],
+   "ok": 0,
+   "why": "他坐地铁去机场。"
+  },
+  {
+   "type": "inference",
+   "q": "Why didn't he tell his mom the plane wasn't flying?",
+   "a": [
+    "He didn't want to upset her",
+    "He forgot",
+    "His phone was broken"
+   ],
+   "ok": 0,
+   "why": "因为他不想让妈妈不高兴。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 已经 means…",
+   "a": [
+    "already",
+    "never",
+    "tomorrow"
+   ],
+   "ok": 0,
+   "why": "他已经一年没有回家了。"
+  },
+  {
+   "type": "detail",
+   "q": "How did Xiao Fang know where he was going?",
+   "a": [
+    "She saw his ticket",
+    "His mom told her",
+    "She works at the airport"
+   ],
+   "ok": 0,
+   "why": "我看见你的机票了。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Chen Tian took the subway",
+    "Xiao Fang walked over",
+    "They walked out into the snow"
+   ],
+   "ok": 0,
+   "why": "他坐地铁去机场。"
+  },
+  {
+   "type": "vocab",
+   "q": "人比机场还多 means…",
+   "a": [
+    "even more people than at the airport",
+    "fewer people than at the airport",
+    "the same people as at the airport"
+   ],
+   "ok": 0,
+   "why": "那里的人比机场还多。"
+  }
+ ],
+ "series": {
+  "id": "home",
+  "zh": "回家过年",
+  "en": "Home for New Year",
+  "ch": 1
+ },
+ "qn": 10
+}
