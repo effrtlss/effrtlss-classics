@@ -4,7 +4,7 @@ The reader at `/mandarin/` is plain files. These scripts make its data from our 
 
 ## What is ours (kept here)
 
-- `stories-raw/`: the 20 stories (Starter and HSK 1), with quizzes and key words.
+- `stories-raw/`: the stories (Starter, HSK 1 and serial chapters), with quizzes and key words.
 - `wordlists/hsk30-2025/`: the HSK 3.0 word lists (syllabus of November 2025) and `level-starter.txt`, the 170 most common HSK 1 words by the Shiberu list.
 - `wordlists/hsk30-2025-writing/raw.txt`: the 1,200 handwriting characters (书写字) of the same syllabus, by level.
 - `examples.tsv` (one sentence per HSK 1 word) and `write-examples.tsv` (exam-style sentences for the HSK 1–2 and HSK 3 handwriting characters; a fourth column fixes a reading the tools get wrong).
