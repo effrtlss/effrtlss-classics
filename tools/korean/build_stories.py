@@ -16,6 +16,10 @@ POS = ['명사', '대명사', '수사', '동사', '형용사', '부사', '관형
 LEVEL = {'Starter': 0, 'TOPIK 1': 1, 'TOPIK 2': 2}
 LEAD, TRAIL = re.compile(r'^[“"‘\'(《]+'), re.compile(r'[.,!?…”"’\')》~]+$')
 
+NAMETAIL = {'': [], '는': [('는', 'JX')], '은': [('은', 'JX')], '가': [('가', 'JKS')], '이': [('이', 'JKS')], '를': [('를', 'JKO')], '을': [('을', 'JKO')],
+            '도': [('도', 'JX')], '의': [('의', 'JKG')], '하고': [('하고', 'JKB')], '한테': [('한테', 'JKB')], '에게': [('에게', 'JKB')], '야': [('야', 'JKV')],
+            '아': [('아', 'JKV')], '예요': [('이', 'VCP'), ('에요', 'EF')], '이에요': [('이', 'VCP'), ('에요', 'EF')], '만': [('만', 'JX')], '랑': [('랑', 'JKB')],
+            '이랑': [('이랑', 'JKB')], '씨': [('씨', 'NNB')], '네': [('네', 'XSN')], '처럼': [('처럼', 'JKB')], '보다': [('보다', 'JKB')]}
 JAMO = str.maketrans({'ᆫ': 'ㄴ', 'ᆯ': 'ㄹ', 'ᆸ': 'ㅂ', 'ᆷ': 'ㅁ', 'ᆼ': 'ㅇ', 'ᆻ': 'ㅆ'})
 def grammar_key(toks, i):
     t = toks[i]; tag = t.tag.split('-')[0]; f = t.form.translate(JAMO)
@@ -110,7 +114,12 @@ def main(raw, web):
                 lead = LEAD.match(rw); lead = lead.group(0) if lead else ''
                 core = LEAD.sub('', rw); trail = TRAIL.search(core); trail = trail.group(0) if trail else ''
                 z = TRAIL.sub('', core)
-                if z in s.get('forms', {}):   # the spec's own split where Kiwi guesses wrong (한 시간: 한 is 'one', not 하 + ㄴ)
+                nm = next((n for n in sorted(names, key=len, reverse=True) if z.startswith(n) and z[len(n):] in NAMETAIL), None)
+                if z not in s.get('forms', {}) and nm:   # a name plus a particle: keep the name whole (Kiwi reads 지우는 as the verb 지우다)
+                    class T:
+                        def __init__(self, f, t): self.form, self.tag = f, t
+                    toks = [T(nm, 'NNP')] + [T(f, t) for f, t in NAMETAIL[z[len(nm):]]]
+                elif z in s.get('forms', {}):   # the spec's own split where Kiwi guesses wrong (한 시간: 한 is 'one', not 하 + ㄴ)
                     class T:
                         def __init__(self, f, t): self.form, self.tag = f, t
                     toks = [T(f, t) for f, t in s['forms'][z]]
