@@ -251,3 +251,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: HSK 2 stories 1 (跑步) and 2 (左边还是右边), 10-question quizzes.
 
 - Dec 31: HSK 3 story 1, 红色的伞, 10-question quiz.
+
+- Dec 31: HSK 2 story 3 (妻子的生日) and HSK 3 story 2 (电梯里的老人), 10-question quizzes.

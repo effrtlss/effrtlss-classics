@@ -1,0 +1,1553 @@
+{
+ "id": "hsk3-002",
+ "lang": "zh-Hans",
+ "zh": "电梯里的老人",
+ "en": "The Old Man in the Lift",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 5,
+ "summary": "On his first day at a big company, Xiao Wang shares the lift with an old man in worn clothes, who asks what he thinks of the place.",
+ "surprise": "The old man is the company's founder, and he takes the young man's complaints more seriously than anyone expected.",
+ "exceptions": [
+  "小王",
+  "张总"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Xiao Wang is twenty-two and has just left university.",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "二十二",
+     "èrshí'èr",
+     "twenty-two"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "刚",
+     "gāng",
+     "just"
+    ],
+    [
+     "从",
+     "cóng",
+     "from"
+    ],
+    [
+     "大学",
+     "dàxué",
+     "university"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "come out"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Today is his first day at work. The company is big, with twenty floors.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "第一天",
+     "dì yī tiān",
+     "first day"
+    ],
+    [
+     "上班",
+     "shàngbān",
+     "go to work, start work"
+    ],
+    [
+     "。"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "二十",
+     "èrshí",
+     "twenty"
+    ],
+    [
+     "层",
+     "céng",
+     "floor"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At half past eight, he stepped into the lift. An old man was standing inside.",
+   "t": [
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "八点半",
+     "bā diǎn bàn",
+     "half past eight"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "走进",
+     "zǒu jìn",
+     "walk into"
+    ],
+    [
+     "电梯",
+     "diàntī",
+     "lift, elevator",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "电梯",
+     "diàntī",
+     "lift, elevator",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "站",
+     "zhàn",
+     "stand"
+    ],
+    [
+     "着",
+     "zhe",
+     "(-ing)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The old man was in his seventies, and his clothes were very worn.",
+   "t": [
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "七十多",
+     "qīshí duō",
+     "seventy-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "穿",
+     "chuān",
+     "wear"
+    ],
+    [
+     "着",
+     "zhe",
+     "(-ing)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "旧",
+     "jiù",
+     "old, worn",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The old man asked: \"You're new here, aren't you? What do you think of our company?\"",
+   "t": [
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "新",
+     "xīn",
+     "new"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "think, feel"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "怎么样",
+     "zěnmeyàng",
+     "how is it"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Wang thought: \"He probably works here.\" He said: \"Actually, I think there are some problems.\"",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "maybe"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "here"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "。”"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "其实",
+     "qíshí",
+     "actually",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "think, feel"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一些",
+     "yìxiē",
+     "some"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "problems"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"The first time I came to the company, I waited three hours. Everyone was busy, and nobody smiled.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "第一次",
+     "dì yī cì",
+     "the first time"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment, time"
+    ],
+    [
+     "，"
+    ],
+    [
+     "等",
+     "děng",
+     "wait for"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "三个",
+     "sān gè",
+     "three (of them)"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "hours"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "忙",
+     "máng",
+     "busy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "人",
+     "rén",
+     "people, anyone"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I hear people have meetings every day, long ones. There are too many meetings.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "听说",
+     "tīngshuō",
+     "one hears (that)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "开会",
+     "kāihuì",
+     "have a meeting",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "开",
+     "kāi",
+     "leave (a train); run"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "长",
+     "cháng",
+     "long"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "time"
+    ],
+    [
+     "。"
+    ],
+    [
+     "会议",
+     "huìyì",
+     "meeting",
+     1
+    ],
+    [
+     "太",
+     "tài",
+     "too"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "The old man listened carefully. He asked: \"Anything else?\"",
+   "t": [
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "听",
+     "tīng",
+     "listen"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "认真",
+     "rènzhēn",
+     "conscientious",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Wang said: \"Also, the lift is far too slow!\"",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "there are still"
+    ],
+    [
+     "，"
+    ],
+    [
+     "电梯",
+     "diàntī",
+     "lift, elevator",
+     1
+    ],
+    [
+     "太",
+     "tài",
+     "too"
+    ],
+    [
+     "慢",
+     "màn",
+     "slow"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "The old man laughed. The lift reached the eighteenth floor.",
+   "t": [
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "电梯",
+     "diàntī",
+     "lift, elevator",
+     1
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "十八层",
+     "shíbā céng",
+     "the eighteenth floor"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Wang's manager was standing at the door. Seeing the old man, he said at once: \"Good morning, Mr. Zhang!\"",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "manager",
+     1
+    ],
+    [
+     "站",
+     "zhàn",
+     "stand"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "entrance"
+    ],
+    [
+     "。"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "manager",
+     1
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "，"
+    ],
+    [
+     "马上",
+     "mǎshàng",
+     "at once"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "张总",
+     "Zhāng zǒng",
+     "Mr. Zhang (the boss)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Wang understood in a flash. The old man was Mr. Zhang, who had founded the company thirty years ago.",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "all at once"
+    ],
+    [
+     "明白",
+     "míngbai",
+     "understand",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "张总",
+     "Zhāng zǒng",
+     "Mr. Zhang (the boss)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "三十",
+     "sānshí",
+     "thirty"
+    ],
+    [
+     "年",
+     "nián",
+     "year(s)"
+    ],
+    [
+     "前",
+     "qián",
+     "ago"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "开",
+     "kāi",
+     "leave (a train); run"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiao Wang was so embarrassed he couldn't speak for a moment.",
+   "t": [
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "不好意思",
+     "bù hǎoyìsi",
+     "embarrassed"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "a moment"
+    ],
+    [
+     "说不出来",
+     "shuō bu chūlai",
+     "unable to speak"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Mr. Zhang said to the manager: \"This young man is right. From now on, fewer meetings, and more smiles.\"",
+   "t": [
+    [
+     "张总",
+     "Zhāng zǒng",
+     "Mr. Zhang (the boss)"
+    ],
+    [
+     "跟",
+     "gēn",
+     "to, with"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "manager",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "年轻人",
+     "niánqīngrén",
+     "young man, young people"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "对",
+     "duì",
+     "to; right"
+    ],
+    [
+     "。"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "from now on"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "少",
+     "shǎo",
+     "fewer"
+    ],
+    [
+     "开会",
+     "kāihuì",
+     "have a meeting",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Then he looked at Xiao Wang: \"As for the lift, I'll find a way to fix that too.\"",
+   "t": [
+    [
+     "然后",
+     "ránhòu",
+     "then"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "看着",
+     "kàn zhe",
+     "watching"
+    ],
+    [
+     "小王",
+     "Xiǎo Wáng",
+     "Xiao Wang (a name)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "电梯",
+     "diàntī",
+     "lift, elevator",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "problems"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "会",
+     "huì",
+     "can, know how to"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "办法",
+     "bànfǎ",
+     "way to handle something, solution",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Welcome to the company. If you have problems, come and find me.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "欢迎",
+     "huānyíng",
+     "welcome",
+     1
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "company"
+    ],
+    [
+     "。"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "problems"
+    ],
+    [
+     "，"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "电梯": {
+   "py": "diàntī",
+   "en": "lift, elevator",
+   "lit": [
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "梯",
+     "ladder, steps, stairs"
+    ]
+   ]
+  },
+  "旧": {
+   "py": "jiù",
+   "en": "old",
+   "lit": [
+    [
+     "旧",
+     "old, ancient"
+    ]
+   ]
+  },
+  "其实": {
+   "py": "qíshí",
+   "en": "actually",
+   "lit": [
+    [
+     "其",
+     "his, her, its, their"
+    ],
+    [
+     "实",
+     "real, true"
+    ]
+   ]
+  },
+  "开会": {
+   "py": "kāihuì",
+   "en": "to hold a meeting",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "会",
+     "to assemble, to meet"
+    ]
+   ]
+  },
+  "会议": {
+   "py": "huìyì",
+   "en": "meeting",
+   "lit": [
+    [
+     "会",
+     "to assemble, to meet"
+    ],
+    [
+     "议",
+     "to consult, to talk over"
+    ]
+   ]
+  },
+  "认真": {
+   "py": "rènzhēn",
+   "en": "serious, careful",
+   "lit": [
+    [
+     "认",
+     "to know, to recognize, to understand"
+    ],
+    [
+     "真",
+     "real, actual, true, genuine"
+    ]
+   ]
+  },
+  "经理": {
+   "py": "jīnglǐ",
+   "en": "manager",
+   "lit": [
+    [
+     "经",
+     "the classics"
+    ],
+    [
+     "理",
+     "science, reason, logic"
+    ]
+   ]
+  },
+  "明白": {
+   "py": "míngbai",
+   "en": "clear",
+   "lit": [
+    [
+     "明",
+     "bright, clear"
+    ],
+    [
+     "白",
+     "white"
+    ]
+   ]
+  },
+  "欢迎": {
+   "py": "huānyíng",
+   "en": "to welcome",
+   "lit": [
+    [
+     "欢",
+     "happy, glad, joyful"
+    ],
+    [
+     "迎",
+     "to welcome, to receive, to greet"
+    ]
+   ]
+  },
+  "办法": {
+   "py": "bànfǎ",
+   "en": "way, solution",
+   "lit": [
+    [
+     "办",
+     "to set up"
+    ],
+    [
+     "法",
+     "law, rule, statute"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A new employee complaining to the boss without knowing it",
+    "An old man stuck in a lift",
+    "A long job interview"
+   ],
+   "ok": 0,
+   "why": "这个老人，是公司的张总。"
+  },
+  {
+   "type": "detail",
+   "q": "How many floors does the company have?",
+   "a": [
+    "Twenty",
+    "Eighteen",
+    "Ten"
+   ],
+   "ok": 0,
+   "why": "公司很大，有二十层。"
+  },
+  {
+   "type": "detail",
+   "q": "What was the old man wearing?",
+   "a": [
+    "Very worn clothes",
+    "A new suit",
+    "A uniform"
+   ],
+   "ok": 0,
+   "why": "穿着很旧的衣服。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did Xiao Wang wait on his first visit?",
+   "a": [
+    "Three hours",
+    "Ten minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "等了三个小时。"
+  },
+  {
+   "type": "detail",
+   "q": "What was his last complaint?",
+   "a": [
+    "The lift is too slow",
+    "The food is bad",
+    "The pay is low"
+   ],
+   "ok": 0,
+   "why": "电梯太慢了！"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 其实 means…",
+   "a": [
+    "actually",
+    "of course",
+    "never"
+   ],
+   "ok": 0,
+   "why": "其实，我觉得有一些问题。"
+  },
+  {
+   "type": "inference",
+   "q": "Why was Xiao Wang so embarrassed?",
+   "a": [
+    "He had complained to the boss",
+    "The lift was hot",
+    "He was late"
+   ],
+   "ok": 0,
+   "why": "小王很不好意思，一会儿说不出来。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "The old man asked what he thought",
+    "The manager said \"Good morning, Mr. Zhang\"",
+    "Mr. Zhang said \"fewer meetings\""
+   ],
+   "ok": 0,
+   "why": "你觉得我们公司怎么样？"
+  },
+  {
+   "type": "detail",
+   "q": "What does Mr. Zhang decide?",
+   "a": [
+    "Fewer meetings and more smiles",
+    "Fire Xiao Wang",
+    "Close the company"
+   ],
+   "ok": 0,
+   "why": "以后，我们少开会，多笑。"
+  },
+  {
+   "type": "vocab",
+   "q": "来找我 means…",
+   "a": [
+    "come and see me",
+    "look for me later",
+    "find yourself"
+   ],
+   "ok": 0,
+   "why": "有问题，来找我。"
+  }
+ ],
+ "qn": 10
+}

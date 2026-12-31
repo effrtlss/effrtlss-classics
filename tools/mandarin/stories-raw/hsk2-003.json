@@ -1,0 +1,1559 @@
+{
+ "id": "hsk2-003",
+ "lang": "zh-Hans",
+ "zh": "妻子的生日",
+ "en": "My Wife's Birthday",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "My wife's birthday is next week and she says she wants nothing. Flowers fade and watches cost too much, so I think back ten years.",
+ "surprise": "I take her to the little noodle restaurant where we met, and the old cook says she was in last week, planning the same thing for my birthday.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Next week is my wife's birthday. I want to give her something, but I don't know what.",
+   "t": [
+    [
+     "下个",
+     "xià ge",
+     "next"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "week (day)"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "妻子",
+     "qīzi",
+     "wife",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "生日",
+     "shēngrì",
+     "birthday",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "送",
+     "sòng",
+     "give (as a gift)",
+     1
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things, food"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "送",
+     "sòng",
+     "give (as a gift)",
+     1
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I asked her: \"What would you like?\" She said: \"Nothing at all.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "？”"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "什么都",
+     "shénme dōu",
+     "anything at all"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I asked our daughter, who said: \"Mom likes flowers.\" I asked our son, who said: \"Mom likes watches.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter"
+    ],
+    [
+     "，"
+    ],
+    [
+     "女儿",
+     "nǚ'ér",
+     "daughter"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "花",
+     "huā",
+     "flowers"
+    ],
+    [
+     "。”"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "儿子",
+     "érzi",
+     "son"
+    ],
+    [
+     "，"
+    ],
+    [
+     "儿子",
+     "érzi",
+     "son"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "手表",
+     "shǒubiǎo",
+     "watch"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I went to the mall to look. The flowers were lovely, but by the next day they wouldn't be. The watches were nice, but far too expensive.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "商场",
+     "shāngchǎng",
+     "shopping mall",
+     1
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "。"
+    ],
+    [
+     "花",
+     "huā",
+     "flowers"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "pretty"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "第二天",
+     "dì èr tiān",
+     "the next day"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "smart, good-looking"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "手表",
+     "shǒubiǎo",
+     "watch"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "太",
+     "tài",
+     "too"
+    ],
+    [
+     "贵",
+     "guì",
+     "expensive",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I thought about it all evening. I remembered that ten years ago, we met in a little restaurant.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一个晚上",
+     "yí gè wǎnshang",
+     "a whole evening"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "记得",
+     "jìde",
+     "remember",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "十年前",
+     "shí nián qián",
+     "ten years ago"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "小饭馆",
+     "xiǎo fànguǎn",
+     "little restaurant"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "meet, get to know"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "That day, we had noodles and drank black tea.",
+   "t": [
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "，"
+    ],
+    [
+     "喝",
+     "hē",
+     "drink"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "红茶",
+     "hóngchá",
+     "black tea",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She said they were the best noodles she had ever eaten.",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "，"
+    ],
+    [
+     "那",
+     "nà",
+     "then; that"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "吃过",
+     "chī guo",
+     "have eaten"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "最",
+     "zuì",
+     "most, very"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "delicious"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The next day, I took a taxi to look for that restaurant. It was still there!",
+   "t": [
+    [
+     "第二天",
+     "dì èr tiān",
+     "the next day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "打车",
+     "dǎchē",
+     "take a taxi"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "饭馆",
+     "fànguǎn",
+     "small restaurant",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "饭馆",
+     "fànguǎn",
+     "small restaurant",
+     1
+    ],
+    [
+     "还在",
+     "hái zài",
+     "is still there"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "The noodles were still made by the same old man.",
+   "t": [
+    [
+     "做",
+     "zuò",
+     "make"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still",
+     1
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I told the old man our story. He smiled and said: \"I remember you two! You always sat by the door.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跟",
+     "gēn",
+     "to, with"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "事情",
+     "shìqing",
+     "thing, matter"
+    ],
+    [
+     "。"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "笑着",
+     "xiào zhe",
+     "smiling"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "记得",
+     "jìde",
+     "remember",
+     1
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "每次",
+     "měi cì",
+     "every time"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "entrance"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "next to"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "On her birthday, I said: \"Let's go out to eat.\" We took the bus to that restaurant.",
+   "t": [
+    [
+     "生日",
+     "shēngrì",
+     "birthday",
+     1
+    ],
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "出去",
+     "chūqu",
+     "go out"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "have a meal"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "。”"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "公交车",
+     "gōngjiāochē",
+     "bus",
+     1
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "饭馆",
+     "fànguǎn",
+     "small restaurant",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My wife looked at the restaurant and fell silent.",
+   "t": [
+    [
+     "妻子",
+     "qīzi",
+     "wife",
+     1
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "饭馆",
+     "fànguǎn",
+     "small restaurant",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "说话",
+     "shuōhuà",
+     "speak"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The old man brought noodles and black tea. The same noodles as ten years ago, the same tea.",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "送来",
+     "sòng lai",
+     "bring over"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "红茶",
+     "hóngchá",
+     "black tea",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still",
+     1
+    ],
+    [
+     "十年前",
+     "shí nián qián",
+     "ten years ago"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "面条儿",
+     "miàntiáor",
+     "noodles"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still",
+     1
+    ],
+    [
+     "十年前",
+     "shí nián qián",
+     "ten years ago"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "红茶",
+     "hóngchá",
+     "black tea",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My wife took a bite and said: \"Still the best!\"",
+   "t": [
+    [
+     "妻子",
+     "qīzi",
+     "wife",
+     1
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一",
+     "yī",
+     "one"
+    ],
+    [
+     "口",
+     "kǒu",
+     "a mouthful, a bite"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still",
+     1
+    ],
+    [
+     "最",
+     "zuì",
+     "most, very"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "delicious"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "She laughed: \"Next month is your birthday. I wanted to come here with you too.\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "下个月",
+     "xià ge yuè",
+     "next month"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "生日",
+     "shēngrì",
+     "birthday",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "跟",
+     "gēn",
+     "to, with"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "here"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "The old man said: \"That's right. She was here last week!\"",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对",
+     "duì",
+     "to; right"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "上个",
+     "shàng ge",
+     "last"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "week (day)"
+    ],
+    [
+     "来过",
+     "lái guo",
+     "have been here"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "妻子": {
+   "py": "qīzi",
+   "en": "wife",
+   "lit": [
+    [
+     "妻",
+     "wife"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  },
+  "生日": {
+   "py": "shēngrì",
+   "en": "birthday",
+   "lit": [
+    [
+     "生",
+     "life, lifetime"
+    ],
+    [
+     "日",
+     "sun"
+    ]
+   ]
+  },
+  "送": {
+   "py": "sòng",
+   "en": "to send",
+   "lit": [
+    [
+     "送",
+     "to see off, to send off, to dispatch"
+    ]
+   ]
+  },
+  "商场": {
+   "py": "shāngchǎng",
+   "en": "shopping mall",
+   "lit": [
+    [
+     "商",
+     "commerce, business, trade"
+    ],
+    [
+     "场",
+     "field, open space"
+    ]
+   ]
+  },
+  "贵": {
+   "py": "guì",
+   "en": "expensive",
+   "lit": [
+    [
+     "贵",
+     "expensive, costly"
+    ]
+   ]
+  },
+  "记得": {
+   "py": "jìde",
+   "en": "to remember",
+   "lit": [
+    [
+     "记",
+     "mark, sign"
+    ],
+    [
+     "得",
+     "to obtain, to get, to acquire"
+    ]
+   ]
+  },
+  "饭馆": {
+   "py": "fànguǎn",
+   "en": "restaurant",
+   "lit": [
+    [
+     "饭",
+     "meal, food"
+    ],
+    [
+     "馆",
+     "public building"
+    ]
+   ]
+  },
+  "红茶": {
+   "py": "hóngchá",
+   "en": "black tea",
+   "lit": [
+    [
+     "红",
+     "red, vermillion"
+    ],
+    [
+     "茶",
+     "tea"
+    ]
+   ]
+  },
+  "公交车": {
+   "py": "gōngjiāochē",
+   "en": "public transport vehicle",
+   "lit": [
+    [
+     "公",
+     "fair, equitable"
+    ],
+    [
+     "交",
+     "to connect"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ]
+  },
+  "还是": {
+   "py": "háishi",
+   "en": "still; or",
+   "lit": [
+    [
+     "还",
+     "also, besides"
+    ],
+    [
+     "是",
+     "to be"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Choosing a birthday treat that means something",
+    "Buying an expensive watch",
+    "Opening a restaurant"
+   ],
+   "ok": 0,
+   "why": "我们出去吃饭吧。"
+  },
+  {
+   "type": "detail",
+   "q": "What did my wife say she wanted?",
+   "a": [
+    "Nothing at all",
+    "Flowers",
+    "A watch"
+   ],
+   "ok": 0,
+   "why": "什么都不要。"
+  },
+  {
+   "type": "detail",
+   "q": "Why didn't I buy a watch?",
+   "a": [
+    "It was too expensive",
+    "She doesn't like watches",
+    "The mall was closed"
+   ],
+   "ok": 0,
+   "why": "手表很好，但是太贵了。"
+  },
+  {
+   "type": "detail",
+   "q": "Where did we meet ten years ago?",
+   "a": [
+    "In a little restaurant",
+    "At university",
+    "On a bus"
+   ],
+   "ok": 0,
+   "why": "十年前，我们在一个小饭馆认识。"
+  },
+  {
+   "type": "detail",
+   "q": "What did we have that first day?",
+   "a": [
+    "Noodles and black tea",
+    "Dumplings and coffee",
+    "Rice and fish"
+   ],
+   "ok": 0,
+   "why": "我们吃了面条儿，喝了红茶。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 记得 means…",
+   "a": [
+    "remember",
+    "forget",
+    "write down"
+   ],
+   "ok": 0,
+   "why": "我记得你们！"
+  },
+  {
+   "type": "detail",
+   "q": "Where did we always sit?",
+   "a": [
+    "By the door",
+    "At the back",
+    "Upstairs"
+   ],
+   "ok": 0,
+   "why": "你们每次都坐在门口旁边。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "I went to the mall",
+    "I took a taxi to the restaurant",
+    "We took the bus there"
+   ],
+   "ok": 0,
+   "why": "我去商场看了看。"
+  },
+  {
+   "type": "inference",
+   "q": "What had my wife been planning?",
+   "a": [
+    "To bring me to the same restaurant for my birthday",
+    "A trip abroad",
+    "To buy me a watch"
+   ],
+   "ok": 0,
+   "why": "下个月是你的生日。我也想跟你来这儿。"
+  },
+  {
+   "type": "vocab",
+   "q": "还是十年前的面条儿 means…",
+   "a": [
+    "the same noodles as ten years ago",
+    "noodles or rice",
+    "noodles from a new cook"
+   ],
+   "ok": 0,
+   "why": "还是十年前的面条儿。"
+  }
+ ],
+ "qn": 10
+}
