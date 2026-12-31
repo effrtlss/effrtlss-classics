@@ -14,7 +14,7 @@ Updated December 31, 2026.
 | Buy buttons | every page | `links.js` | The one place to set each book's status and Amazon link. |
 | Reading room | `/reading-room/` | Finished epubs (Google Drive, "effrtlss classics - finished ebooks") | `tools/reading-room/` (see its README) |
 | How we work | `/how-we-work/` | `how-we-work/index.html` and the portfolio PDF | Page is hand-edited. The PDF is a web copy of the AI team portfolio master, without the signature. |
-| Goods | `/goods/` | `goods/index.html` | Hand-edited. Amazon listings only: clean `/dp/` links, no cart, checkout or prices. |
+| Goods | `/goods/` | `goods/index.html` and `goods/images/` | Hand-edited. Amazon listings only: clean `/dp/` links, no cart, checkout or prices. Product photos are the square JPGs in `goods/images/`. |
 | Explore Chengyu | `/chengyu/` and `/chengyu/<characters>/` | `tools/chengyu/chengyu_master.json` plus lines from the finished epubs | `tools/chengyu/` (see its README): one command |
 | Chengyu tools: Listen, Write it, Save | every chengyu page, the lookup and the weekly chengyu | `chengyu/cyx.js`, `chengyu/audio/`, `chengyu/strokes/`, `chengyu/vendor/` | See "Chengyu voice, strokes and flash cards" below |
 | Chengyu flash cards | `/chengyu/cards/` | `chengyu/cards/index.html`, `chengyu/cards/cards.js`, `chengyu/chengyu.json` | Hand-edited. Progress is kept in each visitor's browser. |
