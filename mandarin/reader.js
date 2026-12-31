@@ -230,7 +230,7 @@ function chapters() { return S && S.series ? IDX.filter(e => e.series && e.serie
 function chapNav() {
   const cs = chapters(), i = cs.findIndex(e => e.id === S.id), pv = cs[i - 1], nx = cs[i + 1];
   return `<nav class="chnav" aria-label="Chapters">${pv ? `<a class="lk" href="#${esc(pv.id)}">‹ Chapter ${esc(pv.series.ch)}</a>` : "<span></span>"}
-    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next chapter · ${esc(nx.series.ch)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : `<p class="chsoon">Chapter ${esc(S.series.ch + 1)} of ${esc(S.series.en)} is on its way.</p>`}</nav>`;
+    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next chapter · ${esc(nx.series.ch)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : (S.series.last ? `<p class="chsoon">The end of ${esc(S.series.en)}.</p>` : `<p class="chsoon">Chapter ${esc(S.series.ch + 1)} of ${esc(S.series.en)} is on its way.</p>`)}</nav>`;
 }
 /* The bookmark: where you are in each story (the first sentence on screen), so a long piece can be picked up again.
    localStorage "rd-mark" {id: {si, t}}; the library's Continue reading card opens the newest one at its sentence. */

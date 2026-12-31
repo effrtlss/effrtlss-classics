@@ -213,3 +213,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Reader: a story with "series" shows its serial and chapter, links the chapters and says when the next one is on its way; a story with "qn" asks every question in its pool, and a seal takes 8 of 10. Bookmark (localStorage "rd-mark"): the reader remembers the first sentence on screen, offers "Pick up at sentence N", and the library shows a Continue reading card.
 
 - Dec 31: The Bookshop Cat chapters 2 (书书来了, 515 characters) and 3 (李老师), every word on the HSK 1 list, 10-question quizzes.
+
+- Dec 31: The Bookshop Cat chapters 4 (他在哪儿) and 5 (星期六上午, the last), HSK 1, 10-question quizzes. A serial's last chapter says it is the end.
