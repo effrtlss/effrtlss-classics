@@ -1,0 +1,535 @@
+{
+ "id": "topik1-021",
+ "order": 21,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 5,
+ "title": "민수의 꿈",
+ "en": "Chapter 6: Minsu's Dream",
+ "summary": "Grandpa asks Minsu about his dream. That afternoon, the owner calls Minsu in for a talk.",
+ "surprise": "The owner is opening a second shop and wants Minsu to run this one. Grandpa had been watching him all along.",
+ "key": [
+  "꿈",
+  "나중에",
+  "새"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ],
+  "정말요": [
+   [
+    "정말",
+    "MAG"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ],
+  "제가요": [
+   [
+    "저",
+    "NP"
+   ],
+   [
+    "가",
+    "JKS"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ],
+  "가게요": [
+   [
+    "가게",
+    "NNG"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "민수는 이 가게에서 오래 일했어요.",
+   "en": "Minsu has worked at this shop for a long time.",
+   "g": [
+    "Minsu (topic)",
+    "this",
+    "shop (at)",
+    "long",
+    "has worked"
+   ]
+  },
+  {
+   "ko": "오늘 아침에도 할아버지가 우유하고 빵을 사러 와요.",
+   "en": "This morning, as always, Grandpa comes in to buy milk and bread.",
+   "g": [
+    "today",
+    "morning (in) too",
+    "grandpa (subject)",
+    "milk and",
+    "bread (object)",
+    "to buy",
+    "comes"
+   ]
+  },
+  {
+   "ko": "할아버지가 민수한테 물어요. “민수 씨, 꿈이 뭐예요?”",
+   "en": "Grandpa asks Minsu, “Minsu, what's your dream?”",
+   "g": [
+    "grandpa (subject)",
+    "to Minsu",
+    "asks",
+    "Minsu",
+    "Mr.",
+    "dream (subject)",
+    "is what"
+   ]
+  },
+  {
+   "ko": "민수는 조금 생각해요.",
+   "en": "Minsu thinks for a moment.",
+   "g": [
+    "Minsu (topic)",
+    "a little",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "“저는 나중에 제 가게를 하고 싶어요.”",
+   "en": "“Someday I'd like to have my own shop.”",
+   "g": [
+    "I (topic)",
+    "later",
+    "my",
+    "shop (object)",
+    "do",
+    "want to"
+   ]
+  },
+  {
+   "ko": "“작은 가게요. 손님들이 웃으면서 오는 가게.”",
+   "en": "“A small one. A shop people come into smiling.”",
+   "g": [
+    "small",
+    "shop",
+    "customers (subject)",
+    "smiling",
+    "come in",
+    "shop"
+   ]
+  },
+  {
+   "ko": "할아버지는 그냥 웃어요.",
+   "en": "Grandpa just smiles.",
+   "g": [
+    "grandpa (topic)",
+    "just",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "그날 오후, 사장님이 민수를 불러요.",
+   "en": "That afternoon, the owner calls Minsu over.",
+   "g": [
+    "that day",
+    "afternoon",
+    "boss (subject)",
+    "Minsu (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“민수 씨, 할 이야기가 있어요.”",
+   "en": "“Minsu, there's something I need to talk about.”",
+   "g": [
+    "Minsu",
+    "Mr.",
+    "to do",
+    "talk (subject)",
+    "there is"
+   ]
+  },
+  {
+   "ko": "민수는 걱정해요. “무슨 문제가 있어요?”",
+   "en": "Minsu is worried. “Is something wrong?”",
+   "g": [
+    "Minsu (topic)",
+    "worries",
+    "what",
+    "problem (subject)",
+    "is there"
+   ]
+  },
+  {
+   "ko": "“아니요. 다음 달에 학교 앞에 가게를 하나 더 열어요.”",
+   "en": "“No. Next month, I'm opening one more shop, in front of the school.”",
+   "g": [
+    "no",
+    "next",
+    "month (in)",
+    "school",
+    "front (at)",
+    "shop (object)",
+    "one",
+    "more",
+    "open"
+   ]
+  },
+  {
+   "ko": "“그래서 저는 새 가게에 가요.”",
+   "en": "“So I'm moving to the new shop.”",
+   "g": [
+    "so",
+    "I (topic)",
+    "new",
+    "shop (to)",
+    "go"
+   ]
+  },
+  {
+   "ko": "“이 가게는 이제 민수 씨가 봐 주세요.”",
+   "en": "“From now on, I'd like you to look after this one.”",
+   "g": [
+    "this",
+    "shop (topic)",
+    "now",
+    "Minsu",
+    "Mr. (subject)",
+    "looking after",
+    "please do"
+   ]
+  },
+  {
+   "ko": "민수는 너무 놀라서 말을 못 해요.",
+   "en": "Minsu is too surprised to speak.",
+   "g": [
+    "Minsu (topic)",
+    "too",
+    "surprised, so",
+    "words (object)",
+    "can't",
+    "say"
+   ]
+  },
+  {
+   "ko": "“제가요? 정말요?”",
+   "en": "“Me? Really?”",
+   "g": [
+    "me?",
+    "really?"
+   ]
+  },
+  {
+   "ko": "“제 아버지가 매일 민수 씨를 봤어요.”",
+   "en": "“My father has been watching you every day.”",
+   "g": [
+    "my",
+    "father (subject)",
+    "every day",
+    "Minsu",
+    "Mr. (object)",
+    "saw"
+   ]
+  },
+  {
+   "ko": "“그리고 말했어요. 민수 씨는 손님을 정말 좋아한다고요.”",
+   "en": "“And he told me you really care about the customers.”",
+   "g": [
+    "and",
+    "said",
+    "Minsu",
+    "Mr. (topic)",
+    "customers (object)",
+    "really",
+    "that he likes"
+   ]
+  },
+  {
+   "ko": "그때 할아버지가 다시 가게에 들어와요.",
+   "en": "Just then, Grandpa comes back into the shop.",
+   "g": [
+    "then",
+    "grandpa (subject)",
+    "again",
+    "into the shop",
+    "comes in"
+   ]
+  },
+  {
+   "ko": "“민수 씨, 꿈이 생각보다 빨리 왔지요?”",
+   "en": "“Minsu, your dream came sooner than you thought, didn't it?”",
+   "g": [
+    "Minsu",
+    "Mr.",
+    "dream (subject)",
+    "than you thought",
+    "quickly",
+    "came, right"
+   ]
+  },
+  {
+   "ko": "서연 씨가 크게 웃어요. “이제 민수 씨가 사장님이에요?”",
+   "en": "Seoyeon laughs. “So now Minsu's the boss?”",
+   "g": [
+    "Seoyeon",
+    "Ms. (subject)",
+    "loudly",
+    "laughs",
+    "now",
+    "Minsu",
+    "Mr. (subject)",
+    "is the boss"
+   ]
+  },
+  {
+   "ko": "“아니요, 아직 아니에요. 하지만 곧!”",
+   "en": "“No, not yet. But soon!”",
+   "g": [
+    "no",
+    "yet",
+    "isn't",
+    "but",
+    "soon"
+   ]
+  },
+  {
+   "ko": "그날 밤, 민수는 가게 앞에 오래 서 있어요.",
+   "en": "That night, Minsu stands outside the shop for a long time.",
+   "g": [
+    "that day",
+    "night",
+    "Minsu (topic)",
+    "shop",
+    "front (at)",
+    "long",
+    "standing",
+    "is"
+   ]
+  },
+  {
+   "ko": "그리고 작게 말해요. “우리 가게, 이제 같이 열심히 해요.”",
+   "en": "And says quietly, “Okay, shop. Let's work hard together.”",
+   "g": [
+    "and",
+    "quietly",
+    "says",
+    "our",
+    "shop",
+    "now",
+    "together",
+    "hard",
+    "let's do"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does Grandpa ask Minsu?",
+   "a": [
+    "What his dream is",
+    "How old he is",
+    "Where he lives",
+    "What time it is"
+   ],
+   "ok": 0,
+   "why": "“민수 씨, 꿈이 뭐예요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What is Minsu's dream?",
+   "a": [
+    "To have his own small shop",
+    "To be a teacher",
+    "To live in America",
+    "To be a police officer"
+   ],
+   "ok": 0,
+   "why": "“저는 나중에 제 가게를 하고 싶어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who calls Minsu that afternoon?",
+   "a": [
+    "The owner",
+    "Seoyeon",
+    "Daniel",
+    "Grandma"
+   ],
+   "ok": 0,
+   "why": "그날 오후, 사장님이 민수를 불러요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Minsu feel when called?",
+   "a": [
+    "Worried",
+    "Hungry",
+    "Angry",
+    "Sleepy"
+   ],
+   "ok": 0,
+   "why": "민수는 걱정해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is the owner going to do?",
+   "a": [
+    "Open a second shop",
+    "Close the shop",
+    "Move to Busan",
+    "Sell the shop"
+   ],
+   "ok": 0,
+   "why": "“다음 달에 학교 앞에 가게를 하나 더 열어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the new shop?",
+   "a": [
+    "In front of the school",
+    "Next to the park",
+    "In Busan",
+    "Behind Minsu's house"
+   ],
+   "ok": 0,
+   "why": "“다음 달에 학교 앞에 가게를 하나 더 열어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the owner ask Minsu to do?",
+   "a": [
+    "Look after this shop",
+    "Work at the new shop",
+    "Find a new worker",
+    "Go home early"
+   ],
+   "ok": 0,
+   "why": "“이 가게는 이제 민수 씨가 봐 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the owner trust Minsu?",
+   "a": [
+    "Her father watched him every day and saw he cares about customers",
+    "He has worked there the longest",
+    "He asked for the job",
+    "Seoyeon told her"
+   ],
+   "ok": 0,
+   "why": "“그리고 말했어요. 민수 씨는 손님을 정말 좋아한다고요.”",
+   "type": "inference"
+  },
+  {
+   "q": "Is Minsu the boss now?",
+   "a": [
+    "Not yet, but soon",
+    "Yes",
+    "No, never",
+    "Seoyeon is"
+   ],
+   "ok": 0,
+   "why": "“아니요, 아직 아니에요. 하지만 곧!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 꿈 mean?",
+   "a": [
+    "dream",
+    "shop",
+    "boss",
+    "customer"
+   ],
+   "ok": 0,
+   "why": "“민수 씨, 꿈이 뭐예요?”",
+   "type": "vocab"
+  }
+ ]
+}

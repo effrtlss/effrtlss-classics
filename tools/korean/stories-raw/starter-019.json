@@ -1,0 +1,288 @@
+{
+ "id": "starter-019",
+ "order": 19,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "아빠, 어디 가요?",
+ "en": "Dad, Where Are You Going?",
+ "summary": "Every morning Dad leaves for work. His child wants to know why.",
+ "surprise": "When Dad explains that work gets him money, the child offers Dad all of their own money so he can stay home.",
+ "key": [
+  "일",
+  "돈",
+  "받아요"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이의": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "아이하고": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "아이를": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아빠가 집 밖에 나가요.",
+   "en": "Dad is heading out of the house.",
+   "g": [
+    "Dad (subject)",
+    "house",
+    "outside (to)",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "아이가 말해요. “아빠, 어디 가요?”",
+   "en": "The child says, “Dad, where are you going?”",
+   "g": [
+    "child (subject)",
+    "says",
+    "Dad",
+    "where",
+    "go"
+   ]
+  },
+  {
+   "ko": "“일이 있어요.”",
+   "en": "“I have work.”",
+   "g": [
+    "work (subject)",
+    "have"
+   ]
+  },
+  {
+   "ko": "“일이 뭐예요?”",
+   "en": "“What's work?”",
+   "g": [
+    "work (subject)",
+    "is what"
+   ]
+  },
+  {
+   "ko": "“일을 해요. 그리고 돈을 받아요.”",
+   "en": "“I do work. And I get money for it.”",
+   "g": [
+    "work (object)",
+    "do",
+    "and",
+    "money (object)",
+    "receive"
+   ]
+  },
+  {
+   "ko": "아이는 생각해요.",
+   "en": "The child thinks about this.",
+   "g": [
+    "child (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "그리고 무엇을 가지고 와요.",
+   "en": "Then goes and gets something.",
+   "g": [
+    "and",
+    "something (object)",
+    "having",
+    "comes"
+   ]
+  },
+  {
+   "ko": "아이의 돈이에요.",
+   "en": "It's the child's own money.",
+   "g": [
+    "child's",
+    "is money"
+   ]
+  },
+  {
+   "ko": "“아빠, 여기 돈이 있어요.”",
+   "en": "“Dad, here's some money.”",
+   "g": [
+    "Dad",
+    "here",
+    "money (subject)",
+    "there is"
+   ]
+  },
+  {
+   "ko": "“이거 왜 줘요?”",
+   "en": "“Why are you giving me this?”",
+   "g": [
+    "this",
+    "why",
+    "give"
+   ]
+  },
+  {
+   "ko": "“이제 아빠는 돈이 있어요. 그럼 아빠는 집에 있어요!”",
+   "en": "“Now you have money. So you can stay home!”",
+   "g": [
+    "now",
+    "Dad (topic)",
+    "money (subject)",
+    "has",
+    "then",
+    "Dad (topic)",
+    "at home",
+    "stay"
+   ]
+  },
+  {
+   "ko": "아빠가 아이를 봐요.",
+   "en": "Dad looks at the child.",
+   "g": [
+    "Dad (subject)",
+    "child (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그리고 아이하고 좀 더 있어요.",
+   "en": "And stays with the child a little longer.",
+   "g": [
+    "and",
+    "child and",
+    "a little",
+    "more",
+    "stays"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where is Dad going?",
+   "a": [
+    "To work",
+    "To school",
+    "To a friend's house",
+    "Outside to play"
+   ],
+   "ok": 0,
+   "why": "“일이 있어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Dad say work gives him?",
+   "a": [
+    "Money",
+    "Friends",
+    "Time",
+    "Water"
+   ],
+   "ok": 0,
+   "why": "“일을 해요. 그리고 돈을 받아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the child bring?",
+   "a": [
+    "Their own money",
+    "A phone",
+    "Water",
+    "A drawing"
+   ],
+   "ok": 0,
+   "why": "아이의 돈이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the child give Dad money?",
+   "a": [
+    "So he doesn't need to go to work",
+    "To buy something",
+    "Because Mom asked",
+    "To say thank you"
+   ],
+   "ok": 0,
+   "why": "“이제 아빠는 돈이 있어요. 그럼 아빠는 집에 있어요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 받아요 mean?",
+   "a": [
+    "receive, get",
+    "give",
+    "go out",
+    "think"
+   ],
+   "ok": 0,
+   "why": "그리고 돈을 받아요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 일 mean here?",
+   "a": [
+    "work",
+    "day",
+    "one",
+    "name"
+   ],
+   "ok": 0,
+   "why": "“일이 뭐예요?”",
+   "type": "vocab"
+  }
+ ]
+}

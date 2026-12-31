@@ -1,0 +1,265 @@
+{
+ "id": "starter-018",
+ "order": 18,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "엄마 손",
+ "en": "Mom's Hand",
+ "summary": "A small child holds Mom's big hand everywhere they go. Then time goes by.",
+ "surprise": "Years later, the child's hand is the bigger one, and now the child holds Mom's.",
+ "key": [
+  "손",
+  "잡아요",
+  "시간"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "제가": [
+   [
+    "저",
+    "NP"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 엄마 손을 잡아요.",
+   "en": "A child holds Mom's hand.",
+   "g": [
+    "child (subject)",
+    "Mom's",
+    "hand (object)",
+    "holds"
+   ]
+  },
+  {
+   "ko": "엄마 손은 커요.",
+   "en": "Mom's hand is big.",
+   "g": [
+    "Mom's",
+    "hand (topic)",
+    "is big"
+   ]
+  },
+  {
+   "ko": "아이 손은 아직 안 커요.",
+   "en": "The child's hand isn't big yet.",
+   "g": [
+    "child's",
+    "hand (topic)",
+    "yet",
+    "not",
+    "is big"
+   ]
+  },
+  {
+   "ko": "길에서 아이는 엄마 손을 잡고 가요.",
+   "en": "On the street, the child holds Mom's hand as they walk.",
+   "g": [
+    "on the street",
+    "child (topic)",
+    "Mom's",
+    "hand (object)",
+    "holding",
+    "goes"
+   ]
+  },
+  {
+   "ko": "학교 앞에서도 잡아요.",
+   "en": "Outside the school too.",
+   "g": [
+    "school",
+    "front (at) too",
+    "holds"
+   ]
+  },
+  {
+   "ko": "시간이 많이 가요.",
+   "en": "A lot of time goes by.",
+   "g": [
+    "time (subject)",
+    "a lot",
+    "goes"
+   ]
+  },
+  {
+   "ko": "아이는 이제 아이가 아니에요.",
+   "en": "The child isn't a child any more.",
+   "g": [
+    "child (topic)",
+    "now",
+    "child (subject)",
+    "is not"
+   ]
+  },
+  {
+   "ko": "두 사람이 같이 길에 나가요.",
+   "en": "The two of them go out together.",
+   "g": [
+    "two",
+    "people (subject)",
+    "together",
+    "street (to)",
+    "go out"
+   ]
+  },
+  {
+   "ko": "그런데 이제 아이가 엄마 손을 잡아요.",
+   "en": "But now it's the child who takes Mom's hand.",
+   "g": [
+    "but",
+    "now",
+    "child (subject)",
+    "Mom's",
+    "hand (object)",
+    "holds"
+   ]
+  },
+  {
+   "ko": "아이 손이 더 커요.",
+   "en": "The child's hand is bigger now.",
+   "g": [
+    "child's",
+    "hand (subject)",
+    "more",
+    "is big"
+   ]
+  },
+  {
+   "ko": "엄마가 말해요. “손이 정말 커요.”",
+   "en": "Mom says, “Your hand is so big.”",
+   "g": [
+    "Mom (subject)",
+    "says",
+    "hand (subject)",
+    "really",
+    "is big"
+   ]
+  },
+  {
+   "ko": "“네. 이제 제가 잡아요.”",
+   "en": "“Yes. Now I'll hold yours.”",
+   "g": [
+    "yes",
+    "now",
+    "I (subject)",
+    "hold"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Whose hand is big at first?",
+   "a": [
+    "Mom's",
+    "The child's",
+    "Dad's",
+    "A friend's"
+   ],
+   "ok": 0,
+   "why": "엄마 손은 커요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where do they hold hands?",
+   "a": [
+    "On the street and outside school",
+    "Only at home",
+    "Only at night",
+    "At the store"
+   ],
+   "ok": 0,
+   "why": "학교 앞에서도 잡아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What changes in the story?",
+   "a": [
+    "The child grows up",
+    "Mom moves away",
+    "They lose each other",
+    "The school closes"
+   ],
+   "ok": 0,
+   "why": "아이는 이제 아이가 아니에요.",
+   "type": "inference"
+  },
+  {
+   "q": "Who holds whose hand at the end?",
+   "a": [
+    "The child holds Mom's hand",
+    "Mom holds the child's hand",
+    "Nobody",
+    "Dad holds both"
+   ],
+   "ok": 0,
+   "why": "그런데 이제 아이가 엄마 손을 잡아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 잡아요 mean?",
+   "a": [
+    "hold",
+    "walk",
+    "go out",
+    "say"
+   ],
+   "ok": 0,
+   "why": "아이가 엄마 손을 잡아요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 더 mean?",
+   "a": [
+    "more",
+    "yet",
+    "now",
+    "really"
+   ],
+   "ok": 0,
+   "why": "아이 손이 더 커요.",
+   "type": "vocab"
+  }
+ ]
+}
