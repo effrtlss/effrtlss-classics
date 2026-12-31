@@ -1,0 +1,364 @@
+{
+ "id": "topik1-010",
+ "order": 10,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 4,
+ "title": "우산",
+ "en": "Chapter 2: The Umbrella",
+ "summary": "On a rainy night, Minsu gives his umbrella to a stranger and walks home wet.",
+ "surprise": "The stranger is his new co-worker.",
+ "key": [
+  "우산",
+  "비",
+  "가까워요"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)"
+ },
+ "forms": {
+  "그쪽은요": [
+   [
+    "그쪽",
+    "NP"
+   ],
+   [
+    "은",
+    "JX"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ],
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "오늘 민수는 저녁에 일해요.",
+   "en": "Today Minsu works the evening shift.",
+   "g": [
+    "today",
+    "Minsu (topic)",
+    "in the evening",
+    "works"
+   ]
+  },
+  {
+   "ko": "밤 아홉 시, 밖에 비가 많이 와요.",
+   "en": "At nine at night, it's pouring outside.",
+   "g": [
+    "night",
+    "nine",
+    "o'clock",
+    "outside (at)",
+    "rain (subject)",
+    "a lot",
+    "comes"
+   ]
+  },
+  {
+   "ko": "한 여자가 가게 앞에 있어요.",
+   "en": "A woman is standing in front of the shop.",
+   "g": [
+    "one",
+    "woman (subject)",
+    "shop",
+    "in front (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "여자는 우산이 없어요.",
+   "en": "She has no umbrella.",
+   "g": [
+    "woman (topic)",
+    "umbrella (subject)",
+    "doesn't have"
+   ]
+  },
+  {
+   "ko": "민수는 여자한테 우산을 줘요.",
+   "en": "Minsu gives her his umbrella.",
+   "g": [
+    "Minsu (topic)",
+    "to the woman",
+    "umbrella (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“이거 쓰세요.”",
+   "en": "“Please take this.”",
+   "g": [
+    "this",
+    "please use"
+   ]
+  },
+  {
+   "ko": "“그럼 그쪽은요?”",
+   "en": "“Then what about you?”",
+   "g": [
+    "then",
+    "you"
+   ]
+  },
+  {
+   "ko": "“괜찮아요. 저는 집이 가까워요.”",
+   "en": "“It's fine. I live close by.”",
+   "g": [
+    "it's okay",
+    "I (topic)",
+    "home (subject)",
+    "is close"
+   ]
+  },
+  {
+   "ko": "사실 민수 집은 아주 멀어요.",
+   "en": "Actually, Minsu lives very far away.",
+   "g": [
+    "actually",
+    "Minsu's",
+    "home (topic)",
+    "very",
+    "is far"
+   ]
+  },
+  {
+   "ko": "그날 밤 민수는 비를 맞고 집에 가요.",
+   "en": "That night Minsu walks home in the rain.",
+   "g": [
+    "that day",
+    "night",
+    "Minsu (topic)",
+    "rain (object)",
+    "gets hit by and",
+    "home (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "다음 날 아침, 민수는 감기에 걸려요.",
+   "en": "The next morning, Minsu has a cold.",
+   "g": [
+    "next",
+    "day",
+    "morning",
+    "Minsu (topic)",
+    "a cold (to)",
+    "catches"
+   ]
+  },
+  {
+   "ko": "하지만 민수는 가게에 가요.",
+   "en": "But he goes to the shop anyway.",
+   "g": [
+    "but",
+    "Minsu (topic)",
+    "to the shop",
+    "goes"
+   ]
+  },
+  {
+   "ko": "가게 안에 어제 그 여자가 있어요.",
+   "en": "Inside the shop is the woman from last night.",
+   "g": [
+    "shop",
+    "inside (at)",
+    "yesterday",
+    "that",
+    "woman (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "손에 민수의 우산이 있어요.",
+   "en": "She has Minsu's umbrella in her hand.",
+   "g": [
+    "hand (in)",
+    "Minsu's",
+    "umbrella (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“어제 정말 고마웠어요.”",
+   "en": "“Thank you so much for last night.”",
+   "g": [
+    "yesterday",
+    "really",
+    "was thankful"
+   ]
+  },
+  {
+   "ko": "“그런데 왜 여기 있어요?”",
+   "en": "“But why are you here?”",
+   "g": [
+    "but",
+    "why",
+    "here",
+    "are"
+   ]
+  },
+  {
+   "ko": "여자가 웃어요.",
+   "en": "She smiles.",
+   "g": [
+    "woman (subject)",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "“저는 서연이에요. 오늘부터 여기에서 같이 일해요.”",
+   "en": "“I'm Seoyeon. Starting today, I work here with you.”",
+   "g": [
+    "I (topic)",
+    "is Seoyeon",
+    "from today",
+    "here (at)",
+    "together",
+    "work"
+   ]
+  },
+  {
+   "ko": "“그리고 민수 씨 집은 안 가깝죠?”",
+   "en": "“And your home isn't close, is it?”",
+   "g": [
+    "and",
+    "Minsu",
+    "Mr.",
+    "home (topic)",
+    "not",
+    "is close, right"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "When does Minsu work today?",
+   "a": [
+    "In the evening",
+    "In the morning",
+    "At noon",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "오늘 민수는 저녁에 일해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is the weather like at nine?",
+   "a": [
+    "It's raining hard",
+    "It's snowing",
+    "It's sunny",
+    "It's windy"
+   ],
+   "ok": 0,
+   "why": "밤 아홉 시, 밖에 비가 많이 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Minsu give the woman?",
+   "a": [
+    "His umbrella",
+    "His coat",
+    "Bread",
+    "Money"
+   ],
+   "ok": 0,
+   "why": "민수는 여자한테 우산을 줘요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Minsu say about his home?",
+   "a": [
+    "That it's close",
+    "That it's far",
+    "That he has no home",
+    "That it's next to the shop"
+   ],
+   "ok": 0,
+   "why": "“괜찮아요. 저는 집이 가까워요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Is that true?",
+   "a": [
+    "No, his home is very far",
+    "Yes, it's close",
+    "He lives in the shop",
+    "Nobody knows"
+   ],
+   "ok": 0,
+   "why": "사실 민수 집은 아주 멀어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What happens the next morning?",
+   "a": [
+    "Minsu has a cold",
+    "Minsu stays home",
+    "The shop is closed",
+    "It snows"
+   ],
+   "ok": 0,
+   "why": "다음 날 아침, 민수는 감기에 걸려요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is in the shop the next morning?",
+   "a": [
+    "The woman from last night",
+    "The old man",
+    "The owner",
+    "Jiu"
+   ],
+   "ok": 0,
+   "why": "가게 안에 어제 그 여자가 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is in her hand?",
+   "a": [
+    "Minsu's umbrella",
+    "A cat",
+    "A bag of bread",
+    "A phone"
+   ],
+   "ok": 0,
+   "why": "손에 민수의 우산이 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why is she at the shop?",
+   "a": [
+    "She starts working there today",
+    "She wants to buy milk",
+    "She lost her phone",
+    "She is the owner"
+   ],
+   "ok": 0,
+   "why": "“저는 서연이에요. 오늘부터 여기에서 같이 일해요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 가까워요 mean?",
+   "a": [
+    "is close",
+    "is far",
+    "is wet",
+    "is kind"
+   ],
+   "ok": 0,
+   "why": "“괜찮아요. 저는 집이 가까워요.”",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "topik1-011",
+ "order": 11,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 4,
+ "title": "같이 일해요",
+ "en": "Chapter 3: Working Together",
+ "summary": "Seoyeon knows every price in the shop by heart. Minsu can't work out how.",
+ "surprise": "Seoyeon is the owner's daughter, and the old man is her grandfather.",
+ "key": [
+  "알아요",
+  "딸",
+  "할아버지"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)"
+ },
+ "forms": {
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "원이에요": [
+   [
+    "원",
+    "NNB"
+   ],
+   [
+    "이",
+    "VCP"
+   ],
+   [
+    "에요",
+    "EF"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "서연 씨는 일을 아주 잘해요.",
+   "en": "Seoyeon is very good at the job.",
+   "g": [
+    "Seoyeon",
+    "Ms. (topic)",
+    "work (object)",
+    "very",
+    "does well"
+   ]
+  },
+  {
+   "ko": "물건 이름도, 값도 다 알아요.",
+   "en": "She knows every item's name and every price.",
+   "g": [
+    "item",
+    "name too",
+    "price too",
+    "all",
+    "knows"
+   ]
+  },
+  {
+   "ko": "민수는 아직 잘 몰라요.",
+   "en": "Minsu still doesn't know much.",
+   "g": [
+    "Minsu (topic)",
+    "still",
+    "well",
+    "doesn't know"
+   ]
+  },
+  {
+   "ko": "“서연 씨, 라면은 어디에 있어요?”",
+   "en": "“Seoyeon, where's the ramen?”",
+   "g": [
+    "Seoyeon",
+    "Ms.",
+    "ramen (topic)",
+    "where (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“창문 옆에 있어요. 그 위에 과자도 있어요.”",
+   "en": "“Next to the window. The snacks are just above it.”",
+   "g": [
+    "window",
+    "beside (at)",
+    "is",
+    "that",
+    "top (at)",
+    "snacks too",
+    "are"
+   ]
+  },
+  {
+   "ko": "민수는 놀라요. “어떻게 다 알아요?”",
+   "en": "Minsu is amazed. “How do you know everything?”",
+   "g": [
+    "Minsu (topic)",
+    "is surprised",
+    "how",
+    "all",
+    "know"
+   ]
+  },
+  {
+   "ko": "서연 씨는 그냥 웃어요.",
+   "en": "Seoyeon just smiles.",
+   "g": [
+    "Seoyeon",
+    "Ms. (topic)",
+    "just",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "그때 할아버지가 가게에 들어와요.",
+   "en": "Just then, the old man comes into the shop.",
+   "g": [
+    "then",
+    "old man (subject)",
+    "into the shop",
+    "comes in"
+   ]
+  },
+  {
+   "ko": "민수가 인사해요. “할아버지, 안녕하세요!”",
+   "en": "Minsu greets him. “Hello, sir!”",
+   "g": [
+    "Minsu (subject)",
+    "greets",
+    "grandfather",
+    "hello"
+   ]
+  },
+  {
+   "ko": "그런데 서연 씨도 말해요.",
+   "en": "But Seoyeon speaks up too.",
+   "g": [
+    "but",
+    "Seoyeon",
+    "Ms. too",
+    "says"
+   ]
+  },
+  {
+   "ko": "“할아버지! 오늘도 우유하고 빵이에요?”",
+   "en": "“Grandpa! Milk and bread again today?”",
+   "g": [
+    "Grandpa",
+    "today too",
+    "milk and",
+    "is bread"
+   ]
+  },
+  {
+   "ko": "할아버지가 웃어요. “우리 서연이, 일 잘해요?”",
+   "en": "The old man smiles. “My Seoyeon, are you doing well at work?”",
+   "g": [
+    "old man (subject)",
+    "smiles",
+    "our",
+    "Seoyeon",
+    "work",
+    "do well"
+   ]
+  },
+  {
+   "ko": "민수는 두 사람을 봐요.",
+   "en": "Minsu looks from one to the other.",
+   "g": [
+    "Minsu (topic)",
+    "two",
+    "people (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "“두 분, 아는 사이예요?”",
+   "en": "“You two know each other?”",
+   "g": [
+    "two",
+    "people",
+    "knowing",
+    "is a relationship"
+   ]
+  },
+  {
+   "ko": "“네. 저는 사장님 딸이에요.”",
+   "en": "“Yes. I'm the owner's daughter.”",
+   "g": [
+    "yes",
+    "I (topic)",
+    "boss's",
+    "am daughter"
+   ]
+  },
+  {
+   "ko": "“그리고 이분은 우리 할아버지예요.”",
+   "en": "“And this is my grandpa.”",
+   "g": [
+    "and",
+    "this person (topic)",
+    "our",
+    "is grandfather"
+   ]
+  },
+  {
+   "ko": "민수는 이제 다 알아요.",
+   "en": "Now Minsu understands everything.",
+   "g": [
+    "Minsu (topic)",
+    "now",
+    "all",
+    "knows"
+   ]
+  },
+  {
+   "ko": "서연 씨는 어릴 때부터 이 가게에서 놀았어요.",
+   "en": "Seoyeon has played in this shop since she was little.",
+   "g": [
+    "Seoyeon",
+    "Ms. (topic)",
+    "young",
+    "since the time",
+    "this",
+    "in the shop",
+    "played"
+   ]
+  },
+  {
+   "ko": "그래서 가게의 모든 것을 알아요.",
+   "en": "So she knows everything in the shop.",
+   "g": [
+    "so",
+    "of the shop",
+    "every",
+    "thing (object)",
+    "knows"
+   ]
+  },
+  {
+   "ko": "그날부터 서연 씨는 민수의 선생님이에요.",
+   "en": "From that day on, Seoyeon is Minsu's teacher.",
+   "g": [
+    "from that day",
+    "Seoyeon",
+    "Ms. (topic)",
+    "Minsu's",
+    "is teacher"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What is Seoyeon good at?",
+   "a": [
+    "Knowing every item and price",
+    "Cooking",
+    "Singing",
+    "Driving"
+   ],
+   "ok": 0,
+   "why": "물건 이름도, 값도 다 알아요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the ramen?",
+   "a": [
+    "Next to the window",
+    "In the fridge",
+    "Outside",
+    "Under the snacks"
+   ],
+   "ok": 0,
+   "why": "“창문 옆에 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Minsu feel when Seoyeon knows every price?",
+   "a": [
+    "Surprised",
+    "Angry",
+    "Bored",
+    "Sad"
+   ],
+   "ok": 0,
+   "why": "민수는 놀라요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who comes into the shop?",
+   "a": [
+    "The old man",
+    "Jiu",
+    "The police",
+    "A new customer"
+   ],
+   "ok": 0,
+   "why": "그때 할아버지가 가게에 들어와요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Seoyeon call the old man?",
+   "a": [
+    "Grandpa",
+    "Boss",
+    "Dad",
+    "Sir"
+   ],
+   "ok": 0,
+   "why": "“할아버지! 오늘도 우유하고 빵이에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the old man usually buy?",
+   "a": [
+    "Milk and bread",
+    "Snacks",
+    "Gimbap",
+    "Umbrellas"
+   ],
+   "ok": 0,
+   "why": "“할아버지! 오늘도 우유하고 빵이에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Who is Seoyeon?",
+   "a": [
+    "The owner's daughter",
+    "The old man's friend",
+    "Minsu's sister",
+    "A customer"
+   ],
+   "ok": 0,
+   "why": "“네. 저는 사장님 딸이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Seoyeon know everything in the shop?",
+   "a": [
+    "She has played there since she was little",
+    "She studied very hard",
+    "She read a book",
+    "Minsu told her"
+   ],
+   "ok": 0,
+   "why": "서연 씨는 어릴 때부터 이 가게에서 놀았어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What is Seoyeon to Minsu from then on?",
+   "a": [
+    "His teacher",
+    "His boss",
+    "His customer",
+    "His sister"
+   ],
+   "ok": 0,
+   "why": "그날부터 서연 씨는 민수의 선생님이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 딸 mean?",
+   "a": [
+    "daughter",
+    "grandfather",
+    "teacher",
+    "snack"
+   ],
+   "ok": 0,
+   "why": "“네. 저는 사장님 딸이에요.”",
+   "type": "vocab"
+  }
+ ]
+}

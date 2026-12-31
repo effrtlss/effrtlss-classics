@@ -1,0 +1,221 @@
+{
+ "id": "starter-008",
+ "order": 8,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "엄마의 이름",
+ "en": "Mom's Name",
+ "summary": "A child asks Mom a simple question: what is your name?",
+ "surprise": "Nobody calls Mom by her own name any more, so she loves hearing it.",
+ "key": [
+  "이름",
+  "불러요",
+  "다시"
+ ],
+ "names": {
+  "수진": "Sujin (a name)"
+ },
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 엄마한테 말해요.",
+   "en": "A child says to Mom,",
+   "g": [
+    "child (subject)",
+    "to Mom",
+    "says"
+   ]
+  },
+  {
+   "ko": "“엄마, 엄마 이름이 뭐예요?”",
+   "en": "“Mom, what's your name?”",
+   "g": [
+    "Mom",
+    "Mom's",
+    "name (subject)",
+    "is what"
+   ]
+  },
+  {
+   "ko": "“엄마 이름? 엄마예요.”",
+   "en": "“My name? It's Mom.”",
+   "g": [
+    "Mom's",
+    "name",
+    "is Mom"
+   ]
+  },
+  {
+   "ko": "“다른 이름이요!”",
+   "en": "“No, your other name!”",
+   "g": [
+    "other",
+    "name"
+   ]
+  },
+  {
+   "ko": "엄마는 생각해요.",
+   "en": "Mom thinks about it.",
+   "g": [
+    "Mom (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "아이도 “엄마”, 아빠도 “엄마”.",
+   "en": "The child says “Mom.” Dad says “Mom” too.",
+   "g": [
+    "child too",
+    "Mom",
+    "Dad too",
+    "Mom"
+   ]
+  },
+  {
+   "ko": "엄마 이름은 지금 누가 불러요?",
+   "en": "Who calls her by her name these days?",
+   "g": [
+    "Mom's",
+    "name (topic)",
+    "now",
+    "who (subject)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“엄마 이름은 수진이에요.”",
+   "en": "“My name is Sujin.”",
+   "g": [
+    "Mom's",
+    "name (topic)",
+    "is Sujin"
+   ]
+  },
+  {
+   "ko": "아이가 바로 불러요. “수진!”",
+   "en": "Right away the child calls out, “Sujin!”",
+   "g": [
+    "child (subject)",
+    "right away",
+    "calls",
+    "Sujin"
+   ]
+  },
+  {
+   "ko": "엄마 눈이 아주 커요.",
+   "en": "Mom's eyes go wide.",
+   "g": [
+    "Mom's",
+    "eyes (subject)",
+    "very",
+    "are big"
+   ]
+  },
+  {
+   "ko": "그리고 엄마가 말해요. “다시!”",
+   "en": "Then Mom says, “Again!”",
+   "g": [
+    "and",
+    "Mom (subject)",
+    "says",
+    "again"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child ask?",
+   "a": [
+    "Mom's name",
+    "Mom's age",
+    "Where Dad is",
+    "What's for dinner"
+   ],
+   "ok": 0,
+   "why": "“엄마, 엄마 이름이 뭐예요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Mom answer first?",
+   "a": [
+    "Mom",
+    "Sujin",
+    "She doesn't know",
+    "Grandma"
+   ],
+   "ok": 0,
+   "why": "“엄마 이름? 엄마예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What is Mom's name?",
+   "a": [
+    "Sujin",
+    "Jiu",
+    "Minsu",
+    "Mom"
+   ],
+   "ok": 0,
+   "why": "“엄마 이름은 수진이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Mom say “Again!”?",
+   "a": [
+    "She likes hearing her own name",
+    "She didn't hear",
+    "She is angry",
+    "She wants the child to sleep"
+   ],
+   "ok": 0,
+   "why": "그리고 엄마가 말해요. “다시!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 불러요 mean?",
+   "a": [
+    "call (someone)",
+    "think",
+    "say",
+    "see"
+   ],
+   "ok": 0,
+   "why": "아이가 바로 불러요. “수진!”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 다시 mean?",
+   "a": [
+    "again",
+    "now",
+    "other",
+    "who"
+   ],
+   "ok": 0,
+   "why": "그리고 엄마가 말해요. “다시!”",
+   "type": "vocab"
+  }
+ ]
+}

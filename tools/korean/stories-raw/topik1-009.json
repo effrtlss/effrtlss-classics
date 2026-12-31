@@ -1,0 +1,402 @@
+{
+ "id": "topik1-009",
+ "order": 9,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 4,
+ "title": "첫날",
+ "en": "Chapter 1: First Day",
+ "summary": "Minsu starts work at a small shop. Every morning the same old man buys the same two things.",
+ "surprise": "The old man is the owner's father, checking on the new worker.",
+ "key": [
+  "가게",
+  "손님",
+  "할아버지"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)"
+ },
+ "forms": {
+  "온": [
+   [
+    "오",
+    "VV"
+   ],
+   [
+    "ㄴ",
+    "ETM"
+   ]
+  ],
+  "원이에요": [
+   [
+    "원",
+    "NNB"
+   ],
+   [
+    "이",
+    "VCP"
+   ],
+   [
+    "에요",
+    "EF"
+   ]
+  ],
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "민수는 오늘부터 작은 가게에서 일해요.",
+   "en": "Starting today, Minsu works at a small shop.",
+   "g": [
+    "Minsu (topic)",
+    "from today",
+    "small",
+    "at a shop",
+    "works"
+   ]
+  },
+  {
+   "ko": "아침 일곱 시에 가게 문을 열어요.",
+   "en": "At seven in the morning he opens the shop door.",
+   "g": [
+    "morning",
+    "seven",
+    "at o'clock",
+    "shop",
+    "door (object)",
+    "opens"
+   ]
+  },
+  {
+   "ko": "처음 온 손님은 할아버지예요.",
+   "en": "The first customer is an old man.",
+   "g": [
+    "first",
+    "came",
+    "customer (topic)",
+    "is an old man"
+   ]
+  },
+  {
+   "ko": "할아버지는 우유 하나하고 빵 하나를 사요.",
+   "en": "The old man buys one milk and one bread.",
+   "g": [
+    "old man (topic)",
+    "milk",
+    "one and",
+    "bread",
+    "one (object)",
+    "buys"
+   ]
+  },
+  {
+   "ko": "“감사합니다!”",
+   "en": "“Thank you!”",
+   "g": [
+    "thank you"
+   ]
+  },
+  {
+   "ko": "할아버지는 돈을 주고 웃어요.",
+   "en": "The old man pays and smiles.",
+   "g": [
+    "old man (topic)",
+    "money (object)",
+    "gives and",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "“내일 또 와요.”",
+   "en": "“I'll come again tomorrow.”",
+   "g": [
+    "tomorrow",
+    "again",
+    "come"
+   ]
+  },
+  {
+   "ko": "다음 날 아침에도 할아버지가 와요.",
+   "en": "The next morning, the old man comes again.",
+   "g": [
+    "next",
+    "day",
+    "in the morning too",
+    "old man (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "또 우유 하나하고 빵 하나예요.",
+   "en": "Again, one milk and one bread.",
+   "g": [
+    "again",
+    "milk",
+    "one and",
+    "bread",
+    "is one"
+   ]
+  },
+  {
+   "ko": "그 다음 날도, 또 그 다음 날도 와요.",
+   "en": "The day after that, and the day after that, he comes.",
+   "g": [
+    "that",
+    "next",
+    "day too",
+    "again",
+    "that",
+    "next",
+    "day too",
+    "comes"
+   ]
+  },
+  {
+   "ko": "민수는 생각해요.",
+   "en": "Minsu wonders,",
+   "g": [
+    "Minsu (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "“할아버지는 왜 매일 같은 것을 사요?”",
+   "en": "“Why does he buy the same thing every day?”",
+   "g": [
+    "old man (topic)",
+    "why",
+    "every day",
+    "same",
+    "thing (object)",
+    "buys"
+   ]
+  },
+  {
+   "ko": "금요일 아침, 할아버지가 안 와요.",
+   "en": "On Friday morning, the old man doesn't come.",
+   "g": [
+    "Friday",
+    "morning",
+    "old man (subject)",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "민수는 걱정해요.",
+   "en": "Minsu is worried.",
+   "g": [
+    "Minsu (topic)",
+    "worries"
+   ]
+  },
+  {
+   "ko": "그때 사장님한테서 전화가 와요.",
+   "en": "Just then, the owner calls.",
+   "g": [
+    "then",
+    "from the boss",
+    "call (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“민수 씨, 일은 괜찮아요?”",
+   "en": "“Minsu, how's the work going?”",
+   "g": [
+    "Minsu",
+    "Mr.",
+    "work (topic)",
+    "is it okay"
+   ]
+  },
+  {
+   "ko": "“네. 그런데 매일 오는 할아버지가 오늘은 안 와요.”",
+   "en": "“Fine. But the old man who comes every day didn't come today.”",
+   "g": [
+    "yes",
+    "but",
+    "every day",
+    "coming",
+    "old man (subject)",
+    "today (topic)",
+    "not",
+    "comes"
+   ]
+  },
+  {
+   "ko": "사장님이 웃어요. “아, 그분은 제 아버지예요.”",
+   "en": "The owner laughs. “Oh, that's my father.”",
+   "g": [
+    "boss (subject)",
+    "laughs",
+    "oh",
+    "that person (topic)",
+    "my",
+    "is father"
+   ]
+  },
+  {
+   "ko": "“아버지는 매일 가게에 가서 민수 씨를 봐요.”",
+   "en": "“Every day he goes to the shop to see how you're doing.”",
+   "g": [
+    "father (topic)",
+    "every day",
+    "to the shop",
+    "goes and",
+    "Minsu",
+    "Mr. (object)",
+    "sees"
+   ]
+  },
+  {
+   "ko": "“오늘은 아버지가 그냥 늦게 일어났어요.”",
+   "en": "“Today he just slept in.”",
+   "g": [
+    "today (topic)",
+    "father (subject)",
+    "just",
+    "late",
+    "got up"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where does Minsu start working?",
+   "a": [
+    "A small shop",
+    "A school",
+    "A bakery",
+    "A hospital"
+   ],
+   "ok": 0,
+   "why": "민수는 오늘부터 작은 가게에서 일해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What time does he open the shop?",
+   "a": [
+    "Seven in the morning",
+    "Nine in the morning",
+    "Noon",
+    "Seven in the evening"
+   ],
+   "ok": 0,
+   "why": "아침 일곱 시에 가게 문을 열어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the old man buy?",
+   "a": [
+    "One milk and one bread",
+    "Two milks",
+    "Gimbap",
+    "An umbrella"
+   ],
+   "ok": 0,
+   "why": "할아버지는 우유 하나하고 빵 하나를 사요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is the first customer?",
+   "a": [
+    "An old man",
+    "A child",
+    "A woman",
+    "Jiu"
+   ],
+   "ok": 0,
+   "why": "처음 온 손님은 할아버지예요.",
+   "type": "detail"
+  },
+  {
+   "q": "How often does the old man come?",
+   "a": [
+    "Every day",
+    "Once a week",
+    "Only on Friday",
+    "Never again"
+   ],
+   "ok": 0,
+   "why": "그 다음 날도, 또 그 다음 날도 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "What happens on Friday?",
+   "a": [
+    "The old man doesn't come",
+    "The shop closes",
+    "Minsu is late",
+    "It rains"
+   ],
+   "ok": 0,
+   "why": "금요일 아침, 할아버지가 안 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Minsu feel on Friday?",
+   "a": [
+    "Worried",
+    "Happy",
+    "Angry",
+    "Sleepy"
+   ],
+   "ok": 0,
+   "why": "민수는 걱정해요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is the old man?",
+   "a": [
+    "The owner's father",
+    "Minsu's grandfather",
+    "A police officer",
+    "A new worker"
+   ],
+   "ok": 0,
+   "why": "“아, 그분은 제 아버지예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why did the old man come every day?",
+   "a": [
+    "To see how the new worker was doing",
+    "He was very hungry",
+    "He lived in the shop",
+    "He wanted a job"
+   ],
+   "ok": 0,
+   "why": "“아버지는 매일 가게에 가서 민수 씨를 봐요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 손님 mean?",
+   "a": [
+    "customer",
+    "owner",
+    "father",
+    "shop"
+   ],
+   "ok": 0,
+   "why": "처음 온 손님은 할아버지예요.",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "starter-007",
+ "order": 7,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "아빠 얼굴",
+ "en": "Dad's Face",
+ "summary": "A child makes a picture of Dad's face. Why are the eyes so big?",
+ "surprise": "Dad's eyes are big because he looks at his child so much.",
+ "key": [
+  "얼굴",
+  "눈",
+  "만들어요"
+ ],
+ "names": {},
+ "forms": {
+  "지금도": [
+   [
+    "지금",
+    "MAG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이를": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 무엇을 만들어요.",
+   "en": "A child is making something.",
+   "g": [
+    "child (subject)",
+    "what (object)",
+    "makes"
+   ]
+  },
+  {
+   "ko": "그리고 아빠한테 줘요.",
+   "en": "Then gives it to Dad.",
+   "g": [
+    "and",
+    "to Dad",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“아빠, 이거 아빠 얼굴이에요!”",
+   "en": "“Dad, this is your face!”",
+   "g": [
+    "Dad",
+    "this",
+    "Dad's",
+    "is a face"
+   ]
+  },
+  {
+   "ko": "아빠가 봐요.",
+   "en": "Dad looks.",
+   "g": [
+    "Dad (subject)",
+    "looks"
+   ]
+  },
+  {
+   "ko": "그런데 눈이 아주 커요.",
+   "en": "But the eyes are really big.",
+   "g": [
+    "but",
+    "eyes (subject)",
+    "very",
+    "are big"
+   ]
+  },
+  {
+   "ko": "“왜 눈이 아주 커요?”",
+   "en": "“Why are the eyes so big?”",
+   "g": [
+    "why",
+    "eyes (subject)",
+    "very",
+    "are big"
+   ]
+  },
+  {
+   "ko": "아이가 말해요.",
+   "en": "The child says,",
+   "g": [
+    "child (subject)",
+    "says"
+   ]
+  },
+  {
+   "ko": "“아빠는 저를 정말 많이 봐요.”",
+   "en": "“You look at me a lot, Dad.”",
+   "g": [
+    "Dad (topic)",
+    "me (object)",
+    "really",
+    "a lot",
+    "look at"
+   ]
+  },
+  {
+   "ko": "“그래서 아빠 눈은 아주 커요.”",
+   "en": "“So your eyes are really big.”",
+   "g": [
+    "so",
+    "Dad's",
+    "eyes (topic)",
+    "very",
+    "are big"
+   ]
+  },
+  {
+   "ko": "아빠는 아이를 봐요.",
+   "en": "Dad looks at his child.",
+   "g": [
+    "Dad (topic)",
+    "child (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "지금도 아빠 눈이 아주 커요!",
+   "en": "And right now, Dad's eyes are very big!",
+   "g": [
+    "now too",
+    "Dad's",
+    "eyes (subject)",
+    "very",
+    "are big"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child make?",
+   "a": [
+    "Dad's face",
+    "A house",
+    "A phone",
+    "Mom's name"
+   ],
+   "ok": 0,
+   "why": "“아빠, 이거 아빠 얼굴이에요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What looks strange about it?",
+   "a": [
+    "The eyes are very big",
+    "There is no mouth",
+    "It has no hair",
+    "It is very small"
+   ],
+   "ok": 0,
+   "why": "그런데 눈이 아주 커요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why did the child make the eyes big?",
+   "a": [
+    "Dad looks at the child a lot",
+    "Dad wears big glasses",
+    "Dad is angry",
+    "The child likes big eyes"
+   ],
+   "ok": 0,
+   "why": "“아빠는 저를 정말 많이 봐요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What happens at the end?",
+   "a": [
+    "Dad looks at his child with big eyes",
+    "Dad laughs and leaves",
+    "Dad cries",
+    "Dad makes a picture too"
+   ],
+   "ok": 0,
+   "why": "지금도 아빠 눈이 아주 커요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 얼굴 mean?",
+   "a": [
+    "face",
+    "eye",
+    "hand",
+    "house"
+   ],
+   "ok": 0,
+   "why": "“아빠, 이거 아빠 얼굴이에요!”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 만들어요 mean?",
+   "a": [
+    "make",
+    "give",
+    "look",
+    "say"
+   ],
+   "ok": 0,
+   "why": "아이가 무엇을 만들어요.",
+   "type": "vocab"
+  }
+ ]
+}
