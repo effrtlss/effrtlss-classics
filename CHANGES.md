@@ -274,3 +274,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Listen in the site menu is now a single link to `/listen/` (no dropdown), on all 739 pages.
 - `sitemap.xml` and `llms.txt` list the page.
 - Learn menu labels (Joel): effrtlss mandarin, effrtlss korean, Explore Chengyu, Explore Mohican.
+- Learn menu labels in Title Caps (Joel): Effrtlss Mandarin, Effrtlss Korean, Explore Chengyu, Explore Mohican. Page titles unchanged.
