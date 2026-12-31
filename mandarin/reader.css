@@ -635,3 +635,25 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .wb.show b{color:var(--ink-faint);border-style:solid}
 .cylink{margin:4px 0 0}
 .cylink a{font:500 13px var(--font-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ox);text-decoration:none}
+/* preview 15: as in effrtlss / korean: the finish moment's drawn check and progress, the library progress bar, a still page behind the Word Inspector */
+.sh-box{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.sheet{overscroll-behavior:contain}
+.fin .kd-mark{display:block;width:44px;height:44px;margin:0 auto 4px;fill:none;stroke:#2f7a4a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fin .kd-mark circle{stroke-dasharray:107;stroke-dashoffset:107}
+.fin .kd-mark path{stroke-dasharray:24;stroke-dashoffset:24}
+.fin.go .kd-mark circle{animation:kddraw .6s .05s ease-out forwards}
+.fin.go .kd-mark path{animation:kddraw .35s .55s ease-out forwards}
+.fin.soft .kd-mark{stroke:var(--ink-muted)}
+.fin .fhead{text-align:center}
+.kd-prog{display:grid;justify-items:center;margin:10px 0 4px}
+.kd-bar{width:min(220px,80%);height:4px;border-radius:2px;background:var(--hair);overflow:hidden}
+.kd-bar i{display:block;height:100%;background:var(--ink-carbon)}
+.kd-p{margin:3px 0 0;font-size:11.5px;color:var(--ink-muted)}
+@keyframes kddraw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.fin .kd-mark circle,.fin .kd-mark path{animation:none;stroke-dashoffset:0}}
+.miles{display:grid;gap:4px}
+.miles .pg{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px;font-size:12.5px;color:var(--ink-muted)}
+.miles .pg b{font:500 18px var(--font-display);color:var(--ink-carbon)}
+.pgbar{flex-basis:100%;height:4px;margin-top:2px;border-radius:2px;background:var(--hair);overflow:hidden}
+.pgbar i{display:block;height:100%;background:var(--ink-carbon)}
+.psub{font-size:12px;color:var(--ink-muted)}

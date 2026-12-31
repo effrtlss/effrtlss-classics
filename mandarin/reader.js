@@ -219,6 +219,8 @@ function renderStory() {
     ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next in ${esc(nx.track)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : ""}`;
   newSet(); lexicon(); paint(); mark(); count(); ladderLine();
   setState(S.id, "reading");
+  // load what the Word Inspector needs while the reader is reading, so a tapped word opens at once
+  (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => { loadParts().then(() => loadDict()).then(() => loadFreq()).catch(() => {}); }, {timeout: 4000});
   const here = new Set(S.sentences.flatMap(x => x.t.map(t => t.z)));
   (window.CYX ? CYX.saved() : []).forEach(z => { if (here.has(z) && origin[z] && origin[z] !== S.id) recycled.add(z); }); saveProg();
 }
@@ -257,6 +259,10 @@ function open(z, si, from) {   // from a story
     lv: kw && kw.hsk ? "HSK " + kw.hsk : "", lit: kw && kw.lit, si, clip: !!tok.a, story: S});
 }
 let ihist = [], curZ = "";
+/* While the Word Inspector is open the page behind stays still (iPhone otherwise scrolls the page under the sheet). */
+let lockY = null;
+function lockPage() { if (lockY !== null) return; lockY = scrollY; const b = document.body.style; b.position = "fixed"; b.top = -lockY + "px"; b.left = "0"; b.right = "0"; b.width = "100%"; root.classList.add("wr-open", "sh-open"); }
+function unlockPage() { if (lockY === null) return; const y = lockY, b = document.body.style; lockY = null; b.position = b.top = b.left = b.right = b.width = ""; root.classList.remove("wr-open", "sh-open"); scrollTo(0, y); }
 function inspect(z, o) {
   if (!o.nav) ihist = []; curZ = z;
   back = o.from || back || null;
@@ -286,7 +292,7 @@ function inspect(z, o) {
     <div class="dblock" id="in-used"></div>`;
   window.CYX && CYX.paintAll();
   $("sh-h").textContent = "Word Inspector";
-  $("sheet").hidden = false; root.classList.add("wr-open"); box.scrollTop = 0;
+  $("sheet").hidden = false; lockPage(); box.scrollTop = 0; box.parentElement.scrollTop = 0;
   $("sh-x").focus();
   fillChars(box, [...new Set(chars)], !lit);
   loadParts().then(() => { if (curZ === z) { variantsBlock(z, chars); treeBlock(z, chars); } }).catch(() => {});
@@ -300,7 +306,7 @@ function inspect(z, o) {
     if (e && !(o.senses && o.senses.length)) { const sv = $("in-senses"); if (sv && sv.hidden) { sv.innerHTML = `<p class="eyebrow k">Meanings</p><ol class="dsense">${e.en.map(m => `<li>${esc(m)}</li>`).join("")}</ol>`; sv.hidden = false; } }
     if (!o.gloss && e) $("in-gloss").textContent = e.en[0] || "";
     if (o.canWrite == null && !chars.every(c => DSTROKES.has(c))) { /* strokes may still load per character on the site */ }
-    loadFreq().then(() => { if (box.isConnected && curZ === z) { kinWords(z, chars); freqBlock(z, chars); } });
+    loadFreq().then(() => requestAnimationFrame(() => setTimeout(() => { if (box.isConnected && curZ === z) { kinWords(z, chars); freqBlock(z, chars); } }, 0)));
   }).catch(() => {});
   const used = IDX.filter(x => x.vocab.includes(z) && (!o.story || x.id !== o.story.id));
   $("in-used").innerHTML = `<p class="eyebrow k">${o.story ? "Also in" : "Seen in these stories"}</p>${used.length ? `<p class="dkin">${used.map(x => `<a class="chip" href="#${esc(x.id)}"><span lang="zh-Hans">${esc(x.title)}</span> <i>${esc(x.level)}</i></a>`).join("")}</p>` : `<p class="rnote">${o.story ? "Only in this story so far." : "Not in a story yet."}</p>`}${o.story ? `<p class="rnote"><a href="#dict/${encodeURIComponent(z)}">Open ${esc(z)} in the dictionary ›</a></p>` : ""}`;
@@ -466,7 +472,7 @@ function fillChars(box, chars, fillLit) {
   }).catch(() => {}));
 }
 function shut() {
-  $("sheet").hidden = true; root.classList.remove("wr-open");
+  $("sheet").hidden = true; unlockPage();
   document.querySelectorAll(".tk.cur").forEach(x => x.classList.remove("cur"));
   if (back && back.focus) back.focus();
   if (location.hash.startsWith("#dict/")) history.replaceState(null, "", "#dict");
@@ -503,7 +509,15 @@ function quiz() {
   $("score").textContent = right; $("of").textContent = qset.length;
   document.querySelectorAll("[data-qm]").forEach(b => b.setAttribute("aria-pressed", b.dataset.qm === qmode));
   const fq = $("qfull"); if (fq) fq.textContent = `Full Run · all ${(S.quizPool || []).length}`;
-  if (done) { setState(S.id, "done"); if (fresh) { fresh = false; const f = $("quiz").querySelector(".fin"); if (f) requestAnimationFrame(() => { f.classList.add("go"); f.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); } }
+  if (done) { setState(S.id, "done"); if (fresh) { fresh = false; chime(); const f = $("quiz").querySelector(".fin"); if (f) requestAnimationFrame(() => { f.classList.add("go"); f.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); } }
+}
+// the finish moment's sound: a soft two-note chime, made in the browser (as in effrtlss / korean)
+let ACX = null;
+function chime() {
+  try { ACX = ACX || new (window.AudioContext || window.webkitAudioContext)(); const t = ACX.currentTime;
+    [[659.3, 0], [987.8, 0.12]].forEach(([f, d]) => { const o = ACX.createOscillator(), g = ACX.createGain(); o.type = "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0, t + d); g.gain.linearRampToValueAtTime(0.07, t + d + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.55);
+      o.connect(g); g.connect(ACX.destination); o.start(t + d); o.stop(t + d + 0.6); }); } catch {}
 }
 // what a finished round earns
 let earned = [];
@@ -540,16 +554,20 @@ function finish(right) {
     ? `<div class="fearn"><p class="eyebrow k">Earned</p>${earned.map(e => `<span class="stamp">${esc(e)}</span>`).join("")}</div>`
     : `<p class="fnote">${li ? (all ? "Answer with no Peek to earn Mastered." : "Get all three with no Peek to earn Mastered.") : set.mode === "custom" ? "Pick a reading mode to earn its seal." : m[set.mode] ? `You already hold the ${esc(sealName)} seal for this story.` : `Get ${n - 1} of ${n} right to earn the ${esc(sealName)} seal. Try another set when you're ready.`}</p>`;
   const nextMode = LADDER.find(([k]) => !m[k]);
-  return `<div class="fin" role="status">
+  const nDone = IDX.filter(e => state[e.id] === "done" || e.id === S.id).length, pc = Math.round(100 * nDone / Math.max(1, IDX.length));
+  const MODEN = {bi: "Bilingual", py: "Guided Pinyin", zh: "Character Only", li: "Listening Only"};
+  return `<div class="fin${right ? "" : " soft"}" role="status">
+    <svg class="kd-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M12.5 20.5l5 5 10-11"/></svg>
     <p class="fhead">${esc(head)}</p>
     <div class="fscore"><b>${right}</b><span>of ${n} right</span><span class="fmarks">${marks}</span></div>
     ${earnedHtml}
+    <div class="kd-prog"><div class="kd-bar" role="img" aria-label="${nDone} of ${IDX.length} stories read"><i style="width:${pc}%"></i></div><p class="kd-p">${nDone} of ${IDX.length} stories read</p></div>
     <div class="fladder"><p class="eyebrow k">Seals for this story · ${have} of ${LADDER.length}</p><div class="frow">${LADDER.map(([k, nm]) => `<span class="fseal${m[k] ? " on" : ""}${earned.includes(nm) ? " new" : ""}"><i></i>${esc(nm)}</span>`).join("")}</div>
       ${nextMode ? `<p class="fnote">Next seal: <b>${esc(nextMode[1])}</b>. ${nextMode[0] === "li" ? "Listen with the text hidden and answer with no Peek." : nextMode[0] === "py" ? "Read in Guided Pinyin, with meanings off." : nextMode[0] === "zh" ? "Read in Character Only." : "Read in Bilingual."}</p>` : `<p class="fnote">Every seal for this story is yours.</p>`}</div>
     ${rv.list.length ? `<div class="frev"><p class="eyebrow k">${rv.missed ? "Words to look at again" : "Words to keep"}</p><ul>${rv.list.map(w => `<li><button type="button" class="fw" data-lx="${esc(w.z)}"><b lang="zh-Hans">${esc(w.z)}</b><i>${esc(w.py)}</i><span>${esc(w.en)}</span></button><button type="button" class="lk mini" data-save="${esc(w.z)}"></button></li>`).join("")}</ul></div>` : ""}
     ${li ? `<p class="racts"><button type="button" class="lk solid" data-reveal="zh">Show Character Only</button><button type="button" class="lk" data-reveal="py">Show Guided Pinyin</button></p>` : ""}
     ${nx ? `<a class="nexttrack fnext" href="#${esc(nx.id)}"><span>Next story</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : ""}
-    <p class="racts fgo"><a class="lk solid" href="#">Back to library</a><button type="button" class="lk" id="qmore">${qmode === "full" ? "Run it again" : "Try another set"}</button></p>
+    <p class="racts fgo">${nextMode && nextMode[0] !== set.mode && !li ? `<button type="button" class="lk" data-harder="${nextMode[0]}">Try it in ${esc(MODEN[nextMode[0]])}</button>` : ""}<a class="lk solid" href="#">Back to library</a><button type="button" class="lk" id="qmore">${qmode === "full" ? "Run it again" : "Try another set"}</button></p>
   </div>`;
 }
 function ladderLine() {
@@ -561,6 +579,7 @@ function ladderLine() {
 }
 $("quiz").addEventListener("click", ev => {
   const r = ev.target.closest("[data-reveal]"); if (r) { mode(r.dataset.reveal); $("story").scrollIntoView({behavior: "smooth"}); quiz(); return; }
+  const hd = ev.target.closest("[data-harder]"); if (hd) { mode(hd.dataset.harder); newSet(); $("story").scrollIntoView({behavior: "smooth"}); return; }
   if (ev.target.closest("#qmore")) { newSet(); return; }
   const b = ev.target.closest("[data-a]"); if (!b) return;
   const [qi, ai] = b.dataset.a.split(".").map(Number);
@@ -620,7 +639,7 @@ function wordBank(from) {
     <p class="rnote">Anki: File › Import, pick the file or paste into a text file, with the first row as field names.</p>`;
   $("csvcopy") && $("csvcopy").addEventListener("click", () => { const t = ankiCsv(words); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast(`Copied ${words.length} ${words.length === 1 ? "card" : "cards"} for Anki`), () => toast("Copying is not allowed here")); });
   $("csvsave") && $("csvsave").addEventListener("click", () => { try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + ankiCsv(words)], {type: "text/csv"})); a.download = "effrtlss-mandarin-word-bank.csv"; document.body.appendChild(a); a.click(); a.remove(); } catch { toast("Downloads are not allowed here; use Copy Anki CSV"); } });
-  $("sheet").hidden = false; root.classList.add("wr-open"); $("sh-x").focus();
+  $("sheet").hidden = false; lockPage(); $("sh-x").focus();
 }
 document.addEventListener("click", ev => { if (ev.target.closest("[data-deck]")) store.set("cy-psrc", "saved"); });
 
@@ -675,11 +694,11 @@ function library() {
   const done = doneIn(IDX), extra = [[P2.filter(p => p.m && p.m.li).length, "Mastered"], [P2.filter(p => p.clean).length, "Clean Listens"],
     [recycled.size, "Word Bank Recycled"], [P2.filter(p => p.full).length, "Full Pools Cleared"]].filter(x => x[0]);
   const stamps = tracks.map(t => { const l = IDX.filter(e => e.track === t), d = doneIn(l); return d ? `<span class="stamp${d === l.length ? " full" : ""}">${d}/${l.length} · ${esc(t)}</span>` : ""; }).join("");
-  $("miles").innerHTML = `<span>${done ? `${done} of ${IDX.length} stories completed` : `${IDX.length} stories · none completed yet`}${levels.map(n => { const l = IDX.filter(e => e.hsk === n), d = doneIn(l); return d ? ` · ${LVN(n)} ${d}/${l.length}` : ""; }).join("")}${extra.map(([n, t]) => ` · ${n} ${t}`).join("")}</span>${stamps ? `<span class="stamps">${stamps}</span>` : ""}`;
+  $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${IDX.length} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, IDX.length))}%"></i></span></span>${(sub => sub ? `<span class="psub">${sub}</span>` : "")((levels.map(n => { const l = IDX.filter(e => e.hsk === n), d = doneIn(l); return d ? ` · ${LVN(n)}: ${d} of ${l.length}` : ""; }).join("") + extra.map(([n, t]) => ` · ${n} ${t}`).join("")).replace(/^ · /, ""))}${stamps ? `<span class="stamps">${stamps}</span>` : ""}`;
   $("shelf").innerHTML = L.map(e => { const n = savedIn(e), st = statusOf(e); return `<li><a class="card" href="#${esc(e.id)}">
       <span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span>
       <b lang="zh-Hans">${esc(e.title)}</b><i>${esc(e.subtitle)}</i><span class="cs">${esc(e.summary)}</span>
-      <span class="cfoot"><span>~${esc(e.readTimeMin)} min · ${esc(e.charCount)} characters${e.uniqueChars ? ` · ${esc(e.uniqueChars)} unique · ${esc(e.wordCount)} words` : ""}</span>${e.onList != null && e.onList < 100 ? `<span class="stt off">${esc(onList(e))}</span>` : ""}${st !== "Unread" ? `<span class="stt ${st === "Completed" ? "done" : "mid"}">${esc(st)}</span>` : ""}${(prog[e.id] && Object.keys(prog[e.id].m || {}).length) ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}${n ? `<span class="stt sv">★ ${n} saved</span>` : ""}</span></a></li>`; }).join("")
+      <span class="cfoot"><span>~${esc(e.readTimeMin)} min · ${esc(e.charCount)} characters${e.uniqueChars ? ` · ${esc(e.uniqueChars)} unique · ${esc(e.wordCount)} words` : ""}</span>${e.onList != null && e.onList < 100 ? `<span class="stt off">${esc(onList(e))}</span>` : ""}${st !== "Unread" ? `<span class="stt ${st === "Completed" ? "done" : "mid"}">${st === "Completed" ? "✓ Read" : esc(st)}</span>` : ""}${(prog[e.id] && Object.keys(prog[e.id].m || {}).length) ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}${n ? `<span class="stt sv">★ ${n} saved</span>` : ""}</span></a></li>`; }).join("")
     || `<li class="empty">No stories match. Try another level or track.</li>`;
 }
 $("facets").addEventListener("click", ev => { const c = ev.target.closest("[data-f]"); if (!c) return; lib[c.dataset.f] = c.dataset.v; library(); });

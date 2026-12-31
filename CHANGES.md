@@ -166,3 +166,11 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `/korean/credits/` lists every source and licence; adapted dictionary data is shared under CC BY-SA 2.0 KR (CC BY-SA 4.0 for the frequency and Chinese readings).
 - Menu: "Korean readers" dropdown after Mandarin readers on every page with the site menu (also `chengyu/index.html`, which the chengyu build copies). Home page: an "effrtlss / korean" door after the Mandarin one. Both pages in `sitemap.xml`; a line in `llms.txt`.
 - Build tools and our source files in `tools/korean/` (see its README).
+
+## 2026-12-31: effrtlss / mandarin, fixes from effrtlss / korean
+
+- Joel: "the Korean fixes can be copied over. yes please".
+- Word Inspector: the page behind stays still while the sheet scrolls (the body is held in place while it is open, and the sheet keeps its own scrolling), and the data it needs loads quietly while you read, so a tapped word opens at once.
+- Quiz finish: a check mark that draws itself, a soft two-note chime (the same as Korean's), the score, any seal earned, "N of 20 stories read" with a bar, and buttons for the next story or the next reading mode.
+- Library: a progress line with a bar ("N of 20 stories read") and a ✓ Read mark on finished stories.
+
