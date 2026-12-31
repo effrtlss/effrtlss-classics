@@ -527,7 +527,7 @@ async function lexicon() {
 /* ---------------------------------------------- library */
 let libLv = "all";
 async function stories() {
-  document.title = "effrtlss / korean"; $("lvl").textContent = "Starter to TOPIK 1";
+  document.title = "effrtlss / korean"; $("lvl").textContent = "Starter to TOPIK 2";
   await loadIndex();
   const lvs = [...new Set(IDX.map(e => e.level))];
   $("lvchips").innerHTML = ["all", ...lvs].map(v => `<button type="button" class="chip" data-lv="${esc(v)}" aria-pressed="${libLv === v}">${esc(v === "all" ? "All levels" : v)}</button>`).join("");

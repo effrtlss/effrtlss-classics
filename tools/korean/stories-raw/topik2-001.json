@@ -1,0 +1,589 @@
+{
+ "id": "topik2-001",
+ "order": 1,
+ "level": "TOPIK 2",
+ "track": "Night shift",
+ "minutes": 6,
+ "title": "밤에 오는 손님",
+ "en": "Chapter 1: The Night Customer",
+ "summary": "Yuna takes a night job at the corner shop to pay for a train ticket home. Every night at one, a man comes in, buys nothing, and stares out the window.",
+ "surprise": "He is a police officer the owner asked to look in on Yuna, because she works alone at night.",
+ "key": [
+  "아르바이트",
+  "혼자",
+  "부탁했어요"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "명절에 부산 고향에 가고 싶은데, 기차표가 너무 비싸요.",
+   "en": "Yuna wants to go home to Busan for the holiday, but the train ticket is too expensive.",
+   "g": [
+    "holiday (at)",
+    "Busan",
+    "hometown (to)",
+    "go",
+    "want to, but",
+    "train ticket (subject)",
+    "too",
+    "is expensive"
+   ]
+  },
+  {
+   "ko": "그래서 유나는 아르바이트를 찾기로 했어요.",
+   "en": "So she decided to look for a part-time job.",
+   "g": [
+    "so",
+    "Yuna (topic)",
+    "part-time job (object)",
+    "to look for",
+    "decided"
+   ]
+  },
+  {
+   "ko": "준호가 말했어요. “공원 옆 편의점에서 밤에 일할 사람을 찾는대요.”",
+   "en": "Junho told her, “I hear the convenience store by the park is looking for someone to work nights.”",
+   "g": [
+    "Junho (subject)",
+    "said",
+    "park",
+    "next to",
+    "convenience store (at)",
+    "at night",
+    "who will work",
+    "person (object)",
+    "they say they're looking for"
+   ]
+  },
+  {
+   "ko": "그 편의점은 민수 씨와 서연 씨가 일하는 가게였어요.",
+   "en": "It was the shop where Minsu and Seoyeon worked.",
+   "g": [
+    "that",
+    "convenience store (topic)",
+    "Minsu",
+    "Mr. and",
+    "Seoyeon",
+    "Ms. (subject)",
+    "working",
+    "was the shop"
+   ]
+  },
+  {
+   "ko": "사장님은 유나를 보고 웃으면서 말했어요.",
+   "en": "The owner looked at Yuna and smiled.",
+   "g": [
+    "boss (topic)",
+    "Yuna (object)",
+    "sees and",
+    "smiling",
+    "said"
+   ]
+  },
+  {
+   "ko": "“내일 밤부터 일할 수 있어요?”",
+   "en": "“Can you start tomorrow night?”",
+   "g": [
+    "tomorrow",
+    "night from",
+    "work",
+    "ability",
+    "can"
+   ]
+  },
+  {
+   "ko": "첫날 밤, 서연 씨가 유나에게 일을 가르쳐 줬어요.",
+   "en": "On the first night, Seoyeon taught Yuna the job.",
+   "g": [
+    "first day",
+    "night",
+    "Seoyeon",
+    "Ms. (subject)",
+    "to Yuna",
+    "work (object)",
+    "teaching",
+    "gave"
+   ]
+  },
+  {
+   "ko": "밤 열 시가 되면 서연 씨는 집에 가고, 유나는 혼자 일해야 해요.",
+   "en": "At ten o'clock Seoyeon goes home, and Yuna has to work alone.",
+   "g": [
+    "night",
+    "ten",
+    "o'clock (subject)",
+    "when it becomes",
+    "Seoyeon",
+    "Ms. (topic)",
+    "home (to)",
+    "goes and",
+    "Yuna (topic)",
+    "alone",
+    "working",
+    "must do"
+   ]
+  },
+  {
+   "ko": "그런데 새벽 한 시쯤 한 남자가 가게에 들어왔어요.",
+   "en": "Then, around one in the morning, a man came into the shop.",
+   "g": [
+    "but",
+    "dawn",
+    "one",
+    "around o'clock",
+    "one",
+    "man (subject)",
+    "into the shop",
+    "came in"
+   ]
+  },
+  {
+   "ko": "남자는 물건을 사지 않고 창문 앞에 서서 밖을 봤어요.",
+   "en": "He didn't buy anything. He just stood at the window and looked outside.",
+   "g": [
+    "man (topic)",
+    "things (object)",
+    "buy",
+    "without",
+    "window",
+    "front (at)",
+    "standing",
+    "outside (object)",
+    "looked at"
+   ]
+  },
+  {
+   "ko": "시간이 지나도 남자는 계속 거기에 있었어요.",
+   "en": "Time passed, and he was still there.",
+   "g": [
+    "time (subject)",
+    "even as it passed",
+    "man (topic)",
+    "continuously",
+    "there (at)",
+    "was"
+   ]
+  },
+  {
+   "ko": "유나는 조금 무서웠어요.",
+   "en": "Yuna was a little scared.",
+   "g": [
+    "Yuna (topic)",
+    "a little",
+    "was scared"
+   ]
+  },
+  {
+   "ko": "“손님, 뭐 찾으세요?”",
+   "en": "“Can I help you find something?”",
+   "g": [
+    "customer",
+    "what",
+    "are you looking for"
+   ]
+  },
+  {
+   "ko": "남자는 “아니요, 괜찮아요.”라고 하고 다시 밖을 봤어요.",
+   "en": "“No, I'm fine,” he said, and went back to looking outside.",
+   "g": [
+    "man (topic)",
+    "no",
+    "it's fine, saying",
+    "does and",
+    "again",
+    "outside (object)",
+    "looked at"
+   ]
+  },
+  {
+   "ko": "다음 날 밤에도, 그 다음 날 밤에도 그 남자는 같은 시간에 왔어요.",
+   "en": "The next night, and the night after that, he came at the same time.",
+   "g": [
+    "next",
+    "day",
+    "night (at) too",
+    "that",
+    "next",
+    "day",
+    "night (at) too",
+    "that",
+    "man (topic)",
+    "same",
+    "time (at)",
+    "came"
+   ]
+  },
+  {
+   "ko": "유나는 민수 씨에게 전화했어요.",
+   "en": "Yuna called Minsu.",
+   "g": [
+    "Yuna (topic)",
+    "Minsu",
+    "Mr. (to)",
+    "called"
+   ]
+  },
+  {
+   "ko": "“이상한 손님이 매일 밤에 와요. 아무것도 안 사고 밖만 봐요.”",
+   "en": "“A strange customer comes every night. He buys nothing and just stares outside.”",
+   "g": [
+    "strange",
+    "customer (subject)",
+    "every",
+    "at night",
+    "comes",
+    "nothing",
+    "not",
+    "buys and",
+    "only outside",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "민수 씨는 잠깐 생각하더니 웃었어요.",
+   "en": "Minsu thought for a moment, then laughed.",
+   "g": [
+    "Minsu",
+    "Mr. (topic)",
+    "for a moment",
+    "thought, then",
+    "laughed"
+   ]
+  },
+  {
+   "ko": "“아, 그분은 걱정하지 마세요.”",
+   "en": "“Oh, don't worry about him.”",
+   "g": [
+    "oh",
+    "that person (topic)",
+    "worry",
+    "don't"
+   ]
+  },
+  {
+   "ko": "“그분은 강 경찰관님이에요.”",
+   "en": "“That's Officer Kang.”",
+   "g": [
+    "that person (topic)",
+    "Kang",
+    "is officer"
+   ]
+  },
+  {
+   "ko": "“사장님이 부탁했어요. 밤에 학생이 혼자 일하니까 가끔 와서 봐 달라고요.”",
+   "en": "“The owner asked him. Since a student works alone at night, he asked him to drop by and keep an eye out.”",
+   "g": [
+    "boss (subject)",
+    "asked",
+    "at night",
+    "student (subject)",
+    "alone",
+    "works, so",
+    "sometimes",
+    "coming",
+    "looking",
+    "asking"
+   ]
+  },
+  {
+   "ko": "그래서 남자는 매일 창문 앞에서 밖을 봤어요.",
+   "en": "That's why he stood at the window every night, watching outside.",
+   "g": [
+    "so",
+    "man (topic)",
+    "every day",
+    "window",
+    "in front of",
+    "outside (object)",
+    "looked at"
+   ]
+  },
+  {
+   "ko": "그날 밤, 그 남자가 또 들어왔어요.",
+   "en": "That night, the man came in again.",
+   "g": [
+    "that day",
+    "night",
+    "that",
+    "man (subject)",
+    "again",
+    "came in"
+   ]
+  },
+  {
+   "ko": "유나는 따뜻한 커피를 남자에게 줬어요.",
+   "en": "Yuna handed him a hot coffee.",
+   "g": [
+    "Yuna (topic)",
+    "warm",
+    "coffee (object)",
+    "to the man",
+    "gave"
+   ]
+  },
+  {
+   "ko": "“경찰관님, 감사합니다. 이건 제 선물이에요.”",
+   "en": "“Thank you, Officer. This is my treat.”",
+   "g": [
+    "officer",
+    "thank you",
+    "this (topic)",
+    "my",
+    "is a present"
+   ]
+  },
+  {
+   "ko": "남자는 처음으로 크게 웃었어요.",
+   "en": "For the first time, the man laughed out loud.",
+   "g": [
+    "man (topic)",
+    "for the first time",
+    "loudly",
+    "laughed"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Why does Yuna need a job?",
+   "a": [
+    "The train ticket home is expensive",
+    "She lost her money",
+    "Her rent went up",
+    "She wants a new phone"
+   ],
+   "ok": 0,
+   "why": "명절에 부산 고향에 가고 싶은데, 기차표가 너무 비싸요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who tells her about the job?",
+   "a": [
+    "Junho",
+    "Minsu",
+    "The grandma",
+    "Seoyeon"
+   ],
+   "ok": 0,
+   "why": "준호가 말했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the job?",
+   "a": [
+    "The convenience store by the park",
+    "A café",
+    "A school",
+    "A restaurant in Busan"
+   ],
+   "ok": 0,
+   "why": "“공원 옆 편의점에서 밤에 일할 사람을 찾는대요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Who teaches Yuna the job?",
+   "a": [
+    "Seoyeon",
+    "Minsu",
+    "The owner",
+    "Officer Kang"
+   ],
+   "ok": 0,
+   "why": "첫날 밤, 서연 씨가 유나에게 일을 가르쳐 줬어요.",
+   "type": "detail"
+  },
+  {
+   "q": "When does Yuna start working alone?",
+   "a": [
+    "At ten at night",
+    "At one in the morning",
+    "At noon",
+    "At six in the evening"
+   ],
+   "ok": 0,
+   "why": "밤 열 시가 되면 서연 씨는 집에 가고, 유나는 혼자 일해야 해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the man do in the shop?",
+   "a": [
+    "Stands at the window and looks outside",
+    "Buys a lot of coffee",
+    "Sleeps",
+    "Asks Yuna for directions"
+   ],
+   "ok": 0,
+   "why": "남자는 물건을 사지 않고 창문 앞에 서서 밖을 봤어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How does Yuna feel at first?",
+   "a": [
+    "A little scared",
+    "Happy",
+    "Bored",
+    "Angry"
+   ],
+   "ok": 0,
+   "why": "유나는 조금 무서웠어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is the man?",
+   "a": [
+    "A police officer",
+    "The owner's father",
+    "A student",
+    "Minsu's brother"
+   ],
+   "ok": 0,
+   "why": "“그분은 강 경찰관님이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does he come every night?",
+   "a": [
+    "The owner asked him to keep an eye on Yuna",
+    "He has nowhere to go",
+    "He likes the shop's coffee",
+    "He is waiting for a bus"
+   ],
+   "ok": 0,
+   "why": "“밤에 학생이 혼자 일하니까 가끔 와서 봐 달라고요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 혼자 mean?",
+   "a": [
+    "alone",
+    "together",
+    "sometimes",
+    "every night"
+   ],
+   "ok": 0,
+   "why": "유나는 혼자 일해야 해요.",
+   "type": "vocab"
+  }
+ ]
+}
