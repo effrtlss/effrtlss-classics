@@ -211,3 +211,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Joel: "Let's just build up the reading content" and "massively increase our reading library". Long pieces and serials come first.
 - New: The Bookshop Cat (书店里的猫), an HSK 1 serial. Chapter 1, 老师没有来 (529 characters, every word on the HSK 1 list), with a 10-question quiz (gist, detail, vocabulary, order, inference).
 - Reader: a story with "series" shows its serial and chapter, links the chapters and says when the next one is on its way; a story with "qn" asks every question in its pool, and a seal takes 8 of 10. Bookmark (localStorage "rd-mark"): the reader remembers the first sentence on screen, offers "Pick up at sentence N", and the library shows a Continue reading card.
+
+- Dec 31: The Bookshop Cat chapters 2 (书书来了, 515 characters) and 3 (李老师), every word on the HSK 1 list, 10-question quizzes.

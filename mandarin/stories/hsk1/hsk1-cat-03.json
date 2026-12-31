@@ -1,0 +1,2824 @@
+{
+ "id": "hsk1-cat-03",
+ "lang": "zh-Hans",
+ "zh": "李老师",
+ "en": "Teacher Li",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "The Bookshop Cat",
+ "genre": "The Bookshop Cat",
+ "minutes": 5,
+ "summary": "Mr. Wang tells his story: who Teacher Li was to him, how he came to own the shop, and what happened on Sunday when the shop was closed.",
+ "surprise": "Teacher Li came by taxi from the hospital to sit in his old chair. And that evening, the hospital says he isn't there.",
+ "exceptions": [
+  "李文",
+  "小雪",
+  "王先生",
+  "书书",
+  "李老师",
+  "李女士"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Mr. Wang said: \"I've known Teacher Li for many years.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "know, recognize",
+     "k": 1
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "more than; many"
+    },
+    {
+     "z": "年",
+     "p": "nián",
+     "d": "nián",
+     "g": "year(s)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"When I was in middle school, he was my teacher.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "中学生",
+     "p": "zhōng xué shēng",
+     "d": "zhōngxuéshēng",
+     "g": "middle school student",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "moment, time"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "Teacher (the cat); teacher"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Back then, I didn't like studying, and I didn't like reading either.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "那时候",
+     "p": "nà shí hou",
+     "d": "nà shíhou",
+     "g": "back then"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "学习",
+     "p": "xué xí",
+     "d": "xuéxí",
+     "g": "study",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Teacher Li had me come to this shop and gave me books to read.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call; be called"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I read lots of books here, and I came to love books too.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "这儿",
+     "p": "zhè r",
+     "d": "zhèr",
+     "g": "here"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mr. Wang thought for a moment, then said: \"I went to university. While I was there, I worked here too.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "想了想",
+     "p": "xiǎng le xiǎng",
+     "d": "xiǎng le xiǎng",
+     "g": "thought for a moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "大学",
+     "p": "dà xué",
+     "d": "dàxué",
+     "g": "university"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "大学",
+     "p": "dà xué",
+     "d": "dàxué",
+     "g": "university"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "moment, time"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "这儿",
+     "p": "zhè r",
+     "d": "zhèr",
+     "g": "here"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "work"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Last year, Teacher Li got sick. He asked me: 'Would you like this bookshop?'\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "去年",
+     "p": "qù nián",
+     "d": "qùnián",
+     "g": "last year"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "病",
+     "p": "bìng",
+     "d": "bìng",
+     "g": "be ill"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "：‘"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？’”"
+    }
+   ]
+  },
+  {
+   "en": "\"I said: 'Yes!' Now the shop is mine.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：‘"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "！’"
+    },
+    {
+     "z": "现在",
+     "p": "xiàn zài",
+     "d": "xiànzài",
+     "g": "now"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiaoxue said: \"Then on Sunday…\"",
+   "t": [
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "星期日",
+     "p": "xīng qī rì",
+     "d": "xīngqīrì",
+     "g": "Sunday"
+    },
+    {
+     "z": "……”"
+    }
+   ]
+  },
+  {
+   "en": "Mr. Wang said: \"On Sundays the shop is closed. I was working in the shop, and someone came.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "星期日",
+     "p": "xīng qī rì",
+     "d": "xīngqīrì",
+     "g": "Sunday"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "开",
+     "p": "kāi",
+     "d": "kāi",
+     "g": "open (a shop); be open"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "店",
+     "p": "diàn",
+     "d": "diàn",
+     "g": "shop"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "work"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"It was Teacher Li. He came by taxi.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "出租车",
+     "p": "chū zū chē",
+     "d": "chūzūchē",
+     "g": "taxi",
+     "k": 1
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"He said: 'I wanted to see my bookshop. In the hospital, I miss this place so much.'\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：‘"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "看看",
+     "p": "kàn kan",
+     "d": "kànkan",
+     "g": "have a look at"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "这儿",
+     "p": "zhè r",
+     "d": "zhèr",
+     "g": "here"
+    },
+    {
+     "z": "。’”"
+    }
+   ]
+  },
+  {
+   "en": "\"He sat in his chair for an hour.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "椅子",
+     "p": "yǐ zi",
+     "d": "yǐzi",
+     "g": "chair"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个小时",
+     "p": "yí gè xiǎo shí",
+     "d": "yí gè xiǎoshí",
+     "g": "an hour"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I gave him hot tea, and he looked over the books in the shop.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "喝",
+     "p": "hē",
+     "d": "hē",
+     "g": "drink"
+    },
+    {
+     "z": "热",
+     "p": "rè",
+     "d": "rè",
+     "g": "hot"
+    },
+    {
+     "z": "茶",
+     "p": "chá",
+     "d": "chá",
+     "g": "tea"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "书店",
+     "p": "shū diàn",
+     "d": "shūdiàn",
+     "g": "bookshop"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"He asked me: 'Where's Shushu? Is it well?'\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "：‘"
+    },
+    {
+     "z": "书书",
+     "p": "Shū shu",
+     "d": "Shūshu",
+     "g": "Shushu (the cat's name)"
+    },
+    {
+     "z": "呢",
+     "p": "ne",
+     "d": "ne",
+     "g": "(asks where something is)"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？’”"
+    }
+   ]
+  },
+  {
+   "en": "\"I told him that Shushu came every afternoon, and that Xiaoxue gave it milk.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "书书",
+     "p": "Shū shu",
+     "d": "Shūshu",
+     "g": "Shushu (the cat's name)"
+    },
+    {
+     "z": "下午",
+     "p": "xià wǔ",
+     "d": "xiàwǔ",
+     "g": "afternoon"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "always; all"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "喝",
+     "p": "hē",
+     "d": "hē",
+     "g": "drink"
+    },
+    {
+     "z": "牛奶",
+     "p": "niú nǎi",
+     "d": "niúnǎi",
+     "g": "milk"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Teacher Li was overjoyed. He wrote 'Thank you' in the book. It was for you.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely",
+     "k": 1
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "写",
+     "p": "xiě",
+     "d": "xiě",
+     "g": "write"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "‘"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "’"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiaoxue was overjoyed to hear it.",
+   "t": [
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "听了",
+     "p": "tīng le",
+     "d": "tīng le",
+     "g": "heard this"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely",
+     "k": 1
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Li Wen asked: \"Mr. Wang, why didn't you call me?\"",
+   "t": [
+    {
+     "z": "李文",
+     "p": "Lǐ Wén",
+     "d": "Lǐ Wén",
+     "g": "Li Wen (a name)"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how, what"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Mr. Wang said: \"Teacher Li said you were busy, and not to call you.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "忙",
+     "p": "máng",
+     "d": "máng",
+     "g": "busy"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "不要",
+     "p": "bú yào",
+     "d": "búyào",
+     "g": "don't"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"He said he would be back at the hospital before five.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "五点",
+     "p": "wǔ diǎn",
+     "d": "wǔ diǎn",
+     "g": "five o'clock"
+    },
+    {
+     "z": "前",
+     "p": "qián",
+     "d": "qián",
+     "g": "before"
+    },
+    {
+     "z": "回",
+     "p": "huí",
+     "d": "huí",
+     "g": "go back to"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Li Wen thought for a moment and said: \"He's still the same dad.\"",
+   "t": [
+    {
+     "z": "李文",
+     "p": "Lǐ Wén",
+     "d": "Lǐ Wén",
+     "g": "Li Wen (a name)"
+    },
+    {
+     "z": "想了想",
+     "p": "xiǎng le xiǎng",
+     "d": "xiǎng le xiǎng",
+     "g": "thought for a moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"He doesn't like hospitals. He likes books.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiaoxue said: \"Now I get it!\"",
+   "t": [
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "知道了",
+     "p": "zhī dao le",
+     "d": "zhīdao le",
+     "g": "I see now"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "\"When I called it 'Teacher', you said that was a good name. You were thinking of Teacher Li!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call; be called"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "‘"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "Teacher (the cat); teacher"
+    },
+    {
+     "z": "’"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "名字",
+     "p": "míng zi",
+     "d": "míngzi",
+     "g": "name",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Mr. Wang said: \"That's right.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "All this time, Shushu was asleep on the chair at the front.",
+   "t": [
+    {
+     "z": "这个时候",
+     "p": "zhè ge shí hou",
+     "d": "zhège shíhou",
+     "g": "at that moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "书书",
+     "p": "Shū shu",
+     "d": "Shūshu",
+     "g": "Shushu (the cat's name)"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "前边",
+     "p": "qián bian",
+     "d": "qiánbian",
+     "g": "the front; in front"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "椅子",
+     "p": "yǐ zi",
+     "d": "yǐzi",
+     "g": "chair"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "睡觉",
+     "p": "shuì jiào",
+     "d": "shuìjiào",
+     "g": "sleep",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Xiaoxue asked Li Wen: \"Ms. Li, can we go to the hospital to see Teacher Li?\"",
+   "t": [
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "李文",
+     "p": "Lǐ Wén",
+     "d": "Lǐ Wén",
+     "g": "Li Wen (a name)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "李女士",
+     "p": "Lǐ nǚ shì",
+     "d": "Lǐ nǚshì",
+     "g": "Ms. Li"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, be able to"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "看看",
+     "p": "kàn kan",
+     "d": "kànkan",
+     "g": "have a look at"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Li Wen said: \"Yes! Let's go tomorrow morning. Shushu can come too.\"",
+   "t": [
+    {
+     "z": "李文",
+     "p": "Lǐ Wén",
+     "d": "Lǐ Wén",
+     "g": "Li Wen (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, be able to"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "上午",
+     "p": "shàng wǔ",
+     "d": "shàngwǔ",
+     "g": "morning"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "书书",
+     "p": "Shū shu",
+     "d": "Shūshu",
+     "g": "Shushu (the cat's name)"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mr. Wang said: \"I'll come too. I'll buy some fruit.\"",
+   "t": [
+    {
+     "z": "王先生",
+     "p": "Wáng xiān sheng",
+     "d": "Wáng xiānsheng",
+     "g": "Mr. Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "买",
+     "p": "mǎi",
+     "d": "mǎi",
+     "g": "buy"
+    },
+    {
+     "z": "一些",
+     "p": "yì xiē",
+     "d": "yìxiē",
+     "g": "some"
+    },
+    {
+     "z": "水果",
+     "p": "shuǐ guǒ",
+     "d": "shuǐguǒ",
+     "g": "fruit",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiaoxue said: \"I'll buy Teacher Li a new book!\"",
+   "t": [
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "李老师",
+     "p": "Lǐ lǎo shī",
+     "d": "Lǐ lǎoshī",
+     "g": "Teacher Li"
+    },
+    {
+     "z": "买",
+     "p": "mǎi",
+     "d": "mǎi",
+     "g": "buy"
+    },
+    {
+     "z": "一本",
+     "p": "yì běn",
+     "d": "yì běn",
+     "g": "a (book)"
+    },
+    {
+     "z": "新",
+     "p": "xīn",
+     "d": "xīn",
+     "g": "new"
+    },
+    {
+     "z": "书",
+     "p": "shū",
+     "d": "shū",
+     "g": "book(s)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "In the evening, Li Wen called Xiaoxue.",
+   "t": [
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "李文",
+     "p": "Lǐ Wén",
+     "d": "Lǐ Wén",
+     "g": "Li Wen (a name)"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "\"Xiaoxue, something's wrong! The doctor at the hospital says my dad isn't in the hospital.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "小雪",
+     "p": "Xiǎo xuě",
+     "d": "Xiǎoxuě",
+     "g": "Xiaoxue (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "不好",
+     "p": "bù hǎo",
+     "d": "bù hǎo",
+     "g": "bad"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "不在",
+     "p": "bú zài",
+     "d": "bú zài",
+     "g": "not be there"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Where has he gone? I don't know!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "哪儿",
+     "p": "nǎ r",
+     "d": "nǎr",
+     "g": "where"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "认识": {
+   "py": "rènshi",
+   "en": "to know (someone)",
+   "lit": [
+    [
+     "认",
+     "to know, to recognize, to understand"
+    ],
+    [
+     "识",
+     "knowledge"
+    ]
+   ],
+   "p": "rèn shi",
+   "hsk": "1"
+  },
+  "中学生": {
+   "py": "zhōngxuéshēng",
+   "en": "middle-school student",
+   "lit": [
+    [
+     "中",
+     "central"
+    ],
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ],
+   "p": "zhōng xué shēng",
+   "hsk": "1"
+  },
+  "学习": {
+   "py": "xuéxí",
+   "en": "to learn",
+   "lit": [
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "习",
+     "to study, to practice"
+    ]
+   ],
+   "p": "xué xí",
+   "hsk": "1"
+  },
+  "出租车": {
+   "py": "chūzūchē",
+   "en": "taxi",
+   "lit": [
+    [
+     "出",
+     "to go out, to send out"
+    ],
+    [
+     "租",
+     "to rent, to lease"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ],
+   "p": "chū zū chē",
+   "hsk": "1"
+  },
+  "小时": {
+   "py": "xiǎoshí",
+   "en": "hour",
+   "lit": [
+    [
+     "小",
+     "small, tiny, insignificant"
+    ],
+    [
+     "时",
+     "time, season"
+    ]
+   ],
+   "p": "xiǎo shí",
+   "hsk": "1"
+  },
+  "非常": {
+   "py": "fēicháng",
+   "en": "very, extremely",
+   "lit": [
+    [
+     "非",
+     "not, negative, non-"
+    ],
+    [
+     "常",
+     "common, general, normal"
+    ]
+   ],
+   "p": "fēi cháng",
+   "hsk": "1"
+  },
+  "名字": {
+   "py": "míngzi",
+   "en": "name (of a person or thing)",
+   "lit": [
+    [
+     "名",
+     "name"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ],
+   "p": "míng zi",
+   "hsk": "1"
+  },
+  "睡觉": {
+   "py": "shuìjiào",
+   "en": "to go to bed",
+   "lit": [
+    [
+     "睡",
+     "to sleep, to doze"
+    ],
+    [
+     "觉",
+     "conscious"
+    ]
+   ],
+   "p": "shuì jiào",
+   "hsk": "1"
+  },
+  "水果": {
+   "py": "shuǐguǒ",
+   "en": "fruit",
+   "lit": [
+    [
+     "水",
+     "water, liquid, lotion, juice"
+    ],
+    [
+     "果",
+     "fruit, nut"
+    ]
+   ],
+   "p": "shuǐ guǒ",
+   "hsk": "1"
+  },
+  "医生": {
+   "py": "yīshēng",
+   "en": "doctor",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ],
+   "p": "yī shēng",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "How Mr. Wang knows Teacher Li, and what happened on Sunday",
+    "Xiaoxue's first day at the shop",
+    "A trip to the supermarket"
+   ],
+   "ok": 0,
+   "why": "我认识李老师很多年了。"
+  },
+  {
+   "type": "detail",
+   "q": "Who was Teacher Li to Mr. Wang?",
+   "a": [
+    "His middle school teacher",
+    "His father",
+    "His doctor"
+   ],
+   "ok": 0,
+   "why": "我是中学生的时候，他是我的老师。"
+  },
+  {
+   "type": "detail",
+   "q": "What was young Mr. Wang like?",
+   "a": [
+    "He didn't like studying or reading",
+    "He loved books",
+    "He worked in a hospital"
+   ],
+   "ok": 0,
+   "why": "那时候，我不喜欢学习，也不喜欢看书。"
+  },
+  {
+   "type": "detail",
+   "q": "How did Teacher Li get to the shop on Sunday?",
+   "a": [
+    "By taxi",
+    "On foot",
+    "By plane"
+   ],
+   "ok": 0,
+   "why": "他是坐出租车来的。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did Teacher Li sit in his chair?",
+   "a": [
+    "An hour",
+    "Five minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "他坐在他的椅子上，坐了一个小时。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 中学生 means…",
+   "a": [
+    "a middle school student",
+    "a teacher",
+    "a doctor"
+   ],
+   "ok": 0,
+   "why": "我是中学生的时候，他是我的老师。"
+  },
+  {
+   "type": "inference",
+   "q": "Why didn't Mr. Wang call Li Wen?",
+   "a": [
+    "Teacher Li asked him not to",
+    "He lost her number",
+    "The phone was broken"
+   ],
+   "ok": 0,
+   "why": "李老师说，你很忙，不要给你打电话。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Teacher Li asked if Mr. Wang wanted the shop",
+    "Teacher Li came by taxi on Sunday",
+    "Li Wen called Xiaoxue in the evening"
+   ],
+   "ok": 0,
+   "why": "他问我：‘你想要这个书店吗？’"
+  },
+  {
+   "type": "vocab",
+   "q": "不好了 means…",
+   "a": [
+    "Something's wrong",
+    "It's not good tea",
+    "Not bad"
+   ],
+   "ok": 0,
+   "why": "小雪，不好了！"
+  },
+  {
+   "type": "inference",
+   "q": "Why did Mr. Wang like the name \"Teacher\"?",
+   "a": [
+    "It made him think of Teacher Li",
+    "The cat was very smart",
+    "Xiaoxue is a teacher"
+   ],
+   "ok": 0,
+   "why": "你想的是李老师！"
+  }
+ ],
+ "series": {
+  "id": "cat",
+  "zh": "书店里的猫",
+  "en": "The Bookshop Cat",
+  "ch": 3
+ },
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}
