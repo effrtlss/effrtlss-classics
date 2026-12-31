@@ -14,6 +14,7 @@ Updated December 31, 2026.
 | Buy buttons | every page | `links.js` | The one place to set each book's status and Amazon link. |
 | Reading room | `/reading-room/` | Finished epubs (Google Drive, "effrtlss classics - finished ebooks") | `tools/reading-room/` (see its README) |
 | How we work | `/how-we-work/` | `how-we-work/index.html` and the portfolio PDF | Page is hand-edited. The PDF is a web copy of the AI team portfolio master, without the signature. |
+| Goods | `/goods/` | `goods/index.html` and `goods/images/` | Hand-edited. Amazon listings only: clean `/dp/` links, no cart, checkout or prices. Product photos are the square JPGs in `goods/images/`. |
 | Explore Chengyu | `/chengyu/` and `/chengyu/<characters>/` | `tools/chengyu/chengyu_master.json` plus lines from the finished epubs | `tools/chengyu/` (see its README): one command |
 | Chengyu tools: Listen, Write it, Save | every chengyu page, the lookup and the weekly chengyu | `chengyu/cyx.js`, `chengyu/audio/`, `chengyu/strokes/`, `chengyu/vendor/` | See "Chengyu voice, strokes and flash cards" below |
 | Chengyu flash cards | `/chengyu/cards/` | `chengyu/cards/index.html`, `chengyu/cards/cards.js`, `chengyu/chengyu.json` | Hand-edited. Progress is kept in each visitor's browser. |
@@ -78,9 +79,13 @@ To record a new chengyu or redo one, use `tools/chengyu/audio/` (see its README)
 
 When the audio, strokes or scripts change, raise the `?v=` number on `cyx.js`, `cy.js` or `cy.css` in `chengyu/index.html` and run the chengyu build, so every page asks for the new file.
 
-Site menu: "Webtoons" (`/webtoons/`) sits after "Reading room". "Explore Chengyu" is a dropdown with three items, in Joel's words: Find chengyu (`/chengyu/`), Write chengyu (`/chengyu/write/`) and Chengyu flashcards (`/chengyu/cards/`). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `chengyu/index.html`, `chengyu/cards/index.html`, `chengyu/credits/index.html` and `chengyu/write/index.html`; the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
+Site menu: "Webtoons" (`/webtoons/`) sits after "Reading room". "Explore Chengyu" is a dropdown with three items, in Joel's words: Find chengyu (`/chengyu/`), Write chengyu (`/chengyu/write/`) and Chengyu flashcards (`/chengyu/cards/`). It is written out in `index.html`, `how-we-work/index.html`, `reading-room/index.html`, `goods/index.html`, `chengyu/index.html`, `chengyu/cards/index.html`, `chengyu/credits/index.html`, `chengyu/write/index.html`, `mandarin/credits/index.html`, `mandarin/cards/index.html` and `korean/credits/index.html`; the 728 chengyu pages copy theirs from `chengyu/index.html` when the chengyu build runs. Change it in all of them together.
 
 "Mandarin readers" is a dropdown after Explore Chengyu, with Graded stories (`/mandarin/`), Dictionary (`/mandarin/#dict`) and Write from memory (`/mandarin/#write`). It sits in the same pages as the Explore Chengyu menu and is changed the same way. The reader page itself keeps its own editorial header.
+
+"Korean readers" is a dropdown after Mandarin readers, with Graded stories (`/korean/`), Learn Hangul (`/korean/#hangul`) and Dictionary (`/korean/#dict`). The Korean reader page keeps its own editorial header.
+
+"Goods" (`/goods/`) sits after Explore Mohican and before About, on every page that has the site menu.
 
 "My chengyu" is the visitor's saved list. It is not in the menu: it shows in a box at the top of Find chengyu (also at `/chengyu/#mine`), as the "My chengyu" flash card deck, and as choices on Write chengyu.
 

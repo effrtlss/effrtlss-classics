@@ -223,3 +223,14 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: Home for New Year chapter 3, 奶奶的本子, HSK 2.
 
 - Dec 31: Home for New Year chapters 4 (门口的女孩儿) and 5 (新年快乐, the last), HSK 2.
+
+## 2026-12-31: Goods
+
+- New page `goods/index.html` (https://effrtlss.one/goods/): five Amazon listings from Joel's share links, each with a Buy on Amazon link. Sold on Amazon only: no cart, checkout, payment or download.
+- Listings, from the Amazon pages: Koonamanthe are You Feeling Good Mohican T-Shirt (B0HXZTWYKL); Koonamanthe Are You Feeling Good Mohican Pullover Hoodie (B0HY3R6178); Koonamanthe are You Feeling Good Mohican Magnetic Case for iPhone 18 Pro (B0HYF911CY); Koonamanthe are You Feeling Good Mohican PopSockets Adhesive PopGrip (B0HY7G5H1J); The ICONIC Run Crypto Tee: Bitcoin // Milwaukee edition (B07TXT8H8X). Brand on each is effrtlss. No product photos in the repository, so the cards are text only. Prices are left off.
+- "Goods" added to the site menu after Explore Mohican, on every page that has that menu (the 728 chengyu pages included). The Mandarin, Korean and Webtoon readers keep their own headers.
+- `sitemap.xml` and `llms.txt` list the new page.
+- Later the same day: Joel sent the Amazon listing photos. They are in `goods/images/`, one square picture at the top of each card, each linking to the same Amazon page. The Koonamanthe tee photo is the share image for `/goods/`. The phone-case photo shows the same design on an iPhone 17 case.
+- The iPhone case card no longer names one model. Joel confirmed from Amazon that the listing has 48 model options, magnetic and standard, including iPhone 16, 16 Plus, 17, 17 Pro, 17 Pro Max, 18 Pro and 18 Pro Max. The card title is “Koonamanthe are You Feeling Good Mohican iPhone Case”, with the line “Available in 48 iPhone models, magnetic and standard. Choose yours on Amazon.” The Buy link stays https://www.amazon.com/dp/B0HYF911CY.
+- The PopSockets card no longer names one style. Joel confirmed the Amazon listing has three styles: Adhesive PopGrip, Magnetic PopGrip, and Magnetic PopWallet. The card title is “Koonamanthe are You Feeling Good Mohican PopSockets”, the format label is PopSockets, and the card says to choose a style on Amazon. The Buy link stays https://www.amazon.com/dp/B0HY7G5H1J.
+- Joel says the clothing comes in a variety of colors. The Koonamanthe tee, Koonamanthe hoodie and BTC MKE tee cards each say “Available in several colors. Choose yours on Amazon.” The photo alt text names the color shown.
