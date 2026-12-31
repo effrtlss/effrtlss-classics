@@ -1,0 +1,460 @@
+{
+ "id": "topik1-017",
+ "order": 17,
+ "level": "TOPIK 1",
+ "track": "New in Seoul",
+ "minutes": 5,
+ "title": "김밥 두 개",
+ "en": "Chapter 2: Two Gimbap",
+ "summary": "Yuna oversleeps on her first day of university and can't find her classroom. Another lost student is just as late.",
+ "surprise": "Junho lives downstairs in the same house, and the grandma gave him gimbap too.",
+ "key": [
+  "늦어요",
+  "교실",
+  "같은"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "준호": "Junho (a name)",
+  "서울": "Seoul",
+  "부산": "Busan (a city)",
+  "대구": "Daegu (a city)",
+  "신촌": "Sinchon (a part of Seoul)"
+ },
+ "forms": {
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ],
+  "지도": [
+   [
+    "지도",
+    "NNG"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "오늘은 유나가 처음 학교에 가는 날이에요.",
+   "en": "Today is Yuna's first day at university.",
+   "g": [
+    "today (topic)",
+    "Yuna (subject)",
+    "first",
+    "to school",
+    "going",
+    "is the day"
+   ]
+  },
+  {
+   "ko": "그런데 유나는 늦게 일어나요.",
+   "en": "But Yuna wakes up late.",
+   "g": [
+    "but",
+    "Yuna (topic)",
+    "late",
+    "wakes up"
+   ]
+  },
+  {
+   "ko": "벌써 여덟 시 반이에요!",
+   "en": "It's already half past eight!",
+   "g": [
+    "already",
+    "eight",
+    "o'clock",
+    "is half"
+   ]
+  },
+  {
+   "ko": "역사 시간은 아홉 시에 시작해요.",
+   "en": "History class starts at nine.",
+   "g": [
+    "history",
+    "class (topic)",
+    "nine",
+    "at o'clock",
+    "starts"
+   ]
+  },
+  {
+   "ko": "유나는 빨리 옷을 입고 밖으로 나가요.",
+   "en": "Yuna throws on her clothes and runs outside.",
+   "g": [
+    "Yuna (topic)",
+    "quickly",
+    "clothes (object)",
+    "puts on and",
+    "to outside",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "집 앞에서 할머니가 불러요. “학생, 아침은?”",
+   "en": "In front of the house, the grandma calls out, “What about breakfast?”",
+   "g": [
+    "house",
+    "front (at)",
+    "grandma (subject)",
+    "calls",
+    "student",
+    "breakfast?"
+   ]
+  },
+  {
+   "ko": "“늦었어요! 죄송해요!”",
+   "en": "“I'm late! Sorry!”",
+   "g": [
+    "am late",
+    "sorry"
+   ]
+  },
+  {
+   "ko": "할머니는 유나 손에 김밥 하나를 줘요.",
+   "en": "The grandma puts a roll of gimbap in Yuna's hand.",
+   "g": [
+    "grandma (topic)",
+    "Yuna's",
+    "hand (in)",
+    "gimbap",
+    "one (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "학교는 아주 커요. 건물도 아주 많아요.",
+   "en": "The university is huge. There are so many buildings.",
+   "g": [
+    "school (topic)",
+    "very",
+    "is big",
+    "buildings too",
+    "very",
+    "are many"
+   ]
+  },
+  {
+   "ko": "유나는 교실을 못 찾아요.",
+   "en": "Yuna can't find her classroom.",
+   "g": [
+    "Yuna (topic)",
+    "classroom (object)",
+    "can't",
+    "find"
+   ]
+  },
+  {
+   "ko": "그때 한 남자가 학교 지도 앞에 서 있어요.",
+   "en": "Just then, a young man is standing in front of the campus map.",
+   "g": [
+    "then",
+    "one",
+    "man (subject)",
+    "school",
+    "map",
+    "front (at)",
+    "standing",
+    "is"
+   ]
+  },
+  {
+   "ko": "그 남자도 정말 바빠요.",
+   "en": "He's in a real hurry too.",
+   "g": [
+    "that",
+    "man too",
+    "really",
+    "is busy"
+   ]
+  },
+  {
+   "ko": "“혹시 역사 시간 교실이 어디예요?”",
+   "en": "“Excuse me, do you know where the history class is?”",
+   "g": [
+    "by chance",
+    "history",
+    "class",
+    "classroom (subject)",
+    "is where"
+   ]
+  },
+  {
+   "ko": "“저도 그 시간에 가요! 그런데 저도 몰라요.”",
+   "en": "“I'm going to that class too! But I don't know either.”",
+   "g": [
+    "I too",
+    "that",
+    "class (to)",
+    "go",
+    "but",
+    "I too",
+    "don't know"
+   ]
+  },
+  {
+   "ko": "두 사람은 같이 찾아요.",
+   "en": "They look for it together.",
+   "g": [
+    "two",
+    "people (topic)",
+    "together",
+    "look"
+   ]
+  },
+  {
+   "ko": "조금 늦게, 두 사람은 교실을 찾아요.",
+   "en": "A little late, they find the classroom.",
+   "g": [
+    "a little",
+    "late",
+    "two",
+    "people (topic)",
+    "classroom (object)",
+    "find"
+   ]
+  },
+  {
+   "ko": "그런데 선생님도 아직 안 왔어요.",
+   "en": "But the teacher hasn't arrived yet either.",
+   "g": [
+    "but",
+    "teacher too",
+    "yet",
+    "not",
+    "came"
+   ]
+  },
+  {
+   "ko": "남자가 말해요. “저는 준호예요. 대구에서 왔어요.”",
+   "en": "The young man says, “I'm Junho. I'm from Daegu.”",
+   "g": [
+    "man (subject)",
+    "says",
+    "I (topic)",
+    "am Junho",
+    "from Daegu",
+    "came"
+   ]
+  },
+  {
+   "ko": "“저는 유나예요. 부산에서 왔어요.”",
+   "en": "“I'm Yuna. I'm from Busan.”",
+   "g": [
+    "I (topic)",
+    "am Yuna",
+    "from Busan",
+    "came"
+   ]
+  },
+  {
+   "ko": "“어디에 살아요?”",
+   "en": "“Where do you live?”",
+   "g": [
+    "where (at)",
+    "live"
+   ]
+  },
+  {
+   "ko": "“신촌이요. 작은 집 위에 살아요. 주인 할머니가 아주 좋아요.”",
+   "en": "“Sinchon. I live upstairs in a small house. The grandma who owns it is so nice.”",
+   "g": [
+    "Sinchon",
+    "small",
+    "house",
+    "upstairs (at)",
+    "live",
+    "owner",
+    "grandma (subject)",
+    "very",
+    "is good"
+   ]
+  },
+  {
+   "ko": "준호가 놀라요.",
+   "en": "Junho looks surprised.",
+   "g": [
+    "Junho (subject)",
+    "is surprised"
+   ]
+  },
+  {
+   "ko": "“혹시 그 할머니, 아침에 김밥을 줘요?”",
+   "en": "“That grandma, does she give you gimbap in the morning?”",
+   "g": [
+    "by chance",
+    "that",
+    "grandma",
+    "in the morning",
+    "gimbap (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "준호 손에도 김밥이 있어요!",
+   "en": "Junho has a gimbap in his hand too!",
+   "g": [
+    "Junho's",
+    "hand (in) too",
+    "gimbap (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "준호는 그 집 아래에 살아요.",
+   "en": "Junho lives downstairs in the same house.",
+   "g": [
+    "Junho (topic)",
+    "that",
+    "house",
+    "below (at)",
+    "lives"
+   ]
+  },
+  {
+   "ko": "같은 집, 같은 시간, 같은 김밥!",
+   "en": "Same house, same class, same gimbap!",
+   "g": [
+    "same",
+    "house",
+    "same",
+    "class",
+    "same",
+    "gimbap"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Why is Yuna in a hurry?",
+   "a": [
+    "She wakes up late",
+    "She lost her bag",
+    "She missed the subway",
+    "She is sick"
+   ],
+   "ok": 0,
+   "why": "그런데 유나는 늦게 일어나요.",
+   "type": "detail"
+  },
+  {
+   "q": "What time is it when she wakes up?",
+   "a": [
+    "Half past eight",
+    "Nine",
+    "Seven",
+    "Ten"
+   ],
+   "ok": 0,
+   "why": "벌써 여덟 시 반이에요!",
+   "type": "detail"
+  },
+  {
+   "q": "When does history class start?",
+   "a": [
+    "At nine",
+    "At eight",
+    "At ten",
+    "At half past nine"
+   ],
+   "ok": 0,
+   "why": "역사 시간은 아홉 시에 시작해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the grandma give Yuna?",
+   "a": [
+    "Gimbap",
+    "Milk",
+    "An umbrella",
+    "A map"
+   ],
+   "ok": 0,
+   "why": "할머니는 유나 손에 김밥 하나를 줘요.",
+   "type": "detail"
+  },
+  {
+   "q": "What can't Yuna find?",
+   "a": [
+    "Her classroom",
+    "Her phone",
+    "The grandma",
+    "Her friend"
+   ],
+   "ok": 0,
+   "why": "유나는 교실을 못 찾아요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is the young man standing?",
+   "a": [
+    "In front of the campus map",
+    "In the classroom",
+    "At the subway",
+    "At the shop"
+   ],
+   "ok": 0,
+   "why": "그때 한 남자가 학교 지도 앞에 서 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Is the teacher there when they arrive?",
+   "a": [
+    "No, not yet",
+    "Yes, and angry",
+    "Yes, and smiling",
+    "The class is cancelled"
+   ],
+   "ok": 0,
+   "why": "그런데 선생님도 아직 안 왔어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Junho from?",
+   "a": [
+    "Daegu",
+    "Busan",
+    "Seoul",
+    "Sinchon"
+   ],
+   "ok": 0,
+   "why": "“저는 준호예요. 대구에서 왔어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "How does Junho know the grandma?",
+   "a": [
+    "He lives downstairs in the same house",
+    "She is his own grandma",
+    "He met her on the subway",
+    "She is the teacher"
+   ],
+   "ok": 0,
+   "why": "준호는 그 집 아래에 살아요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 같은 mean?",
+   "a": [
+    "same",
+    "late",
+    "small",
+    "first"
+   ],
+   "ok": 0,
+   "why": "같은 집, 같은 시간, 같은 김밥!",
+   "type": "vocab"
+  }
+ ]
+}

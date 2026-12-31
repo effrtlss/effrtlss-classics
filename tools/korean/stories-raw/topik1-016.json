@@ -1,0 +1,445 @@
+{
+ "id": "topik1-016",
+ "order": 16,
+ "level": "TOPIK 1",
+ "track": "New in Seoul",
+ "minutes": 5,
+ "title": "서울에 와요",
+ "en": "Chapter 1: Arriving in Seoul",
+ "summary": "Yuna moves from Busan to Seoul for university. Her bag is heavy, her phone dies, and she has no idea where to get off.",
+ "surprise": "The kind grandma on the subway owns the house where Yuna is going to live.",
+ "key": [
+  "지하철",
+  "내려요",
+  "주인"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "준호": "Junho (a name)",
+  "서울": "Seoul",
+  "부산": "Busan (a city)",
+  "대구": "Daegu (a city)",
+  "신촌": "Sinchon (a part of Seoul)"
+ },
+ "forms": {
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "온": [
+   [
+    "오",
+    "VV"
+   ],
+   [
+    "ㄴ",
+    "ETM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "유나는 오늘 부산에서 서울에 와요.",
+   "en": "Today Yuna comes to Seoul from Busan.",
+   "g": [
+    "Yuna (topic)",
+    "today",
+    "from Busan",
+    "to Seoul",
+    "comes"
+   ]
+  },
+  {
+   "ko": "다음 주부터 서울에 있는 대학교에 다녀요.",
+   "en": "Starting next week, she goes to a university in Seoul.",
+   "g": [
+    "next",
+    "week from",
+    "in Seoul",
+    "located",
+    "university (to)",
+    "attends"
+   ]
+  },
+  {
+   "ko": "유나의 가방은 아주 커요. 그리고 무거워요.",
+   "en": "Yuna's bag is very big. And heavy.",
+   "g": [
+    "Yuna's",
+    "bag (topic)",
+    "very",
+    "is big",
+    "and",
+    "is heavy"
+   ]
+  },
+  {
+   "ko": "유나는 서울에서 지하철을 타요.",
+   "en": "In Seoul, Yuna takes the subway.",
+   "g": [
+    "Yuna (topic)",
+    "in Seoul",
+    "subway (object)",
+    "takes"
+   ]
+  },
+  {
+   "ko": "지하철 안에는 사람이 정말 많아요.",
+   "en": "The subway is packed with people.",
+   "g": [
+    "subway",
+    "inside (at, topic)",
+    "people (subject)",
+    "really",
+    "are many"
+   ]
+  },
+  {
+   "ko": "유나는 핸드폰으로 지도를 봐요.",
+   "en": "Yuna checks the map on her phone.",
+   "g": [
+    "Yuna (topic)",
+    "with the phone",
+    "map (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그런데 갑자기 핸드폰이 안 돼요.",
+   "en": "Then suddenly her phone stops working.",
+   "g": [
+    "but",
+    "suddenly",
+    "phone (subject)",
+    "not",
+    "works"
+   ]
+  },
+  {
+   "ko": "“어디에서 내려요?”",
+   "en": "“Where do I get off?”",
+   "g": [
+    "where (at)",
+    "get off"
+   ]
+  },
+  {
+   "ko": "옆에 할머니 한 분이 앉아 있어요.",
+   "en": "An old woman is sitting next to her.",
+   "g": [
+    "beside (at)",
+    "grandma",
+    "one",
+    "person (subject)",
+    "sitting",
+    "is"
+   ]
+  },
+  {
+   "ko": "“학생, 어디에 가요?”",
+   "en": "“Where are you going, young lady?”",
+   "g": [
+    "student",
+    "where (to)",
+    "go"
+   ]
+  },
+  {
+   "ko": "“신촌에 가요. 그런데 길을 잘 몰라요.”",
+   "en": "“To Sinchon. But I don't really know the way.”",
+   "g": [
+    "to Sinchon",
+    "go",
+    "but",
+    "way (object)",
+    "well",
+    "don't know"
+   ]
+  },
+  {
+   "ko": "“아, 나도 신촌에 가요. 같이 내려요.”",
+   "en": "“Oh, I'm going to Sinchon too. Let's get off together.”",
+   "g": [
+    "oh",
+    "I too",
+    "to Sinchon",
+    "go",
+    "together",
+    "let's get off"
+   ]
+  },
+  {
+   "ko": "두 사람은 같이 지하철에서 내려요.",
+   "en": "The two of them get off the subway together.",
+   "g": [
+    "two",
+    "people (topic)",
+    "together",
+    "from the subway",
+    "get off"
+   ]
+  },
+  {
+   "ko": "할머니가 유나의 가방을 봐요. “무겁죠? 같이 들어요.”",
+   "en": "The grandma looks at Yuna's bag. “Heavy, isn't it? Let's carry it together.”",
+   "g": [
+    "grandma (subject)",
+    "Yuna's",
+    "bag (object)",
+    "looks at",
+    "heavy, right",
+    "together",
+    "let's carry"
+   ]
+  },
+  {
+   "ko": "유나는 “괜찮아요.” 해요. 하지만 할머니는 벌써 가방을 들어요.",
+   "en": "Yuna says she's fine. But the grandma has already picked up the bag.",
+   "g": [
+    "Yuna (topic)",
+    "it's okay",
+    "says",
+    "but",
+    "grandma (topic)",
+    "already",
+    "bag (object)",
+    "lifts"
+   ]
+  },
+  {
+   "ko": "밖에 나와서 유나는 핸드폰의 주소를 보여 줘요.",
+   "en": "Outside, Yuna shows her the address on her phone.",
+   "g": [
+    "outside (to)",
+    "comes out and",
+    "Yuna (topic)",
+    "phone's",
+    "address (object)",
+    "showing",
+    "gives"
+   ]
+  },
+  {
+   "ko": "할머니가 웃어요. “이 집, 내가 알아요.”",
+   "en": "The grandma smiles. “I know this house.”",
+   "g": [
+    "grandma (subject)",
+    "smiles",
+    "this",
+    "house",
+    "I (subject)",
+    "know"
+   ]
+  },
+  {
+   "ko": "두 사람은 조금 걸어요.",
+   "en": "They walk for a little while.",
+   "g": [
+    "two",
+    "people (topic)",
+    "a little",
+    "walk"
+   ]
+  },
+  {
+   "ko": "작은 집 앞에서 할머니가 서요.",
+   "en": "The grandma stops in front of a small house.",
+   "g": [
+    "small",
+    "house",
+    "front (at)",
+    "grandma (subject)",
+    "stops"
+   ]
+  },
+  {
+   "ko": "“여기예요.”",
+   "en": "“Here it is.”",
+   "g": [
+    "is here"
+   ]
+  },
+  {
+   "ko": "할머니는 문을 열어요.",
+   "en": "She opens the door.",
+   "g": [
+    "grandma (topic)",
+    "door (object)",
+    "opens"
+   ]
+  },
+  {
+   "ko": "유나는 정말 놀라요. “할머니, 이 집에 살아요?”",
+   "en": "Yuna is amazed. “Grandma, do you live here?”",
+   "g": [
+    "Yuna (topic)",
+    "really",
+    "is surprised",
+    "grandma",
+    "this",
+    "house (in)",
+    "live"
+   ]
+  },
+  {
+   "ko": "“네. 나는 이 집 주인이에요.”",
+   "en": "“Yes. I own this house.”",
+   "g": [
+    "yes",
+    "I (topic)",
+    "this",
+    "house",
+    "am the owner"
+   ]
+  },
+  {
+   "ko": "“그리고 학생 방은 위에 있어요.”",
+   "en": "“And your room is upstairs.”",
+   "g": [
+    "and",
+    "student's",
+    "room (topic)",
+    "upstairs (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "서울에 온 날, 유나는 벌써 좋은 사람을 만났어요.",
+   "en": "On the very day she arrived in Seoul, Yuna has already met someone good.",
+   "g": [
+    "to Seoul",
+    "came",
+    "day",
+    "Yuna (topic)",
+    "already",
+    "good",
+    "person (object)",
+    "met"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where does Yuna come from?",
+   "a": [
+    "Busan",
+    "Daegu",
+    "Seoul",
+    "Sinchon"
+   ],
+   "ok": 0,
+   "why": "유나는 오늘 부산에서 서울에 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does she come to Seoul?",
+   "a": [
+    "To go to university",
+    "To visit her grandma",
+    "To find a job",
+    "For a trip"
+   ],
+   "ok": 0,
+   "why": "다음 주부터 서울에 있는 대학교에 다녀요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is her bag like?",
+   "a": [
+    "Big and heavy",
+    "Small and light",
+    "Old",
+    "Lost"
+   ],
+   "ok": 0,
+   "why": "유나의 가방은 아주 커요. 그리고 무거워요.",
+   "type": "detail"
+  },
+  {
+   "q": "What goes wrong on the subway?",
+   "a": [
+    "Her phone stops working",
+    "She loses her bag",
+    "She falls asleep",
+    "The subway stops"
+   ],
+   "ok": 0,
+   "why": "그런데 갑자기 핸드폰이 안 돼요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who sits next to her?",
+   "a": [
+    "An old woman",
+    "A student",
+    "A police officer",
+    "Her friend"
+   ],
+   "ok": 0,
+   "why": "옆에 할머니 한 분이 앉아 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Yuna going?",
+   "a": [
+    "Sinchon",
+    "Busan",
+    "Daegu",
+    "The station"
+   ],
+   "ok": 0,
+   "why": "“신촌에 가요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the grandma do with the bag?",
+   "a": [
+    "She carries it",
+    "She opens it",
+    "She loses it",
+    "She sits on it"
+   ],
+   "ok": 0,
+   "why": "하지만 할머니는 벌써 가방을 들어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the grandma know the address?",
+   "a": [
+    "It's her own house",
+    "She is a taxi driver",
+    "She saw it on a map",
+    "Her son lives there"
+   ],
+   "ok": 0,
+   "why": "“네. 나는 이 집 주인이에요.”",
+   "type": "inference"
+  },
+  {
+   "q": "Where is Yuna's room?",
+   "a": [
+    "Upstairs",
+    "Downstairs",
+    "Next door",
+    "In Busan"
+   ],
+   "ok": 0,
+   "why": "“그리고 학생 방은 위에 있어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 내려요 mean?",
+   "a": [
+    "get off",
+    "get on",
+    "carry",
+    "walk"
+   ],
+   "ok": 0,
+   "why": "“어디에서 내려요?”",
+   "type": "vocab"
+  }
+ ]
+}
