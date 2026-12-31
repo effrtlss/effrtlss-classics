@@ -174,6 +174,8 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Quiz finish: a check mark that draws itself, a soft two-note chime (the same as Korean's), the score, any seal earned, "N of 20 stories read" with a bar, and buttons for the next story or the next reading mode.
 - Library: a progress line with a bar ("N of 20 stories read") and a ✓ Read mark on finished stories.
 
+## 2026-12-31: Webtoons: a "Who's here" strip under each page's cover lists that page's characters, in the words of the book's Who's Who. The artist's end-of-page Who's Who notes are gone. Three chapter 5 names fixed earlier the same day.
+
 ## 2026-12-31: The whole of Zhuangzi Vol. I as a webtoon
 
 - Joel: the full Vol. I webtoon is finished (art by his artist, Gemini Agent; 17 deploy zips in Drive, "Zhuangzi Vol 1 - Webtoon Deploy ZIPs (Ch 01-07)"). All seven chapters now read in book order at `/webtoons/`: chapters 1–3 as single pages, chapters 4–7 in parts (3, 3, 4 and 3).
