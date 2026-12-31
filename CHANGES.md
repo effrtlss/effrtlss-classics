@@ -223,3 +223,12 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: Home for New Year chapter 3, 奶奶的本子, HSK 2.
 
 - Dec 31: Home for New Year chapters 4 (门口的女孩儿) and 5 (新年快乐, the last), HSK 2.
+
+## 2026-12-31: Five Amazon goods on the home page
+
+- Joel is selling on Amazon only for now. The home page has a new “On Amazon” section (`#goods`) listing five products, each with a Buy on Amazon link to `https://www.amazon.com/dp/<ASIN>`, opened in a new tab. No prices, carts, checkout or downloads.
+- Products, titles taken from the Amazon pages: Koonamanthe magnetic case for iPhone 18 Pro (`B0HYF911CY`), Koonamanthe T-shirt (`B0HXZTWYKL`), Koonamanthe pullover hoodie (`B0HY3R6178`), Koonamanthe PopSockets adhesive PopGrip (`B0HY7G5H1J`), and The ICONIC Run Crypto Tee: Bitcoin // Milwaukee edition (`B07TXT8H8X`).
+- The About “Wear” row already linked the Koonamanthe tee through `https://a.co/d/0dYp6tww` and showed `$19.74`. That row is now Goods: a jump to the new section, plus clean Amazon links for all five products, with no price.
+- No merch images were in the repository, so the cards are text only. Amazon images are not hotlinked.
+- `llms.txt` lists the five goods. `sitemap.xml` home `lastmod` is 2026-12-31. The `<noscript>` summary lists the same five Amazon pages.
+- Hash jumps on the home page (`#goods`, `#about`, and the other in-page links) now clear the taller wrapped header: `scroll-padding-top` is 176px on wide screens and 76px on phones.
