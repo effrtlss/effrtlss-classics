@@ -1,0 +1,569 @@
+{
+ "id": "topik2-004",
+ "order": 4,
+ "level": "TOPIK 2",
+ "track": "Night shift",
+ "minutes": 6,
+ "title": "마지막 밤",
+ "en": "Chapter 4: The Last Night",
+ "summary": "Exams are coming, and Yuna has to give up the night job. On her last shift, the shop starts to fill up at one in the morning.",
+ "surprise": "Everyone she has met comes to say goodbye, and Daniel, the banana-milk customer, offers her a new daytime job teaching him Korean history.",
+ "key": [
+  "마지막",
+  "시험",
+  "시작됐어요"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "강도윤": "Kang Doyun (a name)",
+  "한국": "Korea",
+  "도윤": "Doyun (a name)",
+  "다니엘": "Daniel (a name)",
+  "대구": "Daegu (a city)",
+  "서울": "Seoul"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "강도윤이었어요": [
+   [
+    "강도윤",
+    "NNP"
+   ],
+   [
+    "이",
+    "VCP"
+   ],
+   [
+    "었",
+    "EP"
+   ],
+   [
+    "어요",
+    "EF"
+   ]
+  ],
+  "사기": [
+   [
+    "사",
+    "VV"
+   ],
+   [
+    "기",
+    "ETN"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "곧 시험이었어요.",
+   "en": "Exams were coming up.",
+   "g": [
+    "soon",
+    "was exam"
+   ]
+  },
+  {
+   "ko": "유나는 밤에 일하면서 공부하는 것이 너무 힘들었어요.",
+   "en": "Working nights and studying at the same time was too hard.",
+   "g": [
+    "Yuna (topic)",
+    "at night",
+    "working while",
+    "studying",
+    "thing (subject)",
+    "too",
+    "was hard"
+   ]
+  },
+  {
+   "ko": "그래서 사장님에게 말했어요.",
+   "en": "So she told the owner.",
+   "g": [
+    "so",
+    "to the boss",
+    "said"
+   ]
+  },
+  {
+   "ko": "“죄송하지만, 이번 주까지만 일할 수 있어요.”",
+   "en": "“I'm sorry, but I can only work until the end of this week.”",
+   "g": [
+    "sorry, but",
+    "this",
+    "week until only",
+    "work",
+    "ability",
+    "there is"
+   ]
+  },
+  {
+   "ko": "사장님은 웃으면서 말했어요. “괜찮아요. 공부가 먼저예요.”",
+   "en": "The owner smiled. “That's fine. School comes first.”",
+   "g": [
+    "boss (topic)",
+    "smiling",
+    "said",
+    "it's okay",
+    "study (subject)",
+    "is first"
+   ]
+  },
+  {
+   "ko": "마지막 날 밤, 열 시가 되어도 서연 씨는 집에 가지 않았어요.",
+   "en": "On her last night, ten o'clock came, but Seoyeon didn't go home.",
+   "g": [
+    "last",
+    "day",
+    "night",
+    "ten",
+    "o'clock (subject)",
+    "even when it came",
+    "Seoyeon",
+    "Ms. (topic)",
+    "home (to)",
+    "go",
+    "did not"
+   ]
+  },
+  {
+   "ko": "“오늘은 저도 같이 있을게요.”",
+   "en": "“I'll stay with you tonight.”",
+   "g": [
+    "today (topic)",
+    "I too",
+    "together",
+    "will stay"
+   ]
+  },
+  {
+   "ko": "새벽 한 시, 문이 열리고 사람들이 들어오기 시작했어요.",
+   "en": "At one in the morning, the door opened and people started coming in.",
+   "g": [
+    "dawn",
+    "one",
+    "o'clock",
+    "door (subject)",
+    "opened and",
+    "people (subject)",
+    "coming in",
+    "started"
+   ]
+  },
+  {
+   "ko": "민수 씨, 준호, 강 경찰관과 도윤이, 그리고 주인 할머니까지!",
+   "en": "Minsu, Junho, Officer Kang and Doyun, and even the grandma who owns Yuna's house!",
+   "g": [
+    "Minsu",
+    "Mr.",
+    "Junho",
+    "Kang",
+    "officer and",
+    "Doyun",
+    "and",
+    "owner",
+    "even grandma"
+   ]
+  },
+  {
+   "ko": "모두 손에 무엇을 하나씩 들고 있었어요.",
+   "en": "Everyone was carrying something.",
+   "g": [
+    "everyone",
+    "hand (in)",
+    "something (object)",
+    "one each",
+    "holding",
+    "was"
+   ]
+  },
+  {
+   "ko": "할머니는 김밥을, 준호는 과자를, 경찰관은 꽃을 가지고 왔어요.",
+   "en": "The grandma brought gimbap, Junho brought snacks, and Officer Kang brought flowers.",
+   "g": [
+    "grandma (topic)",
+    "gimbap (object)",
+    "Junho (topic)",
+    "snacks (object)",
+    "officer (topic)",
+    "flowers (object)",
+    "having",
+    "came"
+   ]
+  },
+  {
+   "ko": "“유나 씨, 그동안 수고 많았어요!”",
+   "en": "“Yuna, thank you for all your hard work!”",
+   "g": [
+    "Yuna",
+    "Ms.",
+    "all this time",
+    "hard work",
+    "was a lot"
+   ]
+  },
+  {
+   "ko": "작은 편의점이 갑자기 파티 장소가 되었어요.",
+   "en": "The little convenience store suddenly became a party.",
+   "g": [
+    "small",
+    "convenience store (subject)",
+    "suddenly",
+    "party",
+    "place (subject)",
+    "became"
+   ]
+  },
+  {
+   "ko": "그때 키가 큰 외국 사람이 들어왔어요.",
+   "en": "Then a tall foreigner walked in.",
+   "g": [
+    "then",
+    "height (subject)",
+    "tall",
+    "foreign",
+    "person (subject)",
+    "came in"
+   ]
+  },
+  {
+   "ko": "“바나나 우유 하나 주세요.”",
+   "en": "“One banana milk, please.”",
+   "g": [
+    "banana",
+    "milk",
+    "one",
+    "please give"
+   ]
+  },
+  {
+   "ko": "민수 씨가 웃었어요. “다니엘 씨!”",
+   "en": "Minsu laughed. “Daniel!”",
+   "g": [
+    "Minsu",
+    "Mr. (subject)",
+    "laughed",
+    "Daniel",
+    "Mr."
+   ]
+  },
+  {
+   "ko": "다니엘은 이제 한국어를 아주 잘했어요.",
+   "en": "Daniel's Korean was very good now.",
+   "g": [
+    "Daniel (topic)",
+    "now",
+    "Korean (object)",
+    "very",
+    "did well"
+   ]
+  },
+  {
+   "ko": "다니엘이 유나에게 물었어요. “역사를 공부해요?”",
+   "en": "Daniel asked Yuna, “You study history?”",
+   "g": [
+    "Daniel (subject)",
+    "to Yuna",
+    "asked",
+    "history (object)",
+    "study"
+   ]
+  },
+  {
+   "ko": "“저는 한국 역사를 배우고 싶은데, 가르쳐 줄래요?”",
+   "en": "“I want to learn Korean history. Would you teach me?”",
+   "g": [
+    "I (topic)",
+    "Korea",
+    "history (object)",
+    "learn",
+    "want to, so",
+    "teaching",
+    "will you give"
+   ]
+  },
+  {
+   "ko": "“일주일에 두 번, 낮에 카페에서 어때요? 돈도 드릴게요.”",
+   "en": "“Twice a week, daytime, at a café? I'll pay you, of course.”",
+   "g": [
+    "a week (per)",
+    "two",
+    "times",
+    "daytime (at)",
+    "café (at)",
+    "how about",
+    "money too",
+    "will give"
+   ]
+  },
+  {
+   "ko": "유나는 크게 웃었어요.",
+   "en": "Yuna burst out laughing.",
+   "g": [
+    "Yuna (topic)",
+    "loudly",
+    "laughed"
+   ]
+  },
+  {
+   "ko": "밤 아르바이트는 끝났지만, 새 아르바이트가 시작됐어요.",
+   "en": "Her night job was over, but a new job had begun.",
+   "g": [
+    "night",
+    "part-time job (topic)",
+    "ended, but",
+    "new",
+    "part-time job (subject)",
+    "began"
+   ]
+  },
+  {
+   "ko": "그리고 이번에는 밤이 아니라 낮이었어요.",
+   "en": "And this time, it was during the day.",
+   "g": [
+    "and",
+    "this time (topic)",
+    "night (subject)",
+    "not, but",
+    "was daytime"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Why does Yuna quit the night job?",
+   "a": [
+    "Exams are coming and it's too hard",
+    "She was fired",
+    "She is moving to Busan",
+    "She found a better job"
+   ],
+   "ok": 0,
+   "why": "유나는 밤에 일하면서 공부하는 것이 너무 힘들었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the owner say?",
+   "a": [
+    "School comes first",
+    "Please stay",
+    "Work one more month",
+    "She must pay back money"
+   ],
+   "ok": 0,
+   "why": "“괜찮아요. 공부가 먼저예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Seoyeon do on the last night?",
+   "a": [
+    "Stays with Yuna",
+    "Goes home at ten",
+    "Calls in sick",
+    "Closes the store early"
+   ],
+   "ok": 0,
+   "why": "“오늘은 저도 같이 있을게요.”",
+   "type": "detail"
+  },
+  {
+   "q": "When do people start coming in?",
+   "a": [
+    "At one in the morning",
+    "At ten at night",
+    "At noon",
+    "At six in the morning"
+   ],
+   "ok": 0,
+   "why": "새벽 한 시, 문이 열리고 사람들이 들어오기 시작했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What did the grandma bring?",
+   "a": [
+    "Gimbap",
+    "Flowers",
+    "Snacks",
+    "Banana milk"
+   ],
+   "ok": 0,
+   "why": "할머니는 김밥을, 준호는 과자를, 경찰관은 꽃을 가지고 왔어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What did Officer Kang bring?",
+   "a": [
+    "Flowers",
+    "Gimbap",
+    "A necklace",
+    "Coffee"
+   ],
+   "ok": 0,
+   "why": "할머니는 김밥을, 준호는 과자를, 경찰관은 꽃을 가지고 왔어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is the tall foreigner?",
+   "a": [
+    "Daniel",
+    "Officer Kang",
+    "A new worker",
+    "Junho's teacher"
+   ],
+   "ok": 0,
+   "why": "민수 씨가 웃었어요. “다니엘 씨!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel want to learn?",
+   "a": [
+    "Korean history",
+    "Cooking",
+    "English",
+    "How to run a store"
+   ],
+   "ok": 0,
+   "why": "“저는 한국 역사를 배우고 싶은데, 가르쳐 줄래요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Yuna laugh?",
+   "a": [
+    "She lost a night job and got a new day job in the same night",
+    "Daniel's Korean is bad",
+    "The party is too loud",
+    "She failed her exam"
+   ],
+   "ok": 0,
+   "why": "밤 아르바이트는 끝났지만, 새 아르바이트가 시작됐어요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 마지막 mean?",
+   "a": [
+    "last",
+    "first",
+    "new",
+    "secret"
+   ],
+   "ok": 0,
+   "why": "마지막 날 밤, 열 시가 되어도 서연 씨는 집에 가지 않았어요.",
+   "type": "vocab"
+  }
+ ]
+}
