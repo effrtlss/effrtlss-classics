@@ -1,33 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Effrtlss Webtoon Universe (EWU) — Eastern Voices Graphic Novels</title>
+  <title>effrtlss Webtoon Universe (EWU) — Eastern Voices Graphic Novels</title>
   <meta name="description" content="Woodblock-meets-Xianxia vertical webtoons adapting classical Chinese texts from effrtlss classics. Read Chapter 1 of Unpolished Jade: The Wisdom of Zhuangzi, Volume I: The Inner Chapters.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="ewu.css?v=4">
+  <link rel="stylesheet" href="/site.css?v=2027-01-01a">
+  <style>
+  /* Webtoons hub only: effrtlss ONE header, colours and type (episodes keep ewu.css as it is) */
+  :root{--teal:var(--verbg);--crimson:var(--ver);--paper-desk:var(--bg);--paper-card:var(--paper);--border:var(--line);--ink-muted:var(--mute)}
+  .cover-splash h1,.book-footer h2{font-family:var(--disp);letter-spacing:.01em}
+  .series-head h2,.ch-title,.cover-sub,.book-footer p,.series-desc,.ch-py{font-family:var(--serif)}
+  .ch-item a.btn,.ch-parts a.btn,.book-footer a.btn{color:#fff}
+  .book{padding-top:clamp(16px,3vw,32px)}
+  </style>
 </head>
 <body>
 
-  <header class="masthead">
-    <a class="brand" href="https://www.effrtlss.one">
-      <span class="brand-seal" aria-hidden="true"></span>
-      <span>effrtlss Webtoons</span>
-    </a>
-    <nav class="page-jump" aria-label="Primary links">
-      <a href="zhuangzi/ch01/">Start</a>
-      <a href="https://www.effrtlss.one" target="_blank" rel="noopener">effrtlss.one</a>
-    </nav>
-  </header>
+<header>
+ <div class="wrap">
+  <a class="mark" href="/" aria-label="effrtlss ONE, home">
+   <svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>
+   effrtlss ONE
+  </a>
+  <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="sitenav">Menu</button>
+  <nav aria-label="Pages" id="sitenav">
+   <details class="menu"><summary>Learn</summary><div class="panel"><a href="/mandarin/">Effrtlss Mandarin</a><a href="/korean/">Effrtlss Korean</a><a href="/chengyu/">Explore Chengyu</a><a href="https://mohican.effrtlss.one/" class="nav-x">Explore Mohican</a></div></details><details class="menu cur"><summary>Read</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a><a href="/reading-room/">Reading room</a><a href="/webtoons/" aria-current="page">Webtoons</a></div></details><a href="/listen/">Listen</a><a href="/goods/">Goods</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details>
+  </nav>
+ </div>
+</header>
 
   <main class="book">
 
     <section class="cover-splash hub-splash">
       <p class="kicker">Eastern Voices · Graphic-Novel Imprint</p>
-      <h1>Effrtlss Webtoon Universe</h1>
+      <h1>effrtlss Webtoon Universe</h1>
       <p class="cover-sub">Carved woodblock-meets-Xianxia vertical webtoons bringing ancient Daoist &amp; classical Chinese texts to life — free to read.</p>
       <p class="cover-meta">Warm Cotton Paper · Sumi Ink · Back-of-Issue Chengyu Appendices</p>
     </section>
@@ -114,7 +125,7 @@
         <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
         <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
       </div>
-      <p class="colophon">Effrtlss Webtoon Universe (EWU) · Milwaukee</p>
+      <p class="colophon">effrtlss Webtoon Universe (EWU) · Milwaukee</p>
     </footer>
 
   </main>
@@ -128,6 +139,23 @@
     a.querySelector("small").textContent = "Continue where you left off";
     a.querySelector("b").textContent = s.t || "Your last chapter";
   }
+}
+</script>
+<script>
+{
+const menus = [...document.querySelectorAll("nav details.menu")];
+document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+}
+</script>
+<script>
+{ // phones: one Menu button opens the site links
+const hdr = document.querySelector("header"), mb = document.getElementById("mbtn");
+if (hdr && mb) {
+ const set = on => { hdr.classList.toggle("open", on); mb.setAttribute("aria-expanded", on); mb.textContent = on ? "Close" : "Menu"; };
+ mb.addEventListener("click", () => set(!hdr.classList.contains("open")));
+ document.querySelectorAll("#sitenav a").forEach(a => a.addEventListener("click", () => set(false)));
+}
 }
 </script>
 </body>
