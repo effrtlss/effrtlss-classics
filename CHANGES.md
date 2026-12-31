@@ -267,3 +267,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Learn groups Mandarin readers, Korean readers, Explore Chengyu and Explore Mohican; Read groups the three Classics Collections with Reading room and Webtoons; Listen is new, with the two Spotify podcasts (effrtlss thoughts; The Uncarved Block: effrtlss thoughts with Winston), opening in a new tab. Every earlier menu link is still in one dropdown.
 - `site.css`: styles for grouped panels (small labels, two columns on wide screens, a stacked list in the phone menu); every dropdown now opens leftward from its item so it stays on screen.
 - Later the same day (Joel: “need nav levels clear”): the menu is strictly two levels. Learn and Read are plain lists (Learn: Mandarin readers, Korean readers, Explore Chengyu, Explore Mohican; Read: the three collections, Reading room, Webtoons); the group labels and the third-level links are gone. In the phone menu the second level is indented under a thin rule, smaller and muted. `site.css?v=2026-12-31n` on every page.
+
+## 2026-12-31: Listen page
+
+- New page `listen/index.html` (https://effrtlss.one/listen/): one card per podcast, effrtlss thoughts and The Uncarved Block: effrtlss thoughts with Winston, each with Spotify’s show embed player, a line about the show and a Follow on Spotify link. Its footer says the players are Spotify’s own, under Spotify’s privacy policy.
+- Listen in the site menu is now a single link to `/listen/` (no dropdown), on all 739 pages.
+- `sitemap.xml` and `llms.txt` list the page.
