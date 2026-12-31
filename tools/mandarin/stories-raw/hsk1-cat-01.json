@@ -1,0 +1,2590 @@
+{
+ "id": "hsk1-cat-01",
+ "lang": "zh-Hans",
+ "zh": "老师没有来",
+ "en": "Teacher Didn't Come",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "The Bookshop Cat",
+ "genre": "The Bookshop Cat",
+ "minutes": 5,
+ "summary": "Every weekday at three, a cat nobody owns walks into the little bookshop where Xiaoxue works. Then one Friday it doesn't come.",
+ "surprise": "A woman calls to say the cat is at her home, the shop was once her father's, and a book on the cat's chair says only 谢谢.",
+ "exceptions": [
+  "林小雪",
+  "小雪",
+  "王先生",
+  "书书"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Lin Xiaoxue is a university student. She is twenty this year.",
+   "t": [
+    [
+     "林小雪",
+     "Lín Xiǎoxuě",
+     "Lin Xiaoxue (a name)"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "大学生",
+     "dàxuéshēng",
+     "university student",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "二十",
+     "èrshí",
+     "twenty"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "In the afternoons, after class, she works at a bookshop over by the school.",
+   "t": [
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "下课",
+     "xiàkè",
+     "class ends"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "那边",
+     "nàbiān",
+     "over by"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "一家",
+     "yī jiā",
+     "a (shop)"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The bookshop isn't big. It belongs to Mr. Wang.",
+   "t": [
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "There are lots of books in the shop, and there is also a cat.",
+   "t": [
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一只",
+     "yī zhī",
+     "a (cat)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The cat isn't Mr. Wang's, and it isn't Xiaoxue's either.",
+   "t": [
+    [
+     "这只",
+     "zhè zhī",
+     "this (cat)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Nobody knows whose it is.",
+   "t": [
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know",
+     1
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "From Monday to Friday, it always comes at three in the afternoon.",
+   "t": [
+    [
+     "星期一",
+     "xīngqīyī",
+     "Monday"
+    ],
+    [
+     "到",
+     "dào",
+     "to, until"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "三点",
+     "sān diǎn",
+     "three o'clock"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "It sits on the chair at the front of the shop and looks outside.",
+   "t": [
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "front"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue calls it \"Teacher\", and Mr. Wang thinks that is a good name.",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "“"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "”"
+    ],
+    [
+     "，"
+    ],
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "think, feel"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "name"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Teacher loves books. It likes to sleep on top of them.",
+   "t": [
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like",
+     1
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like",
+     1
+    ],
+    [
+     "睡",
+     "shuì",
+     "sleep"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Everyone in the shop likes it.",
+   "t": [
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like",
+     1
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "When children come to buy books, they want to see it too.",
+   "t": [
+    [
+     "小朋友",
+     "xiǎopéngyou",
+     "children"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "买",
+     "mǎi",
+     "buy"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "have a look at"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "One child asked Xiaoxue: \"Can Teacher read?\"",
+   "t": [
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "小朋友",
+     "xiǎopéngyou",
+     "children"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "读书",
+     "dúshū",
+     "read"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue said: \"Yes! It knows lots of characters.\"",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "！"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "know, recognize"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "字",
+     "zì",
+     "characters"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue gives it milk to drink, and it is very happy.",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "喝",
+     "hē",
+     "drink"
+    ],
+    [
+     "牛奶",
+     "niúnǎi",
+     "milk"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "After five, it is gone from the shop.",
+   "t": [
+    [
+     "五点",
+     "wǔ diǎn",
+     "five o'clock"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "不在",
+     "bú zài",
+     "not be there"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Where does it go? Nobody knows.",
+   "t": [
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "This Friday, at three in the afternoon, Teacher didn't come.",
+   "t": [
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "Friday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "三点",
+     "sān diǎn",
+     "three o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At four, it still hadn't come.",
+   "t": [
+    [
+     "四点",
+     "sì diǎn",
+     "four o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue went outside and looked around, but she didn't see it.",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "看了看",
+     "kàn le kàn",
+     "took a look"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She asked Mr. Wang: \"What has happened to Teacher? Is it sick?\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "是不是",
+     "shì bu shì",
+     "is it that...?"
+    ],
+    [
+     "生病",
+     "shēngbìng",
+     "get sick",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Mr. Wang said: \"Don't worry. It will come tomorrow.\"",
+   "t": [
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "没事",
+     "méishì",
+     "it's nothing"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "会",
+     "huì",
+     "will"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue searched the shop. It wasn't on the books, and it wasn't under the chair.",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "。"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "，"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair",
+     1
+    ],
+    [
+     "下边",
+     "xiàbian",
+     "under"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On Saturday, Teacher didn't come. On Sunday, it didn't come either.",
+   "t": [
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ],
+    [
+     "星期日",
+     "xīngqīrì",
+     "Sunday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue missed it very much, and she didn't sleep well at night.",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "，"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "睡",
+     "shuì",
+     "sleep"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Mr. Wang missed it too. He said: \"The shop is no fun without Teacher.\"",
+   "t": [
+    [
+     "王先生",
+     "Wáng xiānsheng",
+     "Mr. Wang"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "好玩儿",
+     "hǎowánr",
+     "fun"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "She thought: \"Where is Teacher now? Is anyone giving it food?\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "now"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "？"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things, food"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "On Monday morning, someone called the bookshop.",
+   "t": [
+    [
+     "星期一",
+     "xīngqīyī",
+     "Monday"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The caller was a woman.",
+   "t": [
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "\"Hello! Excuse me, is there a cat in your bookshop?\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "喂",
+     "wéi",
+     "hello (on the phone)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "hello"
+    ],
+    [
+     "！"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "excuse me, may I ask"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "是不是",
+     "shì bu shì",
+     "is it that...?"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一只",
+     "yī zhī",
+     "a (cat)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Xiaoxue said: \"Yes! It's called Teacher. Do you know where it is?\"",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "！"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know",
+     1
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The woman said: \"It's at my home. It's fine.\"",
+   "t": [
+    [
+     "女士",
+     "nǚshì",
+     "lady"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "我家",
+     "wǒ jiā",
+     "my home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"It isn't called Teacher. It's called Shushu. It's my dad's cat.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call; be called"
+    ],
+    [
+     "书书",
+     "Shūshu",
+     "Shushu (the cat's name)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "猫",
+     "māo",
+     "cat",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Last year, your bookshop still belonged to my dad.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "去年",
+     "qùnián",
+     "last year",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "还",
+     "hái",
+     "still"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "When Xiaoxue heard this, she really wanted to ask: \"Then where is your dad now…\"",
+   "t": [
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "听了",
+     "tīng le",
+     "heard this"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "那",
+     "nà",
+     "then; that"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "now"
+    ],
+    [
+     "……”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Tomorrow at three in the afternoon, Shushu and I will come to the shop. There's something I want to tell you.\"",
+   "t": [
+    [
+     "女士",
+     "nǚshì",
+     "lady"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "afternoon"
+    ],
+    [
+     "三点",
+     "sān diǎn",
+     "three o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "书书",
+     "Shūshu",
+     "Shushu (the cat's name)"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一些",
+     "yìxiē",
+     "some"
+    ],
+    [
+     "事",
+     "shì",
+     "thing, matter"
+    ],
+    [
+     "，"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "After the call, Xiaoxue went to look at Teacher's chair.",
+   "t": [
+    [
+     "电话",
+     "diànhuà",
+     "phone call"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "小雪",
+     "Xiǎoxuě",
+     "Xiaoxue (a name)"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On the chair was a book. It wasn't one of the shop's books.",
+   "t": [
+    [
+     "椅子",
+     "yǐzi",
+     "chair",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一本",
+     "yì běn",
+     "a (book)"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这本",
+     "zhè běn",
+     "this (book)"
+    ],
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "书店",
+     "shūdiàn",
+     "bookshop",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On it were two characters: \"Thank you.\"",
+   "t": [
+    [
+     "书",
+     "shū",
+     "book(s)"
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "两个",
+     "liǎng gè",
+     "two"
+    ],
+    [
+     "字",
+     "zì",
+     "characters"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "thank you",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "大学生": {
+   "py": "dàxuéshēng",
+   "en": "university student",
+   "lit": [
+    [
+     "大",
+     "big, great, vast, high, deep"
+    ],
+    [
+     "学",
+     "learning, knowledge, science"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ]
+  },
+  "书店": {
+   "py": "shūdiàn",
+   "en": "bookstore",
+   "lit": [
+    [
+     "书",
+     "book, letter, document"
+    ],
+    [
+     "店",
+     "shop, store"
+    ]
+   ]
+  },
+  "猫": {
+   "py": "māo",
+   "en": "cat",
+   "lit": [
+    [
+     "猫",
+     "cat"
+    ]
+   ]
+  },
+  "椅子": {
+   "py": "yǐzi",
+   "en": "chair",
+   "lit": [
+    [
+     "椅",
+     "chair, seat"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ]
+  },
+  "知道": {
+   "py": "zhīdào",
+   "en": "to know",
+   "lit": [
+    [
+     "知",
+     "to know, to perceive, to comprehend"
+    ],
+    [
+     "道",
+     "method, way"
+    ]
+   ]
+  },
+  "喜欢": {
+   "py": "xǐhuan",
+   "en": "to like",
+   "lit": [
+    [
+     "喜",
+     "to love"
+    ],
+    [
+     "欢",
+     "happy, glad, joyful"
+    ]
+   ]
+  },
+  "生病": {
+   "py": "shēngbìng",
+   "en": "to get sick",
+   "lit": [
+    [
+     "生",
+     "life, lifetime"
+    ],
+    [
+     "病",
+     "sickness, illness, disease"
+    ]
+   ]
+  },
+  "打电话": {
+   "py": "dǎdiànhuà",
+   "en": "to make a phone call",
+   "lit": [
+    [
+     "打",
+     "to attack, to beat, to hit, to strike"
+    ],
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "话",
+     "talk, speech"
+    ]
+   ]
+  },
+  "去年": {
+   "py": "qùnián",
+   "en": "last year",
+   "lit": [
+    [
+     "去",
+     "to go away, to leave, to depart"
+    ],
+    [
+     "年",
+     "year"
+    ]
+   ]
+  },
+  "谢谢": {
+   "py": "xièxie",
+   "en": "to thank",
+   "lit": [
+    [
+     "谢",
+     "to thank"
+    ],
+    [
+     "谢",
+     "to thank"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "A cat that stops coming to a bookshop",
+    "A student looking for a new job",
+    "A family buying a bookshop"
+   ],
+   "ok": 0,
+   "why": "这个星期五，下午三点，老师没有来。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Xiaoxue do after class?",
+   "a": [
+    "She works at a bookshop",
+    "She goes to the hospital",
+    "She cooks dinner"
+   ],
+   "ok": 0,
+   "why": "她去学校那边的一家书店工作。"
+  },
+  {
+   "type": "detail",
+   "q": "Whose cat is it, as far as the shop knows?",
+   "a": [
+    "Nobody knows",
+    "Mr. Wang's",
+    "Xiaoxue's"
+   ],
+   "ok": 0,
+   "why": "大家都不知道它是谁的。"
+  },
+  {
+   "type": "detail",
+   "q": "When does the cat come to the shop?",
+   "a": [
+    "At three in the afternoon, Monday to Friday",
+    "Every morning",
+    "Only on Sundays"
+   ],
+   "ok": 0,
+   "why": "星期一到星期五，它都是下午三点来。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 椅子 means…",
+   "a": [
+    "a chair",
+    "a table",
+    "a window"
+   ],
+   "ok": 0,
+   "why": "它坐在书店前边的椅子上，看外边。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Xiaoxue give the cat?",
+   "a": [
+    "Milk",
+    "Tea",
+    "Rice"
+   ],
+   "ok": 0,
+   "why": "小雪给它喝牛奶，它很高兴。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Teacher didn't come on Friday",
+    "A woman called the shop",
+    "Xiaoxue found a book on the chair"
+   ],
+   "ok": 0,
+   "why": "这个星期五，下午三点，老师没有来。"
+  },
+  {
+   "type": "vocab",
+   "q": "她没有睡好 means…",
+   "a": [
+    "She didn't sleep well",
+    "She slept all day",
+    "She went to bed early"
+   ],
+   "ok": 0,
+   "why": "小雪很想它，晚上没有睡好。"
+  },
+  {
+   "type": "inference",
+   "q": "Why might the cat come to this shop?",
+   "a": [
+    "The shop was once its owner's",
+    "Mr. Wang feeds it fish",
+    "It lives in the school"
+   ],
+   "ok": 0,
+   "why": "去年，你们的书店还是我爸爸的。"
+  },
+  {
+   "type": "detail",
+   "q": "What does the book on the chair say?",
+   "a": [
+    "Thank you",
+    "Hello",
+    "Goodbye"
+   ],
+   "ok": 0,
+   "why": "书上有两个字：“谢谢。”"
+  }
+ ],
+ "series": {
+  "id": "cat",
+  "zh": "书店里的猫",
+  "en": "The Bookshop Cat",
+  "ch": 1
+ },
+ "qn": 10
+}

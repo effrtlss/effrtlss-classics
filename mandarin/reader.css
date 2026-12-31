@@ -657,3 +657,16 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .pgbar{flex-basis:100%;height:4px;margin-top:2px;border-radius:2px;background:var(--hair);overflow:hidden}
 .pgbar i{display:block;height:100%;background:var(--ink-carbon)}
 .psub{font-size:12px;color:var(--ink-muted)}
+/* serials: the chapter line, chapter links, the bookmark (Dec 31) */
+.chap{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 6px;font:400 12px var(--font-ui);color:var(--ink-muted)}
+.chap span{font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-carbon)}
+.chap b{font:600 14px var(--zh)}
+.chap i{font-style:normal}
+.resume{margin:0 0 10px}
+.chnav{display:grid;gap:8px;margin:16px 0 0}
+.chnav>a.lk{justify-self:start}
+.chsoon{margin:0;padding:12px 14px;background:var(--bg-surface);border-top:2px solid var(--hair-strong);font:400 13px var(--font-ui);color:var(--ink-muted)}
+.cont{display:grid;gap:1px;margin:6px 0 0;padding:10px 12px;background:var(--bg-surface);border-top:2px solid var(--ink-carbon);color:var(--ink-carbon);text-decoration:none}
+.cont span{font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
+.cont b{font:600 17px var(--zh)}
+.cont i{font:400 12px var(--font-ui);font-style:normal;color:var(--ink-muted)}

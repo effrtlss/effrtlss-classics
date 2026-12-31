@@ -165,7 +165,8 @@ for path in sorted(glob.glob(os.path.join(A.stories, '*.json'))):
                   'onList': VOCAB[st['id']]['pct'], 'ceiling': VOCAB[st['id']]['ceiling'],
                   'track': st.get('track', ''), 'summary': st['summary'], 'sentences': len(st['sentences']),
                   'charCount': sum(1 for t in toks for c in t['z'] if HAN(c)), 'uniqueChars': len({c for t in toks for c in t['z'] if HAN(c)}), 'wordCount': sum(1 for t in toks if any(HAN(c) for c in t['z'])), 'readTimeMin': st.get('minutes', 2),
-                  'audio': st['audio'], 'keys': list(st.get('words', {})), 'vocab': vocab, 'path': rel})
+                  'audio': st['audio'], 'keys': list(st.get('words', {})), 'vocab': vocab, 'path': rel,
+                  **({'series': st['series']} if st.get('series') else {})})
     stories.append(st)
 order = lambda e: (e['hsk'], e['id'])
 index.sort(key=order)

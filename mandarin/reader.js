@@ -207,7 +207,9 @@ function renderStory() {
   $("lvl").textContent = S.level || `HSK ${S.hsk}`;
   const nx = nextInTrack();
   $("story").innerHTML = `
-    <p class="meta"><span class="pill">${esc(S.level || "HSK " + S.hsk)} · ${esc(S.track || S.genre)}</span><span>~${esc(S.minutes)} min read</span><span>${storyCounts(S)}</span>${S.onList != null ? `<span>${esc(onList(S))}</span>` : ""}</p>
+    ${S.series ? `<p class="chap"><span>${esc(S.series.en)}</span><b lang="zh-Hans">${esc(S.series.zh)}</b><i>Chapter ${esc(S.series.ch)}${chapters().length > 1 ? ` of ${chapters().length}` : ""}</i></p>` : ""}
+    ${resumeAt() ? `<p class="resume"><button type="button" class="lk solid" data-resume="${resumeAt()}">Pick up at sentence ${resumeAt() + 1} ›</button></p>` : ""}
+    <p class="meta"><span class="pill">${esc(S.level || "HSK " + S.hsk)} · ${esc(S.series ? "Serial" : S.track || S.genre)}</span><span>~${esc(S.minutes)} min read</span><span>${storyCounts(S)}</span>${S.onList != null ? `<span>${esc(onList(S))}</span>` : ""}</p>
     <p class="hint">· Tap any word to inspect its radicals &amp; meaning. Underlined words are the story’s key words.</p>
     <h2 lang="zh-Hans">${esc(S.zh)}</h2><p class="en-t">${esc(S.en)}</p>
     <p class="sum">${esc(S.summary)}</p>
@@ -216,14 +218,31 @@ function renderStory() {
       <div class="lrow"><span class="num">${si + 1}</span><button type="button" class="lk mini" data-sen="${si}">${AGAIN}Replay</button><button type="button" class="lk mini" data-peek="${si}" aria-pressed="false">Peek</button></div>
       <div class="zl" lang="zh-Hans">${groups(s.t).map(g => `<span class="gp">${g.map(([t, ti]) => tokenHtml(t, si, ti)).join("")}</span>`).join("")}</div>
       <p class="rtr">${esc(s.en)}</p></li>`).join("")}</ol>
-    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next in ${esc(nx.track)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : ""}`;
-  newSet(); lexicon(); paint(); mark(); count(); ladderLine();
+    ${S.series ? chapNav() : nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next in ${esc(nx.track)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : ""}`;
+  newSet(); jumpIn(); lexicon(); paint(); mark(); count(); ladderLine();
   setState(S.id, "reading");
   // load what the Word Inspector needs while the reader is reading, so a tapped word opens at once
   (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => { loadParts().then(() => loadDict()).then(() => loadFreq()).catch(() => {}); }, {timeout: 4000});
   const here = new Set(S.sentences.flatMap(x => x.t.map(t => t.z)));
   (window.CYX ? CYX.saved() : []).forEach(z => { if (here.has(z) && origin[z] && origin[z] !== S.id) recycled.add(z); }); saveProg();
 }
+function chapters() { return S && S.series ? IDX.filter(e => e.series && e.series.id === S.series.id).sort((a, b) => a.series.ch - b.series.ch) : []; }
+function chapNav() {
+  const cs = chapters(), i = cs.findIndex(e => e.id === S.id), pv = cs[i - 1], nx = cs[i + 1];
+  return `<nav class="chnav" aria-label="Chapters">${pv ? `<a class="lk" href="#${esc(pv.id)}">‹ Chapter ${esc(pv.series.ch)}</a>` : "<span></span>"}
+    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next chapter · ${esc(nx.series.ch)}</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : `<p class="chsoon">Chapter ${esc(S.series.ch + 1)} of ${esc(S.series.en)} is on its way.</p>`}</nav>`;
+}
+/* The bookmark: where you are in each story (the first sentence on screen), so a long piece can be picked up again.
+   localStorage "rd-mark" {id: {si, t}}; the library's Continue reading card opens the newest one at its sentence. */
+const marks = jget("rd-mark", {});
+const resumeAt = () => { const m = S && marks[S.id]; return m && m.si > 1 && state[S.id] !== "done" ? m.si : 0; };
+function jumpIn() { if (store.get("rd-jump") !== S.id) return; store.set("rd-jump", ""); const si = resumeAt(); if (si) setTimeout(() => goSen(si), 60); }
+function goSen(si) { const li = document.querySelectorAll(".sen")[si]; if (li) li.scrollIntoView({block: "start"}); scrollBy(0, -($("bar").getBoundingClientRect().bottom + 8)); }
+let mkT = 0;
+addEventListener("scroll", () => { if (!S || $("rd").hidden || lockY !== null) return; clearTimeout(mkT); mkT = setTimeout(() => {
+  const top = $("bar").getBoundingClientRect().bottom + 4, ls = [...document.querySelectorAll(".sen")], si = ls.findIndex(li => li.getBoundingClientRect().bottom > top);
+  if (si < 0 || si >= ls.length) return; const prev = marks[S.id]; if (prev && prev.si === si) return;
+  marks[S.id] = {si, t: Date.now()}; store.set("rd-mark", JSON.stringify(marks)); }, 400); }, {passive: true});
 function nextInTrack() {
   const same = IDX.filter(e => e.track === S.track); const i = same.findIndex(e => e.id === S.id);
   return i >= 0 && i < same.length - 1 ? same[i + 1] : null;
@@ -233,6 +252,7 @@ document.addEventListener("click", ev => {
   const b = ev.target.closest("[data-sen]"); if (b) { const n = +b.dataset.sen; if (cur === n && speaking) pauseAll(); else if (cur === n && paused) resume(); else playSen(n, false); return; }
   const t = ev.target.closest("[data-w]"); if (t) { const [si, ti] = t.dataset.w.split(".").map(Number); open(S.sentences[si].t[ti].z, si, t); return; }
   const lx = ev.target.closest("[data-lx]"); if (lx && !ev.target.closest("[data-save]")) { const z = lx.dataset.lx; open(z, firstSen(z), lx); return; }
+  const ru = ev.target.closest("[data-resume]"); if (ru) { goSen(+ru.dataset.resume); ru.closest(".resume").remove(); return; }
   const rf = ev.target.closest("[data-readfrom]"); if (rf) { const [si, ti] = rf.dataset.readfrom.split(".").map(Number); shut(); playSen(si, true, spans(si)[ti][0]); follow(); return; }
   const tw = ev.target.closest("[data-tts]"); if (tw) { if (speaking) pauseAll(); tts.say(tw.dataset.tts, set.rate); return; }
 });
@@ -481,12 +501,14 @@ $("sheet").addEventListener("click", ev => { if (ev.target === $("sheet") || ev.
 
 /* ---------------------------------------------- quiz: three questions from the story's pool */
 let qset = [], picks = {}, seen = new Set();
+const passAt = n => n <= 3 ? n - 1 : Math.ceil(n * 0.8);   // a seal takes 2 of 3, or 8 of 10 in a long piece
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 let qmode = "std", recorded = false;
 function newSet() {
   recorded = false; peeks = 0; paintPeeks();
   document.querySelectorAll(".sen.peek").forEach(x => { x.classList.remove("peek"); const b = x.querySelector("[data-peek]"); if (b) b.setAttribute("aria-pressed", "false"); });
   const pool = (S.quizPool || S.quiz || []).map((q, i) => ({...q, i}));
+  if (S.qn && S.qn >= pool.length) { qset = pool.map(q => { const order = shuffle(q.a.map((_, k) => k)); return {...q, a: order.map(k => q.a[k]), ok: order.indexOf(q.ok)}; }); picks = {}; quiz(); return; }
   if (qmode === "full") { qset = shuffle(pool).map(q => { const order = shuffle(q.a.map((_, k) => k)); return {...q, a: order.map(k => q.a[k]), ok: order.indexOf(q.ok)}; }); picks = {}; quiz(); return; }
   if (pool.every(q => seen.has(q.i))) seen = new Set();
   const fresh = shuffle(pool.filter(q => !seen.has(q.i))), pick = [];
@@ -499,7 +521,7 @@ function newSet() {
 function quiz() {
   const done = qset.length && Object.keys(picks).length === qset.length;
   const right = Object.entries(picks).filter(([qi, a]) => qset[qi].ok === a).length;
-  if (done && !recorded) { recorded = true; record(right === qset.length, right >= qset.length - 1); fresh = true; }
+  if (done && !recorded) { recorded = true; record(right === qset.length, right >= passAt(qset.length)); fresh = true; }
   $("quiz").innerHTML = qset.map((q, qi) => `<div class="q"><p>${qi + 1}. ${esc(q.q)}${q.type ? ` <span class="qt">${esc(q.type)}</span>` : ""}</p>${q.a.map((a, ai) => {
       const p = picks[qi], cls = p == null ? "" : ai === q.ok ? " ok" : ai === p ? " no" : "";
       return `<button type="button" class="opt${cls}" data-a="${qi}.${ai}"${p != null ? ` aria-disabled="true"` : ""}>${esc(a)}</button>`; }).join("")}
@@ -508,8 +530,10 @@ function quiz() {
   window.CYX && CYX.paintAll();
   $("score").textContent = right; $("of").textContent = qset.length;
   document.querySelectorAll("[data-qm]").forEach(b => b.setAttribute("aria-pressed", b.dataset.qm === qmode));
-  const fq = $("qfull"); if (fq) fq.textContent = `Full Run · all ${(S.quizPool || []).length}`;
-  if (done) { setState(S.id, "done"); if (fresh) { fresh = false; chime(); const f = $("quiz").querySelector(".fin"); if (f) requestAnimationFrame(() => { f.classList.add("go"); f.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); } }
+  const fq = $("qfull"), np = (S.quizPool || []).length, long = S.qn && S.qn >= np;
+  if (fq) { fq.textContent = `Full Run · all ${np}`; fq.hidden = !!long; }
+  const sq = document.querySelector('[data-qm="std"]'); if (sq) sq.textContent = long ? `${np} questions` : "Standard · 3 questions";
+  if (done) { setState(S.id, "done"); if (marks[S.id]) { delete marks[S.id]; store.set("rd-mark", JSON.stringify(marks)); } if (fresh) { fresh = false; chime(); const f = $("quiz").querySelector(".fin"); if (f) requestAnimationFrame(() => { f.classList.add("go"); f.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); } }
 }
 // the finish moment's sound: a soft two-note chime, made in the browser (as in effrtlss / korean)
 let ACX = null;
@@ -552,7 +576,7 @@ function finish(right) {
   const marks = qset.map((q, qi) => `<span class="fm${picks[qi] === q.ok ? " ok" : ""}" aria-label="Question ${qi + 1} ${picks[qi] === q.ok ? "right" : "missed"}">${picks[qi] === q.ok ? "✓" : "✕"}</span>`).join("");
   const earnedHtml = earned.length
     ? `<div class="fearn"><p class="eyebrow k">Earned</p>${earned.map(e => `<span class="stamp">${esc(e)}</span>`).join("")}</div>`
-    : `<p class="fnote">${li ? (all ? "Answer with no Peek to earn Mastered." : "Get all three with no Peek to earn Mastered.") : set.mode === "custom" ? "Pick a reading mode to earn its seal." : m[set.mode] ? `You already hold the ${esc(sealName)} seal for this story.` : `Get ${n - 1} of ${n} right to earn the ${esc(sealName)} seal. Try another set when you're ready.`}</p>`;
+    : `<p class="fnote">${li ? (all ? "Answer with no Peek to earn Mastered." : `Get all ${n} with no Peek to earn Mastered.`) : set.mode === "custom" ? "Pick a reading mode to earn its seal." : m[set.mode] ? `You already hold the ${esc(sealName)} seal for this story.` : `Get ${passAt(n)} of ${n} right to earn the ${esc(sealName)} seal. ${qn() > 3 ? "Run it again when you're ready." : "Try another set when you're ready."}`}</p>`;
   const nextMode = LADDER.find(([k]) => !m[k]);
   const nDone = IDX.filter(e => state[e.id] === "done" || e.id === S.id).length, pc = Math.round(100 * nDone / Math.max(1, IDX.length));
   const MODEN = {bi: "Bilingual", py: "Guided Pinyin", zh: "Character Only", li: "Listening Only"};
@@ -567,14 +591,15 @@ function finish(right) {
     ${rv.list.length ? `<div class="frev"><p class="eyebrow k">${rv.missed ? "Words to look at again" : "Words to keep"}</p><ul>${rv.list.map(w => `<li><button type="button" class="fw" data-lx="${esc(w.z)}"><b lang="zh-Hans">${esc(w.z)}</b><i>${esc(w.py)}</i><span>${esc(w.en)}</span></button><button type="button" class="lk mini" data-save="${esc(w.z)}"></button></li>`).join("")}</ul></div>` : ""}
     ${li ? `<p class="racts"><button type="button" class="lk solid" data-reveal="zh">Show Character Only</button><button type="button" class="lk" data-reveal="py">Show Guided Pinyin</button></p>` : ""}
     ${nx ? `<a class="nexttrack fnext" href="#${esc(nx.id)}"><span>Next story</span><b lang="zh-Hans">${esc(nx.title)}</b><i>${esc(nx.subtitle)} · ${esc(nx.level)}</i></a>` : ""}
-    <p class="racts fgo">${nextMode && nextMode[0] !== set.mode && !li ? `<button type="button" class="lk" data-harder="${nextMode[0]}">Try it in ${esc(MODEN[nextMode[0]])}</button>` : ""}<a class="lk solid" href="#">Back to library</a><button type="button" class="lk" id="qmore">${qmode === "full" ? "Run it again" : "Try another set"}</button></p>
+    <p class="racts fgo">${nextMode && nextMode[0] !== set.mode && !li ? `<button type="button" class="lk" data-harder="${nextMode[0]}">Try it in ${esc(MODEN[nextMode[0]])}</button>` : ""}<a class="lk solid" href="#">Back to library</a><button type="button" class="lk" id="qmore">${qmode === "full" || qn() > 3 ? "Run it again" : "Try another set"}</button></p>
   </div>`;
 }
+const qn = () => S && S.qn && S.qn >= (S.quizPool || []).length ? S.qn : 3;
 function ladderLine() {
   const el = $("ladder"); if (!el || !S) return;
   const p = prog[S.id] || {m: {}};
   const have = LADDER.find(([k]) => k === set.mode);
-  const need = have && p.m[set.mode] ? `${have[1]} earned in this mode.${set.mode !== "li" ? " Climb on: try the next mode." : p.full ? "" : " Try a Full Run to clear the whole pool."}` : set.mode === "li" ? "Answer all three with no Peek to earn Mastered." : set.mode === "custom" ? "Pick a reading mode to earn its seal." : `Get 2 of 3 right in ${({bi: "Bilingual", py: "Guided Pinyin", zh: "Character Only"})[set.mode]} to earn ${LADDER.find(([k]) => k === set.mode)[1]}.`;
+  const need = have && p.m[set.mode] ? `${have[1]} earned in this mode.${set.mode !== "li" ? " Climb on: try the next mode." : p.full ? "" : " Try a Full Run to clear the whole pool."}` : set.mode === "li" ? `Answer all ${qn()} with no Peek to earn Mastered.` : set.mode === "custom" ? "Pick a reading mode to earn its seal." : `Get ${passAt(qn())} of ${qn()} right in ${({bi: "Bilingual", py: "Guided Pinyin", zh: "Character Only"})[set.mode]} to earn ${LADDER.find(([k]) => k === set.mode)[1]}.`;
   el.innerHTML = `${seals(S.id, true)}<span class="lneed">${esc(need)}</span>${p.m && p.m.li ? `<span class="badge2 solid">Mastered</span>` : ""}${p.clean ? `<span class="badge2">Clean Listen</span>` : p.assisted ? `<span class="badge2" style="border-color:var(--hair-strong);color:var(--ink-muted);background:none">Assisted Listen</span>` : ""}${p.full ? `<span class="badge2" style="border-color:var(--hair-strong);color:var(--ink-carbon);background:none">Full Pool Cleared</span>` : ""}`;
 }
 $("quiz").addEventListener("click", ev => {
@@ -641,7 +666,7 @@ function wordBank(from) {
   $("csvsave") && $("csvsave").addEventListener("click", () => { try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + ankiCsv(words)], {type: "text/csv"})); a.download = "effrtlss-mandarin-word-bank.csv"; document.body.appendChild(a); a.click(); a.remove(); } catch { toast("Downloads are not allowed here; use Copy Anki CSV"); } });
   $("sheet").hidden = false; lockPage(); $("sh-x").focus();
 }
-document.addEventListener("click", ev => { if (ev.target.closest("[data-deck]")) store.set("cy-psrc", "saved"); });
+document.addEventListener("click", ev => { if (ev.target.closest("[data-deck]")) store.set("cy-psrc", "saved"); const j = ev.target.closest("[data-jump]"); if (j) store.set("rd-jump", j.dataset.jump); });
 
 /* ---------------------------------------------- the library */
 const lib = {hsk: "all", track: "all", len: "all", st: "all", sort: "level", q: ""};
@@ -695,8 +720,11 @@ function library() {
     [recycled.size, "Word Bank Recycled"], [P2.filter(p => p.full).length, "Full Pools Cleared"]].filter(x => x[0]);
   const stamps = tracks.map(t => { const l = IDX.filter(e => e.track === t), d = doneIn(l); return d ? `<span class="stamp${d === l.length ? " full" : ""}">${d}/${l.length} · ${esc(t)}</span>` : ""; }).join("");
   $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${IDX.length} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, IDX.length))}%"></i></span></span>${(sub => sub ? `<span class="psub">${sub}</span>` : "")((levels.map(n => { const l = IDX.filter(e => e.hsk === n), d = doneIn(l); return d ? ` · ${LVN(n)}: ${d} of ${l.length}` : ""; }).join("") + extra.map(([n, t]) => ` · ${n} ${t}`).join("")).replace(/^ · /, ""))}${stamps ? `<span class="stamps">${stamps}</span>` : ""}`;
+  const last = Object.entries(marks).filter(([id]) => state[id] !== "done" && IDX.some(e => e.id === id)).sort((a, b) => b[1].t - a[1].t)[0];
+  const ce = last && IDX.find(e => e.id === last[0]);
+  $("miles").insertAdjacentHTML("beforeend", ce ? `<a class="cont" href="#${esc(ce.id)}" data-jump="${esc(ce.id)}"><span>Continue reading</span><b lang="zh-Hans">${esc(ce.title)}</b><i>${esc(ce.series ? `${ce.series.en} · Chapter ${ce.series.ch}` : ce.subtitle)} · sentence ${last[1].si + 1} of ${ce.sentences}</i></a>` : "");
   $("shelf").innerHTML = L.map(e => { const n = savedIn(e), st = statusOf(e); return `<li><a class="card" href="#${esc(e.id)}">
-      <span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span>
+      <span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.series ? `${e.series.en} · Chapter ${e.series.ch}` : e.track)}</span></span>
       <b lang="zh-Hans">${esc(e.title)}</b><i>${esc(e.subtitle)}</i><span class="cs">${esc(e.summary)}</span>
       <span class="cfoot"><span>~${esc(e.readTimeMin)} min · ${esc(e.charCount)} characters${e.uniqueChars ? ` · ${esc(e.uniqueChars)} unique · ${esc(e.wordCount)} words` : ""}</span>${e.onList != null && e.onList < 100 ? `<span class="stt off">${esc(onList(e))}</span>` : ""}${st !== "Unread" ? `<span class="stt ${st === "Completed" ? "done" : "mid"}">${st === "Completed" ? "✓ Read" : esc(st)}</span>` : ""}${(prog[e.id] && Object.keys(prog[e.id].m || {}).length) ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}${n ? `<span class="stt sv">★ ${n} saved</span>` : ""}</span></a></li>`; }).join("")
     || `<li class="empty">No stories match. Try another level or track.</li>`;
