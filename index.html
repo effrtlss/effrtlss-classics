@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap&text=%E3%80%82%E4%B8%87%E4%B8%8D%E4%B8%BA%E4%B9%8B%E4%B9%9F%E4%BB%96%E5%88%97%E5%8F%88%E5%8F%AF%E5%90%8D%E5%90%AC%E5%9C%B0%E5%A4%A9%E5%A7%8B%E5%AD%90%E5%AD%94%E5%B8%B8%E5%BA%84%E5%BE%B7%E6%87%82%E6%97%A0%E6%9C%89%E6%AF%8D%E7%89%A9%E7%8E%84%E7%90%86%E7%9A%84%E7%BB%8F%E8%AE%B2%E8%B0%81%E8%BE%B6%E9%81%93%E9%9D%9E%E9%A6%96%EF%BC%8C%EF%BC%9B">
-<link rel="stylesheet" href="site.css?v=2026-12-31n">
+<link rel="stylesheet" href="site.css?v=2027-01-01a">
 </head>
 <body>
 <!-- search-setup noscript --><noscript><div style="max-width:760px;margin:24px auto;padding:0 20px">
@@ -78,7 +78,6 @@
    <p class="lede">Each collection gets the kind of help its books need. The Chinese classics come with pinyin and an English gloss under every character. Reminiscences of a Stock Operator gives every sum of money in today’s dollars. Davidson’s 1893 history of the Stockbridge Mohicans opens the <a href="#mohican-history">Native Voices Collection</a>.</p>
    <div class="cta"><a class="btn solid" href="#collections">See the collections</a><a class="btn" href="#made">How they’re made</a></div>
   </div>
-  <div class="fan" aria-hidden="true" id="herofan"></div>
  </div>
 </section>
 
@@ -449,7 +448,6 @@ for (const c of COLLS) {
 document.getElementById("ccards").innerHTML = COLLS.map(c => {
  const n = c.series.reduce((a, s) => a + s.vols.filter(v => v.cover).length, 0);
  return `<a class="cc" href="#${c.page}">
-  <div class="fan" aria-hidden="true">${covers(c).slice(0, 4).map(u => `<img src="${u}" alt="" loading="lazy">`).join("")}</div>
   <h3>${esc(c.name)}</h3><p>${esc(c.intro)}</p>
   <span class="go">${n + (n === 1 ? " title" : " volumes")} · Explore the collection ›</span></a>`;
 }).join("");
@@ -457,7 +455,6 @@ document.getElementById("ccards").innerHTML = COLLS.map(c => {
 document.getElementById("shelf").innerHTML = COLLS.flatMap(c => c.series.flatMap(s => s.vols.filter(v => v.cover).map(v =>
  `<a href="#${c.page}"><img src="${v.cover}" alt="" loading="lazy">${esc(s.title)}<br>${esc(v.t.split(" · ")[0])}</a>`))).join("");
 
-document.getElementById("herofan").innerHTML = ["covers/lz1.jpg","covers/ddj.jpg","covers/rem.jpg","covers/zz1.jpg","covers/kz1.jpg","covers/obs.svg"].map(u => `<img src="${u}" alt="">`).join("");
 
 const menus = [...document.querySelectorAll("nav .menu")];
 const hov = matchMedia("(hover:hover) and (pointer:fine)");
