@@ -221,3 +221,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: Home for New Year chapter 2, 站票 (516 characters), HSK 2.
 
 - Dec 31: Home for New Year chapter 3, 奶奶的本子, HSK 2.
+
+- Dec 31: Home for New Year chapters 4 (门口的女孩儿) and 5 (新年快乐, the last), HSK 2.

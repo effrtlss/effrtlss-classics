@@ -1,0 +1,2922 @@
+{
+ "id": "hsk2-home-04",
+ "lang": "zh-Hans",
+ "zh": "门口的女孩儿",
+ "en": "The Girl in the Doorway",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Home for New Year",
+ "genre": "Home for New Year",
+ "minutes": 6,
+ "summary": "Father and daughter meet at the station after three years. In the taxi home, Xiao Fang opens the notebook to the last page.",
+ "surprise": "Her father drew the girl in the doorway on the day she left, hoping she would come back. That evening, he has an invitation for Chen Tian.",
+ "exceptions": [
+  "北京",
+  "陈天",
+  "小方",
+  "长沙",
+  "方方",
+  "天天",
+  "新年快乐"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Her dad looked at Xiao Fang, and Xiao Fang looked at her dad. Neither of them said a word.",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "看着",
+     "p": "kàn zhe",
+     "d": "kàn zhe",
+     "g": "watching"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "看着",
+     "p": "kàn zhe",
+     "d": "kàn zhe",
+     "g": "watching"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "两个",
+     "p": "liǎng gè",
+     "d": "liǎng gè",
+     "g": "two"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people, anyone"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "speak"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Grandma said: \"It's cold out here. Let's go home and talk there.\"",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "外面",
+     "p": "wài mian",
+     "d": "wàimian",
+     "g": "outside"
+    },
+    {
+     "z": "冷",
+     "p": "lěng",
+     "d": "lěng",
+     "g": "cold"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Her dad took Grandma's bag, and reached for Xiao Fang's bag too.",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "拿过",
+     "p": "ná guò",
+     "d": "ná guò",
+     "g": "took (from her)"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "包",
+     "p": "bāo",
+     "d": "bāo",
+     "g": "wrap, make (dumplings)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "carry, hold"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "包",
+     "p": "bāo",
+     "d": "bāo",
+     "g": "wrap, make (dumplings)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"Dad, I'll carry it myself.\"",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "自己",
+     "p": "zì jǐ",
+     "d": "zìjǐ",
+     "g": "myself",
+     "k": 1
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "carry, hold"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Her dad said: \"Your bag is big. Let me.\"",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "包",
+     "p": "bāo",
+     "d": "bāo",
+     "g": "wrap, make (dumplings)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我来",
+     "p": "wǒ lái",
+     "d": "wǒ lái",
+     "g": "let me"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Just then, her dad noticed Chen Tian. \"And this is…?\"",
+   "t": [
+    {
+     "z": "这个时候",
+     "p": "zhè ge shí hou",
+     "d": "zhège shíhou",
+     "g": "at that moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "。“"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "……？”"
+    }
+   ]
+  },
+  {
+   "en": "Grandma said: \"This is Tiantian. He gave me his phone so I could call you.\"",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "天天",
+     "p": "Tiān tian",
+     "d": "Tiāntian",
+     "g": "Tiantian (his pet name)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "mobile phone"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "让",
+     "p": "ràng",
+     "d": "ràng",
+     "g": "let, make"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Her dad said to Chen Tian: \"Thank you! Where do you live? I'll take you home.\"",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "跟",
+     "p": "gēn",
+     "d": "gēn",
+     "g": "to, with"
+    },
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "哪儿",
+     "p": "nǎ r",
+     "d": "nǎr",
+     "g": "where"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "送",
+     "p": "sòng",
+     "d": "sòng",
+     "g": "take (someone somewhere)",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "回去",
+     "p": "huí qu",
+     "d": "huíqu",
+     "g": "go back"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Chen Tian said: \"No, thank you. My home is close. It's just a subway ride.\"",
+   "t": [
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "近",
+     "p": "jìn",
+     "d": "jìn",
+     "g": "close, near",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "地铁",
+     "p": "dì tiě",
+     "d": "dìtiě",
+     "g": "subway"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"Chen Tian, thank you. Without you, I couldn't have stood for twelve hours on my own.\"",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people, anyone"
+    },
+    {
+     "z": "站",
+     "p": "zhàn",
+     "d": "zhàn",
+     "g": "stand"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "十二个小时",
+     "p": "shí èr gè xiǎo shí",
+     "d": "shí'èr gè xiǎoshí",
+     "g": "twelve hours"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Chen Tian smiled: \"Without you, I'd still be at the airport.\"",
+   "t": [
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile, laugh"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "现在",
+     "p": "xiàn zài",
+     "d": "xiànzài",
+     "g": "now"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "机场",
+     "p": "jī chǎng",
+     "d": "jīchǎng",
+     "g": "airport"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Chen Tian left. Xiao Fang, Grandma and her dad took a taxi home.",
+   "t": [
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "、"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "打车",
+     "p": "dǎ chē",
+     "d": "dǎchē",
+     "g": "take a taxi",
+     "k": 1
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The taxi went slowly. There was lots of snow on the road.",
+   "t": [
+    {
+     "z": "出租车",
+     "p": "chū zū chē",
+     "d": "chūzūchē",
+     "g": "taxi"
+    },
+    {
+     "z": "开",
+     "p": "kāi",
+     "d": "kāi",
+     "g": "leave (a train); run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "慢",
+     "p": "màn",
+     "d": "màn",
+     "g": "slow"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "路上",
+     "p": "lù shang",
+     "d": "lùshang",
+     "g": "on the road"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "there is; have"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "雪",
+     "p": "xuě",
+     "d": "xuě",
+     "g": "snow"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "In the taxi, her dad said nothing. He looked out of the window.",
+   "t": [
+    {
+     "z": "出租车",
+     "p": "chū zū chē",
+     "d": "chūzūchē",
+     "g": "taxi"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "speak"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "看着",
+     "p": "kàn zhe",
+     "d": "kàn zhe",
+     "g": "watching"
+    },
+    {
+     "z": "外面",
+     "p": "wài mian",
+     "d": "wàimian",
+     "g": "outside"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang took out the notebook and opened it to the drawing at the very back.",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "拿出",
+     "p": "ná chū",
+     "d": "ná chū",
+     "g": "take out"
+    },
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "本子",
+     "p": "běn zi",
+     "d": "běnzi",
+     "g": "notebook"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "打开",
+     "p": "dǎ kāi",
+     "d": "dǎkāi",
+     "g": "open"
+    },
+    {
+     "z": "最",
+     "p": "zuì",
+     "d": "zuì",
+     "g": "most, very"
+    },
+    {
+     "z": "后面",
+     "p": "hòu mian",
+     "d": "hòumian",
+     "g": "back"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "\"Dad, did you draw this?\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Her dad looked at the notebook, then at Grandma. \"Mom, you…\"",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "本子",
+     "p": "běn zi",
+     "d": "běnzi",
+     "g": "notebook"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "。“"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "您",
+     "p": "nín",
+     "d": "nín",
+     "g": "you (polite)"
+    },
+    {
+     "z": "……”"
+    }
+   ]
+  },
+  {
+   "en": "Grandma smiled: \"I told her. If you won't say it, I will.\"",
+   "t": [
+    {
+     "z": "奶奶",
+     "p": "nǎi nai",
+     "d": "nǎinai",
+     "g": "grandma"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile, laugh"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "告诉",
+     "p": "gào su",
+     "d": "gàosu",
+     "g": "tell"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "After a while, her dad said: \"I drew it. Three years ago, on the day you left.\"",
+   "t": [
+    {
+     "z": "过了",
+     "p": "guò le",
+     "d": "guò le",
+     "g": "after"
+    },
+    {
+     "z": "一会儿",
+     "p": "yí huì r",
+     "d": "yíhuìr",
+     "g": "a moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "三年",
+     "p": "sān nián",
+     "d": "sān nián",
+     "g": "three years"
+    },
+    {
+     "z": "前",
+     "p": "qián",
+     "d": "qián",
+     "g": "ago"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I thought that one day you would come back and stand in our doorway.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "有一天",
+     "p": "yǒu yì tiān",
+     "d": "yǒu yì tiān",
+     "g": "one day",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "回来",
+     "p": "huí lai",
+     "d": "huílai",
+     "g": "come back"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "站",
+     "p": "zhàn",
+     "d": "zhàn",
+     "g": "stand"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"Dad, I'm sorry. That day, I was in the wrong.\"",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "对不起",
+     "p": "duì bu qǐ",
+     "d": "duìbuqǐ",
+     "g": "I'm sorry"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Her dad said: \"No. Your dad was in the wrong.\"",
+   "t": [
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"You draw beautifully. The birds you drew, the flowers you drew, I love them all.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "鸟",
+     "p": "niǎo",
+     "d": "niǎo",
+     "g": "birds"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "花",
+     "p": "huā",
+     "d": "huā",
+     "g": "flowers"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"If you want to draw, then draw. I won't make you become a teacher.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "画画",
+     "p": "huà huà",
+     "d": "huàhuà",
+     "g": "drawing, painting"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "画",
+     "p": "huà",
+     "d": "huà",
+     "g": "draw; drawing(s)"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "让",
+     "p": "ràng",
+     "d": "ràng",
+     "g": "let, make"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "be, work as"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "Teacher (the cat); teacher"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang smiled. It was the first time in three years she had smiled beside her dad.",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile, laugh"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "三年来",
+     "p": "sān nián lái",
+     "d": "sān nián lái",
+     "g": "in three years"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "第一次",
+     "p": "dì yī cì",
+     "d": "dì yī cì",
+     "g": "the first time",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "旁边",
+     "p": "páng biān",
+     "d": "pángbiān",
+     "g": "next to"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile, laugh"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "They arrived home. Xiao Fang's mom was standing in the doorway.",
+   "t": [
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "站",
+     "p": "zhàn",
+     "d": "zhàn",
+     "g": "stand"
+    },
+    {
+     "z": "着",
+     "p": "zhe",
+     "d": "zhe",
+     "g": "(-ing)"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Her mom saw Xiao Fang, ran over and said: \"Fangfang, you're home!\"",
+   "t": [
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "过来",
+     "p": "guò lai",
+     "d": "guòlai",
+     "g": "over (here)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "方方",
+     "p": "Fāng fang",
+     "d": "Fāngfang",
+     "g": "Fangfang (a pet name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "回来",
+     "p": "huí lai",
+     "d": "huílai",
+     "g": "come back"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "\"Come in, quick! Dinner's ready.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "快",
+     "p": "kuài",
+     "d": "kuài",
+     "g": "quickly"
+    },
+    {
+     "z": "进来",
+     "p": "jìn lai",
+     "d": "jìnlai",
+     "g": "come in",
+     "k": 1
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "饭",
+     "p": "fàn",
+     "d": "fàn",
+     "g": "meal, food"
+    },
+    {
+     "z": "已经",
+     "p": "yǐ jīng",
+     "d": "yǐjīng",
+     "g": "already"
+    },
+    {
+     "z": "做好",
+     "p": "zuò hǎo",
+     "d": "zuò hǎo",
+     "g": "be ready (cooked)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "In the evening, Xiao Fang called Chen Tian: \"Did you get home?\"",
+   "t": [
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Chen Tian said: \"I did! I ate my mom's fish. It was delicious. And you?\"",
+   "t": [
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "吃",
+     "p": "chī",
+     "d": "chī",
+     "g": "eat"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "be, work as"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "鱼",
+     "p": "yú",
+     "d": "yú",
+     "g": "fish"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely"
+    },
+    {
+     "z": "好吃",
+     "p": "hǎo chī",
+     "d": "hǎochī",
+     "g": "delicious",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "呢",
+     "p": "ne",
+     "d": "ne",
+     "g": "(asks where something is)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Xiao Fang said: \"I'm fine too. Chen Tian, on New Year's Day, can you come to my home?\"",
+   "t": [
+    {
+     "z": "小方",
+     "p": "Xiǎo Fāng",
+     "d": "Xiǎo Fāng",
+     "g": "Xiao Fang (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "陈天",
+     "p": "Chén Tiān",
+     "d": "Chén Tiān",
+     "g": "Chen Tian (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "过年",
+     "p": "guò nián",
+     "d": "guònián",
+     "g": "celebrate the New Year"
+    },
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, be able to"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "我家",
+     "p": "wǒ jiā",
+     "d": "wǒ jiā",
+     "g": "my home"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "\"My dad wants to invite you for a meal. He says he also wants to give you something.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "请",
+     "p": "qǐng",
+     "d": "qǐng",
+     "g": "invite, treat",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "吃饭",
+     "p": "chī fàn",
+     "d": "chīfàn",
+     "g": "have a meal"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "送",
+     "p": "sòng",
+     "d": "sòng",
+     "g": "take (someone somewhere)",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "东西",
+     "p": "dōng xi",
+     "d": "dōngxi",
+     "g": "things, food"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "自己": {
+   "py": "zìjǐ",
+   "en": "oneself",
+   "lit": [
+    [
+     "自",
+     "self"
+    ],
+    [
+     "己",
+     "self, oneself"
+    ]
+   ],
+   "p": "zì jǐ",
+   "hsk": "2"
+  },
+  "送": {
+   "py": "sòng",
+   "en": "to see off, take (someone); to give",
+   "lit": [
+    [
+     "送",
+     "to see off, to send off, to dispatch"
+    ]
+   ],
+   "p": "sòng",
+   "hsk": "2"
+  },
+  "近": {
+   "py": "jìn",
+   "en": "near",
+   "lit": [
+    [
+     "近",
+     "to approach"
+    ]
+   ],
+   "p": "jìn",
+   "hsk": "2"
+  },
+  "打车": {
+   "py": "dǎchē",
+   "en": "to take a taxi (in town)",
+   "lit": [
+    [
+     "打",
+     "to attack, to beat, to hit, to strike"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ],
+   "p": "dǎ chē",
+   "hsk": "2"
+  },
+  "得": {
+   "py": "de",
+   "en": "(links a verb to how well it is done)",
+   "lit": [
+    [
+     "得",
+     "to obtain, to get, to acquire"
+    ]
+   ],
+   "p": "de",
+   "hsk": "2"
+  },
+  "第一次": {
+   "py": "dìyīcì",
+   "en": "the first time",
+   "lit": [
+    [
+     "第",
+     "sequence, number"
+    ],
+    [
+     "一",
+     "one"
+    ],
+    [
+     "次",
+     "order, sequence"
+    ]
+   ],
+   "p": "dì yī cì"
+  },
+  "进来": {
+   "py": "jìnlai",
+   "en": "to come in",
+   "lit": [
+    [
+     "进",
+     "to advance, to make progress"
+    ],
+    [
+     "来",
+     "to arrive, to come, to return"
+    ]
+   ],
+   "p": "jìn lai",
+   "hsk": "2"
+  },
+  "请": {
+   "py": "qǐng",
+   "en": "to invite; please",
+   "lit": [
+    [
+     "请",
+     "to ask, to request"
+    ]
+   ],
+   "p": "qǐng",
+   "hsk": "1"
+  },
+  "好吃": {
+   "py": "hǎochī",
+   "en": "tasty",
+   "lit": [
+    [
+     "好",
+     "good, excellent, fine"
+    ],
+    [
+     "吃",
+     "to eat"
+    ]
+   ],
+   "p": "hǎo chī",
+   "hsk": "1"
+  },
+  "有一天": {
+   "py": "yǒuyìtiān",
+   "en": "one day",
+   "lit": [
+    [
+     "有",
+     "to have, to own, to possess"
+    ],
+    [
+     "一",
+     "one"
+    ],
+    [
+     "天",
+     "sky, heaven"
+    ]
+   ],
+   "p": "yǒu yì tiān"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Xiao Fang and her dad making up",
+    "Chen Tian losing his bag",
+    "Grandma going back to Beijing"
+   ],
+   "ok": 0,
+   "why": "爸爸，对不起。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Xiao Fang say about her bag?",
+   "a": [
+    "She'd carry it herself",
+    "It was too heavy",
+    "She left it on the train"
+   ],
+   "ok": 0,
+   "why": "爸爸，我自己拿。"
+  },
+  {
+   "type": "detail",
+   "q": "How did Chen Tian get home?",
+   "a": [
+    "By subway",
+    "By taxi with them",
+    "On foot"
+   ],
+   "ok": 0,
+   "why": "坐地铁就到了。"
+  },
+  {
+   "type": "detail",
+   "q": "How did Xiao Fang's family get home?",
+   "a": [
+    "By taxi",
+    "By subway",
+    "By bus"
+   ],
+   "ok": 0,
+   "why": "小方、奶奶和爸爸打车回家。"
+  },
+  {
+   "type": "detail",
+   "q": "When did her dad draw the girl in the doorway?",
+   "a": [
+    "The day she left, three years ago",
+    "Last night",
+    "When she was a baby"
+   ],
+   "ok": 0,
+   "why": "三年前，你走的那天，我画的。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 自己 means…",
+   "a": [
+    "oneself",
+    "together",
+    "quickly"
+   ],
+   "ok": 0,
+   "why": "爸爸，我自己拿。"
+  },
+  {
+   "type": "inference",
+   "q": "What does her dad mean by \"爸爸不让你做老师了\"?",
+   "a": [
+    "She can choose drawing now",
+    "She must become a teacher",
+    "He will stop teaching"
+   ],
+   "ok": 0,
+   "why": "你想画画，就画吧。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Grandma said \"let's talk at home\"",
+    "Xiao Fang opened the notebook",
+    "Her mom said dinner was ready"
+   ],
+   "ok": 0,
+   "why": "外面冷，我们回家再说吧。"
+  },
+  {
+   "type": "vocab",
+   "q": "你画得很好 means…",
+   "a": [
+    "You draw well",
+    "You drew a lot",
+    "You like to draw"
+   ],
+   "ok": 0,
+   "why": "你画得很好。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Xiao Fang ask Chen Tian at the end?",
+   "a": [
+    "To come to her home on New Year's Day",
+    "To lend her his phone",
+    "To buy train tickets"
+   ],
+   "ok": 0,
+   "why": "过年那天，你能来我家吗？"
+  }
+ ],
+ "series": {
+  "id": "home",
+  "zh": "回家过年",
+  "en": "Home for New Year",
+  "ch": 4
+ },
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 2,
+ "audio": false
+}
