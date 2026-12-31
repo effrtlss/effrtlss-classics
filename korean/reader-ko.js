@@ -38,7 +38,7 @@ const tts = {
 if (tts.ok) speechSynthesis.onvoiceschanged = () => tts.pick();
 const sayOnce = (t, r) => sayText(t, r || 0.75);
 
-/* ---------------------------------------------- recorded voice (Yoonkyung, ElevenLabs) for stories, lesson words and grammar examples */
+/* ---------------------------------------------- recorded voice (Yoonkyung, ElevenLabs) for story sentences only; lessons, grammar and single words use the device voice */
 const AUD = {data: null, el: null, raf: 0, stopAt: 0, onEnd: null, onTick: null, gen: 0,
   load() { return this.data ? Promise.resolve(this.data) : fetch("data/audio.json").then(r => r.json()).then(d => (this.data = d)).catch(() => (this.data = {stories: {}, clips: {}})); },
   get() { if (!this.el) { this.el = new Audio(); this.el.preload = "auto"; this.el.addEventListener("error", () => { this.failed = (this.failed || new Set()); this.failed.add(this.el.dataset.src); }); } return this.el; },
@@ -365,7 +365,7 @@ function inspectLetter(L, push) {
     const info = HG.LETTERS[L] || ["", "", ""], isV = HG.JUNG.includes(L);
     const ex = isV ? HG.join("ㅇ", L, "") : HG.CHO.includes(L) ? HG.join(L, "ㅏ", "") : L;
     openSheet("Letter", `<div class="ins-head"><b class="ins-w big" lang="ko">${esc(L)}</b><span class="ins-r">${esc(info[1])}</span><span class="ins-meta">${isV ? "vowel" : "consonant"} · its name is <span lang="ko">${esc(info[0])}</span></span></div>
-      <div class="cyt"><button type="button" class="lk say" data-tts="${esc(ex)}" data-rate="0.5">${SAY}Hear ${esc(ex)}</button><button type="button" class="lk say" data-tts="${esc(info[0])}" data-rate="0.6">${SAY}Hear its name</button><a class="lk" href="#write-${KSTROKES.ORDER.indexOf(L) + 1}" data-close>Write it</a>${backBtn()}</div>
+      <div class="cyt"><button type="button" class="lk say" data-tts="${esc(ex)}" data-rate="0.7">${SAY}Hear ${esc(ex)}</button><button type="button" class="lk say" data-tts="${esc(info[0])}" data-rate="0.6">${SAY}Hear its name</button><a class="lk" href="#write-${KSTROKES.ORDER.indexOf(L) + 1}" data-close>Write it</a>${backBtn()}</div>
       <p>${esc(info[2])}.</p><div class="lw-demo" id="lw-demo"></div>`);
     demo($("lw-demo"), L, {loop: true});
   };
@@ -439,7 +439,6 @@ function hangulIndex() {
 let cq = null;
 function lesson(id) {
   const i = KCOURSE.findIndex(L => L.id === id), L = KCOURSE[i]; if (!L) return hangulIndex();
-  AUD.warm("audio/hangul.mp3");
   document.title = `${L.title} · effrtlss / korean`; $("lvl").textContent = `Lesson ${i + 1} of ${KCOURSE.length}`;
   const known = taughtUpTo(i);
   const cons = HG.CHO.filter(c => known.has(c)), vows = HG.JUNG.filter(v => known.has(v));
@@ -449,10 +448,10 @@ function lesson(id) {
   $("hangul").innerHTML = `<p class="crumb2"><a href="#hangul">‹ Hangul from zero</a></p>
     <div class="libhead"><div><p class="eyebrow">Lesson ${i + 1}</p><h2 id="hangul-h" class="libh">${esc(L.title)}</h2></div></div>
     <p class="lead">${esc(L.lead)}</p>
-    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><button type="button" class="lk mini" data-tts="${esc(ex)}" data-rate="0.5">${SAY}${esc(ex)}</button><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
+    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><button type="button" class="lk mini" data-tts="${esc(ex)}" data-rate="0.7">${SAY}${esc(ex)}</button><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
     <ul class="notes">${L.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
     ${L.letters && i < 8 ? `<div class="rbox"><p class="eyebrow">Build blocks</p><h3>Tap a block to hear it</h3><p class="hint">Tall vowels sit to the right of the consonant; flat vowels sit underneath.</p>
-      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><button type="button" data-tts="${esc(b)}" data-rate="0.5" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
+      <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><button type="button" data-tts="${esc(b)}" data-rate="0.7" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></button></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
     <div class="rbox"><p class="eyebrow">Read these words</p><h3>Words you can read now</h3>
       <div class="rseg wl" role="group" aria-label="How much help"><button type="button" data-wl="ro" aria-pressed="${lay === "ro"}">With romanization</button><button type="button" data-wl="ko" aria-pressed="${lay === "ko"}">Hangul only</button><button type="button" data-wl="li" aria-pressed="${lay === "li"}">Listen first</button></div>
       <ul class="cwords wl-${esc(lay)}">${L.words.map(([w, en]) => { const p = HG.pronounce(w); return `<li><button type="button" class="cw" data-tts="${esc(w)}" data-rate="0.6"><b lang="ko">${esc(w)}</b><i>${esc(HG.rom(w))}</i>${p.said !== w ? `<span class="said" lang="ko">[${esc(p.said)}]</span>` : ""}<em>${esc(en)}</em></button><button type="button" class="lnk reveal" aria-label="Show">Show</button></li>`; }).join("")}</ul>

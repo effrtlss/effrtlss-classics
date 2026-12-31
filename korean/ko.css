@@ -454,3 +454,4 @@ html.sh-open,html.sh-open body{overflow:hidden}
 @keyframes wonpop{40%{transform:scale(1.03)}}
 @media(prefers-reduced-motion:reduce){.lsvg.won{animation:none}}
 .lname{margin:0;font-size:11px;color:var(--ink-muted)}.lname b{font:500 12px var(--ko);color:var(--ink-carbon);cursor:pointer}
+html{touch-action:manipulation}button,[data-tts],a{touch-action:manipulation}

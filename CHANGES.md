@@ -157,6 +157,13 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dictionary: All is the default (it was "In the stories"). It is now complete: every HSK 3.0 word and character, our 728 chengyu (marked Chengyu, each linked to its Explore Chengyu page; a Chengyu chip lists them), and the rest of CC-CEDICT, about 98,000 more entries ("Beyond HSK"), in `mandarin/data/cedict.json`, loaded the first time someone searches.
 - Write: two modes. Practice takes each character through Watch, Trace, With hints and From memory. Test keeps the exam style, with a choice of help: With outline, With hints or On your own.
 
+## 2026-12-31 (evening): Learn Hangul uses the device voice
+
+- Joel heard wrong sounds on lesson 6's tight-sound tiles (싸 played another syllable, 쓰 and 씨 garbled). A transcript check found 13 tight-sound tiles cut one syllable off in the recording.
+- Joel: "Let's stop using ElevenLabs for learn Hangul . Only for full story reads". So `audio/hangul.mp3` and `audio/grammar.mp3` are removed and `data/audio.json` keeps only the story map; letters, block tiles, lesson words and grammar examples use the device's Korean voice (tiles at rate 0.7).
+- Taps no longer zoom the page on iPhone (`touch-action: manipulation`), which is what made the block grid look wider than the screen. Cache busters `?v=3`.
+- Credits updated: Yoonkyung reads story sentences only.
+
 ## 2026-12-31 (later): Korean Hangul lesson voices fixed
 
 - Joel: "the effrtlss Korean learn Hangul all the voicing is all jacked up."
