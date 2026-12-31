@@ -1,0 +1,293 @@
+{
+ "id": "starter-014",
+ "order": 14,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "친구 집이 어디 있어요?",
+ "en": "Where's My Friend's House?",
+ "summary": "A child sets off to visit a friend, but doesn't know the way.",
+ "surprise": "The friend lives right behind the child's own house.",
+ "key": [
+  "길",
+  "앞으로",
+  "뒤로"
+ ],
+ "names": {
+  "민수": "Minsu (a name)"
+ },
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이의": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "아이한테": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 친구 집에 가요.",
+   "en": "A child is going to a friend's house.",
+   "g": [
+    "child (subject)",
+    "friend's",
+    "house (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그런데 길을 잘 몰라요.",
+   "en": "But she doesn't really know the way.",
+   "g": [
+    "but",
+    "way (object)",
+    "well",
+    "doesn't know"
+   ]
+  },
+  {
+   "ko": "아이는 한 남자한테 말해요.",
+   "en": "She asks a man,",
+   "g": [
+    "child (topic)",
+    "one",
+    "to a man",
+    "says"
+   ]
+  },
+  {
+   "ko": "“친구 집이 어디 있어요?”",
+   "en": "“Where is my friend's house?”",
+   "g": [
+    "friend's",
+    "house (subject)",
+    "where",
+    "is"
+   ]
+  },
+  {
+   "ko": "“친구 이름이 뭐예요?”",
+   "en": "“What's your friend's name?”",
+   "g": [
+    "friend's",
+    "name (subject)",
+    "is what"
+   ]
+  },
+  {
+   "ko": "“민수예요.”",
+   "en": "“Minsu.”",
+   "g": [
+    "is Minsu"
+   ]
+  },
+  {
+   "ko": "“아, 민수? 앞으로 가요.”",
+   "en": "“Oh, Minsu? Go that way, forward.”",
+   "g": [
+    "oh",
+    "Minsu?",
+    "forward",
+    "go"
+   ]
+  },
+  {
+   "ko": "아이는 앞으로 가요.",
+   "en": "She goes forward.",
+   "g": [
+    "child (topic)",
+    "forward",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그리고 또 한 여자한테 말해요.",
+   "en": "Then she asks a woman.",
+   "g": [
+    "and",
+    "again",
+    "one",
+    "to a woman",
+    "says"
+   ]
+  },
+  {
+   "ko": "“민수? 뒤로 가요.”",
+   "en": "“Minsu? Go back that way.”",
+   "g": [
+    "Minsu?",
+    "backward",
+    "go"
+   ]
+  },
+  {
+   "ko": "아이는 다시 뒤로 가요.",
+   "en": "So she goes back again.",
+   "g": [
+    "child (topic)",
+    "again",
+    "backward",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그런데 여기는 아이의 집이에요!",
+   "en": "But here she is at her own house!",
+   "g": [
+    "but",
+    "here (topic)",
+    "child's",
+    "is house"
+   ]
+  },
+  {
+   "ko": "그런데 집 뒤에서 누가 불러요.",
+   "en": "Then someone calls from behind the house.",
+   "g": [
+    "but",
+    "house",
+    "behind (from)",
+    "someone (subject)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "민수예요! 민수 집은 아이 집 바로 뒤에 있어요!",
+   "en": "It's Minsu! His house is right behind hers!",
+   "g": [
+    "is Minsu",
+    "Minsu's",
+    "house (topic)",
+    "child's",
+    "house",
+    "right",
+    "behind (at)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where is the child going?",
+   "a": [
+    "To a friend's house",
+    "To school",
+    "To the store",
+    "Home"
+   ],
+   "ok": 0,
+   "why": "아이가 친구 집에 가요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is her problem?",
+   "a": [
+    "She doesn't know the way",
+    "She has no money",
+    "It is night",
+    "She is sick"
+   ],
+   "ok": 0,
+   "why": "그런데 길을 잘 몰라요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the woman tell her?",
+   "a": [
+    "Go back",
+    "Go forward",
+    "Go home",
+    "Wait here"
+   ],
+   "ok": 0,
+   "why": "“민수? 뒤로 가요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Minsu live?",
+   "a": [
+    "Right behind her house",
+    "Far away",
+    "In front of the school",
+    "Next to the man"
+   ],
+   "ok": 0,
+   "why": "민수 집은 아이 집 바로 뒤에 있어요!",
+   "type": "inference"
+  },
+  {
+   "q": "What does 길 mean?",
+   "a": [
+    "way, road",
+    "house",
+    "friend",
+    "name"
+   ],
+   "ok": 0,
+   "why": "그런데 길을 잘 몰라요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 뒤로 mean?",
+   "a": [
+    "backward, to the back",
+    "forward",
+    "here",
+    "again"
+   ],
+   "ok": 0,
+   "why": "“민수? 뒤로 가요.”",
+   "type": "vocab"
+  }
+ ]
+}

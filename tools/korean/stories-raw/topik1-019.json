@@ -1,0 +1,442 @@
+{
+ "id": "topik1-019",
+ "order": 19,
+ "level": "TOPIK 1",
+ "track": "New in Seoul",
+ "minutes": 5,
+ "title": "엄마의 편지",
+ "en": "Chapter 4: Mom's Letter",
+ "summary": "A present arrives from Yuna's mom in Busan. Inside are two letters, and one of them is for the grandma.",
+ "surprise": "Yuna's mom once lived in the very same room, and the grandma was on the subway that first day because she was waiting for Yuna.",
+ "key": [
+  "편지",
+  "사진",
+  "옛날"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "준호": "Junho (a name)",
+  "서울": "Seoul",
+  "부산": "Busan (a city)",
+  "대구": "Daegu (a city)",
+  "신촌": "Sinchon (a part of Seoul)",
+  "김수진": "Kim Sujin (a name)"
+ },
+ "forms": {
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "어느 날 부산에서 유나한테 선물이 와요.",
+   "en": "One day a present comes for Yuna from Busan.",
+   "g": [
+    "one",
+    "day",
+    "from Busan",
+    "to Yuna",
+    "present (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "부산에 있는 엄마가 보냈어요.",
+   "en": "Her mom in Busan sent it.",
+   "g": [
+    "in Busan",
+    "who is",
+    "Mom (subject)",
+    "sent"
+   ]
+  },
+  {
+   "ko": "안에는 김치, 옷, 그리고 편지가 있어요.",
+   "en": "Inside are kimchi, clothes and a letter.",
+   "g": [
+    "inside (at, topic)",
+    "kimchi",
+    "clothes",
+    "and",
+    "letter (subject)",
+    "is there"
+   ]
+  },
+  {
+   "ko": "그런데 편지가 둘이에요.",
+   "en": "But there are two letters.",
+   "g": [
+    "but",
+    "letters (subject)",
+    "are two"
+   ]
+  },
+  {
+   "ko": "하나는 유나한테, 하나는 할머니한테 쓴 편지예요.",
+   "en": "One is to Yuna, and one is to the grandma.",
+   "g": [
+    "one (topic)",
+    "to Yuna",
+    "one (topic)",
+    "to grandma",
+    "written",
+    "is a letter"
+   ]
+  },
+  {
+   "ko": "유나는 이상해요. “엄마가 왜 할머니한테 편지를 써요?”",
+   "en": "Yuna is puzzled. “Why is Mom writing to the grandma?”",
+   "g": [
+    "Yuna (topic)",
+    "finds it strange",
+    "Mom (subject)",
+    "why",
+    "to grandma",
+    "letter (object)",
+    "writes"
+   ]
+  },
+  {
+   "ko": "유나는 할머니한테 편지를 줘요.",
+   "en": "Yuna gives the grandma her letter.",
+   "g": [
+    "Yuna (topic)",
+    "to grandma",
+    "letter (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "할머니는 편지를 읽고 웃어요.",
+   "en": "The grandma reads it and smiles.",
+   "g": [
+    "grandma (topic)",
+    "letter (object)",
+    "reads and",
+    "smiles"
+   ]
+  },
+  {
+   "ko": "“학생 엄마 이름이 김수진이에요?”",
+   "en": "“Is your mom's name Kim Sujin?”",
+   "g": [
+    "student's",
+    "Mom's",
+    "name (subject)",
+    "is Kim Sujin"
+   ]
+  },
+  {
+   "ko": "“네! 어떻게 알아요?”",
+   "en": "“Yes! How do you know?”",
+   "g": [
+    "yes",
+    "how",
+    "know"
+   ]
+  },
+  {
+   "ko": "할머니는 방에서 사진을 가지고 와요.",
+   "en": "The grandma brings a photo from her room.",
+   "g": [
+    "grandma (topic)",
+    "from the room",
+    "photo (object)",
+    "having",
+    "comes"
+   ]
+  },
+  {
+   "ko": "사진 속에 여자 학생이 있어요.",
+   "en": "In the photo is a young woman, a student.",
+   "g": [
+    "photo",
+    "inside (in)",
+    "woman",
+    "student (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "그 학생은 유나 방 앞에 서 있어요.",
+   "en": "She's standing in front of Yuna's room.",
+   "g": [
+    "that",
+    "student (topic)",
+    "Yuna's",
+    "room",
+    "front (at)",
+    "standing",
+    "is"
+   ]
+  },
+  {
+   "ko": "“엄마예요!”",
+   "en": "“That's Mom!”",
+   "g": [
+    "is Mom"
+   ]
+  },
+  {
+   "ko": "“맞아요. 옛날에 학생 엄마도 이 방에 살았어요.”",
+   "en": "“That's right. Long ago, your mom lived in this room too.”",
+   "g": [
+    "right",
+    "long ago",
+    "student's",
+    "Mom too",
+    "this",
+    "room (in)",
+    "lived"
+   ]
+  },
+  {
+   "ko": "“그때도 학생 엄마는 매일 늦게 일어났어요.”",
+   "en": "“Back then, she overslept every day too.”",
+   "g": [
+    "then too",
+    "student's",
+    "Mom (topic)",
+    "every day",
+    "late",
+    "woke up"
+   ]
+  },
+  {
+   "ko": "유나는 크게 웃어요.",
+   "en": "Yuna bursts out laughing.",
+   "g": [
+    "Yuna (topic)",
+    "loudly",
+    "laughs"
+   ]
+  },
+  {
+   "ko": "그리고 엄마의 편지를 읽어요.",
+   "en": "Then she reads her own letter from Mom.",
+   "g": [
+    "and",
+    "Mom's",
+    "letter (object)",
+    "reads"
+   ]
+  },
+  {
+   "ko": "“유나야, 할머니는 엄마의 서울 엄마였어요.”",
+   "en": "“Yuna, the grandma was my mom in Seoul.”",
+   "g": [
+    "Yuna",
+    "grandma (topic)",
+    "Mom's",
+    "Seoul",
+    "was mom"
+   ]
+  },
+  {
+   "ko": "“이제 유나의 서울 엄마예요.”",
+   "en": "“Now she's yours.”",
+   "g": [
+    "now",
+    "Yuna's",
+    "Seoul",
+    "is mom"
+   ]
+  },
+  {
+   "ko": "유나는 할머니를 봐요. “할머니, 그날 지하철에서 저를 알았어요?”",
+   "en": "Yuna looks at the grandma. “That day on the subway, did you know who I was?”",
+   "g": [
+    "Yuna (topic)",
+    "grandma (object)",
+    "looks at",
+    "grandma",
+    "that day",
+    "on the subway",
+    "me (object)",
+    "knew"
+   ]
+  },
+  {
+   "ko": "할머니가 웃어요. “사진을 많이 봤어요. 엄마 얼굴하고 같아요.”",
+   "en": "The grandma smiles. “I'd seen lots of photos. You have your mom's face.”",
+   "g": [
+    "grandma (subject)",
+    "smiles",
+    "photos (object)",
+    "a lot",
+    "saw",
+    "Mom's",
+    "face and",
+    "is the same"
+   ]
+  },
+  {
+   "ko": "“그날 할머니는 지하철에서 유나를 기다렸어요.”",
+   "en": "“That day, I was waiting for you on the subway.”",
+   "g": [
+    "that day",
+    "grandma (topic)",
+    "on the subway",
+    "Yuna (object)",
+    "waited for"
+   ]
+  },
+  {
+   "ko": "그날 밤, 유나는 엄마한테 전화해요.",
+   "en": "That night, Yuna calls her mom.",
+   "g": [
+    "that day",
+    "night",
+    "Yuna (topic)",
+    "to Mom",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“엄마, 서울 엄마가 정말 좋아요.”",
+   "en": "“Mom, I really love my Seoul mom.”",
+   "g": [
+    "Mom",
+    "Seoul",
+    "mom (subject)",
+    "really",
+    "is good"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who sends the present?",
+   "a": [
+    "Yuna's mom",
+    "Junho",
+    "The grandma",
+    "A friend from school"
+   ],
+   "ok": 0,
+   "why": "부산에 있는 엄마가 보냈어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is inside?",
+   "a": [
+    "Kimchi, clothes and letters",
+    "Gimbap and a cake",
+    "Money",
+    "A phone"
+   ],
+   "ok": 0,
+   "why": "안에는 김치, 옷, 그리고 편지가 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why is Yuna puzzled?",
+   "a": [
+    "One letter is for the grandma",
+    "The letter is empty",
+    "The kimchi is old",
+    "Her mom never writes"
+   ],
+   "ok": 0,
+   "why": "하나는 유나한테, 하나는 할머니한테 쓴 편지예요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is Yuna's mom's name?",
+   "a": [
+    "Kim Sujin",
+    "Seoyeon",
+    "Jiu",
+    "Yuna"
+   ],
+   "ok": 0,
+   "why": "“학생 엄마 이름이 김수진이에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the grandma bring out?",
+   "a": [
+    "A photo",
+    "A letter",
+    "A gift",
+    "Gimbap"
+   ],
+   "ok": 0,
+   "why": "할머니는 방에서 사진을 가지고 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Who is in the photo?",
+   "a": [
+    "Yuna's mom as a student",
+    "The grandma when young",
+    "Junho",
+    "Yuna"
+   ],
+   "ok": 0,
+   "why": "“엄마예요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What did Yuna's mom do every day back then?",
+   "a": [
+    "Overslept",
+    "Made gimbap",
+    "Called Busan",
+    "Studied all night"
+   ],
+   "ok": 0,
+   "why": "“그때도 학생 엄마는 매일 늦게 일어났어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 'my mom in Seoul' mean in the letter?",
+   "a": [
+    "The grandma looked after her like a mother",
+    "The grandma is her real mother",
+    "Her mom moved to Seoul",
+    "She has two mothers"
+   ],
+   "ok": 0,
+   "why": "“유나야, 할머니는 엄마의 서울 엄마였어요.”",
+   "type": "inference"
+  },
+  {
+   "q": "Why was the grandma on the subway on Yuna's first day?",
+   "a": [
+    "She was waiting for Yuna",
+    "She was going shopping",
+    "It was a coincidence",
+    "She was going to Busan"
+   ],
+   "ok": 0,
+   "why": "“그날 할머니는 지하철에서 유나를 기다렸어요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 편지 mean?",
+   "a": [
+    "letter",
+    "photo",
+    "present",
+    "room"
+   ],
+   "ok": 0,
+   "why": "그리고 엄마의 편지를 읽어요.",
+   "type": "vocab"
+  }
+ ]
+}

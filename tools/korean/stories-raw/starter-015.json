@@ -1,0 +1,313 @@
+{
+ "id": "starter-015",
+ "order": 15,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "누구 돈이에요?",
+ "en": "Whose Money Is It?",
+ "summary": "A child finds money on the street. What should she do with it?",
+ "surprise": "The money belongs to Mom, who gives some back as a thank-you.",
+ "key": [
+  "돈",
+  "찾아요",
+  "누구"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이의": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "아이한테": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "뭐": [
+   [
+    "뭐",
+    "NP"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 길에서 돈을 찾아요.",
+   "en": "A child finds money on the street.",
+   "g": [
+    "child (subject)",
+    "on the street",
+    "money (object)",
+    "finds"
+   ]
+  },
+  {
+   "ko": "“아, 돈이에요!”",
+   "en": "“Oh, money!”",
+   "g": [
+    "oh",
+    "is money"
+   ]
+  },
+  {
+   "ko": "아이는 생각해요. “무엇을 사요?”",
+   "en": "She thinks, “What should I buy?”",
+   "g": [
+    "child (topic)",
+    "thinks",
+    "what (object)",
+    "buy"
+   ]
+  },
+  {
+   "ko": "그런데 또 생각해요.",
+   "en": "But then she thinks again.",
+   "g": [
+    "but",
+    "again",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "“이 돈은 누구 돈이에요?”",
+   "en": "“Whose money is this?”",
+   "g": [
+    "this",
+    "money (topic)",
+    "whose",
+    "is money"
+   ]
+  },
+  {
+   "ko": "“누가 지금 이 돈을 찾아요.”",
+   "en": "“Someone is looking for this money right now.”",
+   "g": [
+    "someone (subject)",
+    "now",
+    "this",
+    "money (object)",
+    "looks for"
+   ]
+  },
+  {
+   "ko": "아이는 돈을 가지고 집에 가요.",
+   "en": "She takes the money home.",
+   "g": [
+    "child (topic)",
+    "money (object)",
+    "having",
+    "home (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "집 앞에 엄마가 있어요. 엄마는 무엇을 찾아요.",
+   "en": "Mom is in front of the house, looking for something.",
+   "g": [
+    "house",
+    "front (at)",
+    "Mom (subject)",
+    "is",
+    "Mom (topic)",
+    "something (object)",
+    "looks for"
+   ]
+  },
+  {
+   "ko": "“엄마, 뭐 찾아요?”",
+   "en": "“Mom, what are you looking for?”",
+   "g": [
+    "Mom",
+    "what",
+    "look for"
+   ]
+  },
+  {
+   "ko": "“엄마 돈이 없어요. 길에서…”",
+   "en": "“My money is gone. On the street…”",
+   "g": [
+    "Mom's",
+    "money (subject)",
+    "isn't there",
+    "on the street"
+   ]
+  },
+  {
+   "ko": "아이가 엄마한테 돈을 줘요.",
+   "en": "The child gives Mom the money.",
+   "g": [
+    "child (subject)",
+    "to Mom",
+    "money (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“이거 엄마 돈이에요?”",
+   "en": "“Is this your money?”",
+   "g": [
+    "this",
+    "Mom's",
+    "is money"
+   ]
+  },
+  {
+   "ko": "“네! 엄마 돈이에요!”",
+   "en": "“Yes! It's mine!”",
+   "g": [
+    "yes",
+    "Mom's",
+    "is money"
+   ]
+  },
+  {
+   "ko": "엄마는 아이한테 돈을 좀 줘요.",
+   "en": "Mom gives her some of it.",
+   "g": [
+    "Mom (topic)",
+    "to the child",
+    "money (object)",
+    "some",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“이건 우리 아이 돈이에요!”",
+   "en": "“This part is my kid's money!”",
+   "g": [
+    "this (topic)",
+    "our",
+    "child's",
+    "is money"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child find?",
+   "a": [
+    "Money",
+    "A phone",
+    "A friend",
+    "Mom"
+   ],
+   "ok": 0,
+   "why": "아이가 길에서 돈을 찾아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does she think about first?",
+   "a": [
+    "What to buy",
+    "Whose it is",
+    "Where to go",
+    "Her friend"
+   ],
+   "ok": 0,
+   "why": "아이는 생각해요. “무엇을 사요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Whose money is it?",
+   "a": [
+    "Mom's",
+    "Dad's",
+    "A friend's",
+    "Nobody's"
+   ],
+   "ok": 0,
+   "why": "“네! 엄마 돈이에요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Mom give her some money?",
+   "a": [
+    "To thank her for being honest",
+    "Because she asked",
+    "For school",
+    "Because it is her birthday"
+   ],
+   "ok": 0,
+   "why": "“이건 우리 아이 돈이에요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 찾아요 mean here?",
+   "a": [
+    "find, look for",
+    "buy",
+    "give",
+    "think"
+   ],
+   "ok": 0,
+   "why": "아이가 길에서 돈을 찾아요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 누구 mean?",
+   "a": [
+    "who, whose",
+    "what",
+    "where",
+    "why"
+   ],
+   "ok": 0,
+   "why": "“이 돈은 누구 돈이에요?”",
+   "type": "vocab"
+  }
+ ]
+}
