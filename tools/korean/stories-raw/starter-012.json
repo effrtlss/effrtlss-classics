@@ -1,0 +1,295 @@
+{
+ "id": "starter-012",
+ "order": 12,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "물 좀 주세요",
+ "en": "Some Water, Please",
+ "summary": "It's bedtime, and a child keeps calling Dad back into the room.",
+ "surprise": "She never wanted water. She wanted Dad to stay.",
+ "key": [
+  "물",
+  "불러요",
+  "필요해요"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이하고": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "밤이에요.",
+   "en": "It's night.",
+   "g": [
+    "is night"
+   ]
+  },
+  {
+   "ko": "아이가 아빠를 불러요.",
+   "en": "A child calls for Dad.",
+   "g": [
+    "child (subject)",
+    "Dad (object)",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“아빠, 물 좀 주세요.”",
+   "en": "“Dad, can I have some water?”",
+   "g": [
+    "Dad",
+    "water",
+    "a little",
+    "please give"
+   ]
+  },
+  {
+   "ko": "아빠가 물을 줘요.",
+   "en": "Dad brings her water.",
+   "g": [
+    "Dad (subject)",
+    "water (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "그리고 나가요.",
+   "en": "Then he leaves.",
+   "g": [
+    "and",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "아이가 또 불러요. “아빠!”",
+   "en": "She calls again. “Dad!”",
+   "g": [
+    "child (subject)",
+    "again",
+    "calls",
+    "Dad"
+   ]
+  },
+  {
+   "ko": "“왜? 또 물?”",
+   "en": "“What? More water?”",
+   "g": [
+    "why",
+    "again",
+    "water"
+   ]
+  },
+  {
+   "ko": "“물 아니에요. 엄마는 어디 있어요?”",
+   "en": "“Not water. Where's Mom?”",
+   "g": [
+    "water",
+    "isn't",
+    "Mom (topic)",
+    "where",
+    "is"
+   ]
+  },
+  {
+   "ko": "“엄마는 지금 밖에 있어요.”",
+   "en": "“Mom is out right now.”",
+   "g": [
+    "Mom (topic)",
+    "now",
+    "outside (at)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아빠가 다시 나가요.",
+   "en": "Dad leaves again.",
+   "g": [
+    "Dad (subject)",
+    "again",
+    "goes out"
+   ]
+  },
+  {
+   "ko": "아이가 또 불러요. “아빠!”",
+   "en": "She calls again. “Dad!”",
+   "g": [
+    "child (subject)",
+    "again",
+    "calls",
+    "Dad"
+   ]
+  },
+  {
+   "ko": "아빠가 다시 들어가요. “이제 뭐예요?”",
+   "en": "Dad goes back in. “What is it now?”",
+   "g": [
+    "Dad (subject)",
+    "again",
+    "goes in",
+    "now",
+    "is what"
+   ]
+  },
+  {
+   "ko": "아이가 아빠 손을 잡아요.",
+   "en": "She takes Dad's hand.",
+   "g": [
+    "child (subject)",
+    "Dad's",
+    "hand (object)",
+    "holds"
+   ]
+  },
+  {
+   "ko": "“물 아니에요. 아빠가 필요해요.”",
+   "en": "“Not water. I need you, Dad.”",
+   "g": [
+    "water",
+    "isn't",
+    "Dad (subject)",
+    "is needed"
+   ]
+  },
+  {
+   "ko": "아빠는 아이하고 같이 앉아요.",
+   "en": "Dad sits down with her.",
+   "g": [
+    "Dad (topic)",
+    "child and",
+    "together",
+    "sits"
+   ]
+  },
+  {
+   "ko": "이제 아이는 아빠를 안 불러요.",
+   "en": "Now she doesn't call for Dad any more.",
+   "g": [
+    "now",
+    "child (topic)",
+    "Dad (object)",
+    "not",
+    "calls"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What time is it?",
+   "a": [
+    "Night",
+    "Morning",
+    "Noon",
+    "After school"
+   ],
+   "ok": 0,
+   "why": "밤이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the child ask for first?",
+   "a": [
+    "Water",
+    "Mom",
+    "A story",
+    "Her phone"
+   ],
+   "ok": 0,
+   "why": "“아빠, 물 좀 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where is Mom?",
+   "a": [
+    "Out",
+    "In the next room",
+    "Asleep",
+    "At school"
+   ],
+   "ok": 0,
+   "why": "“엄마는 지금 밖에 있어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the child really want?",
+   "a": [
+    "Dad to stay with her",
+    "More water",
+    "Mom's phone",
+    "To go outside"
+   ],
+   "ok": 0,
+   "why": "“물 아니에요. 아빠가 필요해요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 필요해요 mean?",
+   "a": [
+    "is needed",
+    "is outside",
+    "goes in",
+    "holds"
+   ],
+   "ok": 0,
+   "why": "“아빠가 필요해요.”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 잡아요 mean?",
+   "a": [
+    "hold, take",
+    "call",
+    "give",
+    "sit"
+   ],
+   "ok": 0,
+   "why": "아이가 아빠 손을 잡아요.",
+   "type": "vocab"
+  }
+ ]
+}

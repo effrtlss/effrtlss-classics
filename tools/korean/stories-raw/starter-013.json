@@ -1,0 +1,285 @@
+{
+ "id": "starter-013",
+ "order": 13,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "이야기 좀 해 주세요",
+ "en": "Tell Me a Story",
+ "summary": "A child asks Dad for a story. Dad's story sounds very familiar.",
+ "surprise": "Dad's story never ends, so the child tells one about a dad who is bad at stories.",
+ "key": [
+  "이야기",
+  "시작해요",
+  "계속"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "제가": [
+   [
+    "저",
+    "NP"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "그": [
+   [
+    "그",
+    "MM"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 말해요. “아빠, 이야기 좀 해 주세요.”",
+   "en": "A child says, “Dad, tell me a story.”",
+   "g": [
+    "child (subject)",
+    "says",
+    "Dad",
+    "story",
+    "a little",
+    "telling",
+    "please do"
+   ]
+  },
+  {
+   "ko": "아빠가 생각해요.",
+   "en": "Dad thinks.",
+   "g": [
+    "Dad (subject)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "“좋아요. 한 아이가 있어요.”",
+   "en": "“Okay. There's a child.”",
+   "g": [
+    "okay",
+    "one",
+    "child (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“이 아이가 아빠한테 말해요.”",
+   "en": "“The child says to her dad,”",
+   "g": [
+    "this",
+    "child (subject)",
+    "to Dad",
+    "says"
+   ]
+  },
+  {
+   "ko": "“‘아빠, 이야기 좀 해 주세요.’”",
+   "en": "“‘Dad, tell me a story.’”",
+   "g": [
+    "Dad",
+    "story",
+    "a little",
+    "telling",
+    "please do"
+   ]
+  },
+  {
+   "ko": "“그래서 아빠가 이야기를 시작해요.”",
+   "en": "“So the dad starts a story.”",
+   "g": [
+    "so",
+    "Dad (subject)",
+    "story (object)",
+    "starts"
+   ]
+  },
+  {
+   "ko": "“‘한 아이가 있어요…’”",
+   "en": "“‘There's a child…’”",
+   "g": [
+    "one",
+    "child (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아이가 말해요. “또 이 이야기예요?”",
+   "en": "The child says, “That story again?”",
+   "g": [
+    "child (subject)",
+    "says",
+    "again",
+    "that",
+    "is a story"
+   ]
+  },
+  {
+   "ko": "“네. 이 이야기는 계속 가요.”",
+   "en": "“Yes. This story goes on and on.”",
+   "g": [
+    "yes",
+    "this",
+    "story (topic)",
+    "keeps",
+    "goes"
+   ]
+  },
+  {
+   "ko": "아이는 생각해요.",
+   "en": "The child thinks.",
+   "g": [
+    "child (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "“그럼 제가 이야기를 해요.”",
+   "en": "“Then I'll tell a story.”",
+   "g": [
+    "then",
+    "I (subject)",
+    "story (object)",
+    "tell"
+   ]
+  },
+  {
+   "ko": "“한 아빠가 있어요.”",
+   "en": "“There's a dad.”",
+   "g": [
+    "one",
+    "Dad (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "“이 아빠는 이야기를 정말 못 해요!”",
+   "en": "“And that dad is really bad at stories!”",
+   "g": [
+    "this",
+    "Dad (topic)",
+    "story (object)",
+    "really",
+    "can't",
+    "do"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child want?",
+   "a": [
+    "A story",
+    "Water",
+    "Money",
+    "To go outside"
+   ],
+   "ok": 0,
+   "why": "“아빠, 이야기 좀 해 주세요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What is Dad's story about?",
+   "a": [
+    "A child who asks her dad for a story",
+    "A big dog",
+    "A school",
+    "A phone call"
+   ],
+   "ok": 0,
+   "why": "“이 아이가 아빠한테 말해요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What is odd about Dad's story?",
+   "a": [
+    "It keeps starting over",
+    "It is very scary",
+    "It has no people",
+    "It is very short and sad"
+   ],
+   "ok": 0,
+   "why": "“네. 이 이야기는 계속 가요.”",
+   "type": "inference"
+  },
+  {
+   "q": "Who is the child's story about?",
+   "a": [
+    "A dad who is bad at stories",
+    "A child who sleeps",
+    "Mom",
+    "A friend from school"
+   ],
+   "ok": 0,
+   "why": "“이 아빠는 이야기를 정말 못 해요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 이야기 mean?",
+   "a": [
+    "story",
+    "child",
+    "dad",
+    "night"
+   ],
+   "ok": 0,
+   "why": "“아빠, 이야기 좀 해 주세요.”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 시작해요 mean?",
+   "a": [
+    "start",
+    "stop",
+    "think",
+    "say"
+   ],
+   "ok": 0,
+   "why": "“그래서 아빠가 이야기를 시작해요.”",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "id": "topik1-015",
+ "order": 15,
+ "level": "TOPIK 1",
+ "track": "Minsu's shop",
+ "minutes": 5,
+ "title": "바나나 우유",
+ "en": "Chapter 5: Banana Milk",
+ "summary": "A customer who speaks only English comes into the shop. Minsu speaks almost no English. How will they understand each other?",
+ "surprise": "A week later, the customer comes back speaking Korean, and Minsu starts studying English.",
+ "key": [
+  "영어",
+  "한국어",
+  "그림"
+ ],
+ "names": {
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "다니엘": "Daniel (a name)",
+  "미국": "America"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "그려": [
+   [
+    "그리",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "어느 날 키가 큰 외국 손님이 가게에 들어와요.",
+   "en": "One day a tall customer from abroad walks into the shop.",
+   "g": [
+    "one",
+    "day",
+    "height (subject)",
+    "tall",
+    "foreign",
+    "customer (subject)",
+    "into the shop",
+    "comes in"
+   ]
+  },
+  {
+   "ko": "손님은 민수한테 영어로 말해요.",
+   "en": "He speaks to Minsu in English.",
+   "g": [
+    "customer (topic)",
+    "to Minsu",
+    "in English",
+    "speaks"
+   ]
+  },
+  {
+   "ko": "민수는 영어를 잘 못해요.",
+   "en": "Minsu doesn't speak much English.",
+   "g": [
+    "Minsu (topic)",
+    "English (object)",
+    "well",
+    "can't do"
+   ]
+  },
+  {
+   "ko": "“죄송해요. 영어를 잘 몰라요.”",
+   "en": "“Sorry. I don't really know English.”",
+   "g": [
+    "sorry",
+    "English (object)",
+    "well",
+    "don't know"
+   ]
+  },
+  {
+   "ko": "손님도 한국어를 조금만 알아요.",
+   "en": "The customer only knows a little Korean.",
+   "g": [
+    "customer too",
+    "Korean (object)",
+    "only a little",
+    "knows"
+   ]
+  },
+  {
+   "ko": "손님은 가게 안을 계속 봐요.",
+   "en": "He keeps looking around the shop.",
+   "g": [
+    "customer (topic)",
+    "shop",
+    "inside (object)",
+    "keeps",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "그런데 찾는 것이 없어요.",
+   "en": "But he can't find what he's looking for.",
+   "g": [
+    "but",
+    "looking for",
+    "thing (subject)",
+    "isn't there"
+   ]
+  },
+  {
+   "ko": "그때 서연 씨가 종이를 줘요.",
+   "en": "Then Seoyeon hands him some paper.",
+   "g": [
+    "then",
+    "Seoyeon",
+    "Ms. (subject)",
+    "paper (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“그림을 그려 주세요.”",
+   "en": "“Please draw it.”",
+   "g": [
+    "picture (object)",
+    "drawing",
+    "please do"
+   ]
+  },
+  {
+   "ko": "손님이 그림을 그려요.",
+   "en": "The customer draws a picture.",
+   "g": [
+    "customer (subject)",
+    "picture (object)",
+    "draws"
+   ]
+  },
+  {
+   "ko": "바나나 하나, 그리고 우유 하나.",
+   "en": "One banana, and one milk.",
+   "g": [
+    "banana",
+    "one",
+    "and",
+    "milk",
+    "one"
+   ]
+  },
+  {
+   "ko": "민수하고 서연 씨가 같이 말해요. “아, 바나나 우유!”",
+   "en": "Minsu and Seoyeon say together, “Oh, banana milk!”",
+   "g": [
+    "Minsu and",
+    "Seoyeon",
+    "Ms. (subject)",
+    "together",
+    "say",
+    "oh",
+    "banana",
+    "milk"
+   ]
+  },
+  {
+   "ko": "손님이 크게 웃어요. “네! 바나나 우유!”",
+   "en": "The customer laughs. “Yes! Banana milk!”",
+   "g": [
+    "customer (subject)",
+    "loudly",
+    "laughs",
+    "yes",
+    "banana",
+    "milk"
+   ]
+  },
+  {
+   "ko": "손님은 바나나 우유를 많이 사요.",
+   "en": "He buys a lot of banana milk.",
+   "g": [
+    "customer (topic)",
+    "banana",
+    "milk (object)",
+    "a lot",
+    "buys"
+   ]
+  },
+  {
+   "ko": "일주일 뒤, 그 손님이 또 와요.",
+   "en": "A week later, the same customer comes back.",
+   "g": [
+    "one week",
+    "later",
+    "that",
+    "customer (subject)",
+    "again",
+    "comes"
+   ]
+  },
+  {
+   "ko": "그런데 이번에는 한국어로 말해요.",
+   "en": "But this time he speaks Korean.",
+   "g": [
+    "but",
+    "this time (topic)",
+    "in Korean",
+    "speaks"
+   ]
+  },
+  {
+   "ko": "“안녕하세요, 민수 씨! 바나나 우유 하나 주세요.”",
+   "en": "“Hello, Minsu! One banana milk, please.”",
+   "g": [
+    "hello",
+    "Minsu",
+    "Mr.",
+    "banana",
+    "milk",
+    "one",
+    "please give"
+   ]
+  },
+  {
+   "ko": "민수는 놀라요. “한국어를 정말 잘해요!”",
+   "en": "Minsu is amazed. “Your Korean is really good!”",
+   "g": [
+    "Minsu (topic)",
+    "is surprised",
+    "Korean (object)",
+    "really",
+    "speak well"
+   ]
+  },
+  {
+   "ko": "“요즘 매일 한국어를 공부해요.”",
+   "en": "“I study Korean every day now.”",
+   "g": [
+    "these days",
+    "every day",
+    "Korean (object)",
+    "study"
+   ]
+  },
+  {
+   "ko": "“제 이름은 다니엘이에요. 미국에서 왔어요.”",
+   "en": "“My name is Daniel. I'm from America.”",
+   "g": [
+    "my",
+    "name (topic)",
+    "is Daniel",
+    "from America",
+    "came"
+   ]
+  },
+  {
+   "ko": "그날 밤, 민수는 영어 책을 사요.",
+   "en": "That night, Minsu buys an English book.",
+   "g": [
+    "that day",
+    "night",
+    "Minsu (topic)",
+    "English",
+    "book (object)",
+    "buys"
+   ]
+  },
+  {
+   "ko": "다음에는 민수가 영어로 말해요!",
+   "en": "Next time, Minsu will speak English!",
+   "g": [
+    "next time (topic)",
+    "Minsu (subject)",
+    "in English",
+    "speaks"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What language does the customer speak first?",
+   "a": [
+    "English",
+    "Korean",
+    "Chinese",
+    "Japanese"
+   ],
+   "ok": 0,
+   "why": "손님은 민수한테 영어로 말해요.",
+   "type": "detail"
+  },
+  {
+   "q": "How much English does Minsu know?",
+   "a": [
+    "Not much",
+    "A lot",
+    "He is fluent",
+    "He teaches it"
+   ],
+   "ok": 0,
+   "why": "민수는 영어를 잘 못해요.",
+   "type": "detail"
+  },
+  {
+   "q": "How much Korean does the customer know?",
+   "a": [
+    "Only a little",
+    "None",
+    "A lot",
+    "He is fluent"
+   ],
+   "ok": 0,
+   "why": "손님도 한국어를 조금만 알아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Seoyeon give him?",
+   "a": [
+    "Paper to draw on",
+    "A phone",
+    "An umbrella",
+    "Banana milk"
+   ],
+   "ok": 0,
+   "why": "그때 서연 씨가 종이를 줘요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does he draw?",
+   "a": [
+    "A banana and a milk",
+    "A cat and a dog",
+    "A house",
+    "A bus"
+   ],
+   "ok": 0,
+   "why": "바나나 하나, 그리고 우유 하나.",
+   "type": "detail"
+  },
+  {
+   "q": "What does he want to buy?",
+   "a": [
+    "Banana milk",
+    "Bananas",
+    "Plain milk",
+    "Bread"
+   ],
+   "ok": 0,
+   "why": "“아, 바나나 우유!”",
+   "type": "detail"
+  },
+  {
+   "q": "When does he come back?",
+   "a": [
+    "A week later",
+    "The next day",
+    "A month later",
+    "That night"
+   ],
+   "ok": 0,
+   "why": "일주일 뒤, 그 손님이 또 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why can he speak Korean now?",
+   "a": [
+    "He has been studying every day",
+    "Minsu taught him",
+    "He always could",
+    "Seoyeon translated"
+   ],
+   "ok": 0,
+   "why": "“요즘 매일 한국어를 공부해요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does Minsu buy that night?",
+   "a": [
+    "An English book",
+    "Banana milk",
+    "A plane ticket",
+    "A phone"
+   ],
+   "ok": 0,
+   "why": "그날 밤, 민수는 영어 책을 사요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 그림 mean?",
+   "a": [
+    "picture, drawing",
+    "paper",
+    "book",
+    "customer"
+   ],
+   "ok": 0,
+   "why": "“그림을 그려 주세요.”",
+   "type": "vocab"
+  }
+ ]
+}

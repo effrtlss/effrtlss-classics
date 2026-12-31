@@ -1,0 +1,491 @@
+{
+ "id": "topik1-014",
+ "order": 14,
+ "level": "TOPIK 1",
+ "track": "Jiu's cat, Bap",
+ "minutes": 5,
+ "title": "김치가 와요",
+ "en": "Chapter 5: Kimchi Comes Home",
+ "summary": "The grandma asks Jiu to take Kimchi. Mom says no dogs. Then Kimchi comes to visit.",
+ "surprise": "Kimchi keeps finding the things Mom loses, and Mom decides Kimchi should stay.",
+ "key": [
+  "안경",
+  "찾아요",
+  "살아요"
+ ],
+ "names": {
+  "지우": "Jiu (a name)",
+  "민수": "Minsu (a name)",
+  "반찬": "Banchan (a dog's name; the word means side dish)",
+  "김치": "Kimchi (a puppy's name; the word is the pickled cabbage dish)"
+ },
+ "exceptions": [
+  "반찬",
+  "김치"
+ ],
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "잠깐만요": [
+   [
+    "잠깐",
+    "NNG"
+   ],
+   [
+    "만",
+    "JX"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "할머니한테서 전화가 와요.",
+   "en": "The grandma calls.",
+   "g": [
+    "from grandma",
+    "call (subject)",
+    "comes"
+   ]
+  },
+  {
+   "ko": "“지우 씨, 김치하고 같이 살고 싶어요?”",
+   "en": "“Jiu, would you like Kimchi to live with you?”",
+   "g": [
+    "Jiu",
+    "Ms.",
+    "Kimchi and",
+    "together",
+    "live",
+    "want to"
+   ]
+  },
+  {
+   "ko": "“우리 집은 작아요. 개 넷은 너무 많아요.”",
+   "en": "“My house is small. Four dogs is too many.”",
+   "g": [
+    "our",
+    "house (topic)",
+    "is small",
+    "dogs",
+    "four (topic)",
+    "too",
+    "are many"
+   ]
+  },
+  {
+   "ko": "지우는 바로 “네!” 해요.",
+   "en": "Jiu says yes right away.",
+   "g": [
+    "Jiu (topic)",
+    "right away",
+    "yes",
+    "says"
+   ]
+  },
+  {
+   "ko": "그런데 엄마가 말해요. “개는 안 돼요.”",
+   "en": "But Mom says, “No dogs.”",
+   "g": [
+    "but",
+    "Mom (subject)",
+    "says",
+    "dogs (topic)",
+    "not",
+    "allowed"
+   ]
+  },
+  {
+   "ko": "“집이 너무 작아요. 그리고 밥도 있어요.”",
+   "en": "“The house is too small. And we have Bap.”",
+   "g": [
+    "house (subject)",
+    "too",
+    "is small",
+    "and",
+    "Bap too",
+    "is there"
+   ]
+  },
+  {
+   "ko": "지우는 슬퍼요.",
+   "en": "Jiu is sad.",
+   "g": [
+    "Jiu (topic)",
+    "is sad"
+   ]
+  },
+  {
+   "ko": "토요일에 김치가 지우 집에 놀러 와요.",
+   "en": "On Saturday, Kimchi comes to Jiu's house to play.",
+   "g": [
+    "Saturday (on)",
+    "Kimchi (subject)",
+    "Jiu's",
+    "to the house",
+    "to play",
+    "comes"
+   ]
+  },
+  {
+   "ko": "할머니도 같이 와요.",
+   "en": "The grandma comes too.",
+   "g": [
+    "grandma too",
+    "together",
+    "comes"
+   ]
+  },
+  {
+   "ko": "그날 아침, 엄마는 안경을 찾아요.",
+   "en": "That morning, Mom is looking for her glasses.",
+   "g": [
+    "that day",
+    "morning",
+    "Mom (topic)",
+    "glasses (object)",
+    "looks for"
+   ]
+  },
+  {
+   "ko": "“내 안경이 어디 있어요?”",
+   "en": "“Where are my glasses?”",
+   "g": [
+    "my",
+    "glasses (subject)",
+    "where",
+    "are"
+   ]
+  },
+  {
+   "ko": "엄마는 방에서도 찾고, 부엌에서도 찾아요.",
+   "en": "She looks in the bedroom and in the kitchen.",
+   "g": [
+    "Mom (topic)",
+    "room (in) too",
+    "looks and",
+    "kitchen (in) too",
+    "looks"
+   ]
+  },
+  {
+   "ko": "하지만 안경은 없어요.",
+   "en": "But the glasses aren't there.",
+   "g": [
+    "but",
+    "glasses (topic)",
+    "aren't there"
+   ]
+  },
+  {
+   "ko": "그때 김치가 침대 밑으로 들어가요.",
+   "en": "Just then, Kimchi crawls under the bed.",
+   "g": [
+    "then",
+    "Kimchi (subject)",
+    "bed",
+    "under (to)",
+    "goes in"
+   ]
+  },
+  {
+   "ko": "그리고 무엇을 가지고 나와요.",
+   "en": "And comes out holding something.",
+   "g": [
+    "and",
+    "something (object)",
+    "holding",
+    "comes out"
+   ]
+  },
+  {
+   "ko": "엄마의 안경이에요!",
+   "en": "It's Mom's glasses!",
+   "g": [
+    "Mom's",
+    "are glasses"
+   ]
+  },
+  {
+   "ko": "엄마는 놀라요. “김치, 고마워요!”",
+   "en": "Mom is amazed. “Thank you, Kimchi!”",
+   "g": [
+    "Mom (topic)",
+    "is surprised",
+    "Kimchi",
+    "thank you"
+   ]
+  },
+  {
+   "ko": "오후에 엄마는 또 전화를 찾아요.",
+   "en": "In the afternoon, Mom is looking for her phone.",
+   "g": [
+    "afternoon (in)",
+    "Mom (topic)",
+    "again",
+    "phone (object)",
+    "looks for"
+   ]
+  },
+  {
+   "ko": "이번에는 김치가 가방 안에서 전화를 찾아요.",
+   "en": "This time Kimchi finds it inside her bag.",
+   "g": [
+    "this time (topic)",
+    "Kimchi (subject)",
+    "bag",
+    "inside (in)",
+    "phone (object)",
+    "finds"
+   ]
+  },
+  {
+   "ko": "저녁에 할머니가 김치하고 집에 가요.",
+   "en": "In the evening, the grandma heads home with Kimchi.",
+   "g": [
+    "evening (in)",
+    "grandma (subject)",
+    "Kimchi and",
+    "home (to)",
+    "goes"
+   ]
+  },
+  {
+   "ko": "그런데 엄마가 말해요. “잠깐만요!”",
+   "en": "But Mom says, “Wait!”",
+   "g": [
+    "but",
+    "Mom (subject)",
+    "says",
+    "just a moment"
+   ]
+  },
+  {
+   "ko": "“김치는… 우리 집에서 살아요.”",
+   "en": "“Kimchi… is living with us.”",
+   "g": [
+    "Kimchi (topic)",
+    "our",
+    "house (at)",
+    "lives"
+   ]
+  },
+  {
+   "ko": "지우는 크게 웃어요.",
+   "en": "Jiu laughs out loud.",
+   "g": [
+    "Jiu (topic)",
+    "loudly",
+    "laughs"
+   ]
+  },
+  {
+   "ko": "밥은 조금 걱정해요. 이제 집에 개가 있어요!",
+   "en": "Bap is a little worried. Now there's a dog in the house!",
+   "g": [
+    "Bap (topic)",
+    "a little",
+    "worries",
+    "now",
+    "at home",
+    "dog (subject)",
+    "is"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who calls Jiu?",
+   "a": [
+    "The grandma",
+    "Minsu",
+    "Mom",
+    "Her teacher"
+   ],
+   "ok": 0,
+   "why": "할머니한테서 전화가 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why can't the grandma keep Kimchi?",
+   "a": [
+    "Her house is small and four dogs is too many",
+    "She is moving away",
+    "Kimchi is sick",
+    "She doesn't like Kimchi"
+   ],
+   "ok": 0,
+   "why": "“우리 집은 작아요. 개 넷은 너무 많아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Mom say first?",
+   "a": [
+    "No dogs",
+    "Yes, right away",
+    "Ask Dad",
+    "Only on Saturdays"
+   ],
+   "ok": 0,
+   "why": "“개는 안 돼요.”",
+   "type": "detail"
+  },
+  {
+   "q": "When does Kimchi come to visit?",
+   "a": [
+    "Saturday",
+    "Friday",
+    "Sunday",
+    "Monday"
+   ],
+   "ok": 0,
+   "why": "토요일에 김치가 지우 집에 놀러 와요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is Mom looking for in the morning?",
+   "a": [
+    "Her glasses",
+    "Her phone",
+    "Bap",
+    "Her bag"
+   ],
+   "ok": 0,
+   "why": "그날 아침, 엄마는 안경을 찾아요.",
+   "type": "detail"
+  },
+  {
+   "q": "Where does Kimchi find the glasses?",
+   "a": [
+    "Under the bed",
+    "In the kitchen",
+    "In the bag",
+    "In the park"
+   ],
+   "ok": 0,
+   "why": "그때 김치가 침대 밑으로 들어가요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Kimchi find in the afternoon?",
+   "a": [
+    "Mom's phone",
+    "Mom's glasses",
+    "Bap",
+    "Money"
+   ],
+   "ok": 0,
+   "why": "이번에는 김치가 가방 안에서 전화를 찾아요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Mom change her mind?",
+   "a": [
+    "Kimchi keeps finding the things she loses",
+    "Jiu cries",
+    "The grandma pays her",
+    "Bap likes Kimchi"
+   ],
+   "ok": 0,
+   "why": "“김치는… 우리 집에서 살아요.”",
+   "type": "inference"
+  },
+  {
+   "q": "How does Bap feel at the end?",
+   "a": [
+    "A little worried",
+    "Very happy",
+    "Angry",
+    "Sleepy"
+   ],
+   "ok": 0,
+   "why": "밥은 조금 걱정해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 안경 mean?",
+   "a": [
+    "glasses",
+    "phone",
+    "bed",
+    "bag"
+   ],
+   "ok": 0,
+   "why": "“내 안경이 어디 있어요?”",
+   "type": "vocab"
+  }
+ ]
+}
