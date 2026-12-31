@@ -1,0 +1,540 @@
+{
+ "id": "topik2-007",
+ "order": 7,
+ "level": "TOPIK 2",
+ "track": "History with Daniel",
+ "minutes": 6,
+ "title": "이모, 하나 더 주세요",
+ "en": "Chapter 3: One More, Imo!",
+ "summary": "For their third lesson, Yuna takes Daniel to Gwangjang Market, one of Seoul's oldest. Daniel wants to order all by himself.",
+ "surprise": "Daniel learns that Koreans often call the women who run food stalls 이모 (aunt), and the word earns him an extra plate.",
+ "key": [
+  "시장",
+  "이모",
+  "주문했어요"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "다니엘": "Daniel (a name)",
+  "광장시장": "Gwangjang Market, a market in central Seoul that opened in 1905",
+  "한국": "Korea",
+  "미국": "America",
+  "서울": "Seoul"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "거": [
+   [
+    "거",
+    "NNB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "세 번째 수업은 광장시장에서 했어요.",
+   "en": "Their third lesson was at Gwangjang Market.",
+   "g": [
+    "three",
+    "-th",
+    "lesson (topic)",
+    "at Gwangjang Market",
+    "did"
+   ]
+  },
+  {
+   "ko": "“이 시장은 백 년이 넘었어요. 서울에서 아주 오래된 시장이에요.”",
+   "en": "“This market is over a hundred years old. It's one of the oldest in Seoul.”",
+   "g": [
+    "this",
+    "market (topic)",
+    "hundred",
+    "years (subject)",
+    "is over",
+    "in Seoul",
+    "very",
+    "old",
+    "is a market"
+   ]
+  },
+  {
+   "ko": "시장 안에는 맛있는 냄새가 가득했어요.",
+   "en": "The market was full of delicious smells.",
+   "g": [
+    "market",
+    "inside (at, topic)",
+    "delicious",
+    "smell (subject)",
+    "was full"
+   ]
+  },
+  {
+   "ko": "사람들은 작은 의자에 앉아서 음식을 먹고 있었어요.",
+   "en": "People sat on little stools, eating.",
+   "g": [
+    "people (topic)",
+    "small",
+    "chair (on)",
+    "sat and",
+    "food (object)",
+    "eating",
+    "were"
+   ]
+  },
+  {
+   "ko": "다니엘이 말했어요. “오늘은 제가 혼자 주문할게요!”",
+   "en": "Daniel said, “Today I'll order all by myself!”",
+   "g": [
+    "Daniel (subject)",
+    "said",
+    "today (topic)",
+    "I (subject)",
+    "alone",
+    "will order"
+   ]
+  },
+  {
+   "ko": "두 사람은 한 가게 앞에 앉았어요.",
+   "en": "They sat down at one of the stalls.",
+   "g": [
+    "two",
+    "people (topic)",
+    "one",
+    "shop",
+    "front (at)",
+    "sat"
+   ]
+  },
+  {
+   "ko": "가게에는 나이가 많은 아주머니가 있었어요.",
+   "en": "An older woman was running it.",
+   "g": [
+    "shop (at, topic)",
+    "age (subject)",
+    "a lot",
+    "woman (subject)",
+    "was"
+   ]
+  },
+  {
+   "ko": "다니엘은 아주 크게 말했어요. “아주머니! 김밥 하나 주세요!”",
+   "en": "Daniel said, very loudly, “Ma'am! One gimbap, please!”",
+   "g": [
+    "Daniel (topic)",
+    "very",
+    "loudly",
+    "said",
+    "ma'am",
+    "gimbap",
+    "one",
+    "please give"
+   ]
+  },
+  {
+   "ko": "아주머니는 김밥을 줬어요. 그런데 조금 조용했어요.",
+   "en": "She brought the gimbap, but she was a little quiet.",
+   "g": [
+    "woman (topic)",
+    "gimbap (object)",
+    "gave",
+    "but",
+    "a little",
+    "was quiet"
+   ]
+  },
+  {
+   "ko": "옆에 앉은 할아버지가 웃으면서 말했어요.",
+   "en": "An old man sitting next to them laughed.",
+   "g": [
+    "beside (at)",
+    "sitting",
+    "grandpa (subject)",
+    "smiling",
+    "said"
+   ]
+  },
+  {
+   "ko": "“여기에서는 ‘이모’라고 불러요. 그게 더 따뜻해요.”",
+   "en": "“Here, you call her ‘imo’. It's warmer.”",
+   "g": [
+    "here (at, topic)",
+    "imo",
+    "call her",
+    "that (subject)",
+    "more",
+    "is warm"
+   ]
+  },
+  {
+   "ko": "다니엘은 놀랐어요. “이모는 엄마의 여자 형제 아니에요?”",
+   "en": "Daniel was puzzled. “Isn't imo your mom's sister?”",
+   "g": [
+    "Daniel (topic)",
+    "was surprised",
+    "imo (topic)",
+    "Mom's",
+    "woman",
+    "sibling",
+    "isn't it"
+   ]
+  },
+  {
+   "ko": "유나가 설명했어요. “맞아요. 그런데 한국 사람들은 식당 아주머니도 이모라고 불러요.”",
+   "en": "Yuna explained. “Right. But Koreans call the women at restaurants imo too.”",
+   "g": [
+    "Yuna (subject)",
+    "explained",
+    "right",
+    "but",
+    "Korea",
+    "people (topic)",
+    "restaurant",
+    "women too",
+    "imo",
+    "call"
+   ]
+  },
+  {
+   "ko": "“가족처럼 생각하니까요.”",
+   "en": "“It's because they think of them like family.”",
+   "g": [
+    "family like",
+    "because they think"
+   ]
+  },
+  {
+   "ko": "다니엘은 김밥을 다 먹고 다시 손을 들었어요.",
+   "en": "Daniel finished the gimbap and raised his hand again.",
+   "g": [
+    "Daniel (topic)",
+    "gimbap (object)",
+    "all",
+    "ate and",
+    "again",
+    "hand (object)",
+    "raised"
+   ]
+  },
+  {
+   "ko": "“이모! 김밥 정말 맛있어요. 하나 더 주세요!”",
+   "en": "“Imo! The gimbap is delicious. One more, please!”",
+   "g": [
+    "imo",
+    "gimbap",
+    "really",
+    "is delicious",
+    "one",
+    "more",
+    "please give"
+   ]
+  },
+  {
+   "ko": "이번에는 아주머니가 크게 웃었어요.",
+   "en": "This time, she broke into a big smile.",
+   "g": [
+    "this time (topic)",
+    "woman (subject)",
+    "loudly",
+    "laughed"
+   ]
+  },
+  {
+   "ko": "“한국말을 정말 잘하네!”",
+   "en": "“Your Korean is really good!”",
+   "g": [
+    "Korean (object)",
+    "really",
+    "speak well"
+   ]
+  },
+  {
+   "ko": "그리고 김밥 두 접시를 가지고 왔어요.",
+   "en": "And she came back with two plates of gimbap.",
+   "g": [
+    "and",
+    "gimbap",
+    "two",
+    "plates (object)",
+    "having",
+    "came"
+   ]
+  },
+  {
+   "ko": "“하나는 주문한 거, 하나는 이모 선물!”",
+   "en": "“One you ordered, and one's a present from Imo!”",
+   "g": [
+    "one (topic)",
+    "ordered",
+    "thing",
+    "one (topic)",
+    "imo's",
+    "present"
+   ]
+  },
+  {
+   "ko": "다니엘은 유나를 보고 작게 말했어요.",
+   "en": "Daniel looked at Yuna and said quietly,",
+   "g": [
+    "Daniel (topic)",
+    "Yuna (object)",
+    "looked at and",
+    "quietly",
+    "said"
+   ]
+  },
+  {
+   "ko": "“한국어에서 제일 비싼 말은 ‘이모’예요.”",
+   "en": "“The most valuable word in Korean is ‘imo’.”",
+   "g": [
+    "Korean (in)",
+    "most",
+    "expensive",
+    "word (topic)",
+    "is imo"
+   ]
+  },
+  {
+   "ko": "그날 두 사람은 배가 너무 불러서 저녁을 못 먹었어요.",
+   "en": "That day the two of them were so full they couldn't eat dinner.",
+   "g": [
+    "that day",
+    "two",
+    "people (topic)",
+    "stomach (subject)",
+    "too",
+    "was full, so",
+    "dinner (object)",
+    "couldn't",
+    "eat"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where is the third lesson?",
+   "a": [
+    "Gwangjang Market",
+    "Gyeongbokgung",
+    "A café",
+    "Yuna's school"
+   ],
+   "ok": 0,
+   "why": "세 번째 수업은 광장시장에서 했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "How old is the market?",
+   "a": [
+    "Over a hundred years",
+    "Ten years",
+    "Fifty years",
+    "It's brand new"
+   ],
+   "ok": 0,
+   "why": "“이 시장은 백 년이 넘었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel want to do today?",
+   "a": [
+    "Order by himself",
+    "Cook gimbap",
+    "Buy a hanbok",
+    "Take photos"
+   ],
+   "ok": 0,
+   "why": "“오늘은 제가 혼자 주문할게요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel call the woman first?",
+   "a": [
+    "아주머니 (ma'am)",
+    "이모",
+    "할머니",
+    "선생님"
+   ],
+   "ok": 0,
+   "why": "“아주머니! 김밥 하나 주세요!”",
+   "type": "detail"
+  },
+  {
+   "q": "Who tells Daniel about 이모?",
+   "a": [
+    "An old man sitting nearby",
+    "Yuna",
+    "The woman herself",
+    "A police officer"
+   ],
+   "ok": 0,
+   "why": "옆에 앉은 할아버지가 웃으면서 말했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 이모 usually mean?",
+   "a": [
+    "Your mom's sister",
+    "Your grandmother",
+    "Your teacher",
+    "Your friend"
+   ],
+   "ok": 0,
+   "why": "“이모는 엄마의 여자 형제 아니에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Why do Koreans call food-stall women 이모?",
+   "a": [
+    "They think of them like family",
+    "It's their real name",
+    "It's the law",
+    "It means boss"
+   ],
+   "ok": 0,
+   "why": "“가족처럼 생각하니까요.”",
+   "type": "inference"
+  },
+  {
+   "q": "How does the woman react to 이모?",
+   "a": [
+    "She laughs and praises his Korean",
+    "She gets angry",
+    "She ignores him",
+    "She closes the stall"
+   ],
+   "ok": 0,
+   "why": "“한국말을 정말 잘하네!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel get?",
+   "a": [
+    "An extra plate as a present",
+    "A discount coupon",
+    "A free hanbok",
+    "Nothing"
+   ],
+   "ok": 0,
+   "why": "“하나는 주문한 거, 하나는 이모 선물!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel mean by the most expensive word?",
+   "a": [
+    "Saying 이모 got him something valuable",
+    "이모 is hard to learn",
+    "Gimbap is expensive",
+    "He lost money"
+   ],
+   "ok": 0,
+   "why": "“한국어에서 제일 비싼 말은 ‘이모’예요.”",
+   "type": "inference"
+  }
+ ]
+}
