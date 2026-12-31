@@ -1,0 +1,921 @@
+{
+ "id": "starter-011",
+ "lang": "zh-Hans",
+ "zh": "爱睡觉的狗",
+ "en": "The Sleepy Dog",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 2,
+ "summary": "Our dog Mister loves food and loves sleep even more. Today my phone has gone missing, and nobody at home has seen it.",
+ "surprise": "When a call comes, the ringing is coming from under the dog, fast asleep on my phone.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "We have a dog at home. It's called \"Mister\". It's eight this year.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have, there is"
+    ],
+    [
+     "一只",
+     "yì zhī",
+     "a (dog)"
+    ],
+    [
+     "狗",
+     "gǒu",
+     "dog",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call"
+    ],
+    [
+     "“"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "”"
+    ],
+    [
+     "。"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "八",
+     "bā",
+     "eight"
+    ],
+    [
+     "岁",
+     "suì",
+     "classifier for years (of age)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Mister loves eating, and loves sleeping even more.",
+   "t": [
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very"
+    ],
+    [
+     "爱",
+     "ài",
+     "love"
+    ],
+    [
+     "吃",
+     "chī",
+     "eat"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "things, food"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "too"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very"
+    ],
+    [
+     "爱",
+     "ài",
+     "love"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "When I go to school, it's asleep at home. When I get home, it's still asleep.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "school"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "里",
+     "lǐ",
+     "in, inside"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "回",
+     "huí",
+     "return to"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "还",
+     "hái",
+     "still"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "This evening, I couldn't find my phone.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "找不到",
+     "zhǎo bu dào",
+     "can't find"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I searched the house for an hour.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "里",
+     "lǐ",
+     "in, inside"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "一个小时",
+     "yí gè xiǎoshí",
+     "an hour"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I asked Mom: \"Have you seen my phone?\" Mom said: \"No.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mama"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see",
+     1
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mama"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "no; did not"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "I asked my brother, and he said \"No\" too.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "，"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "也",
+     "yě",
+     "too"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "no; did not"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, a call came in.",
+   "t": [
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "have, there is"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "phone call",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I listened: where was the phone? It was… over where Mister was!",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "听了听",
+     "tīng le tīng",
+     "listened"
+    ],
+    [
+     "："
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "phone call",
+     1
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "哪里",
+     "nǎlǐ",
+     "where"
+    ],
+    [
+     "？"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "……"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "那里",
+     "nàlǐ",
+     "there, (someone's) place"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Mister was asleep. It was sleeping on top of my phone!",
+   "t": [
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "正在",
+     "zhèngzài",
+     "be in the middle of"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "上",
+     "shàng",
+     "on"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "sleep",
+     1
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "I called it: \"Mister! Mister!\" It kept on sleeping.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "！"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "Mister (the dog); sir"
+    ],
+    [
+     "！”"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "还",
+     "hái",
+     "still"
+    ],
+    [
+     "在",
+     "zài",
+     "at, in"
+    ],
+    [
+     "睡",
+     "shuì",
+     "sleep"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "My brother said: \"Look, it likes your phone too.\"",
+   "t": [
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "看",
+     "kàn",
+     "see, watch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "也",
+     "yě",
+     "too"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "的",
+     "de",
+     "(links words)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "狗": {
+   "py": "gǒu",
+   "en": "dog",
+   "lit": [
+    [
+     "狗",
+     "dog"
+    ]
+   ]
+  },
+  "睡觉": {
+   "py": "shuìjiào",
+   "en": "to sleep",
+   "lit": [
+    [
+     "睡",
+     "to sleep, to doze"
+    ],
+    [
+     "觉",
+     "conscious"
+    ]
+   ]
+  },
+  "找": {
+   "py": "zhǎo",
+   "en": "to look for",
+   "lit": [
+    [
+     "找",
+     "to search for, to look for, to find"
+    ]
+   ]
+  },
+  "手机": {
+   "py": "shǒujī",
+   "en": "cell phone",
+   "lit": [
+    [
+     "手",
+     "hand"
+    ],
+    [
+     "机",
+     "desk"
+    ]
+   ]
+  },
+  "看见": {
+   "py": "kànjiàn",
+   "en": "to see",
+   "lit": [
+    [
+     "看",
+     "to look, to see"
+    ],
+    [
+     "见",
+     "to see, to observe, to meet, to appear"
+    ]
+   ]
+  },
+  "电话": {
+   "py": "diànhuà",
+   "en": "telephone",
+   "lit": [
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "话",
+     "talk, speech"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A lost phone and a sleepy dog",
+    "A dog that runs away",
+    "Buying a new phone"
+   ],
+   "ok": 0,
+   "why": "我找不到我的手机了。"
+  },
+  {
+   "type": "detail",
+   "q": "What is the dog called?",
+   "a": [
+    "Mister",
+    "Teacher",
+    "Rice"
+   ],
+   "ok": 0,
+   "why": "它叫“先生”。"
+  },
+  {
+   "type": "detail",
+   "q": "What does the dog love most?",
+   "a": [
+    "Sleeping",
+    "Running",
+    "Phones"
+   ],
+   "ok": 0,
+   "why": "也非常爱睡觉。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did I search?",
+   "a": [
+    "An hour",
+    "Ten minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "我在家里找了一个小时。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 找不到 means…",
+   "a": [
+    "can't find",
+    "don't want to find",
+    "found it"
+   ],
+   "ok": 0,
+   "why": "我找不到我的手机了。"
+  },
+  {
+   "type": "inference",
+   "q": "Where was the phone?",
+   "a": [
+    "Under the sleeping dog",
+    "In Mom's bag",
+    "At school"
+   ],
+   "ok": 0,
+   "why": "它在我的手机上睡觉！"
+  }
+ ],
+ "qn": 6
+}

@@ -1024,5 +1024,45 @@
   ],
   "flagged": [],
   "enforced": true
+ },
+ {
+  "id": "starter-011",
+  "title": "爱睡觉的狗",
+  "ceiling": 0,
+  "tokens": 115,
+  "tokens_ok": 115,
+  "pct": 100.0,
+  "words": 52,
+  "words_ok": 52,
+  "names": [],
+  "composed": [
+   "一个 = 一+个",
+   "一个小时 = 一+个+小时",
+   "一只 = 一+只",
+   "听了听 = 听+了+听",
+   "找不到 = 找+不+到"
+  ],
+  "flagged": [],
+  "enforced": true
+ },
+ {
+  "id": "starter-012",
+  "title": "妈妈的公司",
+  "ceiling": 0,
+  "tokens": 134,
+  "tokens_ok": 134,
+  "pct": 100.0,
+  "words": 59,
+  "words_ok": 59,
+  "names": [],
+  "composed": [
+   "一个 = 一+个",
+   "一天 = 一+天",
+   "七点 = 七+点",
+   "十点 = 十+点",
+   "坐车 = 坐+车"
+  ],
+  "flagged": [],
+  "enforced": true
  }
 ]

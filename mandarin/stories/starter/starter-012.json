@@ -1,0 +1,1186 @@
+{
+ "id": "starter-012",
+ "lang": "zh-Hans",
+ "zh": "妈妈的公司",
+ "en": "Mom's Office",
+ "hsk": 0,
+ "level": "Starter",
+ "track": "Work & Modern Adulting",
+ "genre": "Work & Modern Adulting",
+ "minutes": 2,
+ "summary": "Mom's new job keeps her at the office from seven until ten, and the kids miss her. So one day they go to her company to find her.",
+ "surprise": "They find her asleep at her desk. She wakes up and takes the rest of the day off for a movie.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "This year my mom has a new job.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "有",
+     "p": "yǒu",
+     "d": "yǒu",
+     "g": "have, there is"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "新",
+     "p": "xīn",
+     "d": "xīn",
+     "g": "new"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job; work",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She goes to the office at seven and gets home at ten at night.",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "七点",
+     "p": "qī diǎn",
+     "d": "qī diǎn",
+     "g": "seven o'clock"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company, office",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "十点",
+     "p": "shí diǎn",
+     "d": "shí diǎn",
+     "g": "ten o'clock"
+    },
+    {
+     "z": "回",
+     "p": "huí",
+     "d": "huí",
+     "g": "return to"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She has so much work that she has no time to talk with us.",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job; work",
+     "k": 1
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "a lot"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "no; did not"
+    },
+    {
+     "z": "时间",
+     "p": "shí jiān",
+     "d": "shíjiān",
+     "g": "time",
+     "k": 1
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "talk"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "My little sister and I both miss her.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "妹妹",
+     "p": "mèi mei",
+     "d": "mèimei",
+     "g": "little sister",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; want"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "One evening I asked my big brother: \"Where is Mom's office? Can we go and see her?\"",
+   "t": [
+    {
+     "z": "一天",
+     "p": "yì tiān",
+     "d": "yì tiān",
+     "g": "one day"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "哥哥",
+     "p": "gē ge",
+     "d": "gēge",
+     "g": "big brother"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company, office",
+     "k": 1
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "哪里",
+     "p": "nǎ lǐ",
+     "d": "nǎlǐ",
+     "g": "where"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "see, watch"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "My brother said: \"I know where it is. We'll go tomorrow.\"",
+   "t": [
+    {
+     "z": "哥哥",
+     "p": "gē ge",
+     "d": "gēge",
+     "g": "big brother"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The next day, we went to Mom's office. The company was big, with lots of people.",
+   "t": [
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "坐车",
+     "p": "zuò chē",
+     "d": "zuò chē",
+     "g": "go by car"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company, office",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "公司",
+     "p": "gōng sī",
+     "d": "gōngsī",
+     "g": "company, office",
+     "k": 1
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "大",
+     "p": "dà",
+     "d": "dà",
+     "g": "big"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people; person"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "a lot"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Someone asked us: \"Who are you looking for?\"",
+   "t": [
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people; person"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "you (all)"
+    },
+    {
+     "z": "找",
+     "p": "zhǎo",
+     "d": "zhǎo",
+     "g": "look for"
+    },
+    {
+     "z": "谁",
+     "p": "shéi",
+     "d": "shéi",
+     "g": "who"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "My sister said: \"We're looking for Mom!\"",
+   "t": [
+    {
+     "z": "妹妹",
+     "p": "mèi mei",
+     "d": "mèimei",
+     "g": "little sister",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "找",
+     "p": "zhǎo",
+     "d": "zhǎo",
+     "g": "look for"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "The person asked: \"What's your mom's name?\" My brother told them.",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people; person"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "you (all)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call"
+    },
+    {
+     "z": "什么",
+     "p": "shén me",
+     "d": "shénme",
+     "g": "what?"
+    },
+    {
+     "z": "名字",
+     "p": "míng zi",
+     "d": "míngzi",
+     "g": "name",
+     "k": 1
+    },
+    {
+     "z": "？”"
+    },
+    {
+     "z": "哥哥",
+     "p": "gē ge",
+     "d": "gēge",
+     "g": "big brother"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "名字",
+     "p": "míng zi",
+     "d": "míngzi",
+     "g": "name",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The person said: \"She's over there. She's… asleep.\"",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people; person"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "那里",
+     "p": "nà lǐ",
+     "d": "nàlǐ",
+     "g": "there, (someone's) place"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "正在",
+     "p": "zhèng zài",
+     "d": "zhèngzài",
+     "g": "be in the middle of"
+    },
+    {
+     "z": "……"
+    },
+    {
+     "z": "睡觉",
+     "p": "shuì jiào",
+     "d": "shuìjiào",
+     "g": "sleep"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mom was asleep in front of her computer!",
+   "t": [
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, in"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words)"
+    },
+    {
+     "z": "电脑",
+     "p": "diàn nǎo",
+     "d": "diànnǎo",
+     "g": "computer",
+     "k": 1
+    },
+    {
+     "z": "前",
+     "p": "qián",
+     "d": "qián",
+     "g": "front"
+    },
+    {
+     "z": "睡觉",
+     "p": "shuì jiào",
+     "d": "shuìjiào",
+     "g": "sleep"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "My sister called her: \"Mom!\" Mom saw us and said: \"You came!\"",
+   "t": [
+    {
+     "z": "妹妹",
+     "p": "mèi mei",
+     "d": "mèimei",
+     "g": "little sister",
+     "k": 1
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "！”"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mama"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "you (all)"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "She said: \"No more work today! Let's go to the movies!\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job; work",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a finished action)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "see, watch"
+    },
+    {
+     "z": "电影",
+     "p": "diàn yǐng",
+     "d": "diànyǐng",
+     "g": "film"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "工作": {
+   "py": "gōngzuò",
+   "en": "job; to work",
+   "lit": [
+    [
+     "工",
+     "labor, work"
+    ],
+    [
+     "作",
+     "to make"
+    ]
+   ],
+   "p": "gōng zuò",
+   "hsk": "1"
+  },
+  "公司": {
+   "py": "gōngsī",
+   "en": "company",
+   "lit": [
+    [
+     "公",
+     "fair, equitable"
+    ],
+    [
+     "司",
+     "to take charge of, to control, to manage"
+    ]
+   ],
+   "p": "gōng sī",
+   "hsk": "1"
+  },
+  "时间": {
+   "py": "shíjiān",
+   "en": "(concept of) time",
+   "lit": [
+    [
+     "时",
+     "time, season"
+    ],
+    [
+     "间",
+     "between, among"
+    ]
+   ],
+   "p": "shí jiān",
+   "hsk": "1"
+  },
+  "妹妹": {
+   "py": "mèimei",
+   "en": "younger sister",
+   "lit": [
+    [
+     "妹",
+     "younger sister"
+    ],
+    [
+     "妹",
+     "younger sister"
+    ]
+   ],
+   "p": "mèi mei",
+   "hsk": "1"
+  },
+  "名字": {
+   "py": "míngzi",
+   "en": "name (of a person or thing)",
+   "lit": [
+    [
+     "名",
+     "name"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ],
+   "p": "míng zi",
+   "hsk": "1"
+  },
+  "电脑": {
+   "py": "diànnǎo",
+   "en": "computer",
+   "lit": [
+    [
+     "电",
+     "electricity"
+    ],
+    [
+     "脑",
+     "brain"
+    ]
+   ],
+   "p": "diàn nǎo",
+   "hsk": "1"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Visiting Mom at her busy new job",
+    "Mom's first day at school",
+    "A trip to the cinema with Dad"
+   ],
+   "ok": 0,
+   "why": "我们能去看她吗？"
+  },
+  {
+   "type": "detail",
+   "q": "When does Mom get home?",
+   "a": [
+    "Ten at night",
+    "Seven in the morning",
+    "Noon"
+   ],
+   "ok": 0,
+   "why": "晚上十点回家。"
+  },
+  {
+   "type": "detail",
+   "q": "Who knew where the office was?",
+   "a": [
+    "My big brother",
+    "My little sister",
+    "Dad"
+   ],
+   "ok": 0,
+   "why": "哥哥说：“我知道。”"
+  },
+  {
+   "type": "detail",
+   "q": "What was Mom doing?",
+   "a": [
+    "Sleeping at her computer",
+    "Eating lunch",
+    "Talking on the phone"
+   ],
+   "ok": 0,
+   "why": "妈妈在她的电脑前睡觉！"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 想 means…",
+   "a": [
+    "miss",
+    "want to eat",
+    "think about work"
+   ],
+   "ok": 0,
+   "why": "我和妹妹都很想她。"
+  },
+  {
+   "type": "detail",
+   "q": "What does Mom decide to do?",
+   "a": [
+    "Stop work and go to the movies",
+    "Work until ten",
+    "Go home to sleep"
+   ],
+   "ok": 0,
+   "why": "我们去看电影！"
+  }
+ ],
+ "qn": 6,
+ "onList": 100.0,
+ "ceiling": 0,
+ "audio": false
+}

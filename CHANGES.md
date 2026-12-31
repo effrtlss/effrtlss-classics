@@ -243,3 +243,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: The Song Upstairs chapter 3, 四十年前, HSK 3. storygen composes a gloss for a word made of known parts.
 
 - Dec 31: The Song Upstairs chapters 4 (医院里的歌) and 5 (第一名, the last), HSK 3.
+
+- Dec 31: Starter stories 11 (爱睡觉的狗) and 12 (妈妈的公司), about twice the length of the first ten, 6-question quizzes.
