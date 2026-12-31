@@ -1,0 +1,547 @@
+{
+ "id": "topik2-006",
+ "order": 6,
+ "level": "TOPIK 2",
+ "track": "History with Daniel",
+ "minutes": 6,
+ "title": "경복궁의 왕",
+ "en": "Chapter 2: The King of Gyeongbokgung",
+ "summary": "For their second lesson, Yuna takes Daniel to Gyeongbokgung Palace. People in hanbok get in free, so Daniel rents one.",
+ "surprise": "In his royal-looking hanbok, Daniel is mistaken for a king, and a child asks if he is King Sejong.",
+ "key": [
+  "무료로",
+  "한복을",
+  "사진"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "다니엘": "Daniel (a name)",
+  "세종대왕": "King Sejong the Great (1397–1450)",
+  "경복궁": "Gyeongbokgung, the main royal palace of the Joseon dynasty",
+  "조선": "Joseon, the Korean kingdom of 1392–1897",
+  "한글": "Hangul, the Korean alphabet",
+  "한국": "Korea",
+  "한복": "hanbok, traditional Korean clothing"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "잠깐만요": [
+   [
+    "잠깐",
+    "NNG"
+   ],
+   [
+    "만",
+    "JX"
+   ],
+   [
+    "요",
+    "JX"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "두 번째 수업은 경복궁에서 했어요.",
+   "en": "Their second lesson was at Gyeongbokgung Palace.",
+   "g": [
+    "two",
+    "-th",
+    "lesson (topic)",
+    "at Gyeongbokgung",
+    "did"
+   ]
+  },
+  {
+   "ko": "“경복궁은 조선의 왕이 살던 곳이에요. 세종대왕도 여기에서 일했어요.”",
+   "en": "“Gyeongbokgung is where the kings of Joseon lived. King Sejong worked here too.”",
+   "g": [
+    "Gyeongbokgung (topic)",
+    "Joseon's",
+    "king (subject)",
+    "used to live",
+    "is the place",
+    "King Sejong too",
+    "here (at)",
+    "worked"
+   ]
+  },
+  {
+   "ko": "경복궁 앞에는 한복을 입은 사람들이 아주 많았어요.",
+   "en": "Outside the palace there were lots of people wearing hanbok.",
+   "g": [
+    "Gyeongbokgung",
+    "front (at, topic)",
+    "hanbok (object)",
+    "wearing",
+    "people (subject)",
+    "very",
+    "were many"
+   ]
+  },
+  {
+   "ko": "“왜 사람들이 다 한복을 입었어요?”",
+   "en": "“Why is everyone wearing hanbok?”",
+   "g": [
+    "why",
+    "people (subject)",
+    "all",
+    "hanbok (object)",
+    "wore"
+   ]
+  },
+  {
+   "ko": "“한복을 입으면 경복궁에 무료로 들어갈 수 있어요.”",
+   "en": "“If you wear hanbok, you can get into the palace for free.”",
+   "g": [
+    "hanbok (object)",
+    "if you wear",
+    "Gyeongbokgung (into)",
+    "for free",
+    "enter",
+    "ability",
+    "there is"
+   ]
+  },
+  {
+   "ko": "다니엘이 놀랐어요. “그럼 저도 입을래요!”",
+   "en": "Daniel lit up. “Then I'll wear one too!”",
+   "g": [
+    "Daniel (subject)",
+    "was surprised",
+    "then",
+    "I too",
+    "will wear"
+   ]
+  },
+  {
+   "ko": "두 사람은 근처 가게에서 한복을 빌렸어요.",
+   "en": "They rented hanbok at a shop nearby.",
+   "g": [
+    "two",
+    "people (topic)",
+    "nearby",
+    "shop (at)",
+    "hanbok (object)",
+    "borrowed"
+   ]
+  },
+  {
+   "ko": "다니엘은 아주 화려한 빨간 한복을 골랐어요.",
+   "en": "Daniel picked a very fancy red one.",
+   "g": [
+    "Daniel (topic)",
+    "very",
+    "fancy",
+    "red",
+    "hanbok (object)",
+    "chose"
+   ]
+  },
+  {
+   "ko": "모자도 쓰고, 신발도 신었어요.",
+   "en": "He put on the hat and the shoes too.",
+   "g": [
+    "hat too",
+    "put on and",
+    "shoes too",
+    "put on"
+   ]
+  },
+  {
+   "ko": "유나는 웃음을 참을 수 없었어요. “왕 같아요!”",
+   "en": "Yuna couldn't stop laughing. “You look like a king!”",
+   "g": [
+    "Yuna (topic)",
+    "laughter (object)",
+    "hold in",
+    "ability",
+    "there wasn't",
+    "king",
+    "you look like"
+   ]
+  },
+  {
+   "ko": "경복궁 안에 들어가자 사람들이 다니엘을 보기 시작했어요.",
+   "en": "As soon as they went inside the palace, people started looking at Daniel.",
+   "g": [
+    "Gyeongbokgung",
+    "inside (to)",
+    "as soon as they entered",
+    "people (subject)",
+    "Daniel (object)",
+    "looking",
+    "started"
+   ]
+  },
+  {
+   "ko": "외국 관광객들이 사진을 찍어도 되냐고 물었어요.",
+   "en": "Tourists from abroad asked if they could take his picture.",
+   "g": [
+    "foreign",
+    "tourists (subject)",
+    "picture (object)",
+    "take",
+    "whether it's okay",
+    "asked"
+   ]
+  },
+  {
+   "ko": "다니엘은 웃으면서 왕처럼 손을 흔들었어요.",
+   "en": "Daniel smiled and waved like a king.",
+   "g": [
+    "Daniel (topic)",
+    "smiling",
+    "king like",
+    "hand (object)",
+    "waved"
+   ]
+  },
+  {
+   "ko": "그때 작은 아이 하나가 다니엘 앞에 섰어요.",
+   "en": "Then a little child stood in front of Daniel.",
+   "g": [
+    "then",
+    "small",
+    "child",
+    "one (subject)",
+    "Daniel",
+    "front (at)",
+    "stood"
+   ]
+  },
+  {
+   "ko": "아이는 아주 조용히 물었어요.",
+   "en": "The child asked, very quietly,",
+   "g": [
+    "child (topic)",
+    "very",
+    "quietly",
+    "asked"
+   ]
+  },
+  {
+   "ko": "“혹시 세종대왕이에요?”",
+   "en": "“Are you King Sejong?”",
+   "g": [
+    "by any chance",
+    "are King Sejong"
+   ]
+  },
+  {
+   "ko": "다니엘은 잠깐 생각했어요.",
+   "en": "Daniel thought for a moment.",
+   "g": [
+    "Daniel (topic)",
+    "for a moment",
+    "thought"
+   ]
+  },
+  {
+   "ko": "그리고 한국어로 천천히 대답했어요.",
+   "en": "Then he answered slowly, in Korean.",
+   "g": [
+    "and",
+    "in Korean",
+    "slowly",
+    "answered"
+   ]
+  },
+  {
+   "ko": "“아니요. 저는 세종대왕의 학생이에요. 한글을 배워요.”",
+   "en": "“No. I'm King Sejong's student. I'm learning Hangul.”",
+   "g": [
+    "no",
+    "I (topic)",
+    "King Sejong's",
+    "am student",
+    "Hangul (object)",
+    "learn"
+   ]
+  },
+  {
+   "ko": "아이는 웃었어요. “아, 그래서 한국어를 잘하는구나.”",
+   "en": "The child smiled. “Oh, that's why your Korean is so good.”",
+   "g": [
+    "child (topic)",
+    "smiled",
+    "oh",
+    "so",
+    "Korean (object)",
+    "you speak well, I see"
+   ]
+  },
+  {
+   "ko": "그날 다니엘은 사진을 백 장도 넘게 찍었어요.",
+   "en": "That day, Daniel ended up in more than a hundred photos.",
+   "g": [
+    "that day",
+    "Daniel (topic)",
+    "photos (object)",
+    "hundred",
+    "sheets even",
+    "more than",
+    "took"
+   ]
+  },
+  {
+   "ko": "그리고 유나는 그날 수업 돈을 받지 않았어요. 정말 재미있었으니까요.",
+   "en": "And Yuna didn't charge for that lesson. It had been too much fun.",
+   "g": [
+    "and",
+    "Yuna (topic)",
+    "that day",
+    "lesson",
+    "money (object)",
+    "receive",
+    "did not",
+    "really",
+    "because it was fun"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where is the second lesson?",
+   "a": [
+    "Gyeongbokgung Palace",
+    "Gwanghwamun",
+    "A café",
+    "The convenience store"
+   ],
+   "ok": 0,
+   "why": "두 번째 수업은 경복궁에서 했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What was Gyeongbokgung?",
+   "a": [
+    "Where the kings of Joseon lived",
+    "A school",
+    "A market",
+    "A temple"
+   ],
+   "ok": 0,
+   "why": "“경복궁은 조선의 왕이 살던 곳이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why are so many people in hanbok?",
+   "a": [
+    "People in hanbok get in free",
+    "It's a holiday",
+    "It's the law",
+    "It's very cold"
+   ],
+   "ok": 0,
+   "why": "“한복을 입으면 경복궁에 무료로 들어갈 수 있어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Where do they get hanbok?",
+   "a": [
+    "They rent them at a nearby shop",
+    "Yuna's grandma lends them",
+    "Daniel buys one",
+    "The palace gives them out"
+   ],
+   "ok": 0,
+   "why": "두 사람은 근처 가게에서 한복을 빌렸어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What color is Daniel's hanbok?",
+   "a": [
+    "Red",
+    "Blue",
+    "White",
+    "Black"
+   ],
+   "ok": 0,
+   "why": "다니엘은 아주 화려한 빨간 한복을 골랐어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What do tourists want?",
+   "a": [
+    "To take his picture",
+    "Directions",
+    "To buy his hanbok",
+    "Banana milk"
+   ],
+   "ok": 0,
+   "why": "외국 관광객들이 사진을 찍어도 되냐고 물었어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does the child ask Daniel?",
+   "a": [
+    "If he is King Sejong",
+    "If he is American",
+    "Where the palace is",
+    "If he is lost"
+   ],
+   "ok": 0,
+   "why": "“혹시 세종대왕이에요?”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Daniel answer?",
+   "a": [
+    "He is King Sejong's student",
+    "He is a king from America",
+    "He is Yuna's teacher",
+    "He doesn't understand"
+   ],
+   "ok": 0,
+   "why": "“저는 세종대왕의 학생이에요. 한글을 배워요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why doesn't Yuna take her fee?",
+   "a": [
+    "The lesson was too much fun",
+    "Daniel had no money",
+    "The palace was free",
+    "She forgot"
+   ],
+   "ok": 0,
+   "why": "정말 재미있었으니까요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does 빌렸어요 mean?",
+   "a": [
+    "borrowed, rented",
+    "bought",
+    "chose",
+    "wore"
+   ],
+   "ok": 0,
+   "why": "두 사람은 근처 가게에서 한복을 빌렸어요.",
+   "type": "vocab"
+  }
+ ]
+}
