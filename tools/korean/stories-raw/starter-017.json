@@ -1,0 +1,260 @@
+{
+ "id": "starter-017",
+ "order": 17,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "누가 가장 커요?",
+ "en": "Who's the Tallest?",
+ "summary": "A child wants to know who is the tallest in the family.",
+ "surprise": "Standing up on Dad's shoulders, the child becomes the tallest of all.",
+ "key": [
+  "가장",
+  "커요",
+  "일어나요"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 말해요. “우리 집에서 누가 가장 커요?”",
+   "en": "A child asks, “Who's the tallest in our family?”",
+   "g": [
+    "child (subject)",
+    "says",
+    "our",
+    "house (in)",
+    "who (subject)",
+    "most",
+    "is big"
+   ]
+  },
+  {
+   "ko": "엄마가 말해요. “아빠가 가장 커요.”",
+   "en": "Mom says, “Dad is the tallest.”",
+   "g": [
+    "Mom (subject)",
+    "says",
+    "Dad (subject)",
+    "most",
+    "is big"
+   ]
+  },
+  {
+   "ko": "아이는 아빠를 봐요. 아빠는 정말 커요.",
+   "en": "The child looks at Dad. He really is tall.",
+   "g": [
+    "child (topic)",
+    "Dad (object)",
+    "looks at",
+    "Dad (topic)",
+    "really",
+    "is big"
+   ]
+  },
+  {
+   "ko": "엄마도 커요. 하지만 아빠가 더 커요.",
+   "en": "Mom is tall too. But Dad is taller.",
+   "g": [
+    "Mom too",
+    "is big",
+    "but",
+    "Dad (subject)",
+    "more",
+    "is big"
+   ]
+  },
+  {
+   "ko": "아이는 아직 안 커요.",
+   "en": "The child isn't tall yet.",
+   "g": [
+    "child (topic)",
+    "yet",
+    "not",
+    "is big"
+   ]
+  },
+  {
+   "ko": "아이가 생각해요.",
+   "en": "The child thinks.",
+   "g": [
+    "child (subject)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "그리고 아빠한테 말해요. “아빠, 앉아요!”",
+   "en": "Then says to Dad, “Dad, sit down!”",
+   "g": [
+    "and",
+    "to Dad",
+    "says",
+    "Dad",
+    "sit"
+   ]
+  },
+  {
+   "ko": "아빠가 앉아요. 아이가 아빠 위에 앉아요.",
+   "en": "Dad sits down. The child climbs up onto his shoulders.",
+   "g": [
+    "Dad (subject)",
+    "sits",
+    "child (subject)",
+    "Dad",
+    "on top (at)",
+    "sits"
+   ]
+  },
+  {
+   "ko": "“아빠, 이제 일어나요!”",
+   "en": "“Now stand up, Dad!”",
+   "g": [
+    "Dad",
+    "now",
+    "stand up"
+   ]
+  },
+  {
+   "ko": "아빠가 일어나요.",
+   "en": "Dad stands up.",
+   "g": [
+    "Dad (subject)",
+    "stands up"
+   ]
+  },
+  {
+   "ko": "“엄마! 이제 누가 가장 커요?”",
+   "en": "“Mom! Now who's the tallest?”",
+   "g": [
+    "Mom",
+    "now",
+    "who (subject)",
+    "most",
+    "is big"
+   ]
+  },
+  {
+   "ko": "엄마가 말해요. “우리 아이가 가장 커요!”",
+   "en": "Mom says, “Our kid is the tallest!”",
+   "g": [
+    "Mom (subject)",
+    "says",
+    "our",
+    "child (subject)",
+    "most",
+    "is big"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child want to know?",
+   "a": [
+    "Who is the tallest",
+    "Who is the oldest",
+    "Where Dad is",
+    "What time it is"
+   ],
+   "ok": 0,
+   "why": "“우리 집에서 누가 가장 커요?”",
+   "type": "detail"
+  },
+  {
+   "q": "Who is the tallest at first?",
+   "a": [
+    "Dad",
+    "Mom",
+    "The child",
+    "Nobody"
+   ],
+   "ok": 0,
+   "why": "“아빠가 가장 커요.”",
+   "type": "detail"
+  },
+  {
+   "q": "How does the child get tall?",
+   "a": [
+    "By getting on Dad's shoulders",
+    "By standing on a chair",
+    "By growing up",
+    "By wearing shoes"
+   ],
+   "ok": 0,
+   "why": "아이가 아빠 위에 앉아요.",
+   "type": "inference"
+  },
+  {
+   "q": "Who is the tallest at the end?",
+   "a": [
+    "The child",
+    "Dad",
+    "Mom",
+    "Everyone is the same"
+   ],
+   "ok": 0,
+   "why": "“우리 아이가 가장 커요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does 가장 mean?",
+   "a": [
+    "most",
+    "more",
+    "not yet",
+    "now"
+   ],
+   "ok": 0,
+   "why": "“누가 가장 커요?”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 일어나요 mean?",
+   "a": [
+    "stand up, get up",
+    "sit down",
+    "look",
+    "think"
+   ],
+   "ok": 0,
+   "why": "“아빠, 이제 일어나요!”",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "id": "starter-016",
+ "order": 16,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "시간이 없어요",
+ "en": "No Time",
+ "summary": "Dad keeps saying he has no time. So his child makes him some.",
+ "surprise": "The child writes the word 시간 (time) and gives it to Dad as a present.",
+ "key": [
+  "시간",
+  "만들어요",
+  "앉아요"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "아이하고": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아이가 아빠를 불러요. “아빠, 같이 앉아요!”",
+   "en": "A child calls to Dad. “Dad, come sit with me!”",
+   "g": [
+    "child (subject)",
+    "Dad (object)",
+    "calls",
+    "Dad",
+    "together",
+    "let's sit"
+   ]
+  },
+  {
+   "ko": "아빠가 말해요. “아빠는 지금 시간이 없어요.”",
+   "en": "Dad says, “I don't have time right now.”",
+   "g": [
+    "Dad (subject)",
+    "says",
+    "Dad (topic)",
+    "now",
+    "time (subject)",
+    "doesn't have"
+   ]
+  },
+  {
+   "ko": "다음 날도 아빠는 말해요. “시간이 없어요.”",
+   "en": "The next day, Dad says it again. “No time.”",
+   "g": [
+    "next",
+    "day too",
+    "Dad (topic)",
+    "says",
+    "time (subject)",
+    "there isn't"
+   ]
+  },
+  {
+   "ko": "아이는 생각해요.",
+   "en": "The child thinks about it.",
+   "g": [
+    "child (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "그리고 무엇을 만들어요.",
+   "en": "Then she makes something.",
+   "g": [
+    "and",
+    "something (object)",
+    "makes"
+   ]
+  },
+  {
+   "ko": "아이가 아빠한테 그것을 줘요.",
+   "en": "She gives it to Dad.",
+   "g": [
+    "child (subject)",
+    "to Dad",
+    "it (object)",
+    "gives"
+   ]
+  },
+  {
+   "ko": "“이거 뭐예요?”",
+   "en": "“What's this?”",
+   "g": [
+    "this",
+    "is what"
+   ]
+  },
+  {
+   "ko": "“시간이에요! 이제 아빠는 시간이 있어요.”",
+   "en": "“It's time! Now you have time, Dad.”",
+   "g": [
+    "is time",
+    "now",
+    "Dad (topic)",
+    "time (subject)",
+    "has"
+   ]
+  },
+  {
+   "ko": "아빠가 봐요. 거기에 “시간”이 있어요.",
+   "en": "Dad looks. It says “time” on it.",
+   "g": [
+    "Dad (subject)",
+    "looks",
+    "there (at)",
+    "time (subject)",
+    "is"
+   ]
+  },
+  {
+   "ko": "아빠는 말을 못 해요.",
+   "en": "Dad can't say a word.",
+   "g": [
+    "Dad (topic)",
+    "words (object)",
+    "can't",
+    "say"
+   ]
+  },
+  {
+   "ko": "그리고 아이하고 같이 앉아요.",
+   "en": "Then he sits down with her.",
+   "g": [
+    "and",
+    "child and",
+    "together",
+    "sits"
+   ]
+  },
+  {
+   "ko": "“좋아요. 이제 아빠는 시간이 많아요.”",
+   "en": "“All right. Now I've got lots of time.”",
+   "g": [
+    "okay",
+    "now",
+    "Dad (topic)",
+    "time (subject)",
+    "has a lot"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child want?",
+   "a": [
+    "Dad to sit with her",
+    "Money",
+    "Water",
+    "A phone"
+   ],
+   "ok": 0,
+   "why": "“아빠, 같이 앉아요!”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Dad keep saying?",
+   "a": [
+    "He has no time",
+    "He is hungry",
+    "He is going out",
+    "He is tired"
+   ],
+   "ok": 0,
+   "why": "“아빠는 지금 시간이 없어요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does the child give Dad?",
+   "a": [
+    "The word “time”",
+    "A drawing of Dad",
+    "A phone",
+    "Money"
+   ],
+   "ok": 0,
+   "why": "“시간이에요! 이제 아빠는 시간이 있어요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does Dad do at the end?",
+   "a": [
+    "Sits with her",
+    "Goes to work",
+    "Calls Mom",
+    "Leaves"
+   ],
+   "ok": 0,
+   "why": "그리고 아이하고 같이 앉아요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 시간 mean?",
+   "a": [
+    "time",
+    "name",
+    "money",
+    "house"
+   ],
+   "ok": 0,
+   "why": "“시간이 없어요.”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 앉아요 mean?",
+   "a": [
+    "sit",
+    "stand up",
+    "make",
+    "look"
+   ],
+   "ok": 0,
+   "why": "“아빠, 같이 앉아요!”",
+   "type": "vocab"
+  }
+ ]
+}
