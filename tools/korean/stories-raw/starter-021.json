@@ -1,0 +1,278 @@
+{
+ "id": "starter-021",
+ "order": 21,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "몸이 안 좋아요",
+ "en": "I Don't Feel Well",
+ "summary": "A child doesn't want to go to school today and says they feel sick.",
+ "surprise": "When Dad points out that staying home means not seeing any friends, the child feels better at once.",
+ "key": [
+  "몸",
+  "학교",
+  "친구"
+ ],
+ "names": {},
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "저": [
+   [
+    "저",
+    "NP"
+   ]
+  ],
+  "아이하고": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "아이를": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "저예요": [
+   [
+    "저",
+    "NP"
+   ],
+   [
+    "이",
+    "VCP"
+   ],
+   [
+    "에요",
+    "EF"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아빠가 아이를 불러요. “학교 가요!”",
+   "en": "Dad calls the child. “Time for school!”",
+   "g": [
+    "Dad (subject)",
+    "child (object)",
+    "calls",
+    "school",
+    "let's go"
+   ]
+  },
+  {
+   "ko": "아이는 안 일어나요.",
+   "en": "The child doesn't get up.",
+   "g": [
+    "child (topic)",
+    "not",
+    "gets up"
+   ]
+  },
+  {
+   "ko": "“아빠, 저 몸이 안 좋아요.”",
+   "en": "“Dad, I don't feel well.”",
+   "g": [
+    "Dad",
+    "I",
+    "body (subject)",
+    "not",
+    "is good"
+   ]
+  },
+  {
+   "ko": "아빠가 아이 얼굴을 봐요.",
+   "en": "Dad looks at the child's face.",
+   "g": [
+    "Dad (subject)",
+    "child's",
+    "face (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "얼굴은 정말 좋아요.",
+   "en": "The child's face looks perfectly fine.",
+   "g": [
+    "face (topic)",
+    "really",
+    "is good"
+   ]
+  },
+  {
+   "ko": "아빠는 생각해요. 그리고 말해요.",
+   "en": "Dad thinks. Then he says,",
+   "g": [
+    "Dad (topic)",
+    "thinks",
+    "and",
+    "says"
+   ]
+  },
+  {
+   "ko": "“그래요? 그럼 집에 있어요.”",
+   "en": "“Really? Then stay home.”",
+   "g": [
+    "is that so",
+    "then",
+    "at home",
+    "stay"
+   ]
+  },
+  {
+   "ko": "“그런데 그럼 친구들은 못 만나요.”",
+   "en": "“But then you can't see your friends.”",
+   "g": [
+    "but",
+    "then",
+    "friends (topic)",
+    "can't",
+    "meet"
+   ]
+  },
+  {
+   "ko": "아이가 바로 일어나요.",
+   "en": "The child sits right up.",
+   "g": [
+    "child (subject)",
+    "right away",
+    "gets up"
+   ]
+  },
+  {
+   "ko": "“친구요? 아빠, 이제 몸이 좋아요!”",
+   "en": "“Friends? Dad, I feel better now!”",
+   "g": [
+    "friends?",
+    "Dad",
+    "now",
+    "body (subject)",
+    "is good"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "What does the child say?",
+   "a": [
+    "They don't feel well",
+    "They are hungry",
+    "They lost their bag",
+    "They are late"
+   ],
+   "ok": 0,
+   "why": "“아빠, 저 몸이 안 좋아요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Dad notice?",
+   "a": [
+    "The child's face looks fine",
+    "The child is very hot",
+    "The child is crying",
+    "The child is not there"
+   ],
+   "ok": 0,
+   "why": "얼굴은 정말 좋아요.",
+   "type": "inference"
+  },
+  {
+   "q": "What does Dad say the child will miss?",
+   "a": [
+    "Seeing friends",
+    "Lunch",
+    "A trip",
+    "Mom"
+   ],
+   "ok": 0,
+   "why": "“그런데 그럼 친구들은 못 만나요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does the child feel better suddenly?",
+   "a": [
+    "They want to see their friends",
+    "They took medicine",
+    "They slept more",
+    "Mom came home"
+   ],
+   "ok": 0,
+   "why": "“친구요? 아빠, 이제 몸이 좋아요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 몸 mean?",
+   "a": [
+    "body",
+    "face",
+    "school",
+    "friend"
+   ],
+   "ok": 0,
+   "why": "“아빠, 저 몸이 안 좋아요.”",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 일어나요 mean?",
+   "a": [
+    "get up",
+    "stay",
+    "meet",
+    "call"
+   ],
+   "ok": 0,
+   "why": "아이가 바로 일어나요.",
+   "type": "vocab"
+  }
+ ]
+}

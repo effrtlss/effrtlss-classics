@@ -1,0 +1,311 @@
+{
+ "id": "starter-020",
+ "order": 20,
+ "level": "Starter",
+ "track": "First stories",
+ "minutes": 2,
+ "title": "아빠의 친구",
+ "en": "Dad's Friend",
+ "summary": "Out on a walk, Dad and his child bump into a man who keeps staring at Dad.",
+ "surprise": "The man is Dad's very first friend from school, and the child calls a friend too.",
+ "key": [
+  "친구",
+  "처음",
+  "만나요"
+ ],
+ "names": {
+  "민수": "Minsu (a name)"
+ },
+ "forms": {
+  "아이가": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "아이는": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "아이도": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "아이": [
+   [
+    "아이",
+    "NNG"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "저": [
+   [
+    "저",
+    "NP"
+   ]
+  ],
+  "아이하고": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "아이를": [
+   [
+    "아이",
+    "NNG"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "저예요": [
+   [
+    "저",
+    "NP"
+   ],
+   [
+    "이",
+    "VCP"
+   ],
+   [
+    "에요",
+    "EF"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "아빠하고 아이가 길에서 한 남자를 만나요.",
+   "en": "Dad and his child meet a man on the street.",
+   "g": [
+    "Dad and",
+    "child (subject)",
+    "on the street",
+    "one",
+    "man (object)",
+    "meet"
+   ]
+  },
+  {
+   "ko": "남자가 아빠를 봐요. 아빠도 남자를 봐요.",
+   "en": "The man looks at Dad. Dad looks back.",
+   "g": [
+    "man (subject)",
+    "Dad (object)",
+    "looks at",
+    "Dad too",
+    "man (object)",
+    "looks at"
+   ]
+  },
+  {
+   "ko": "남자가 말해요. “이름이 뭐예요?”",
+   "en": "The man says, “What's your name?”",
+   "g": [
+    "man (subject)",
+    "says",
+    "name (subject)",
+    "is what"
+   ]
+  },
+  {
+   "ko": "“민수예요.”",
+   "en": "“Minsu.”",
+   "g": [
+    "is Minsu"
+   ]
+  },
+  {
+   "ko": "“민수! 저예요! 학교 친구!”",
+   "en": "“Minsu! It's me! From school!”",
+   "g": [
+    "Minsu",
+    "it's me",
+    "school",
+    "friend"
+   ]
+  },
+  {
+   "ko": "아빠가 바로 남자 손을 잡아요.",
+   "en": "Dad grabs the man's hand right away.",
+   "g": [
+    "Dad (subject)",
+    "right away",
+    "man's",
+    "hand (object)",
+    "grabs"
+   ]
+  },
+  {
+   "ko": "두 사람은 많이 이야기해요.",
+   "en": "The two of them talk and talk.",
+   "g": [
+    "two",
+    "people (topic)",
+    "a lot",
+    "talk"
+   ]
+  },
+  {
+   "ko": "아이는 계속 기다려요.",
+   "en": "The child keeps waiting.",
+   "g": [
+    "child (topic)",
+    "keeps",
+    "waits"
+   ]
+  },
+  {
+   "ko": "아이가 말해요. “아빠, 집에 가요!”",
+   "en": "The child says, “Dad, let's go home!”",
+   "g": [
+    "child (subject)",
+    "says",
+    "Dad",
+    "home (to)",
+    "let's go"
+   ]
+  },
+  {
+   "ko": "“좀 더! 이 사람은 아빠의 처음 친구예요.”",
+   "en": "“A little longer! This is my very first friend.”",
+   "g": [
+    "a little",
+    "more",
+    "this",
+    "person (topic)",
+    "Dad's",
+    "first",
+    "is a friend"
+   ]
+  },
+  {
+   "ko": "아이는 생각해요.",
+   "en": "The child thinks about that.",
+   "g": [
+    "child (topic)",
+    "thinks"
+   ]
+  },
+  {
+   "ko": "그리고 아이도 친구한테 전화해요.",
+   "en": "Then the child calls a friend too.",
+   "g": [
+    "and",
+    "child too",
+    "to a friend",
+    "calls"
+   ]
+  },
+  {
+   "ko": "“우리도 계속 친구예요!”",
+   "en": "“Let's be friends forever too!”",
+   "g": [
+    "we too",
+    "always",
+    "are friends"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Who do Dad and the child meet?",
+   "a": [
+    "Dad's old school friend",
+    "A police officer",
+    "Mom",
+    "A teacher"
+   ],
+   "ok": 0,
+   "why": "“민수! 저예요! 학교 친구!”",
+   "type": "detail"
+  },
+  {
+   "q": "What is Dad's name?",
+   "a": [
+    "Minsu",
+    "Jiu",
+    "Junho",
+    "Daniel"
+   ],
+   "ok": 0,
+   "why": "“민수예요.”",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Dad want to stay longer?",
+   "a": [
+    "The man is his very first friend",
+    "He is lost",
+    "He is waiting for Mom",
+    "It is raining"
+   ],
+   "ok": 0,
+   "why": "“좀 더! 이 사람은 아빠의 처음 친구예요.”",
+   "type": "inference"
+  },
+  {
+   "q": "What does the child do at the end?",
+   "a": [
+    "Calls a friend",
+    "Goes home alone",
+    "Cries",
+    "Falls asleep"
+   ],
+   "ok": 0,
+   "why": "그리고 아이도 친구한테 전화해요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does 처음 mean?",
+   "a": [
+    "first",
+    "friend",
+    "more",
+    "always"
+   ],
+   "ok": 0,
+   "why": "이 사람은 아빠의 처음 친구예요.",
+   "type": "vocab"
+  },
+  {
+   "q": "What does 계속 mean?",
+   "a": [
+    "always, keep on",
+    "a little",
+    "right away",
+    "together"
+   ],
+   "ok": 0,
+   "why": "“우리도 계속 친구예요!”",
+   "type": "vocab"
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "id": "topik2-008",
+ "order": 8,
+ "level": "TOPIK 2",
+ "track": "History with Daniel",
+ "minutes": 6,
+ "title": "한강에서 자장면",
+ "en": "Chapter 4: Noodles by the Han River",
+ "summary": "On a warm evening, Yuna and Daniel hold their lesson in a park by the Han River. Daniel can't believe you can order food to a park.",
+ "surprise": "The delivery rider who finds them on the riverbank is Doyun, Officer Kang's son.",
+ "key": [
+  "배달",
+  "공원",
+  "강"
+ ],
+ "names": {
+  "유나": "Yuna (a name)",
+  "민수": "Minsu (a name)",
+  "서연": "Seoyeon (a name)",
+  "준호": "Junho (a name)",
+  "부산": "Busan (a city)",
+  "강": "Kang (a family name)",
+  "다니엘": "Daniel (a name)",
+  "도윤": "Doyun (a name)",
+  "한강": "the Han River, which runs through Seoul",
+  "미국": "America",
+  "한국": "Korea",
+  "서울": "Seoul",
+  "강남": "Gangnam, south of the Han River",
+  "강북": "Gangbuk, north of the Han River"
+ },
+ "forms": {
+  "씨": [
+   [
+    "씨",
+    "NNB"
+   ]
+  ],
+  "씨는": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "는",
+    "JX"
+   ]
+  ],
+  "씨도": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "도",
+    "JX"
+   ]
+  ],
+  "씨가": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "가",
+    "JKS"
+   ]
+  ],
+  "씨의": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "의",
+    "JKG"
+   ]
+  ],
+  "씨한테": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "한테",
+    "JKB"
+   ]
+  ],
+  "씨를": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "를",
+    "JKO"
+   ]
+  ],
+  "씨와": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "와",
+    "JKB"
+   ]
+  ],
+  "씨에게": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "에게",
+    "JKB"
+   ]
+  ],
+  "씨하고": [
+   [
+    "씨",
+    "NNB"
+   ],
+   [
+    "하고",
+    "JKB"
+   ]
+  ],
+  "이": [
+   [
+    "이",
+    "MM"
+   ]
+  ],
+  "서": [
+   [
+    "서",
+    "VV"
+   ],
+   [
+    "어",
+    "EC"
+   ]
+  ],
+  "거": [
+   [
+    "거",
+    "NNB"
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "ko": "날씨가 따뜻해서, 네 번째 수업은 한강 공원에서 했어요.",
+   "en": "The weather was warm, so their fourth lesson was in a park by the Han River.",
+   "g": [
+    "weather (subject)",
+    "was warm, so",
+    "four",
+    "-th",
+    "lesson (topic)",
+    "Han River",
+    "park (at)",
+    "did"
+   ]
+  },
+  {
+   "ko": "강 옆에는 사람들이 많이 앉아 있었어요.",
+   "en": "Lots of people were sitting along the river.",
+   "g": [
+    "river",
+    "beside (at, topic)",
+    "people (subject)",
+    "a lot",
+    "sitting",
+    "were"
+   ]
+  },
+  {
+   "ko": "모두 무엇을 먹고 있었어요.",
+   "en": "Everyone was eating something.",
+   "g": [
+    "everyone",
+    "something (object)",
+    "eating",
+    "were"
+   ]
+  },
+  {
+   "ko": "다니엘이 물었어요. “저 사람들은 음식을 어디에서 샀어요?”",
+   "en": "Daniel asked, “Where did those people buy their food?”",
+   "g": [
+    "Daniel (subject)",
+    "asked",
+    "those",
+    "people (topic)",
+    "food (object)",
+    "where (at)",
+    "bought"
+   ]
+  },
+  {
+   "ko": "“배달이에요. 한국에서는 공원에서도 자장면을 시킬 수 있어요.”",
+   "en": "“It's delivered. In Korea you can even order noodles to a park.”",
+   "g": [
+    "is delivery",
+    "in Korea (topic)",
+    "in the park even",
+    "black-bean noodles (object)",
+    "order",
+    "ability",
+    "there is"
+   ]
+  },
+  {
+   "ko": "다니엘은 믿을 수 없었어요. “집이 아닌데요? 주소가 없잖아요!”",
+   "en": "Daniel couldn't believe it. “But it's not a house! There's no address!”",
+   "g": [
+    "Daniel (topic)",
+    "believe",
+    "ability",
+    "there wasn't",
+    "house (subject)",
+    "it isn't, though",
+    "address (subject)",
+    "there isn't, you know"
+   ]
+  },
+  {
+   "ko": "유나는 핸드폰으로 자장면을 주문했어요.",
+   "en": "Yuna ordered jajangmyeon on her phone.",
+   "g": [
+    "Yuna (topic)",
+    "with her phone",
+    "black-bean noodles (object)",
+    "ordered"
+   ]
+  },
+  {
+   "ko": "주소에는 이렇게 썼어요. “큰 나무 아래, 빨간 자리.”",
+   "en": "For the address, she wrote: “Under the big tree, red mat.”",
+   "g": [
+    "address (in, topic)",
+    "like this",
+    "wrote",
+    "big",
+    "tree",
+    "under",
+    "red",
+    "mat"
+   ]
+  },
+  {
+   "ko": "다니엘은 웃었어요. “그걸로 찾을 수 있어요?”",
+   "en": "Daniel laughed. “Can they find us with that?”",
+   "g": [
+    "Daniel (topic)",
+    "laughed",
+    "with that",
+    "find",
+    "ability",
+    "there is"
+   ]
+  },
+  {
+   "ko": "두 사람은 강을 보면서 수업을 했어요.",
+   "en": "The two of them had their lesson looking out at the river.",
+   "g": [
+    "two",
+    "people (topic)",
+    "river (object)",
+    "while looking at",
+    "lesson (object)",
+    "did"
+   ]
+  },
+  {
+   "ko": "“이 강은 옛날부터 서울의 가운데를 지나요.”",
+   "en": "“Since long ago, this river has run through the middle of Seoul.”",
+   "g": [
+    "this",
+    "river (topic)",
+    "since long ago",
+    "Seoul's",
+    "middle (object)",
+    "passes"
+   ]
+  },
+  {
+   "ko": "“그래서 사람들은 서울을 강북과 강남으로 나눠서 불러요.”",
+   "en": "“That's why people divide Seoul into Gangbuk and Gangnam, north and south of the river.”",
+   "g": [
+    "so",
+    "people (topic)",
+    "Seoul (object)",
+    "Gangbuk and",
+    "Gangnam (into)",
+    "dividing",
+    "call"
+   ]
+  },
+  {
+   "ko": "다니엘이 놀랐어요. “아, 그 강남이 이 강의 남쪽이에요?”",
+   "en": "Daniel was amazed. “Oh, so that Gangnam means south of this river?”",
+   "g": [
+    "Daniel (subject)",
+    "was surprised",
+    "oh",
+    "that",
+    "Gangnam (subject)",
+    "this",
+    "river's",
+    "is the south"
+   ]
+  },
+  {
+   "ko": "“맞아요. 강의 남쪽이라서 강남이에요.”",
+   "en": "“Right. It's south of the river, so it's Gangnam.”",
+   "g": [
+    "right",
+    "river's",
+    "because it's the south",
+    "is Gangnam"
+   ]
+  },
+  {
+   "ko": "그때 배달하는 사람이 두 사람 앞에 왔어요.",
+   "en": "Just then, a delivery rider came up to them.",
+   "g": [
+    "then",
+    "delivering",
+    "person (subject)",
+    "two",
+    "people",
+    "front (to)",
+    "came"
+   ]
+  },
+  {
+   "ko": "“자장면 시키셨어요? 큰 나무 아래, 빨간 자리!”",
+   "en": "“Did you order jajangmyeon? Under the big tree, red mat!”",
+   "g": [
+    "black-bean noodles",
+    "did you order",
+    "big",
+    "tree",
+    "under",
+    "red",
+    "mat"
+   ]
+  },
+  {
+   "ko": "유나는 배달하는 사람의 얼굴을 보고 놀랐어요.",
+   "en": "Yuna looked at the rider's face and was surprised.",
+   "g": [
+    "Yuna (topic)",
+    "delivering",
+    "person's",
+    "face (object)",
+    "looked at and",
+    "was surprised"
+   ]
+  },
+  {
+   "ko": "“도윤아? 여기에서 아르바이트해?”",
+   "en": "“Doyun? You work here?”",
+   "g": [
+    "Doyun",
+    "here (at)",
+    "do part-time work"
+   ]
+  },
+  {
+   "ko": "강 경찰관의 아들, 도윤이였어요.",
+   "en": "It was Doyun, Officer Kang's son.",
+   "g": [
+    "Kang",
+    "officer's",
+    "son",
+    "was Doyun"
+   ]
+  },
+  {
+   "ko": "“네, 누나! 엄마 선물을 사고 나서 또 돈을 모아요.”",
+   "en": "“Yes! After buying Mom's present, I'm saving up again.”",
+   "g": [
+    "yes",
+    "older sister",
+    "Mom's",
+    "present (object)",
+    "buying",
+    "after",
+    "again",
+    "money (object)",
+    "save"
+   ]
+  },
+  {
+   "ko": "“이번에는 아빠 생일이에요. 비밀이에요!”",
+   "en": "“This time it's for Dad's birthday. It's a secret!”",
+   "g": [
+    "this time (topic)",
+    "Dad's",
+    "is birthday",
+    "is a secret"
+   ]
+  },
+  {
+   "ko": "도윤이는 손을 흔들고 다시 바쁘게 갔어요.",
+   "en": "Doyun waved and hurried off again.",
+   "g": [
+    "Doyun (topic)",
+    "hand (object)",
+    "waved and",
+    "again",
+    "busily",
+    "went"
+   ]
+  },
+  {
+   "ko": "다니엘은 자장면을 먹으면서 말했어요. “한국은 비밀이 정말 많아요.”",
+   "en": "Daniel said, eating his noodles, “Korea is full of secrets.”",
+   "g": [
+    "Daniel (topic)",
+    "black-bean noodles (object)",
+    "while eating",
+    "said",
+    "Korea (topic)",
+    "secrets (subject)",
+    "really",
+    "are many"
+   ]
+  }
+ ],
+ "quizPool": [
+  {
+   "q": "Where is the fourth lesson?",
+   "a": [
+    "A park by the Han River",
+    "Gyeongbokgung",
+    "A café",
+    "The market"
+   ],
+   "ok": 0,
+   "why": "네 번째 수업은 한강 공원에서 했어요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why are they outside?",
+   "a": [
+    "The weather is warm",
+    "The café is closed",
+    "Daniel asked to",
+    "It is a holiday"
+   ],
+   "ok": 0,
+   "why": "날씨가 따뜻해서",
+   "type": "detail"
+  },
+  {
+   "q": "What surprises Daniel?",
+   "a": [
+    "You can order delivery to a park",
+    "People sit on the grass",
+    "The river is big",
+    "Noodles are cheap"
+   ],
+   "ok": 0,
+   "why": "한국에서는 공원에서도 자장면을 시킬 수 있어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What does Yuna write as the address?",
+   "a": [
+    "Under the big tree, red mat",
+    "The park's address",
+    "Her home address",
+    "The river"
+   ],
+   "ok": 0,
+   "why": "“큰 나무 아래, 빨간 자리.”",
+   "type": "detail"
+  },
+  {
+   "q": "What does Gangnam mean?",
+   "a": [
+    "South of the river",
+    "North of the river",
+    "Big city",
+    "New town"
+   ],
+   "ok": 0,
+   "why": "“강의 남쪽이라서 강남이에요.”",
+   "type": "detail"
+  },
+  {
+   "q": "What divides Seoul into Gangbuk and Gangnam?",
+   "a": [
+    "The Han River",
+    "A mountain",
+    "A road",
+    "A wall"
+   ],
+   "ok": 0,
+   "why": "사람들은 서울을 강북과 강남으로 나눠서 불러요.",
+   "type": "inference"
+  },
+  {
+   "q": "Who delivers the noodles?",
+   "a": [
+    "Doyun",
+    "Minsu",
+    "Officer Kang",
+    "Junho"
+   ],
+   "ok": 0,
+   "why": "강 경찰관의 아들, 도윤이였어요.",
+   "type": "detail"
+  },
+  {
+   "q": "What is Doyun saving for now?",
+   "a": [
+    "His dad's birthday present",
+    "A motorbike",
+    "A trip",
+    "His mom's necklace"
+   ],
+   "ok": 0,
+   "why": "“이번에는 아빠 생일이에요.",
+   "type": "detail"
+  },
+  {
+   "q": "Why does Daniel say Korea is full of secrets?",
+   "a": [
+    "Doyun is keeping another surprise",
+    "Yuna won't tell him things",
+    "The noodle recipe is secret",
+    "The address was a secret"
+   ],
+   "ok": 0,
+   "why": "“이번에는 아빠 생일이에요. 비밀이에요!”",
+   "type": "inference"
+  },
+  {
+   "q": "What does 배달 mean?",
+   "a": [
+    "delivery",
+    "river",
+    "park",
+    "secret"
+   ],
+   "ok": 0,
+   "why": "“배달이에요.",
+   "type": "vocab"
+  }
+ ]
+}
