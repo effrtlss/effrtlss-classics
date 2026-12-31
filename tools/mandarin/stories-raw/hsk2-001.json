@@ -1,0 +1,1857 @@
+{
+ "id": "hsk2-001",
+ "lang": "zh-Hans",
+ "zh": "跑步",
+ "en": "Running",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "The doctor tells me to exercise, so I start running in the park at six every morning. Every day, an old man in his seventies runs past me.",
+ "surprise": "When my girlfriend introduces me to her family, her grandpa walks out of the room: the old man from the park.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "I'm thirty this year. I work hard and rarely exercise.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "三十",
+     "sānshí",
+     "thirty"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "忙",
+     "máng",
+     "busy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "少",
+     "shǎo",
+     "seldom"
+    ],
+    [
+     "运动",
+     "yùndòng",
+     "exercise",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The doctor said: \"You need more exercise. Go running every day.\"",
+   "t": [
+    [
+     "医生",
+     "yīshēng",
+     "doctor"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "运动",
+     "yùndòng",
+     "exercise",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "run, jog",
+     1
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "So I started going out running at six every morning.",
+   "t": [
+    [
+     "所以",
+     "suǒyǐ",
+     "so"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "开始",
+     "kāishǐ",
+     "start",
+     1
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "六点",
+     "liù diǎn",
+     "six o'clock"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "外面",
+     "wàimian",
+     "outside"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "run, jog",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "On the first day, after ten minutes, I was already exhausted.",
+   "t": [
+    [
+     "第一天",
+     "dì yī tiān",
+     "the first day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "十分钟",
+     "shí fēnzhōng",
+     "ten minutes"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "累",
+     "lèi",
+     "tired",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, an old man ran past me.",
+   "t": [
+    [
+     "这个时候",
+     "zhège shíhou",
+     "at that moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "从",
+     "cóng",
+     "from"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "next to"
+    ],
+    [
+     "跑过去",
+     "pǎo guòqu",
+     "run past"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He was in his seventies and short, but he ran fast.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "七十多",
+     "qīshí duō",
+     "seventy-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "个子",
+     "gèzi",
+     "height"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "高",
+     "gāo",
+     "tall"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "快",
+     "kuài",
+     "fast"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "The next day, I saw him again. He still ran faster than me.",
+   "t": [
+    [
+     "第二天",
+     "dì èr tiān",
+     "the next day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "比",
+     "bǐ",
+     "than",
+     1
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "快",
+     "kuài",
+     "fast"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I thought: \"I'm thirty and he's in his seventies. I'm going to run faster than him!\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "三十",
+     "sānshí",
+     "thirty"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "七十多",
+     "qīshí duō",
+     "seventy-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "比",
+     "bǐ",
+     "than",
+     1
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "快",
+     "kuài",
+     "fast"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "I ran every day. One week, two weeks, a month…",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "week (day)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "两个星期",
+     "liǎng gè xīngqī",
+     "two weeks"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一个月",
+     "yí gè yuè",
+     "a month"
+    ],
+    [
+     "……"
+    ]
+   ]
+  },
+  {
+   "en": "I got faster, and I wasn't so tired anymore. But the old man was still ahead of me.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "快",
+     "kuài",
+     "fast"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "那么",
+     "nàme",
+     "so, that",
+     1
+    ],
+    [
+     "累",
+     "lèi",
+     "tired",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "，"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "还是",
+     "háishi",
+     "still"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "前面",
+     "qiánmian",
+     "ahead"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "One day I caught up with him and asked: \"Grandpa, how long do you run every day?\"",
+   "t": [
+    [
+     "有一天",
+     "yǒu yì tiān",
+     "one day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "next to"
+    ],
+    [
+     "，"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "长",
+     "cháng",
+     "long"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "time"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The old man smiled: \"Not long. Two hours.\"",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "，"
+    ],
+    [
+     "两个小时",
+     "liǎng gè xiǎoshí",
+     "two hours"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Two hours? I can only run for half an hour!\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "两个小时",
+     "liǎng gè xiǎoshí",
+     "two hours"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "能",
+     "néng",
+     "can, be able to"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "半个小时",
+     "bàn gè xiǎoshí",
+     "half an hour"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "The old man said: \"Son, take it slowly. If you come every day, you'll get there.\"",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "孩子",
+     "háizi",
+     "child"
+    ],
+    [
+     "，"
+    ],
+    [
+     "慢慢来",
+     "mànmàn lái",
+     "take it slowly"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "会",
+     "huì",
+     "can, know how to"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "After that day, we ran together every morning. He said he had loved running since he was a boy.",
+   "t": [
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "together"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "run, jog",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "从小",
+     "cóngxiǎo",
+     "since childhood",
+     1
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "run, jog",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I told him that next week I was going to my girlfriend's home to meet her family.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "告诉",
+     "gàosu",
+     "tell"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "下个",
+     "xià ge",
+     "next"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "week (day)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "女朋友",
+     "nǚpéngyou",
+     "girlfriend"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "meet, get to know"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "家人",
+     "jiārén",
+     "family"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He said: \"Then make sure you dress smartly!\"",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "那",
+     "nà",
+     "then; that"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "要",
+     "yào",
+     "want to; need, will take"
+    ],
+    [
+     "穿",
+     "chuān",
+     "wear, put on"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "smart, good-looking"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "a bit"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "The next Saturday, my girlfriend and I arrived at her home.",
+   "t": [
+    [
+     "下个",
+     "xià ge",
+     "next"
+    ],
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "女朋友",
+     "nǚpéngyou",
+     "girlfriend"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "She said: \"Let me introduce you. This is my dad, this is my mom, and this is…\"",
+   "t": [
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "介绍",
+     "jièshào",
+     "introduce",
+     1
+    ],
+    [
+     "一下",
+     "yíxià",
+     "(a quick) bit"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "……”"
+    ]
+   ]
+  },
+  {
+   "en": "Someone walked out of the room. \"This is my grandpa.\"",
+   "t": [
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "人",
+     "rén",
+     "people, anyone"
+    ],
+    [
+     "从",
+     "cóng",
+     "from"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "room"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "走出来",
+     "zǒu chulai",
+     "walk out"
+    ],
+    [
+     "。“"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "It was the old man I ran with every day!",
+   "t": [
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "run, jog",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Grandpa laughed: \"Son, you run slowly, but you turn up every day. I like that!\"",
+   "t": [
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man",
+     1
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "孩子",
+     "háizi",
+     "child"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "run"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "慢",
+     "màn",
+     "slow",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "like"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "My girlfriend asked: \"You know each other?\" We both laughed.",
+   "t": [
+    [
+     "女朋友",
+     "nǚpéngyou",
+     "girlfriend"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "meet, get to know"
+    ],
+    [
+     "？”"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "运动": {
+   "py": "yùndòng",
+   "en": "to exercise; sport",
+   "lit": [
+    [
+     "运",
+     "to run"
+    ],
+    [
+     "动",
+     "to move, to happen"
+    ]
+   ]
+  },
+  "跑步": {
+   "py": "pǎobù",
+   "en": "to run, jog",
+   "lit": [
+    [
+     "跑",
+     "to run, to flee, to escape"
+    ],
+    [
+     "步",
+     "walk, stroll, pace, march"
+    ]
+   ]
+  },
+  "开始": {
+   "py": "kāishǐ",
+   "en": "to begin",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "始",
+     "to begin, to start"
+    ]
+   ]
+  },
+  "累": {
+   "py": "lèi",
+   "en": "tired",
+   "lit": [
+    [
+     "累",
+     "tired"
+    ]
+   ]
+  },
+  "爷爷": {
+   "py": "yéye",
+   "en": "(coll.) paternal grandfather",
+   "lit": [
+    [
+     "爷",
+     "grandfather, old man"
+    ],
+    [
+     "爷",
+     "grandfather, old man"
+    ]
+   ]
+  },
+  "比": {
+   "py": "bǐ",
+   "en": "than",
+   "lit": [
+    [
+     "比",
+     "to compare, liken"
+    ]
+   ]
+  },
+  "那么": {
+   "py": "nàme",
+   "en": "like that",
+   "lit": [
+    [
+     "那",
+     "that, that one, those"
+    ],
+    [
+     "么",
+     "interrogative particle"
+    ]
+   ]
+  },
+  "从小": {
+   "py": "cóngxiǎo",
+   "en": "since childhood",
+   "lit": [
+    [
+     "从",
+     "from, by, since, whence, through"
+    ],
+    [
+     "小",
+     "small, tiny, insignificant"
+    ]
+   ]
+  },
+  "介绍": {
+   "py": "jièshào",
+   "en": "to give a presentation",
+   "lit": [
+    [
+     "介",
+     "agent, go-between, intermediary"
+    ],
+    [
+     "绍",
+     "to connect"
+    ]
+   ]
+  },
+  "慢": {
+   "py": "màn",
+   "en": "slow",
+   "lit": [
+    [
+     "慢",
+     "slowly, leisurely"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Running with an old man who turns out to be family",
+    "Training for a race",
+    "A doctor's visit"
+   ],
+   "ok": 0,
+   "why": "是每天跑步的那个爷爷！"
+  },
+  {
+   "type": "detail",
+   "q": "Why did I start running?",
+   "a": [
+    "The doctor told me to",
+    "My girlfriend asked me to",
+    "I wanted to win a race"
+   ],
+   "ok": 0,
+   "why": "医生说：“你要多运动。”"
+  },
+  {
+   "type": "detail",
+   "q": "What time did I go running?",
+   "a": [
+    "Six in the morning",
+    "Noon",
+    "Ten at night"
+   ],
+   "ok": 0,
+   "why": "每天早上六点去外面跑步。"
+  },
+  {
+   "type": "detail",
+   "q": "How long could I run on the first day?",
+   "a": [
+    "Ten minutes",
+    "Two hours",
+    "Half an hour"
+   ],
+   "ok": 0,
+   "why": "我跑了十分钟，就很累了。"
+  },
+  {
+   "type": "detail",
+   "q": "How long does the old man run every day?",
+   "a": [
+    "Two hours",
+    "Ten minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "不多，两个小时。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 慢慢来 means…",
+   "a": [
+    "take it slowly",
+    "come here slowly",
+    "come back later"
+   ],
+   "ok": 0,
+   "why": "孩子，慢慢来。"
+  },
+  {
+   "type": "vocab",
+   "q": "他跑得比我快 means…",
+   "a": [
+    "He runs faster than me",
+    "He runs slower than me",
+    "He runs with me"
+   ],
+   "ok": 0,
+   "why": "他还是跑得比我快。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "I asked how long he runs",
+    "I went to my girlfriend's home",
+    "Grandpa walked out of the room"
+   ],
+   "ok": 0,
+   "why": "有一天，我跑到他旁边，问……"
+  },
+  {
+   "type": "inference",
+   "q": "Why does Grandpa like me?",
+   "a": [
+    "I come every day, even though I'm slow",
+    "I run very fast",
+    "I dress smartly"
+   ],
+   "ok": 0,
+   "why": "你跑得慢，但是你每天都来。我喜欢！"
+  },
+  {
+   "type": "detail",
+   "q": "Who is the old man?",
+   "a": [
+    "My girlfriend's grandpa",
+    "My doctor",
+    "My boss"
+   ],
+   "ok": 0,
+   "why": "这是我爷爷。"
+  }
+ ],
+ "qn": 10
+}

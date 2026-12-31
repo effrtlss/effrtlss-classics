@@ -1,0 +1,1444 @@
+{
+ "id": "hsk2-002",
+ "lang": "zh-Hans",
+ "zh": "左边还是右边",
+ "en": "Left or Right?",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Travel & Culture",
+ "genre": "Travel & Culture",
+ "minutes": 4,
+ "summary": "On his first trip to China, Mark can't find his way back to his hotel. Everyone he asks sends him a different way.",
+ "surprise": "The hotel doorman has been watching him walk past the entrance for an hour: the hotel is right behind him.",
+ "exceptions": [
+  "马克",
+  "北京",
+  "北京酒店"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Mark is a foreigner, visiting China for the first time.",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "外国人",
+     "wàiguórén",
+     "foreigner",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "第一次",
+     "dì yī cì",
+     "the first time"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "China"
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     "travel",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He had been in Beijing for three days, going out to explore every day.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Beijing"
+    ],
+    [
+     "住",
+     "zhù",
+     "live"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "三天",
+     "sān tiān",
+     "three days"
+    ],
+    [
+     "，"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "出去",
+     "chūqu",
+     "go out"
+    ],
+    [
+     "玩",
+     "wán",
+     "have fun"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "This evening he wanted to go back to his hotel, but he couldn't find the way. And his phone was broken.",
+   "t": [
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "回",
+     "huí",
+     "go back to"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "hotel",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "找不到",
+     "zhǎo bu dào",
+     "can't find"
+    ],
+    [
+     "路",
+     "lù",
+     "way, road",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "坏",
+     "huài",
+     "broken"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He asked a girl: \"Hello! Excuse me, how do I get to the Beijing Hotel?\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "女孩儿",
+     "nǚháir",
+     "girl"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "hello"
+    ],
+    [
+     "！"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "excuse me, may I ask"
+    ],
+    [
+     "，"
+    ],
+    [
+     "北京酒店",
+     "Běijīng Jiǔdiàn",
+     "the Beijing Hotel"
+    ],
+    [
+     "怎么走",
+     "zěnme zǒu",
+     "how do I get to"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The girl said: \"Go left. It's ten minutes' walk.\"",
+   "t": [
+    [
+     "女孩儿",
+     "nǚháir",
+     "girl"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "左边",
+     "zuǒbian",
+     "left",
+     1
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "，"
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "十分钟",
+     "shí fēnzhōng",
+     "ten minutes"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Mark walked left for ten minutes. He didn't see the hotel.",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "左边",
+     "zuǒbian",
+     "left",
+     1
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "十分钟",
+     "shí fēnzhōng",
+     "ten minutes"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "hotel",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He asked a boy. The boy said: \"No, no. Go right!\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "男孩儿",
+     "nánháir",
+     "boy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "男孩儿",
+     "nánháir",
+     "boy"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "。"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "右边",
+     "yòubian",
+     "right",
+     1
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Mark walked right for fifteen minutes, and still didn't see the hotel.",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "右边",
+     "yòubian",
+     "right",
+     1
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "十五分钟",
+     "shíwǔ fēnzhōng",
+     "fifteen minutes"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还是",
+     "háishi",
+     "still"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "hotel",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He asked an old man. The old man thought, then said: \"Go straight ahead. At the second gate, turn right, then left.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "。"
+    ],
+    [
+     "爷爷",
+     "yéye",
+     "grandpa; old man"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "前面",
+     "qiánmian",
+     "ahead",
+     1
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "，"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "第二个",
+     "dì èr gè",
+     "the second"
+    ],
+    [
+     "门",
+     "mén",
+     "door"
+    ],
+    [
+     "，"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "右",
+     "yòu",
+     "right"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "again, more"
+    ],
+    [
+     "往",
+     "wǎng",
+     "towards",
+     1
+    ],
+    [
+     "左",
+     "zuǒ",
+     "left"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Mark walked for half an hour. He was exhausted, and sat down on a bench.",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "走",
+     "zǒu",
+     "to walk"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "半个小时",
+     "bàn gè xiǎoshí",
+     "half an hour"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "累",
+     "lèi",
+     "tired"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair"
+    ],
+    [
+     "上",
+     "shàng",
+     "on; go to (university)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He thought: \"I might not make it back tonight.\"",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "today"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "maybe"
+    ],
+    [
+     "回不去",
+     "huí bu qù",
+     "can't get back"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, a man walked over: \"Hello! Are you staying at the Beijing Hotel?\"",
+   "t": [
+    [
+     "这个时候",
+     "zhège shíhou",
+     "at that moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "husband; Mr."
+    ],
+    [
+     "走过来",
+     "zǒu guòlai",
+     "walk over"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "hello"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "是不是",
+     "shì bu shì",
+     "is it that...?"
+    ],
+    [
+     "住在",
+     "zhù zài",
+     "stay at"
+    ],
+    [
+     "北京酒店",
+     "Běijīng Jiǔdiàn",
+     "the Beijing Hotel"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Mark said: \"Yes! How did you know?\"",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The man said: \"I work at the hotel entrance. I've been watching you for an hour.\"",
+   "t": [
+    [
+     "先生",
+     "xiānsheng",
+     "husband; Mr."
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "hotel",
+     1
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "entrance",
+     1
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "一个小时",
+     "yí gè xiǎoshí",
+     "an hour"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"You've walked past the hotel entrance three times!\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "从",
+     "cóng",
+     "from"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "hotel",
+     1
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "entrance",
+     1
+    ],
+    [
+     "走过去",
+     "zǒu guòqu",
+     "walk past"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "三次",
+     "sān cì",
+     "three times"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Mark looked behind him. The Beijing Hotel was right there.",
+   "t": [
+    [
+     "马克",
+     "Mǎkè",
+     "Mark (a name)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "后面",
+     "hòumian",
+     "behind",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "北京酒店",
+     "Běijīng Jiǔdiàn",
+     "the Beijing Hotel"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "后面",
+     "hòumian",
+     "behind",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He laughed. The three people had all given him the right directions!",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "笑",
+     "xiào",
+     "laugh, smile"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "then; that"
+    ],
+    [
+     "三个人",
+     "sān gè rén",
+     "three people"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "路",
+     "lù",
+     "way, road",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "外国人": {
+   "py": "wàiguórén",
+   "en": "foreigner",
+   "lit": [
+    [
+     "外",
+     "out, outside, external"
+    ],
+    [
+     "国",
+     "country, nation, state"
+    ],
+    [
+     "人",
+     "man, person"
+    ]
+   ]
+  },
+  "旅游": {
+   "py": "lǚyóu",
+   "en": "to travel, sightsee",
+   "lit": [
+    [
+     "旅",
+     "journey, trip"
+    ],
+    [
+     "游",
+     "to wander, to travel, to tour, to roam"
+    ]
+   ]
+  },
+  "酒店": {
+   "py": "jiǔdiàn",
+   "en": "hotel",
+   "lit": [
+    [
+     "酒",
+     "wine, spirits, liquor, alcohol"
+    ],
+    [
+     "店",
+     "shop, store"
+    ]
+   ]
+  },
+  "路": {
+   "py": "lù",
+   "en": "road, way",
+   "lit": [
+    [
+     "路",
+     "road, path, street"
+    ]
+   ]
+  },
+  "往": {
+   "py": "wǎng",
+   "en": "towards",
+   "lit": [
+    [
+     "往",
+     "to go, to depart"
+    ]
+   ]
+  },
+  "左边": {
+   "py": "zuǒbian",
+   "en": "left",
+   "lit": [
+    [
+     "左",
+     "left"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ]
+  },
+  "右边": {
+   "py": "yòubian",
+   "en": "right side",
+   "lit": [
+    [
+     "右",
+     "right"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ]
+  },
+  "前面": {
+   "py": "qiánmian",
+   "en": "in front",
+   "lit": [
+    [
+     "前",
+     "in front, forward"
+    ],
+    [
+     "面",
+     "face"
+    ]
+   ]
+  },
+  "门口": {
+   "py": "ménkǒu",
+   "en": "doorway",
+   "lit": [
+    [
+     "门",
+     "gate, door, entrance, opening"
+    ],
+    [
+     "口",
+     "mouth"
+    ]
+   ]
+  },
+  "后面": {
+   "py": "hòumian",
+   "en": "the back",
+   "lit": [
+    [
+     "后",
+     "after"
+    ],
+    [
+     "面",
+     "face"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A tourist lost on the way back to his hotel",
+    "A foreigner learning Chinese",
+    "A hotel worker's busy day"
+   ],
+   "ok": 0,
+   "why": "他想回酒店，但是找不到路了。"
+  },
+  {
+   "type": "detail",
+   "q": "Why couldn't Mark use his phone?",
+   "a": [
+    "It was broken",
+    "He left it in the hotel",
+    "It had no map"
+   ],
+   "ok": 0,
+   "why": "他的手机也坏了。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the girl say?",
+   "a": [
+    "Go left",
+    "Go right",
+    "Take a taxi"
+   ],
+   "ok": 0,
+   "why": "往左边走，走十分钟就到了。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the boy say?",
+   "a": [
+    "Go right",
+    "Go left",
+    "Go straight ahead"
+   ],
+   "ok": 0,
+   "why": "往右边走！"
+  },
+  {
+   "type": "detail",
+   "q": "Who walked over to Mark?",
+   "a": [
+    "A man who works at the hotel entrance",
+    "The girl",
+    "A police officer"
+   ],
+   "ok": 0,
+   "why": "我在酒店门口工作。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 往右边走 means…",
+   "a": [
+    "go to the right",
+    "walk on the left",
+    "go back"
+   ],
+   "ok": 0,
+   "why": "往右边走！"
+  },
+  {
+   "type": "detail",
+   "q": "How many times had Mark walked past the hotel?",
+   "a": [
+    "Three times",
+    "Once",
+    "Ten times"
+   ],
+   "ok": 0,
+   "why": "你从酒店门口走过去了三次！"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Mark asked a girl",
+    "Mark asked an old man",
+    "Mark sat down on a bench"
+   ],
+   "ok": 0,
+   "why": "他问一个女孩儿。"
+  },
+  {
+   "type": "inference",
+   "q": "Why does Mark laugh at the end?",
+   "a": [
+    "Everyone was right: he kept walking past it",
+    "The hotel was closed",
+    "He found his phone"
+   ],
+   "ok": 0,
+   "why": "那三个人说的路，都对！"
+  },
+  {
+   "type": "vocab",
+   "q": "回不去 means…",
+   "a": [
+    "can't get back",
+    "doesn't want to go back",
+    "went back"
+   ],
+   "ok": 0,
+   "why": "我今天晚上可能回不去了。"
+  }
+ ],
+ "qn": 10
+}

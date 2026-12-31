@@ -1,0 +1,2126 @@
+{
+ "id": "hsk2-001",
+ "lang": "zh-Hans",
+ "zh": "跑步",
+ "en": "Running",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Everyday Life",
+ "genre": "Everyday Life",
+ "minutes": 4,
+ "summary": "The doctor tells me to exercise, so I start running in the park at six every morning. Every day, an old man in his seventies runs past me.",
+ "surprise": "When my girlfriend introduces me to her family, her grandpa walks out of the room: the old man from the park.",
+ "exceptions": [],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "I'm thirty this year. I work hard and rarely exercise.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "三十",
+     "p": "sān shí",
+     "d": "sānshí",
+     "g": "thirty"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "忙",
+     "p": "máng",
+     "d": "máng",
+     "g": "busy"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "少",
+     "p": "shǎo",
+     "d": "shǎo",
+     "g": "seldom"
+    },
+    {
+     "z": "运动",
+     "p": "yùn dòng",
+     "d": "yùndòng",
+     "g": "exercise",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The doctor said: \"You need more exercise. Go running every day.\"",
+   "t": [
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "more"
+    },
+    {
+     "z": "运动",
+     "p": "yùn dòng",
+     "d": "yùndòng",
+     "g": "exercise",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "跑步",
+     "p": "pǎo bù",
+     "d": "pǎobù",
+     "g": "run, jog",
+     "k": 1
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "So I started going out running at six every morning.",
+   "t": [
+    {
+     "z": "所以",
+     "p": "suǒ yǐ",
+     "d": "suǒyǐ",
+     "g": "so"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "开始",
+     "p": "kāi shǐ",
+     "d": "kāishǐ",
+     "g": "start",
+     "k": 1
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "六点",
+     "p": "liù diǎn",
+     "d": "liù diǎn",
+     "g": "six o'clock"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "外面",
+     "p": "wài mian",
+     "d": "wàimian",
+     "g": "outside"
+    },
+    {
+     "z": "跑步",
+     "p": "pǎo bù",
+     "d": "pǎobù",
+     "g": "run, jog",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "On the first day, after ten minutes, I was already exhausted.",
+   "t": [
+    {
+     "z": "第一天",
+     "p": "dì yī tiān",
+     "d": "dì yī tiān",
+     "g": "the first day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "十分钟",
+     "p": "shí fēn zhōng",
+     "d": "shí fēnzhōng",
+     "g": "ten minutes"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "累",
+     "p": "lèi",
+     "d": "lèi",
+     "g": "tired",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Just then, an old man ran past me.",
+   "t": [
+    {
+     "z": "这个时候",
+     "p": "zhè ge shí hou",
+     "d": "zhège shíhou",
+     "g": "at that moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "从",
+     "p": "cóng",
+     "d": "cóng",
+     "g": "from"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "旁边",
+     "p": "páng biān",
+     "d": "pángbiān",
+     "g": "next to"
+    },
+    {
+     "z": "跑过去",
+     "p": "pǎo guò qu",
+     "d": "pǎo guòqu",
+     "g": "run past"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He was in his seventies and short, but he ran fast.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "七十多",
+     "p": "qī shí duō",
+     "d": "qīshí duō",
+     "g": "seventy-something"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "个子",
+     "p": "gè zi",
+     "d": "gèzi",
+     "g": "height"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "高",
+     "p": "gāo",
+     "d": "gāo",
+     "g": "tall"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "快",
+     "p": "kuài",
+     "d": "kuài",
+     "g": "fast"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The next day, I saw him again. He still ran faster than me.",
+   "t": [
+    {
+     "z": "第二天",
+     "p": "dì èr tiān",
+     "d": "dì èr tiān",
+     "g": "the next day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "还",
+     "p": "hái",
+     "d": "hái",
+     "g": "still; also"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "还是",
+     "p": "hái shi",
+     "d": "háishi",
+     "g": "still"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "比",
+     "p": "bǐ",
+     "d": "bǐ",
+     "g": "than",
+     "k": 1
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "快",
+     "p": "kuài",
+     "d": "kuài",
+     "g": "fast"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I thought: \"I'm thirty and he's in his seventies. I'm going to run faster than him!\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "三十",
+     "p": "sān shí",
+     "d": "sānshí",
+     "g": "thirty"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "七十多",
+     "p": "qī shí duō",
+     "d": "qīshí duō",
+     "g": "seventy-something"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "比",
+     "p": "bǐ",
+     "d": "bǐ",
+     "g": "than",
+     "k": 1
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "快",
+     "p": "kuài",
+     "d": "kuài",
+     "g": "fast"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "I ran every day. One week, two weeks, a month…",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "星期",
+     "p": "xīng qī",
+     "d": "xīngqī",
+     "g": "week (day)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "两个星期",
+     "p": "liǎng gè xīng qī",
+     "d": "liǎng gè xīngqī",
+     "g": "two weeks"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一个月",
+     "p": "yí gè yuè",
+     "d": "yí gè yuè",
+     "g": "a month"
+    },
+    {
+     "z": "……"
+    }
+   ]
+  },
+  {
+   "en": "I got faster, and I wasn't so tired anymore. But the old man was still ahead of me.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "快",
+     "p": "kuài",
+     "d": "kuài",
+     "g": "fast"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "那么",
+     "p": "nà me",
+     "d": "nàme",
+     "g": "so, that",
+     "k": 1
+    },
+    {
+     "z": "累",
+     "p": "lèi",
+     "d": "lèi",
+     "g": "tired",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "还是",
+     "p": "hái shi",
+     "d": "háishi",
+     "g": "still"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "前面",
+     "p": "qián mian",
+     "d": "qiánmian",
+     "g": "ahead"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "One day I caught up with him and asked: \"Grandpa, how long do you run every day?\"",
+   "t": [
+    {
+     "z": "有一天",
+     "p": "yǒu yì tiān",
+     "d": "yǒu yì tiān",
+     "g": "one day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "旁边",
+     "p": "páng biān",
+     "d": "pángbiān",
+     "g": "next to"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "您",
+     "p": "nín",
+     "d": "nín",
+     "g": "you (polite)"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "more"
+    },
+    {
+     "z": "长",
+     "p": "cháng",
+     "d": "cháng",
+     "g": "long"
+    },
+    {
+     "z": "时间",
+     "p": "shí jiān",
+     "d": "shíjiān",
+     "g": "time"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The old man smiled: \"Not long. Two hours.\"",
+   "t": [
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "laugh, smile"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "多",
+     "p": "duō",
+     "d": "duō",
+     "g": "more"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "两个小时",
+     "p": "liǎng gè xiǎo shí",
+     "d": "liǎng gè xiǎoshí",
+     "g": "two hours"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Two hours? I can only run for half an hour!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "两个小时",
+     "p": "liǎng gè xiǎo shí",
+     "d": "liǎng gè xiǎoshí",
+     "g": "two hours"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, be able to"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "半个小时",
+     "p": "bàn gè xiǎo shí",
+     "d": "bàn gè xiǎoshí",
+     "g": "half an hour"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "The old man said: \"Son, take it slowly. If you come every day, you'll get there.\"",
+   "t": [
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "慢慢来",
+     "p": "màn màn lái",
+     "d": "mànmàn lái",
+     "g": "take it slowly"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "会",
+     "p": "huì",
+     "d": "huì",
+     "g": "can, know how to"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "After that day, we ran together every morning. He said he had loved running since he was a boy.",
+   "t": [
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "一起",
+     "p": "yì qǐ",
+     "d": "yìqǐ",
+     "g": "together"
+    },
+    {
+     "z": "跑步",
+     "p": "pǎo bù",
+     "d": "pǎobù",
+     "g": "run, jog",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "从小",
+     "p": "cóng xiǎo",
+     "d": "cóngxiǎo",
+     "g": "since childhood",
+     "k": 1
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "跑步",
+     "p": "pǎo bù",
+     "d": "pǎobù",
+     "g": "run, jog",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "I told him that next week I was going to my girlfriend's home to meet her family.",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "告诉",
+     "p": "gào su",
+     "d": "gàosu",
+     "g": "tell"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "下个",
+     "p": "xià ge",
+     "d": "xià ge",
+     "g": "next"
+    },
+    {
+     "z": "星期",
+     "p": "xīng qī",
+     "d": "xīngqī",
+     "g": "week (day)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "女朋友",
+     "p": "nǚ péng you",
+     "d": "nǚpéngyou",
+     "g": "girlfriend"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "meet, get to know"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "家人",
+     "p": "jiā rén",
+     "d": "jiārén",
+     "g": "family"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He said: \"Then make sure you dress smartly!\"",
+   "t": [
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "要",
+     "p": "yào",
+     "d": "yào",
+     "g": "want to; need, will take"
+    },
+    {
+     "z": "穿",
+     "p": "chuān",
+     "d": "chuān",
+     "g": "wear, put on"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "好看",
+     "p": "hǎo kàn",
+     "d": "hǎokàn",
+     "g": "smart, good-looking"
+    },
+    {
+     "z": "一点儿",
+     "p": "yì diǎn r",
+     "d": "yìdiǎnr",
+     "g": "a bit"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "The next Saturday, my girlfriend and I arrived at her home.",
+   "t": [
+    {
+     "z": "下个",
+     "p": "xià ge",
+     "d": "xià ge",
+     "g": "next"
+    },
+    {
+     "z": "星期六",
+     "p": "xīng qī liù",
+     "d": "xīngqīliù",
+     "g": "Saturday"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "女朋友",
+     "p": "nǚ péng you",
+     "d": "nǚpéngyou",
+     "g": "girlfriend"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "She said: \"Let me introduce you. This is my dad, this is my mom, and this is…\"",
+   "t": [
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "介绍",
+     "p": "jiè shào",
+     "d": "jièshào",
+     "g": "introduce",
+     "k": 1
+    },
+    {
+     "z": "一下",
+     "p": "yí xià",
+     "d": "yíxià",
+     "g": "(a quick) bit"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "爸爸",
+     "p": "bà ba",
+     "d": "bàba",
+     "g": "dad"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "……”"
+    }
+   ]
+  },
+  {
+   "en": "Someone walked out of the room. \"This is my grandpa.\"",
+   "t": [
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "人",
+     "p": "rén",
+     "d": "rén",
+     "g": "people, anyone"
+    },
+    {
+     "z": "从",
+     "p": "cóng",
+     "d": "cóng",
+     "g": "from"
+    },
+    {
+     "z": "房间",
+     "p": "fáng jiān",
+     "d": "fángjiān",
+     "g": "room"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "走出来",
+     "p": "zǒu chu lai",
+     "d": "zǒu chulai",
+     "g": "walk out"
+    },
+    {
+     "z": "。“"
+    },
+    {
+     "z": "这",
+     "p": "zhè",
+     "d": "zhè",
+     "g": "this"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "It was the old man I ran with every day!",
+   "t": [
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "跑步",
+     "p": "pǎo bù",
+     "d": "pǎobù",
+     "g": "run, jog",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "！"
+    }
+   ]
+  },
+  {
+   "en": "Grandpa laughed: \"Son, you run slowly, but you turn up every day. I like that!\"",
+   "t": [
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man",
+     "k": 1
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "laugh, smile"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "孩子",
+     "p": "hái zi",
+     "d": "háizi",
+     "g": "child"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "跑",
+     "p": "pǎo",
+     "d": "pǎo",
+     "g": "run"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "慢",
+     "p": "màn",
+     "d": "màn",
+     "g": "slow",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "喜欢",
+     "p": "xǐ huan",
+     "d": "xǐhuan",
+     "g": "like"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "My girlfriend asked: \"You know each other?\" We both laughed.",
+   "t": [
+    {
+     "z": "女朋友",
+     "p": "nǚ péng you",
+     "d": "nǚpéngyou",
+     "g": "girlfriend"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "your (shop)"
+    },
+    {
+     "z": "认识",
+     "p": "rèn shi",
+     "d": "rènshi",
+     "g": "meet, get to know"
+    },
+    {
+     "z": "？”"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "laugh, smile"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "运动": {
+   "py": "yùndòng",
+   "en": "to exercise; sport",
+   "lit": [
+    [
+     "运",
+     "to run"
+    ],
+    [
+     "动",
+     "to move, to happen"
+    ]
+   ],
+   "p": "yùn dòng",
+   "hsk": "2"
+  },
+  "跑步": {
+   "py": "pǎobù",
+   "en": "to run, jog",
+   "lit": [
+    [
+     "跑",
+     "to run, to flee, to escape"
+    ],
+    [
+     "步",
+     "walk, stroll, pace, march"
+    ]
+   ],
+   "p": "pǎo bù",
+   "hsk": "2"
+  },
+  "开始": {
+   "py": "kāishǐ",
+   "en": "to begin",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "始",
+     "to begin, to start"
+    ]
+   ],
+   "p": "kāi shǐ",
+   "hsk": "2"
+  },
+  "累": {
+   "py": "lèi",
+   "en": "tired",
+   "lit": [
+    [
+     "累",
+     "tired"
+    ]
+   ],
+   "p": "lèi",
+   "hsk": "2"
+  },
+  "爷爷": {
+   "py": "yéye",
+   "en": "(coll.) paternal grandfather",
+   "lit": [
+    [
+     "爷",
+     "grandfather, old man"
+    ],
+    [
+     "爷",
+     "grandfather, old man"
+    ]
+   ],
+   "p": "yé ye",
+   "hsk": "2"
+  },
+  "比": {
+   "py": "bǐ",
+   "en": "than",
+   "lit": [
+    [
+     "比",
+     "to compare, liken"
+    ]
+   ],
+   "p": "bǐ",
+   "hsk": "2"
+  },
+  "那么": {
+   "py": "nàme",
+   "en": "like that",
+   "lit": [
+    [
+     "那",
+     "that, that one, those"
+    ],
+    [
+     "么",
+     "interrogative particle"
+    ]
+   ],
+   "p": "nà me",
+   "hsk": "2"
+  },
+  "从小": {
+   "py": "cóngxiǎo",
+   "en": "since childhood",
+   "lit": [
+    [
+     "从",
+     "from, by, since, whence, through"
+    ],
+    [
+     "小",
+     "small, tiny, insignificant"
+    ]
+   ],
+   "p": "cóng xiǎo",
+   "hsk": "2"
+  },
+  "介绍": {
+   "py": "jièshào",
+   "en": "to give a presentation",
+   "lit": [
+    [
+     "介",
+     "agent, go-between, intermediary"
+    ],
+    [
+     "绍",
+     "to connect"
+    ]
+   ],
+   "p": "jiè shào",
+   "hsk": "2"
+  },
+  "慢": {
+   "py": "màn",
+   "en": "slow",
+   "lit": [
+    [
+     "慢",
+     "slowly, leisurely"
+    ]
+   ],
+   "p": "màn",
+   "hsk": "2"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "Running with an old man who turns out to be family",
+    "Training for a race",
+    "A doctor's visit"
+   ],
+   "ok": 0,
+   "why": "是每天跑步的那个爷爷！"
+  },
+  {
+   "type": "detail",
+   "q": "Why did I start running?",
+   "a": [
+    "The doctor told me to",
+    "My girlfriend asked me to",
+    "I wanted to win a race"
+   ],
+   "ok": 0,
+   "why": "医生说：“你要多运动。”"
+  },
+  {
+   "type": "detail",
+   "q": "What time did I go running?",
+   "a": [
+    "Six in the morning",
+    "Noon",
+    "Ten at night"
+   ],
+   "ok": 0,
+   "why": "每天早上六点去外面跑步。"
+  },
+  {
+   "type": "detail",
+   "q": "How long could I run on the first day?",
+   "a": [
+    "Ten minutes",
+    "Two hours",
+    "Half an hour"
+   ],
+   "ok": 0,
+   "why": "我跑了十分钟，就很累了。"
+  },
+  {
+   "type": "detail",
+   "q": "How long does the old man run every day?",
+   "a": [
+    "Two hours",
+    "Ten minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "不多，两个小时。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 慢慢来 means…",
+   "a": [
+    "take it slowly",
+    "come here slowly",
+    "come back later"
+   ],
+   "ok": 0,
+   "why": "孩子，慢慢来。"
+  },
+  {
+   "type": "vocab",
+   "q": "他跑得比我快 means…",
+   "a": [
+    "He runs faster than me",
+    "He runs slower than me",
+    "He runs with me"
+   ],
+   "ok": 0,
+   "why": "他还是跑得比我快。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "I asked how long he runs",
+    "I went to my girlfriend's home",
+    "Grandpa walked out of the room"
+   ],
+   "ok": 0,
+   "why": "有一天，我跑到他旁边，问……"
+  },
+  {
+   "type": "inference",
+   "q": "Why does Grandpa like me?",
+   "a": [
+    "I come every day, even though I'm slow",
+    "I run very fast",
+    "I dress smartly"
+   ],
+   "ok": 0,
+   "why": "你跑得慢，但是你每天都来。我喜欢！"
+  },
+  {
+   "type": "detail",
+   "q": "Who is the old man?",
+   "a": [
+    "My girlfriend's grandpa",
+    "My doctor",
+    "My boss"
+   ],
+   "ok": 0,
+   "why": "这是我爷爷。"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 2,
+ "audio": false
+}

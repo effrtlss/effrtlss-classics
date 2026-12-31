@@ -1,0 +1,1646 @@
+{
+ "id": "hsk2-002",
+ "lang": "zh-Hans",
+ "zh": "左边还是右边",
+ "en": "Left or Right?",
+ "hsk": 2,
+ "level": "HSK 2",
+ "track": "Travel & Culture",
+ "genre": "Travel & Culture",
+ "minutes": 4,
+ "summary": "On his first trip to China, Mark can't find his way back to his hotel. Everyone he asks sends him a different way.",
+ "surprise": "The hotel doorman has been watching him walk past the entrance for an hour: the hotel is right behind him.",
+ "exceptions": [
+  "马克",
+  "北京",
+  "北京酒店"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Mark is a foreigner, visiting China for the first time.",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "外国人",
+     "p": "wài guó rén",
+     "d": "wàiguórén",
+     "g": "foreigner",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "第一次",
+     "p": "dì yī cì",
+     "d": "dì yī cì",
+     "g": "the first time"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "中国",
+     "p": "Zhōng guó",
+     "d": "Zhōngguó",
+     "g": "China"
+    },
+    {
+     "z": "旅游",
+     "p": "lǚ yóu",
+     "d": "lǚyóu",
+     "g": "travel",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He had been in Beijing for three days, going out to explore every day.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "北京",
+     "p": "Běi jīng",
+     "d": "Běijīng",
+     "g": "Beijing"
+    },
+    {
+     "z": "住",
+     "p": "zhù",
+     "d": "zhù",
+     "g": "live"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "三天",
+     "p": "sān tiān",
+     "d": "sān tiān",
+     "g": "three days"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "出去",
+     "p": "chū qu",
+     "d": "chūqu",
+     "g": "go out"
+    },
+    {
+     "z": "玩",
+     "p": "wán",
+     "d": "wán",
+     "g": "have fun"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "This evening he wanted to go back to his hotel, but he couldn't find the way. And his phone was broken.",
+   "t": [
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "回",
+     "p": "huí",
+     "d": "huí",
+     "g": "go back to"
+    },
+    {
+     "z": "酒店",
+     "p": "jiǔ diàn",
+     "d": "jiǔdiàn",
+     "g": "hotel",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "找不到",
+     "p": "zhǎo bu dào",
+     "d": "zhǎo bú dào",
+     "g": "can't find"
+    },
+    {
+     "z": "路",
+     "p": "lù",
+     "d": "lù",
+     "g": "way, road",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "手机",
+     "p": "shǒu jī",
+     "d": "shǒujī",
+     "g": "mobile phone"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "坏",
+     "p": "huài",
+     "d": "huài",
+     "g": "broken"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He asked a girl: \"Hello! Excuse me, how do I get to the Beijing Hotel?\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你好",
+     "p": "nǐ hǎo",
+     "d": "nǐ hǎo",
+     "g": "hello"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "请问",
+     "p": "qǐng wèn",
+     "d": "qǐngwèn",
+     "g": "excuse me, may I ask"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "北京酒店",
+     "p": "Běi jīng Jiǔ diàn",
+     "d": "Běijīng Jiǔdiàn",
+     "g": "the Beijing Hotel"
+    },
+    {
+     "z": "怎么走",
+     "p": "zěn me zǒu",
+     "d": "zěnme zǒu",
+     "g": "how do I get to"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The girl said: \"Go left. It's ten minutes' walk.\"",
+   "t": [
+    {
+     "z": "女孩儿",
+     "p": "nǚ hái r",
+     "d": "nǚháir",
+     "g": "girl"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "左边",
+     "p": "zuǒ bian",
+     "d": "zuǒbian",
+     "g": "left",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "十分钟",
+     "p": "shí fēn zhōng",
+     "d": "shí fēnzhōng",
+     "g": "ten minutes"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mark walked left for ten minutes. He didn't see the hotel.",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "左边",
+     "p": "zuǒ bian",
+     "d": "zuǒbian",
+     "g": "left",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "十分钟",
+     "p": "shí fēn zhōng",
+     "d": "shí fēnzhōng",
+     "g": "ten minutes"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "酒店",
+     "p": "jiǔ diàn",
+     "d": "jiǔdiàn",
+     "g": "hotel",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He asked a boy. The boy said: \"No, no. Go right!\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "男孩儿",
+     "p": "nán hái r",
+     "d": "nánháir",
+     "g": "boy"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "男孩儿",
+     "p": "nán hái r",
+     "d": "nánháir",
+     "g": "boy"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "右边",
+     "p": "yòu bian",
+     "d": "yòubian",
+     "g": "right",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Mark walked right for fifteen minutes, and still didn't see the hotel.",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "右边",
+     "p": "yòu bian",
+     "d": "yòubian",
+     "g": "right",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "十五分钟",
+     "p": "shí wǔ fēn zhōng",
+     "d": "shíwǔ fēnzhōng",
+     "g": "fifteen minutes"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "还是",
+     "p": "hái shi",
+     "d": "háishi",
+     "g": "still"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "酒店",
+     "p": "jiǔ diàn",
+     "d": "jiǔdiàn",
+     "g": "hotel",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He asked an old man. The old man thought, then said: \"Go straight ahead. At the second gate, turn right, then left.\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "爷爷",
+     "p": "yé ye",
+     "d": "yéye",
+     "g": "grandpa; old man"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "前面",
+     "p": "qián mian",
+     "d": "qiánmian",
+     "g": "ahead",
+     "k": 1
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "到",
+     "p": "dào",
+     "d": "dào",
+     "g": "to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "第二个",
+     "p": "dì èr gè",
+     "d": "dì èr gè",
+     "g": "the second"
+    },
+    {
+     "z": "门",
+     "p": "mén",
+     "d": "mén",
+     "g": "door"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "右",
+     "p": "yòu",
+     "d": "yòu",
+     "g": "right"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "再",
+     "p": "zài",
+     "d": "zài",
+     "g": "again, more"
+    },
+    {
+     "z": "往",
+     "p": "wǎng",
+     "d": "wǎng",
+     "g": "towards",
+     "k": 1
+    },
+    {
+     "z": "左",
+     "p": "zuǒ",
+     "d": "zuǒ",
+     "g": "left"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Mark walked for half an hour. He was exhausted, and sat down on a bench.",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "走",
+     "p": "zǒu",
+     "d": "zǒu",
+     "g": "to walk"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "半个小时",
+     "p": "bàn gè xiǎo shí",
+     "d": "bàn gè xiǎoshí",
+     "g": "half an hour"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "累",
+     "p": "lèi",
+     "d": "lèi",
+     "g": "tired"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "椅子",
+     "p": "yǐ zi",
+     "d": "yǐzi",
+     "g": "chair"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He thought: \"I might not make it back tonight.\"",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "今天",
+     "p": "jīn tiān",
+     "d": "jīntiān",
+     "g": "today"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "evening"
+    },
+    {
+     "z": "可能",
+     "p": "kě néng",
+     "d": "kěnéng",
+     "g": "maybe"
+    },
+    {
+     "z": "回不去",
+     "p": "huí bu qù",
+     "d": "huí bú qù",
+     "g": "can't get back"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Just then, a man walked over: \"Hello! Are you staying at the Beijing Hotel?\"",
+   "t": [
+    {
+     "z": "这个时候",
+     "p": "zhè ge shí hou",
+     "d": "zhège shíhou",
+     "g": "at that moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "husband; Mr."
+    },
+    {
+     "z": "走过来",
+     "p": "zǒu guò lai",
+     "d": "zǒu guòlai",
+     "g": "walk over"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你好",
+     "p": "nǐ hǎo",
+     "d": "nǐ hǎo",
+     "g": "hello"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "是不是",
+     "p": "shì bu shì",
+     "d": "shì bú shì",
+     "g": "is it that...?"
+    },
+    {
+     "z": "住在",
+     "p": "zhù zài",
+     "d": "zhù zài",
+     "g": "stay at"
+    },
+    {
+     "z": "北京酒店",
+     "p": "Běi jīng Jiǔ diàn",
+     "d": "Běijīng Jiǔdiàn",
+     "g": "the Beijing Hotel"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Mark said: \"Yes! How did you know?\"",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how, what"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "The man said: \"I work at the hotel entrance. I've been watching you for an hour.\"",
+   "t": [
+    {
+     "z": "先生",
+     "p": "xiān sheng",
+     "d": "xiānsheng",
+     "g": "husband; Mr."
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "酒店",
+     "p": "jiǔ diàn",
+     "d": "jiǔdiàn",
+     "g": "hotel",
+     "k": 1
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "entrance",
+     "k": 1
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "看见",
+     "p": "kàn jiàn",
+     "d": "kànjiàn",
+     "g": "see"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "一个小时",
+     "p": "yí gè xiǎo shí",
+     "d": "yí gè xiǎoshí",
+     "g": "an hour"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"You've walked past the hotel entrance three times!\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "从",
+     "p": "cóng",
+     "d": "cóng",
+     "g": "from"
+    },
+    {
+     "z": "酒店",
+     "p": "jiǔ diàn",
+     "d": "jiǔdiàn",
+     "g": "hotel",
+     "k": 1
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "entrance",
+     "k": 1
+    },
+    {
+     "z": "走过去",
+     "p": "zǒu guò qu",
+     "d": "zǒu guòqu",
+     "g": "walk past"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "三次",
+     "p": "sān cì",
+     "d": "sān cì",
+     "g": "three times"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Mark looked behind him. The Beijing Hotel was right there.",
+   "t": [
+    {
+     "z": "马克",
+     "p": "Mǎ kè",
+     "d": "Mǎkè",
+     "g": "Mark (a name)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "后面",
+     "p": "hòu mian",
+     "d": "hòumian",
+     "g": "behind",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "北京酒店",
+     "p": "Běi jīng Jiǔ diàn",
+     "d": "Běijīng Jiǔdiàn",
+     "g": "the Beijing Hotel"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "后面",
+     "p": "hòu mian",
+     "d": "hòumian",
+     "g": "behind",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He laughed. The three people had all given him the right directions!",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "laugh, smile"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "那",
+     "p": "nà",
+     "d": "nà",
+     "g": "then; that"
+    },
+    {
+     "z": "三个人",
+     "p": "sān gè rén",
+     "d": "sān gè rén",
+     "g": "three people"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "路",
+     "p": "lù",
+     "d": "lù",
+     "g": "way, road",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "！"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "外国人": {
+   "py": "wàiguórén",
+   "en": "foreigner",
+   "lit": [
+    [
+     "外",
+     "out, outside, external"
+    ],
+    [
+     "国",
+     "country, nation, state"
+    ],
+    [
+     "人",
+     "man, person"
+    ]
+   ],
+   "p": "wài guó rén"
+  },
+  "旅游": {
+   "py": "lǚyóu",
+   "en": "to travel, sightsee",
+   "lit": [
+    [
+     "旅",
+     "journey, trip"
+    ],
+    [
+     "游",
+     "to wander, to travel, to tour, to roam"
+    ]
+   ],
+   "p": "lǚ yóu",
+   "hsk": "2"
+  },
+  "酒店": {
+   "py": "jiǔdiàn",
+   "en": "hotel",
+   "lit": [
+    [
+     "酒",
+     "wine, spirits, liquor, alcohol"
+    ],
+    [
+     "店",
+     "shop, store"
+    ]
+   ],
+   "p": "jiǔ diàn",
+   "hsk": "2"
+  },
+  "路": {
+   "py": "lù",
+   "en": "road, way",
+   "lit": [
+    [
+     "路",
+     "road, path, street"
+    ]
+   ],
+   "p": "lù",
+   "hsk": "2"
+  },
+  "往": {
+   "py": "wǎng",
+   "en": "towards",
+   "lit": [
+    [
+     "往",
+     "to go, to depart"
+    ]
+   ],
+   "p": "wǎng",
+   "hsk": "2"
+  },
+  "左边": {
+   "py": "zuǒbian",
+   "en": "left",
+   "lit": [
+    [
+     "左",
+     "left"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ],
+   "p": "zuǒ bian",
+   "hsk": "2"
+  },
+  "右边": {
+   "py": "yòubian",
+   "en": "right side",
+   "lit": [
+    [
+     "右",
+     "right"
+    ],
+    [
+     "边",
+     "border, edge, margin, side"
+    ]
+   ],
+   "p": "yòu bian",
+   "hsk": "2"
+  },
+  "前面": {
+   "py": "qiánmian",
+   "en": "in front",
+   "lit": [
+    [
+     "前",
+     "in front, forward"
+    ],
+    [
+     "面",
+     "face"
+    ]
+   ],
+   "p": "qián mian",
+   "hsk": "2"
+  },
+  "门口": {
+   "py": "ménkǒu",
+   "en": "doorway",
+   "lit": [
+    [
+     "门",
+     "gate, door, entrance, opening"
+    ],
+    [
+     "口",
+     "mouth"
+    ]
+   ],
+   "p": "mén kǒu",
+   "hsk": "2"
+  },
+  "后面": {
+   "py": "hòumian",
+   "en": "the back",
+   "lit": [
+    [
+     "后",
+     "after"
+    ],
+    [
+     "面",
+     "face"
+    ]
+   ],
+   "p": "hòu mian",
+   "hsk": "2"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this story mostly about?",
+   "a": [
+    "A tourist lost on the way back to his hotel",
+    "A foreigner learning Chinese",
+    "A hotel worker's busy day"
+   ],
+   "ok": 0,
+   "why": "他想回酒店，但是找不到路了。"
+  },
+  {
+   "type": "detail",
+   "q": "Why couldn't Mark use his phone?",
+   "a": [
+    "It was broken",
+    "He left it in the hotel",
+    "It had no map"
+   ],
+   "ok": 0,
+   "why": "他的手机也坏了。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the girl say?",
+   "a": [
+    "Go left",
+    "Go right",
+    "Take a taxi"
+   ],
+   "ok": 0,
+   "why": "往左边走，走十分钟就到了。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the boy say?",
+   "a": [
+    "Go right",
+    "Go left",
+    "Go straight ahead"
+   ],
+   "ok": 0,
+   "why": "往右边走！"
+  },
+  {
+   "type": "detail",
+   "q": "Who walked over to Mark?",
+   "a": [
+    "A man who works at the hotel entrance",
+    "The girl",
+    "A police officer"
+   ],
+   "ok": 0,
+   "why": "我在酒店门口工作。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 往右边走 means…",
+   "a": [
+    "go to the right",
+    "walk on the left",
+    "go back"
+   ],
+   "ok": 0,
+   "why": "往右边走！"
+  },
+  {
+   "type": "detail",
+   "q": "How many times had Mark walked past the hotel?",
+   "a": [
+    "Three times",
+    "Once",
+    "Ten times"
+   ],
+   "ok": 0,
+   "why": "你从酒店门口走过去了三次！"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Mark asked a girl",
+    "Mark asked an old man",
+    "Mark sat down on a bench"
+   ],
+   "ok": 0,
+   "why": "他问一个女孩儿。"
+  },
+  {
+   "type": "inference",
+   "q": "Why does Mark laugh at the end?",
+   "a": [
+    "Everyone was right: he kept walking past it",
+    "The hotel was closed",
+    "He found his phone"
+   ],
+   "ok": 0,
+   "why": "那三个人说的路，都对！"
+  },
+  {
+   "type": "vocab",
+   "q": "回不去 means…",
+   "a": [
+    "can't get back",
+    "doesn't want to go back",
+    "went back"
+   ],
+   "ok": 0,
+   "why": "我今天晚上可能回不去了。"
+  }
+ ],
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 2,
+ "audio": false
+}
