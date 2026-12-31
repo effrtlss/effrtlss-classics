@@ -273,3 +273,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - New page `listen/index.html` (https://effrtlss.one/listen/): one card per podcast, effrtlss thoughts and The Uncarved Block: effrtlss thoughts with Winston, each with Spotify’s show embed player, a line about the show and a Follow on Spotify link. Its footer says the players are Spotify’s own, under Spotify’s privacy policy.
 - Listen in the site menu is now a single link to `/listen/` (no dropdown), on all 739 pages.
 - `sitemap.xml` and `llms.txt` list the page.
+- Learn menu labels (Joel): effrtlss mandarin, effrtlss korean, Explore Chengyu, Explore Mohican.
