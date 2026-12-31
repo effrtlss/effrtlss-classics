@@ -29,6 +29,6 @@ Python 3 and pypinyin (`pip install pypinyin`) for the example sentences' pinyin
 ## Rebuild
 
     python3 -I tools/mandarin/build.py tools/mandarin/stories-raw OUT --mmah MMAH/dictionary.txt --strokes HWD/package --chengyu chengyu/chengyu.json --url ../index.html --lists tools/mandarin/wordlists/hsk30-2025 --dict hsk-3.0-vocabulary.json --ids ids.txt --writing tools/mandarin/wordlists/hsk30-2025-writing/raw.txt
-    python3 -I tools/mandarin/build_detail.py OUT --cedict cedict.txt --written-chars hanzi-frequency.tsv --written-words word-frequency.tsv --spoken zh_cn_full.txt --examples tools/mandarin/examples.tsv --overall zh-frequency-2026.tsv --writing tools/mandarin/wordlists/hsk30-2025-writing/raw.txt --write-examples tools/mandarin/write-examples.tsv
+    python3 -I tools/mandarin/build_detail.py OUT --cedict cedict.txt --written-chars hanzi-frequency.tsv --written-words word-frequency.tsv --spoken zh_cn_full.txt --examples tools/mandarin/examples.tsv --overall zh-frequency-2026.tsv --writing tools/mandarin/wordlists/hsk30-2025-writing/raw.txt --write-examples tools/mandarin/write-examples.tsv --chengyu chengyu/chengyu.json
 
 Then copy `OUT/data`, `OUT/stories`, `OUT/strokes`, `OUT/parts.json` and `OUT/words.json` into `mandarin/`, and raise the `?v=` numbers in `mandarin/index.html` if the scripts or styles changed. build.py stops if any story uses a word off its level's list.

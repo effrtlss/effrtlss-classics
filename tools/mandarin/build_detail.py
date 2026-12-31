@@ -20,6 +20,7 @@ ap.add_argument('--written-chars', required=True); ap.add_argument('--written-wo
 ap.add_argument('--spoken', required=True); ap.add_argument('--examples')
 ap.add_argument('--writing', help='wordlists/hsk30-2025-writing/raw.txt: must-write characters by level; writes data/writing.json')
 ap.add_argument('--write-examples', help='tools/write-examples.tsv: extra sentences for must-write characters')
+ap.add_argument('--chengyu', help='Explore Chengyu chengyu.json: its 728 chengyu become dictionary entries (dict.json rows get their page slug)')
 ap.add_argument('--overall', help='Shiberu zh-frequency-2026.tsv (CC BY-SA 4.0): the overall rank')
 A = ap.parse_args()
 HAN = re.compile(r'^[\u3400-\u9fff\uf900-\ufaff]+$')
@@ -55,15 +56,16 @@ def tidy(d):
     return d.replace(',', ', ').replace(',  ', ', ')
 
 # ---- CC-CEDICT: every entry for every headword
-R = {}; CEALL = set(); CEPY = {}
+R = {}; CEALL = set(); CEPY = {}; CEX = {}
 for line in open(A.cedict, encoding='utf-8'):
     if line.startswith('#'): continue
     m = re.match(r'^(\S+) (\S+) \[([^\]]*)\] /(.*)/\s*$', line)
     if not m: continue
     trad, simp, py, defs = m.groups()
     CEALL.add(simp); CEPY.setdefault(simp, marks(py))
-    if simp not in words and simp not in chars: continue
     ds = [tidy(d) for d in defs.split('/') if d]
+    if simp not in words: CEX.setdefault(simp, []).append([marks(py), trad if trad != simp else '', ds])   # the rest of CC-CEDICT
+    if simp not in words and simp not in chars: continue
     R.setdefault(simp, []).append([marks(py), trad if trad != simp else '', ds])
 WEAK = re.compile(r'^(surname|(old |archaic |)variant of|see |used in |Japanese variant|abbr\. for)', re.I)
 pmap = {e[0]: e[2] for e in dj['w']}
@@ -214,7 +216,7 @@ if A.writing and A.examples:
             # no sentence of ours yet: a word on the list at or below this level that has it, the most common first
             cap = 7 if l == '7-9' else int(l.split('-')[-1])
             cands = []
-            for zh, _, py, lv, en in dj['w']:
+            for zh, _, py, lv, en, *_ in dj["w"]:
                 if c not in zh or not (1 <= lv <= cap) or len(py.split()) != len(zh) or not en: continue
                 cands.append(((len(zh) == 1, not any(m in py.split()[zh.index(c)] for m in 'āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ'), OV[zh][0] if zh in OV else 10 ** 9, lv, len(zh)), zh, py, en))
             if not cands: nos.append(c); continue
@@ -224,6 +226,32 @@ if A.writing and A.examples:
     json.dump({'source': 'The handwriting list (书写字) of the HSK 3.0 exam syllabus, November 2025. Sentences written for effrtlss.',
                'levels': {l: cs for l, cs in LV}, 'x': W}, open(os.path.join(A.out, 'data', 'writing.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'writing: {sum(1 for v in W.values() if len(v) == 5)} sentences, {sum(1 for v in W.values() if len(v) == 6)} word prompts; none for {"".join(nos) or "none"}; of {sum(len(cs) for _, cs in LV)} must-write characters; 1-2 without one: {"".join(c for c in LV[0][1] if c not in W) or "none"}')
+
+# ---- our chengyu (Explore Chengyu) as dictionary entries, and the rest of CC-CEDICT for the full dictionary
+CY = {}
+if A.chengyu:
+    for e in json.load(open(A.chengyu, encoding='utf-8'))['entries']:
+        CY[e['zh']] = e
+    rows = dj['w']; have = {r[0]: r for r in rows}
+    for zh, e in CY.items():
+        if zh in have: r = have[zh]; r[:] = r[:5] + [zh]   # an HSK word that is also one of our chengyu
+        else: rows.append([zh, '', e['py'], 8, [x for x in [e.get('en', ''), e.get('m', '')] if x], zh])
+    dj['fields'] = dj['fields'][:5] + ['chengyu page (Explore Chengyu), if one of ours']
+    dj['source'] = dj['source'].rstrip('.') + '. Chengyu: Explore Chengyu (effrtlss).'
+    json.dump(dj, open(os.path.join(A.out, 'data', 'dict.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+ext = []
+for simp, rs in CEX.items():
+    if simp in CY or not HAN.match(simp): continue
+    rs.sort(key=lambda r: (r[0][:1].isupper(), all(WEAK.match(d) for d in r[2])))
+    en = []
+    for i, r in enumerate(rs):
+        en += [(f'({r[0]}) ' if i and r[0] != rs[0][0] else '') + d for d in r[2]]
+    tr = next((r[1] for r in rs if r[1]), '')
+    ext.append([simp, tr, rs[0][0].lower() if not rs[0][0][:1].isupper() else rs[0][0], en[:6]])
+ext.sort(key=lambda x: (OV[x[0]][0] if x[0] in OV else 10 ** 7, len(x[0])))
+json.dump({'source': 'CC-CEDICT (CC BY-SA 4.0): every entry not on the HSK 3.0 lists, most common first (Shiberu rank).', 'fields': ['zh', 'trad', 'pinyin', 'meanings'], 'w': ext},
+          open(os.path.join(A.out, 'data', 'cedict.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print(f'chengyu: {len(CY)}; rest of CC-CEDICT: {len(ext)} entries')
 
 shard = lambda h: sum(ord(c) for c in h) % 64
 S = {}

@@ -622,3 +622,16 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 #write .chip,.wlvrow .chip{display:inline-flex;align-items:center}
 .dchiprow.frow{display:flex;flex-wrap:wrap;overflow:visible}
 .lv .mwd{margin-left:5px;font-size:12px}
+/* preview 14: practice and test, chengyu links */
+.wseg{margin:12px 0 4px}
+.wassist{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 2px}
+.wassist span{font:500 12px var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted);margin-right:2px}
+.wsteps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;list-style:none;margin:0 0 14px;padding:0;counter-reset:ws}
+.wsteps li{counter-increment:ws}
+.wsteps button{width:100%;padding:6px 2px 7px;border:0;border-top:3px solid var(--hair);background:none;font:500 11px var(--font-display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);cursor:pointer}
+.wsteps button::before{content:counter(ws) " ";color:inherit}
+.wsteps li.done button{border-top-color:var(--ink-carbon);color:var(--ink-muted)}
+.wsteps li.on button{border-top-color:var(--accent-ox);color:var(--ink-carbon)}
+.wb.show b{color:var(--ink-faint);border-style:solid}
+.cylink{margin:4px 0 0}
+.cylink a{font:500 13px var(--font-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ox);text-decoration:none}

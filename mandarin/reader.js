@@ -268,7 +268,7 @@ function inspect(z, o) {
   const rfh = s && o.ti >= 0 ? `<button type="button" class="rfh${paused ? " big" : ""}" data-readfrom="${o.si}.${o.ti}">${PLAY}<span>Read from here</span></button>` : "";
   box.innerHTML = `${paused ? rfh : ""}${ihist.length ? `<p class="in-nav"><button type="button" class="lk mini" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back to&nbsp;<span lang="zh-Hans">${esc(ihist[ihist.length - 1])}</span></button></p>` : ""}
     <div class="wd"><b lang="zh-Hans">${esc(z)}</b><i>${esc(o.py || "")}</i><span class="lv" id="in-lv"${o.lv ? "" : " hidden"}>${esc(o.lv || "")}</span></div>
-    <p class="wd-en" id="in-gloss">${esc(o.gloss || "")}</p>${o.trad ? `<p class="rnote">Traditional <b lang="zh-Hant">${esc(o.trad)}</b></p>` : ""}
+    <p class="wd-en" id="in-gloss">${esc(o.gloss || "")}</p>${o.cy ? `<p class="cylink"><a href="/chengyu/${encodeURIComponent(o.cy)}/">Open ${esc(z)} in Explore Chengyu ›</a></p>` : ""}${o.trad ? `<p class="rnote">Traditional <b lang="zh-Hant">${esc(o.trad)}</b></p>` : ""}
     <div class="cyt">${paused ? "" : rfh}${o.clip ? `<button type="button" class="lk say" data-say="${esc(z)}" aria-label="Listen to ${esc(z)}">${SAY}Listen</button>` : `<button type="button" class="lk say" data-tts="${esc(z)}" aria-label="Listen to ${esc(z)}">${SAY}Listen</button>`}<button type="button" class="lk" data-write="${esc(z)}" data-py="${esc(syl.join(" "))}" id="in-write"${o.canWrite === false ? " hidden" : ""}>✎ Write it</button><button type="button" class="lk save" data-save="${esc(z)}" aria-pressed="false">☆ Save</button></div>
     <p class="eyebrow k in-h">How it's built</p>
     ${chars.length > 1 ? `<div class="form" aria-label="Literal breakdown">${chars.map((c, i) => `${i ? `<span class="eq">+</span>` : ""}<span class="fc" data-look="${esc(c)}" role="button" tabindex="0" aria-label="Look up ${esc(c)}"><b lang="zh-Hans" class="pc${Math.min(i, 2)}">${esc(c)}</b><span data-lit="${esc(c)}">${esc(lit ? (lit.find(x => x[0] === c) || [, ""])[1] : "")}</span></span>`).join("")}<span class="eq">=</span><span class="res">${esc(String(o.gloss || "").split(/[;,]/)[0])}</span></div>` : ""}
@@ -724,19 +724,27 @@ if (window.visualViewport) visualViewport.addEventListener("resize", fitMark);
    from each character, and the stories that use it. */
 let WRITE = {}, WLV = new Map(), wlv = "1-2";
 const WLEVELS = ["1-2", "3", "4", "5", "6", "7-9"], WLAB = l => "HSK " + l.replace("-", "–");
-let dgrp = "", STARTER = new Set(), DJ = null, DMAP = null, DSTROKES = new Set(), dsel = "story", dshow = 60, dq = "";
-const LVL = n => n === 0 ? "Starter" : n === 7 ? "HSK 7–9" : n > 0 ? "HSK " + n : "Character";
-const lvRank = n => n < 0 ? 8 : n;
+let dgrp = "", STARTER = new Set(), DJ = null, DMAP = null, DSTROKES = new Set(), dsel = "all", dshow = 60, dq = "", CEX = null, cexLoad = null;
+const LVL = n => n === 0 ? "Starter" : n === 7 ? "HSK 7–9" : n === 8 ? "Chengyu" : n === -2 ? "Beyond HSK" : n > 0 ? "HSK " + n : "Character";
+const lvRank = n => n === -1 ? 9 : n === -2 ? 10 : n;
 const plainPy = s => s.toLowerCase().replace(/[ǖǘǚǜü]/g, "v").replace(/u:/g, "v").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const MARKS = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i;
 const joinPy = py => py.split(/\s+/).map((s, i) => (i && /^[aoeāáǎàēéěèōóǒò]/i.test(s) ? "'" : "") + s).join("");
 const loadDict = () => DJ ? Promise.resolve(DJ) : fetch(RD + "data/dict.json").then(r => r.json()).then(d => {
   DSTROKES = new Set([...(d.strokes || "")]); STARTER = new Set(d.starter || []);
   WRITE = d.write || {}; WLV = new Map(); Object.entries(WRITE).forEach(([l, cs]) => [...cs].forEach((c, i) => WLV.set(c, {l, i})));
-  DJ = d.w.map(([zh, trad, py, lv, en]) => ({zh, trad, py, lv, en, jp: joinPy(py), pp: plainPy(py).replace(/[\s']/g, ""),
+  DJ = d.w.map(([zh, trad, py, lv, en, cy]) => ({zh, trad, py, lv, en, cy, jp: joinPy(py), pp: plainPy(py).replace(/[\s']/g, ""),
     mp: py.toLowerCase().replace(/[\s']/g, ""), el: en.join(" ; ").toLowerCase()}));
   DMAP = new Map(DJ.map(e => [e.zh, e])); return DJ;
 });
+/* The rest of CC-CEDICT (about 98,000 entries not on the HSK lists, data/cedict.json, 3.5 MB on the wire): loaded the
+   first time someone searches, then searched with everything else; its entries show as "Beyond HSK". */
+const loadCex = () => CEX ? Promise.resolve(CEX) : cexLoad || (cexLoad = fetch(RD + "data/cedict.json").then(r => r.json()).then(d => {
+  CEX = d.w.map(([zh, trad, py, en]) => ({zh, trad, py, lv: -2, en, jp: joinPy(py), pp: plainPy(py).replace(/[\s']/g, ""),
+    mp: py.toLowerCase().replace(/[\s']/g, ""), el: en.join(" ; ").toLowerCase()}));
+  for (const e of CEX) if (!DMAP.has(e.zh)) { DJ.push(e); DMAP.set(e.zh, e); }
+  return CEX;
+}));
 /* Search: characters (simplified or traditional); pinyin with or without tones (also tone numbers); English as whole
    words. A Latin query can be both pinyin and English ("me", "fan"), so its hits come in two groups. */
 function dsearch(q) {
@@ -760,24 +768,26 @@ function dsearch(q) {
 }
 function dictView(entry) {
   $("dres").innerHTML = DJ ? "" : `<li class="empty">Loading the dictionary…</li>`;
-  loadDict().then(() => { renderDict(); if (entry) dentry(entry); loadFreq().then(() => { if (dq) renderDict(); }).catch(() => {}); })
+  loadDict().then(() => { renderDict(); if (entry) { if (DMAP.get(entry)) dentry(entry); else loadCex().then(() => dentry(entry)).catch(() => {}); } loadFreq().then(() => { if (dq) renderDict(); }).catch(() => {}); })
     .catch(() => { $("dres").innerHTML = `<li class="empty">The dictionary could not load just now. Please try again in a moment.</li>`; });
 }
 function renderDict() {
   document.title = "Dictionary · effrtlss / mandarin";
   const inStories = new Set(IDX.flatMap(e => e.vocab));
-  const opts = [["story", "In the stories"], ["all", "All"], ["w", "Read & write"], ["0", "Starter 170"], ["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["-1", "Characters"]];
+  const opts = [["all", "All"], ["story", "In the stories"], ["w", "Read & write"], ["8", "Chengyu"], ["0", "Starter 170"], ["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["-1", "Characters"]];
   $("dchips").innerHTML = opts.map(([v, l]) => `<button type="button" class="chip" data-dsel="${v}" aria-pressed="${dsel === v}">${esc(l)}</button>`).join("");
   $("dsub").innerHTML = (dsel === "w" ? `<p class="dnote">The characters the HSK exam asks you to read <em>and</em> write by hand: 1,200 in all, listed level by level in the 2025 syllabus. <a href="#write/${wlv}">Practise ${esc(WLAB(wlv))} from memory ›</a></p><div class="wlvrow" role="group" aria-label="Which level">${WLEVELS.map(l => `<button type="button" class="chip sm" data-wlv="${l}" aria-pressed="${wlv === l}">${esc(WLAB(l))} <b>${[...(WRITE[l] || "")].length}</b></button>`).join("")}</div>`
+       : dsel === "8" ? `<p class="dnote">Our own chengyu: every four-character idiom from the effrtlss classics. Each one opens its full page in <a href="/chengyu/">Explore Chengyu</a>.</p>`
+       : dsel === "all" && !dq ? `<p class="dnote">Every HSK 3.0 word and character, our chengyu, and the rest of CC-CEDICT, about 110,000 entries, as soon as you search.</p>`
        : dsel === "0" ? `<p class="dnote">The Starter list: the 170 most common HSK 1 words, ranked by the Shiberu frequency list. Starter stories use only these.</p>` : "");
   const hits = dsearch(dq);
   let H = hits || DJ.map(e => ({e, g: ""}));
-  const keep = e => dsel === "w" ? e.zh.length === 1 && WLV.has(e.zh) && WLV.get(e.zh).l === wlv : dsel === "story" ? inStories.has(e.zh) : dsel === "0" ? STARTER.has(e.zh) : dsel === "-1" ? e.zh.length === 1 : dsel === "all" ? true : String(e.lv) === dsel;
+  const keep = e => dsel === "8" ? !!e.cy : dsel === "w" ? e.zh.length === 1 && WLV.has(e.zh) && WLV.get(e.zh).l === wlv : dsel === "story" ? inStories.has(e.zh) : dsel === "0" ? STARTER.has(e.zh) : dsel === "-1" ? e.zh.length === 1 : dsel === "all" ? true : String(e.lv) === dsel;
   H = H.filter(h => keep(h.e));
   let L = H.map(h => h.e);
   if (!dq && dsel === "w") { H = H.slice().sort((a, b) => WLV.get(a.e.zh).i - WLV.get(b.e.zh).i); L = H.map(h => h.e); }
   if (!dq && dsel === "story") { H = H.slice().sort((a, b) => lvRank(a.e.lv) - lvRank(b.e.lv) || a.e.zh.length - b.e.zh.length); L = H.map(h => h.e); }
-  $("dn").textContent = `${L.length.toLocaleString()} ${L.length === 1 ? "entry" : "entries"}`;
+  $("dn").textContent = `${L.length.toLocaleString()} ${L.length === 1 ? "entry" : "entries"}${dq && !CEX && cexLoad ? " · searching all of CC-CEDICT…" : ""}`;
   let both = H.some(h => h.g === "py") && H.some(h => h.g === "en");
   if (both && dgrp) { H = H.filter(h => h.g === dgrp); L = H.map(h => h.e); both = false; }
   const full = {py: H.filter(x => x.g === "py").length, en: H.filter(x => x.g === "en").length};
@@ -791,9 +801,10 @@ function renderDict() {
 function dentry(zh, nav) {
   const e = DMAP && DMAP.get(zh); if (!e) return;
   const chars = [...zh].filter(c => HAN.test(c));
-  inspect(zh, {py: e.jp, syl: e.py.split(/\s+/), gloss: e.en[0] || "", senses: e.en, lv: LVL(e.lv), trad: e.trad, canWrite: chars.every(c => DSTROKES.has(c)), nav});
+  inspect(zh, {py: e.jp, syl: e.py.split(/\s+/), gloss: e.en[0] || "", senses: e.en, lv: e.cy && e.lv !== 8 ? LVL(e.lv) + " · Chengyu" : LVL(e.lv), trad: e.trad, canWrite: chars.every(c => DSTROKES.has(c)), cy: e.cy, nav});
 }
-$("dq").addEventListener("input", ev => { clearTimeout(qt); qt = setTimeout(() => { dq = ev.target.value; dshow = 60; dgrp = ""; if (dq.trim() && dsel === "story") dsel = "all"; if (DJ) renderDict(); }, 160); });
+$("dq").addEventListener("input", ev => { clearTimeout(qt); qt = setTimeout(() => { dq = ev.target.value; dshow = 60; dgrp = ""; if (dq.trim() && dsel === "story") dsel = "all";
+  if (DJ) { if (dq.trim() && !CEX) loadCex().then(() => { if (dq.trim()) renderDict(); }).catch(() => {}); renderDict(); } }, 160); });
 $("dres").addEventListener("click", ev => { const g = ev.target.closest("[data-dgrp]"); if (g) { ev.stopPropagation(); dgrp = g.dataset.dgrp; dshow = 60; renderDict(); } });
 $("dsub").addEventListener("click", ev => { const w = ev.target.closest("[data-wlv]"); if (w) { wlv = w.dataset.wlv; dshow = 60; renderDict(); } });
 $("dchips").addEventListener("click", ev => {
@@ -801,14 +812,21 @@ $("dchips").addEventListener("click", ev => {
 $("dmore").addEventListener("click", () => { dshow += 120; renderDict(); });
 document.addEventListener("click", ev => { const t = ev.target.closest("[data-entry]"); if (!t || !DJ) return; ev.preventDefault();
   const inSheet = !!t.closest("#sh-body") && !$("sheet").hidden && curZ; if (inSheet) { ihist.push(curZ); dentry(t.dataset.entry, true); } else dentry(t.dataset.entry); });
-/* ---------------------------------------------- Write from memory
+/* ---------------------------------------------- Write: practice and test
    The HSK exam asks you to write 1,200 characters by hand (the 书写字 of the November 2025 syllabus): 100 shared by
-   levels 1 and 2, 150 each for levels 3 to 6, and 500 for 7–9. As in the exam, you see the character only as pinyin
-   inside one of our sentences (levels 1–2) or a word from the list (the other levels, until their sentences are
-   written), and write it with no outline. "From memory" means no hint and no Show me; anything else counts as
-   written with help and comes round again first. The Word Bank deck does the same with your saved words.
-   Progress: localStorage "rd-write" {key: {m: from memory, h: with help, t: last time}}. */
-let WJ = null, wdeck = "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false;
+   levels 1 and 2, 150 each for levels 3 to 6, and 500 for 7–9. Two modes, each going from more help to less, like the
+   reader's Bilingual → Guided Pinyin → Character Only → Listening Only:
+   - Practice: for each character, Watch (the strokes drawn), Trace (over the outline), With hints (no outline, a hint
+     after 2 misses), From memory (the character hidden).
+   - Test: as in the exam, the character is only pinyin in a sentence (or a word, where no sentence is written yet),
+     with an assist level: With outline, With hints (a hint after 1 miss) or On your own (after 3).
+   "From memory" means the last step, or the test On your own or With hints, done with no hint and no Show me; anything
+   else counts as written with help and comes round again first. The Word Bank deck does the same with saved words.
+   Progress: localStorage "rd-write" {key: {m: from memory, h: with help, t: last time}}; mode "rd-wmode", assist "rd-wassist". */
+let WJ = null, wdeck = "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false, wstage = 0;
+let wmode = store.get("rd-wmode") === "test" ? "test" : "practice", wassist = ["outline", "hints", "own"].includes(store.get("rd-wassist")) ? store.get("rd-wassist") : "own";
+const WSTEPS = ["Watch", "Trace", "With hints", "From memory"];
+const WASSIST = [["outline", "With outline"], ["hints", "With hints"], ["own", "On your own"]];
 const loadWriting = () => WJ ? Promise.resolve(WJ) : fetch(RD + "data/writing.json").then(r => r.json()).then(d => (WJ = d));
 const wget = () => { try { return JSON.parse(store.get("rd-write") || "{}"); } catch { return {}; } };
 function wmark(k, how) { const d = wget(), r = d[k] || {m: 0, h: 0}; r[how] = (r[how] || 0) + 1; r.t = Date.now(); d[k] = r; store.set("rd-write", JSON.stringify(d)); }
@@ -823,6 +841,10 @@ function witems(deck) {
   return [...(WJ.levels[deck] || "")].map(c => { const x = WJ.x[c]; if (!x) return null; const [zh, py, en, at, syl, kind] = x;
     return {k: c, zh, at: [at], syl: [syl], en, py, word: kind === "w"}; }).filter(Boolean);
 }
+function wmodes() {
+  $("wmodes").innerHTML = `<div class="rseg wseg" role="group" aria-label="Practice or test">${[["practice", "Practice"], ["test", "Test"]].map(([v, l]) => `<button type="button" data-wmode="${v}" aria-pressed="${wmode === v}">${l}</button>`).join("")}</div>`
+    + (wmode === "test" ? `<div class="wassist" role="group" aria-label="How much help"><span>Help</span>${WASSIST.map(([v, l]) => `<button type="button" class="chip sm" data-wassist="${v}" aria-pressed="${wassist === v}">${l}</button>`).join("")}</div>` : "");
+}
 function writeView(args) {
   wstop();
   const [deck, start] = [args[0] || wdeck, args[1] ? decodeURIComponent(args[1]) : ""];
@@ -832,14 +854,17 @@ function writeView(args) {
     wdeck = deck === "bank" || WJ.levels[deck] ? deck : "1-2";
     const items = witems(wdeck);
     const nb = wbank().length;
+    $("write-h").textContent = wmode === "practice" ? "Practice" : "Test yourself";
+    wmodes();
     $("wchips").innerHTML = WLEVELS.map(l => `<a class="chip" href="#write/${l}" aria-pressed="${wdeck === l}">${esc(WLAB(l))} <b>${[...WJ.levels[l]].length}</b></a>`).join("")
       + `<a class="chip" href="#write/bank" aria-pressed="${wdeck === "bank"}">Word Bank <b>${nb}</b></a>`;
-    $("wintro").innerHTML = wdeck === "bank"
-      ? `Your saved words: you see the pinyin and the meaning, and write the whole word from memory.`
-      : `The HSK exam asks you to read <em>and</em> write these by hand. ${items.every(x => !x.word) ? "As in the exam, each character hides in a sentence as pinyin: write it from memory." : "Each character hides in a word from the list as pinyin: write it from memory. Exam-style sentences for this level are still to come."}`;
+    $("wintro").innerHTML = wmode === "practice"
+      ? `Learn each one in four steps: watch the strokes, trace over the outline, write it with hints, then from memory.${wdeck === "bank" ? " These are your saved words." : " The HSK exam asks you to read <em>and</em> write these by hand."}`
+      : wdeck === "bank" ? `Your saved words: you see the pinyin and the meaning, and write the whole word.`
+      : `The HSK exam asks you to read <em>and</em> write these by hand. ${items.every(x => !x.word) ? "As in the exam, each character hides in a sentence as pinyin." : "Each character hides in a word from the list as pinyin; exam-style sentences for this level are still to come."} Choose how much help you want.`;
     $("wn").textContent = wdeck === "bank" ? `${items.length} ${items.length === 1 ? "word" : "words"}` : `${items.length} characters`;
     if (!items.length) {
-      $("wcard").innerHTML = `<p class="empty">${wdeck === "bank" ? "No saved words yet. Tap a word in a story or the dictionary, then ☆ Save." : "Nothing to write here yet."}</p>`;
+      $("wcard").innerHTML = `<p class="empty">${wdeck === "bank" ? "No saved words to write yet. Tap a word in a story or the dictionary, then ☆ Save." : "Nothing to write here yet."}</p>`;
       $("wprog").innerHTML = ""; $("wall").hidden = true; return;
     }
     $("wall").hidden = false;
@@ -858,25 +883,26 @@ function wprog(items) {
 function wtiles(items) {
   items = items || witems(wdeck);
   $("wall-h").textContent = wdeck === "bank" ? `All ${items.length} words` : `All ${items.length} characters of ${WLAB(wdeck)}`;
-  $("wtiles").innerHTML = items.map(x => `<button type="button" class="wt${wknown(x.k) ? " ok" : ""}" data-wgo="${esc(x.k)}" aria-label="${esc(x.syl.join(" "))}">${wknown(x.k) ? `<b lang="zh-Hans">${esc(x.k)}</b>` : `<i>${esc(x.syl.join(" "))}</i>`}</button>`).join("");
+  $("wtiles").innerHTML = items.map(x => `<button type="button" class="wt${wknown(x.k) ? " ok" : ""}" data-wgo="${esc(x.k)}" aria-label="${esc(x.syl.join(" "))}">${wknown(x.k) || wmode === "practice" ? `<b lang="zh-Hans">${esc(x.k)}</b>` : `<i>${esc(x.syl.join(" "))}</i>`}</button>`).join("");
 }
 function wshow(it) {
-  wstop(); wcur = it; whelp = false; const g = wgen;
-  const chars = [...it.zh];
+  wstop(); wcur = it; whelp = false; wstage = 0; const g = wgen;
+  const chars = [...it.zh], pr = wmode === "practice";
   const blank = new Map(it.at.map((a, j) => [a, j]));
-  $("wcard").innerHTML = `<p class="wq" lang="zh-Hans">${chars.map((c, i) => blank.has(i) ? `<span class="wb${blank.get(i) === 0 ? " on" : ""}" data-wb="${blank.get(i)}"><i>${esc(it.syl[blank.get(i)] || "")}</i><b></b></span>` : esc(c)).join("")}</p>
-    <div class="wtools"><button type="button" class="lk say mini" data-tts="${esc(it.zh)}">${SAY}Listen</button>${it.word ? "" : `<button type="button" class="lk mini" data-wen aria-expanded="false">Show the English</button>`}</div>
-    <p class="we"${it.word ? "" : " hidden"}>${esc(it.en)}</p>
+  $("wcard").innerHTML = `${pr ? `<ol class="wsteps" aria-label="Steps">${WSTEPS.map((l, i) => `<li><button type="button" data-wstep="${i}">${l}</button></li>`).join("")}</ol>` : ""}
+    <p class="wq" lang="zh-Hans">${chars.map((c, i) => blank.has(i) ? `<span class="wb${blank.get(i) === 0 ? " on" : ""}${pr ? " show" : ""}" data-wb="${blank.get(i)}"><i>${esc(it.syl[blank.get(i)] || "")}</i><b>${pr ? esc(c) : ""}</b></span>` : esc(c)).join("")}</p>
+    <div class="wtools"><button type="button" class="lk say mini" data-tts="${esc(it.zh)}">${SAY}Listen</button>${it.word || pr ? "" : `<button type="button" class="lk mini" data-wen aria-expanded="false">Show the English</button>`}</div>
+    <p class="we"${it.word || pr ? "" : " hidden"}>${esc(it.en)}</p>
     <div class="wr-stage wstage"><svg class="wr-grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100M50 0V100M0 50H100"/></svg><div class="wr-hw" id="whw"></div></div>
     <p class="wr-msg" id="wmsg" aria-live="polite"></p>
-    <div class="wacts"><button type="button" class="lk" data-wact="hint">Show me</button><button type="button" class="lk ac" data-wact="next">Skip ›</button></div>`;
+    <div class="wacts">${pr ? "" : `<button type="button" class="lk" data-wact="hint">Show me</button>`}<button type="button" class="lk ac" data-wact="next">Skip ›</button></div>`;
   wwrite(it, 0, g);
 }
 const wmsg = h => { const m = $("wmsg"); if (m) m.innerHTML = h; };
 function wwrite(it, j, g) {
   const c = it.zh[it.at[j]], host = $("whw"); if (!host) return;
   document.querySelectorAll(".wb").forEach(b => b.classList.toggle("on", +b.dataset.wb === j));
-  host.innerHTML = ""; wmsg("Loading the strokes…");
+  host.innerHTML = ""; wmsg("Loading the strokes…"); wstage = 0;
   const stage = host.parentElement, size = Math.round(stage.getBoundingClientRect().width) || Math.min(320, innerWidth - 72);
   const col = (n, f) => (window.CYX && CYX.hw.css(n)) || f;
   (window.CYX ? CYX.hw.load().then(() => CYX.hw.data(c)) : Promise.reject()).then(data => {
@@ -884,31 +910,59 @@ function wwrite(it, j, g) {
     wwr = HanziWriter.create(host, c, {width: size, height: size, padding: Math.round(size * 0.1), showOutline: false, showCharacter: false,
       strokeColor: col("--ink", "#1A1A1A"), radicalColor: col("--ink", "#1A1A1A"), outlineColor: "rgba(26,26,26,.16)", drawingColor: col("--ink", "#1A1A1A"),
       drawingWidth: 48, highlightColor: col("--ver", "#C84B31"), strokeAnimationSpeed: 1.2, delayBetweenStrokes: 180, charDataLoader: (_, ok) => ok(data)});
-    const n = data.strokes.length; it.n = n;
-    wmsg(it.at.length > 1 ? `Write <b>${esc(it.syl[j])}</b>, character ${j + 1} of ${it.at.length}. It has ${n} strokes.` : `Write <b>${esc(it.syl[j])}</b> from memory. It has ${n} strokes.`);
-    wquiz(it, j, g, n);
+    it.n = data.strokes.length;
+    if (wmode === "practice") { wstep(it, j, g, 0); return; }
+    const opt = wassist === "outline" ? {outline: true, hint: 1} : wassist === "hints" ? {hint: 1} : {hint: 3};
+    if (opt.outline) { wwr.showOutline(); whelp = true; }
+    wmsg(`${it.at.length > 1 ? `Character ${j + 1} of ${it.at.length}: write` : "Write"} <b>${esc(it.syl[j])}</b>${opt.outline ? " over the outline" : wassist === "own" ? " from memory" : ""}. It has ${it.n} strokes.`);
+    wquiz(it, j, g, opt);
   }).catch(() => { if (g === wgen) { host.innerHTML = `<p class="wr-none" lang="zh-Hans">${esc(c)}</p>`; wmsg(`There is no stroke data for ${esc(c)} yet.`); } });
 }
-function wquiz(it, j, g, n) {
-  wwr.quiz({leniency: 1.3, showHintAfterMisses: 3, markStrokeCorrectAfterMisses: 5, highlightOnComplete: true,
-    onMistake: s => { if (g !== wgen) return; if (s.mistakesOnStroke >= 3) { whelp = true; wmsg(`Here is a hint for stroke ${s.strokeNum + 1}.`); } else wmsg(`Not quite. Try stroke ${s.strokeNum + 1} again.`); },
+// practice: one character through the four steps
+function wstep(it, j, g, s) {
+  if (g !== wgen || !wwr) return;
+  wstage = s; const c = it.zh[it.at[j]];
+  document.querySelectorAll(".wsteps li").forEach((li, i) => { li.classList.toggle("on", i === s); li.classList.toggle("done", i < s); });
+  const b = document.querySelector(`.wb[data-wb="${j}"]`);
+  if (b && !b.classList.contains("done")) b.querySelector("b").textContent = s < 3 ? c : "";
+  try { wwr.cancelQuiz(); } catch {}
+  wwr.hideCharacter();
+  if (s === 0) {
+    wwr.showOutline(); wmsg(`Watch how <b lang="zh-Hans">${esc(c)}</b> is written: ${it.n} strokes.`);
+    wwr.animateCharacter({onComplete: () => setTimeout(() => wstep(it, j, g, 1), 600)});
+    return;
+  }
+  if (s === 1) { wwr.showOutline(); wmsg(`Trace <b lang="zh-Hans">${esc(c)}</b> over the outline, stroke by stroke.`); }
+  else { wwr.hideOutline(); wmsg(s === 2 ? `Now without the outline. A hint shows after 2 misses.` : `From memory: write <b>${esc(it.syl[j])}</b>.`); }
+  if (s === 3) whelp = false;
+  wquiz(it, j, g, {hint: s === 1 ? 1 : s === 2 ? 2 : 3, next: s < 3 ? () => setTimeout(() => wstep(it, j, g, s + 1), 700) : null});
+}
+function wquiz(it, j, g, opt) {
+  const n = it.n || 0;
+  wwr.quiz({leniency: 1.3, showHintAfterMisses: opt.hint, markStrokeCorrectAfterMisses: opt.hint + 2, highlightOnComplete: true,
+    onMistake: s => { if (g !== wgen) return; if (s.mistakesOnStroke >= opt.hint) { if (!opt.next) whelp = true; wmsg(`Here is a hint for stroke ${s.strokeNum + 1}.`); } else wmsg(`Not quite. Try stroke ${s.strokeNum + 1} again.`); },
     onCorrectStroke: s => { if (g === wgen && s.strokesRemaining) wmsg(`Good. Stroke ${s.strokeNum + 2} of ${n}.`); },
     onComplete: () => {
       if (g !== wgen) return;
-      const b = document.querySelector(`.wb[data-wb="${j}"]`); if (b) { b.classList.add("done"); b.classList.remove("on"); b.querySelector("b").textContent = it.zh[it.at[j]]; }
+      if (opt.next) { wmsg("Good."); opt.next(); return; }
+      const b = document.querySelector(`.wb[data-wb="${j}"]`); if (b) { b.classList.add("done"); b.classList.remove("on", "show"); b.querySelector("b").textContent = it.zh[it.at[j]]; }
+      document.querySelectorAll(".wsteps li").forEach(li => { li.classList.remove("on"); li.classList.add("done"); });
       if (j < it.at.length - 1) { setTimeout(() => g === wgen && wwrite(it, j + 1, g), 700); return; }
       wmark(it.k, whelp ? "h" : "m");
       wmsg(whelp ? `Written, with some help. It comes round again soon.` : `From memory, with no help. Well done.`);
       const we = document.querySelector(".we"); if (we) we.hidden = false; const wb = document.querySelector("[data-wen]"); if (wb) { wb.textContent = "Hide the English"; wb.setAttribute("aria-expanded", "true"); }
       const nx = document.querySelector('[data-wact="next"]'); if (nx) nx.textContent = "Next ›";
-      const h = document.querySelector('[data-wact="hint"]'); if (h) h.textContent = "Write it again";
-      if (h) h.dataset.wact = "again";
+      const acts = document.querySelector(".wacts"); if (acts && !acts.querySelector('[data-wact="again"]')) acts.insertAdjacentHTML("afterbegin", `<button type="button" class="lk" data-wact="again">Write it again</button>`);
+      const h = document.querySelector('[data-wact="hint"]'); if (h) h.remove();
       if (whelp) { const k = wq.indexOf(it); if (k >= 0) { wq.splice(k, 1); wq.splice(Math.min(wpos + 3, wq.length), 0, it); if (k < wpos) wpos--; } }
       wprog(); wtiles();
       if (!whelp && document.querySelector(".wq")) document.querySelector(".wq").classList.add("ok");
     }});
 }
 $("write").addEventListener("click", ev => {
+  const md = ev.target.closest("[data-wmode]"); if (md) { wmode = md.dataset.wmode; store.set("rd-wmode", wmode); writeView([wdeck, wcur ? encodeURIComponent(wcur.k) : ""]); return; }
+  const as = ev.target.closest("[data-wassist]"); if (as) { wassist = as.dataset.wassist; store.set("rd-wassist", wassist); wmodes(); if (wcur) wshow(wcur); return; }
+  const st = ev.target.closest("[data-wstep]"); if (st && wwr && wcur) { const j = Math.max(0, [...document.querySelectorAll(".wb")].findIndex(b => b.classList.contains("on"))); wstep(wcur, j, wgen, +st.dataset.wstep); return; }
   const en = ev.target.closest("[data-wen]"); if (en) { const p = document.querySelector(".we"); p.hidden = !p.hidden; en.setAttribute("aria-expanded", String(!p.hidden)); en.textContent = p.hidden ? "Show the English" : "Hide the English"; return; }
   const go = ev.target.closest("[data-wgo]"); if (go) { const k = wq.findIndex(x => x.k === go.dataset.wgo); if (k >= 0) { wpos = k; wshow(wq[k]); $("wcard").scrollIntoView({block: "start", behavior: "smooth"}); } return; }
   const a = ev.target.closest("[data-wact]"); if (!a || !wcur) return;
@@ -918,7 +972,7 @@ $("write").addEventListener("click", ev => {
     whelp = true; const g = wgen, j = Math.max(0, [...document.querySelectorAll(".wb")].findIndex(b => b.classList.contains("on")));
     try { wwr.cancelQuiz(); } catch {}
     wwr.hideCharacter(); wwr.showOutline(); wmsg("Watch the strokes.");
-    wwr.animateCharacter({onComplete: () => { if (g !== wgen) return; setTimeout(() => { if (g !== wgen) return; wwr.hideCharacter(); wmsg("Now write it over the outline."); wquiz(wcur, j, g, wcur.n || 0); }, 400); }});
+    wwr.animateCharacter({onComplete: () => { if (g !== wgen) return; setTimeout(() => { if (g !== wgen) return; wwr.hideCharacter(); wmsg("Now write it over the outline."); wquiz(wcur, j, g, {hint: 1}); }, 400); }});
   }
 });
 fetch(RD + "data/stories-index.json").then(r => r.json()).then(d => { IDX = d; count(); route(); })

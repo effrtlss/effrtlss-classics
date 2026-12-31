@@ -149,3 +149,11 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Menu: "Mandarin readers" dropdown added after Explore Chengyu on every page that has the site menu (also `chengyu/index.html`, which the chengyu build copies). `/mandarin/` and its credits added to `sitemap.xml`; a line in `llms.txt`.
 - Build tools and our source files in `tools/mandarin/` (see its README).
 
+## 2026-12-31: effrtlss / mandarin, round 2
+
+- From Joel's notes on the live reader (and Winston's review).
+- Menu links checked: Dictionary and Write from memory already open `/mandarin/#dict` and `/mandarin/#write`; nothing pointed at dictionary.html or write.html.
+- Home page: an "effrtlss / mandarin" door under The collections.
+- Dictionary: All is the default (it was "In the stories"). It is now complete: every HSK 3.0 word and character, our 728 chengyu (marked Chengyu, each linked to its Explore Chengyu page; a Chengyu chip lists them), and the rest of CC-CEDICT, about 98,000 more entries ("Beyond HSK"), in `mandarin/data/cedict.json`, loaded the first time someone searches.
+- Write: two modes. Practice takes each character through Watch, Trace, With hints and From memory. Test keeps the exam style, with a choice of help: With outline, With hints or On your own.
+
