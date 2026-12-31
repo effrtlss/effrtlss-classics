@@ -231,3 +231,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - The About “Wear” row already linked the Koonamanthe tee through `https://a.co/d/0dYp6tww` and showed `$19.74`. That row is now Goods: a jump to the new section, plus clean Amazon links for all five products, with no price.
 - No merch images were in the repository, so the cards are text only. Amazon images are not hotlinked.
 - `llms.txt` lists the five goods. `sitemap.xml` home `lastmod` is 2026-12-31. The `<noscript>` summary lists the same five Amazon pages.
+- Hash jumps on the home page (`#goods`, `#about`, and the other in-page links) now clear the taller wrapped header: `scroll-padding-top` is 176px on wide screens and 76px on phones.
