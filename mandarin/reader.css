@@ -670,3 +670,24 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .cont span{font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
 .cont b{font:600 17px var(--zh)}
 .cont i{font:400 12px var(--font-ui);font-style:normal;color:var(--ink-muted)}
+
+/* ---------- one compact reading bar, as in effrtlss / korean: play, stop, position, Aa, speed; the reading settings open under Aa ---------- */
+.rbar{padding:6px 0}
+.rbar .wrap{gap:6px}
+.rbar .player{display:flex;width:100%;min-height:40px;gap:8px;padding:2px 8px 2px 3px}
+.rbar .pl{width:30px;height:30px}.rbar .pl.go{width:34px;height:34px;min-height:0;padding:0;flex:none}
+.rbar .pos{font-size:11.5px;margin-right:auto}
+.rsetb{margin-left:auto;min-height:28px;padding:0 10px;border:1px solid var(--hair-strong);border-radius:999px;background:none;color:var(--ink-carbon);font:600 12.5px var(--font-ui);cursor:pointer}
+.rsetb[aria-expanded=true]{background:var(--ink-carbon);color:var(--bg-ivory);border-color:var(--ink-carbon)}
+.rbar .rate{min-height:26px;padding:0 0 0 8px;font-size:12.5px}
+.rset{display:grid;gap:8px;width:100%;padding:10px 0 4px}
+.rset[hidden]{display:none}
+.rset .rseg{width:100%}
+.rset .rseg button{min-height:30px}
+.rset .row2{width:100%}
+.rsrow{display:flex;align-items:center;gap:10px}
+.rsrow .vlab{font:600 12px var(--font-ui);color:var(--mute)}
+.rsrow .size{display:flex;align-items:center;gap:6px;border:0;padding:0;min-height:0;background:none}
+.rsrow .size input{width:140px}
+.rsrow .size .lnk{display:inline-flex}
+.rbar .speeds{width:100%}

@@ -103,7 +103,8 @@ $("zs+").addEventListener("click", () => { set.zs = Math.min(40, set.zs + 2); pa
 set.rate = RATES.reduce((a, b) => Math.abs(b - set.rate) < Math.abs(a - set.rate) ? b : a, 1);   // snap a stored speed to the choices
 if (IOS) { const q = document.querySelector('#speeds [data-rate="0.25"]'); if (q) q.hidden = true; if (set.rate === 0.25) set.rate = 0; }
 // speed: the button opens five choices; a change applies from the next sentence (the device voice cannot change mid-sentence)
-$("rate").addEventListener("click", () => { const s = $("speeds"); s.hidden = !s.hidden; $("rate").setAttribute("aria-expanded", !s.hidden); });
+$("rsetb").addEventListener("click", () => { const r = $("rset"), open = r.hidden; r.hidden = !open; $("rsetb").setAttribute("aria-expanded", open); if (open) { $("speeds").hidden = true; $("rate").setAttribute("aria-expanded", false); } });
+$("rate").addEventListener("click", () => { $("rset").hidden = true; $("rsetb").setAttribute("aria-expanded", false); const s = $("speeds"); s.hidden = !s.hidden; $("rate").setAttribute("aria-expanded", !s.hidden); });
 $("speeds").addEventListener("click", ev => { const b = ev.target.closest("[data-rate]"); if (!b) return; set.rate = +b.dataset.rate; paint(); paintSpeeds(); if (speaking) { const n = cur, w = whole, r = reached; playSen(n, w, r); } });
 function paintSpeeds() { document.querySelectorAll("[data-rate]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.rate === set.rate)); }
 paintSpeeds();

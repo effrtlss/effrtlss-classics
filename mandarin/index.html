@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
-<link rel="stylesheet" href="reader.css?v=5">
+<link rel="stylesheet" href="reader.css?v=6">
 </head>
 <body>
 
@@ -39,6 +39,14 @@
 <div class="rbar" id="bar" hidden>
  <div class="wrap">
   <nav class="backrow" aria-label="Sections"><a class="backlib" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Library</a><a class="backlib" href="#dict">Dictionary</a><a class="backlib" href="#write">Write</a></nav>
+  <div class="player">
+   <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
+   <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
+   <span class="pos">Story <span id="pos">0 / 8</span></span>
+   <button type="button" class="rsetb" id="rsetb" aria-expanded="false" aria-controls="rset" aria-label="Reading settings">Aa</button>
+   <button type="button" class="rate" id="rate" aria-label="Reading speed" aria-expanded="false" aria-controls="speeds">1.0x</button>
+  </div>
+  <div class="rset" id="rset" hidden>
   <div class="rseg" role="group" aria-label="How to read">
    <button type="button" data-mode="li" aria-pressed="false">Listening Only</button><button type="button" data-mode="zh" aria-pressed="false">Character Only</button><button type="button" data-mode="py" aria-pressed="false">Guided Pinyin</button><button type="button" data-mode="bi" aria-pressed="true">Bilingual</button>
   </div>
@@ -46,12 +54,7 @@
    <button type="button" class="tg" id="tg-py" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Pinyin <span class="st">On</span></button>
    <button type="button" class="tg" id="tg-gl" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Gloss <span class="st">On</span></button>
   </div>
-  <div class="player">
-   <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
-   <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
-   <span class="pos">Story <span id="pos">0 / 8</span></span>
-   <span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller characters">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Character size"><button type="button" class="lnk" id="zs+" aria-label="Larger characters">A+</button></span>
-   <button type="button" class="rate" id="rate" aria-label="Reading speed" aria-expanded="false" aria-controls="speeds">1.0x</button>
+   <div class="rsrow"><span class="vlab">Character size</span><span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller characters">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Character size"><button type="button" class="lnk" id="zs+" aria-label="Larger characters">A+</button></span></div>
   </div>
   <div class="speeds" id="speeds" role="group" aria-label="Reading speed" hidden><span>Speed</span><button type="button" data-rate="0" aria-label="Word by word, slowest">Word by word</button><button type="button" data-rate="0.25" aria-label="Quarter speed" class="q25">¼x</button><button type="button" data-rate="0.5" aria-label="Half speed">½x</button><button type="button" data-rate="0.75" aria-label="Three-quarter speed">¾x</button><button type="button" data-rate="1" aria-label="Normal speed">1x</button><button type="button" data-rate="2" aria-label="Double speed">2x</button></div>
  </div>
@@ -123,6 +126,6 @@
  <button type="button" class="nb-x" id="nb-x" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 <script src="cyx.js?v=1"></script>
-<script src="reader.js?v=7"></script>
+<script src="reader.js?v=8"></script>
 </body>
 </html>
