@@ -263,6 +263,10 @@ nav .panel a{display:flex;padding:10px 16px;min-height:44px;line-height:1.3}
 nav .panel a:hover{background:var(--bg)}
 nav .menu:last-child .panel{left:auto;right:-14px}
 @media(max-width:620px){nav{overflow:visible;flex-wrap:wrap}nav .menu:last-child .panel{left:-14px;right:auto}}
+/* grouped menus (Learn, Read): small labels over each group, two columns on wide screens */
+nav .panel.grp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4px;width:min(500px,calc(100vw - 32px));max-width:none;padding:4px 0 8px}
+nav .panel .plab{display:block;padding:12px 16px 2px;font-family:var(--disp);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+nav .panel.grp a{min-height:38px;padding:7px 16px}
 /* Native Voices header: two covers, with the circle sized to sit behind them */
 #v-mohican-history .chead .fan,#v-markets-money .chead .fan{padding:48px 0}
 #v-mohican-history .chead .fan img,#v-markets-money .chead .fan img{width:clamp(128px,16vw,200px)}
@@ -277,4 +281,7 @@ nav .menu:last-child .panel{left:auto;right:-14px}
  header.open nav#sitenav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;overflow:visible;padding:4px 0 8px}
  header.open nav#sitenav>a,header.open nav#sitenav .menu>summary{border-top:1px solid var(--line);width:100%;font-size:18px}
  header.open nav#sitenav .panel{position:static;box-shadow:none;border:0;background:none;min-width:0;max-width:none;padding:0 0 6px 14px}
+ header.open nav#sitenav .panel.grp{display:block;width:auto}
+ header.open nav#sitenav .panel .plab{padding:8px 0 0;font-size:11px}
+ header.open nav#sitenav .panel.grp a{min-height:36px;padding:6px 0;font-size:16px}
 }

@@ -260,3 +260,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: HSK 3 stories 3 (地铁上的女孩儿) and 4 (奶奶学手机), 10-question quizzes.
 
 - Dec 31: HSK 2 story 4 (新同学), 10-question quiz.
+
+## 2026-12-31: Site menu regrouped
+
+- Joel chose five menu items, in order: Learn, Read, Listen, Goods, About, on all 739 pages with the site menu.
+- Learn groups Mandarin readers, Korean readers, Explore Chengyu and Explore Mohican; Read groups the three Classics Collections with Reading room and Webtoons; Listen is new, with the two Spotify podcasts (effrtlss thoughts; The Uncarved Block: effrtlss thoughts with Winston), opening in a new tab. Every earlier menu link is still in one dropdown.
+- `site.css`: styles for grouped panels (small labels, two columns on wide screens, a stacked list in the phone menu).
