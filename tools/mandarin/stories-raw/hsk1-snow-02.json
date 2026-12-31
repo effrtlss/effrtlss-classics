@@ -1,0 +1,1694 @@
+{
+ "id": "hsk1-snow-02",
+ "lang": "zh-Hans",
+ "zh": "雪里的手机",
+ "en": "The Phone in the Snow",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "The Snowman",
+ "genre": "The Snowman",
+ "minutes": 4,
+ "summary": "The phone in the snow rings. The caller is a doctor, and she asks the children to come to the hospital nearby.",
+ "surprise": "Dabai is standing outside the hospital. The doctor moved him at dawn for a sick boy who hasn't been outside in a year.",
+ "exceptions": [
+  "东东",
+  "月月",
+  "大白",
+  "小白",
+  "乐乐"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "I looked at the phone. It was new, and expensive.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "新",
+     "xīn",
+     "new",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "贵",
+     "guì",
+     "expensive",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Just then, someone called the phone.",
+   "t": [
+    [
+     "这个时候",
+     "zhège shíhou",
+     "at that moment"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "人",
+     "rén",
+     "people"
+    ],
+    [
+     "给",
+     "gěi",
+     "give; to"
+    ],
+    [
+     "这个",
+     "zhège",
+     "this"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"Hello?\" A woman said: \"Hello! That's my phone. Where are you?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "喂",
+     "wéi",
+     "hello (on the phone)",
+     1
+    ],
+    [
+     "？”"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "女士",
+     "nǚshì",
+     "lady"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "喂",
+     "wéi",
+     "hello (on the phone)",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "hello"
+    ],
+    [
+     "！"
+    ],
+    [
+     "这",
+     "zhè",
+     "this"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"I'm in front of my home. Who are you?\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "in front of"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "谁",
+     "shéi",
+     "who"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I'm a doctor. I work at the hospital up the road. Can you come to the hospital?\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "医生",
+     "yīshēng",
+     "doctor",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "in front of"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "work"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "能",
+     "néng",
+     "can"
+    ],
+    [
+     "来",
+     "lái",
+     "come; bring"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue asked: \"Does she know where Dabai is?\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "吗",
+     "ma",
+     "(makes a question)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "Mom, Yueyue and I took a taxi to the hospital. Ten minutes later, we were there.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "出租车",
+     "chūzūchē",
+     "taxi",
+     1
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "十分钟",
+     "shí fēnzhōng",
+     "ten minutes"
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "到",
+     "dào",
+     "to"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "In front of the hospital stood a big snowman.",
+   "t": [
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "in front of"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "It had two little apples, a bread roll, and Dad's clothes.",
+   "t": [
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "两个",
+     "liǎng gè",
+     "two"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "small"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apples"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "面包",
+     "miànbāo",
+     "bread roll"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue shouted: \"Dabai!\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "A woman doctor came out. She was in her thirties. She said: \"I'm sorry! Dabai being here is my doing.\"",
+   "t": [
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "女",
+     "nǚ",
+     "female"
+    ],
+    [
+     "医生",
+     "yīshēng",
+     "doctor",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come; bring"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "三十多",
+     "sānshí duō",
+     "thirty-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对不起",
+     "duìbuqǐ",
+     "sorry"
+    ],
+    [
+     "！"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "here"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "做",
+     "zuò",
+     "make"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Mom asked: \"Why did you…?\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how, what"
+    ],
+    [
+     "……？”"
+    ]
+   ]
+  },
+  {
+   "en": "The doctor said: \"There's a little boy in the hospital. He has been here for a year.\"",
+   "t": [
+    [
+     "医生",
+     "yīshēng",
+     "doctor",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "小朋友",
+     "xiǎopéngyou",
+     "child"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "住",
+     "zhù",
+     "stay"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一年",
+     "yì nián",
+     "a year"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"He really wanted to see a snowman. He's ill and can't go outside.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "病",
+     "bìng",
+     "be ill"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "能",
+     "néng",
+     "can"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Last night, on my way home from work, I saw your snowman. It was so lovely!\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "昨天",
+     "zuótiān",
+     "yesterday"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "下班",
+     "xiàbān",
+     "finish work",
+     1
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "see"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "。"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "太",
+     "tài",
+     "so, too"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "beautiful"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "\"At five this morning, my husband and I drove over, and Dabai came to the hospital with us.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "五点",
+     "wǔ diǎn",
+     "five o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "先生",
+     "xiānsheng",
+     "husband",
+     1
+    ],
+    [
+     "开车",
+     "kāichē",
+     "drive",
+     1
+    ],
+    [
+     "来",
+     "lái",
+     "come; bring"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "来",
+     "lái",
+     "come; bring"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I didn't know my phone had fallen in the snow.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "雪里",
+     "xuě li",
+     "in the snow"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue asked: \"Where is the little boy?\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "小朋友",
+     "xiǎopéngyou",
+     "child"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "The doctor said: \"In that room over there. Look.\"",
+   "t": [
+    [
+     "医生",
+     "yīshēng",
+     "doctor",
+     1
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "in front of"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "room",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "your (shop)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "In the room, a little boy sat on a chair, looking out at Dabai. He was overjoyed.",
+   "t": [
+    [
+     "房间",
+     "fángjiān",
+     "room",
+     1
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "小朋友",
+     "xiǎopéngyou",
+     "child"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "at, on, in"
+    ],
+    [
+     "椅子",
+     "yǐzi",
+     "chair"
+    ],
+    [
+     "上",
+     "shàng",
+     "on; go to (university)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "新": {
+   "py": "xīn",
+   "en": "new",
+   "lit": [
+    [
+     "新",
+     "new, recent, fresh, modern"
+    ]
+   ]
+  },
+  "贵": {
+   "py": "guì",
+   "en": "expensive",
+   "lit": [
+    [
+     "贵",
+     "expensive, costly"
+    ]
+   ]
+  },
+  "喂": {
+   "py": "wéi",
+   "en": "hello (on the phone)",
+   "lit": [
+    [
+     "喂",
+     "interjection used to call attention"
+    ]
+   ]
+  },
+  "医生": {
+   "py": "yīshēng",
+   "en": "doctor",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ]
+  },
+  "医院": {
+   "py": "yīyuàn",
+   "en": "hospital",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "院",
+     "court, yard, courtyard"
+    ]
+   ]
+  },
+  "出租车": {
+   "py": "chūzūchē",
+   "en": "taxi",
+   "lit": [
+    [
+     "出",
+     "to go out, to send out"
+    ],
+    [
+     "租",
+     "to rent, to lease"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ]
+  },
+  "下班": {
+   "py": "xiàbān",
+   "en": "to finish work",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "班",
+     "class, squad, team, work shift"
+    ]
+   ]
+  },
+  "先生": {
+   "py": "xiānsheng",
+   "en": "gentleman",
+   "lit": [
+    [
+     "先",
+     "first, former, previous"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ]
+  },
+  "开车": {
+   "py": "kāichē",
+   "en": "to drive a car (or train etc)",
+   "lit": [
+    [
+     "开",
+     "to open"
+    ],
+    [
+     "车",
+     "cart, vehicle"
+    ]
+   ]
+  },
+  "房间": {
+   "py": "fángjiān",
+   "en": "room",
+   "lit": [
+    [
+     "房",
+     "building, house, room"
+    ],
+    [
+     "间",
+     "between, among"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Finding out why the snowman was moved",
+    "Returning a lost dog",
+    "A trip to Mom's office"
+   ],
+   "ok": 0,
+   "why": "大白在这儿，是我做的。"
+  },
+  {
+   "type": "detail",
+   "q": "Who owns the phone?",
+   "a": [
+    "A doctor",
+    "A teacher",
+    "Dad"
+   ],
+   "ok": 0,
+   "why": "我是医生。"
+  },
+  {
+   "type": "detail",
+   "q": "How did they get to the hospital?",
+   "a": [
+    "By taxi",
+    "On foot",
+    "By bus"
+   ],
+   "ok": 0,
+   "why": "坐出租车去了医院。"
+  },
+  {
+   "type": "detail",
+   "q": "Where was Dabai?",
+   "a": [
+    "In front of the hospital",
+    "Inside the hospital",
+    "At school"
+   ],
+   "ok": 0,
+   "why": "医院前边，有一个大雪人。"
+  },
+  {
+   "type": "detail",
+   "q": "How long has the little boy been in hospital?",
+   "a": [
+    "A year",
+    "A week",
+    "A day"
+   ],
+   "ok": 0,
+   "why": "他在医院住了一年了。"
+  },
+  {
+   "type": "inference",
+   "q": "Why did the doctor take the snowman?",
+   "a": [
+    "So the sick boy could see one",
+    "She wanted it for herself",
+    "It was in the road"
+   ],
+   "ok": 0,
+   "why": "他非常想看雪人。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 下班 means…",
+   "a": [
+    "finish work",
+    "go downstairs",
+    "start class"
+   ],
+   "ok": 0,
+   "why": "我下班回家。"
+  },
+  {
+   "type": "detail",
+   "q": "When did the doctor move the snowman?",
+   "a": [
+    "Five in the morning",
+    "Last night at ten",
+    "At noon"
+   ],
+   "ok": 0,
+   "why": "早上五点，我和我先生开车来。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "Someone called the phone",
+    "They saw the snowman",
+    "The doctor said sorry"
+   ],
+   "ok": 0,
+   "why": "有人给这个手机打电话。"
+  },
+  {
+   "type": "vocab",
+   "q": "他非常高兴 means…",
+   "a": [
+    "he was overjoyed",
+    "he was very tired",
+    "he was very ill"
+   ],
+   "ok": 0,
+   "why": "他非常高兴。"
+  }
+ ],
+ "series": {
+  "id": "snow",
+  "zh": "雪人",
+  "en": "The Snowman",
+  "ch": 2
+ },
+ "qn": 10
+}

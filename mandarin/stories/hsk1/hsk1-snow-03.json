@@ -1,0 +1,1739 @@
+{
+ "id": "hsk1-snow-03",
+ "lang": "zh-Hans",
+ "zh": "小白",
+ "en": "Little Bai",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "The Snowman",
+ "genre": "The Snowman",
+ "minutes": 4,
+ "summary": "The children meet Lele, the boy in the hospital, and Yueyue makes a decision about Dabai. Then her brother has an idea.",
+ "surprise": "They make a tiny snowman in a cup so Lele can keep it in his room. By afternoon it has gone home too, and Lele has a plan for next winter.",
+ "exceptions": [
+  "东东",
+  "月月",
+  "大白",
+  "小白",
+  "乐乐"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Yueyue asked the doctor: \"Can we go and see him?\" The doctor said: \"Yes. Please put these clothes on.\"",
+   "t": [
+    {
+     "z": "月月",
+     "p": "Yuè yue",
+     "d": "Yuèyue",
+     "g": "Yueyue (a name)"
+    },
+    {
+     "z": "问",
+     "p": "wèn",
+     "d": "wèn",
+     "g": "ask"
+    },
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    },
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "可以",
+     "p": "kě yǐ",
+     "d": "kěyǐ",
+     "g": "can, may",
+     "k": 1
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "请",
+     "p": "qǐng",
+     "d": "qǐng",
+     "g": "please",
+     "k": 1
+    },
+    {
+     "z": "穿",
+     "p": "chuān",
+     "d": "chuān",
+     "g": "put on",
+     "k": 1
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "衣服",
+     "p": "yī fu",
+     "d": "yīfu",
+     "g": "clothes"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The boy was called Lele, and he was seven.",
+   "t": [
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "小朋友",
+     "p": "xiǎo péng you",
+     "d": "xiǎopéngyou",
+     "g": "child"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call out"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "今年",
+     "p": "jīn nián",
+     "d": "jīnnián",
+     "g": "this year"
+    },
+    {
+     "z": "七岁",
+     "p": "qī suì",
+     "d": "qī suì",
+     "g": "seven years old"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Lele said: \"Hello! Is this snowman yours?\"",
+   "t": [
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "your (shop)"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "这个",
+     "p": "zhè ge",
+     "d": "zhège",
+     "g": "this"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "你们",
+     "p": "nǐ men",
+     "d": "nǐmen",
+     "g": "your (shop)"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？”"
+    }
+   ]
+  },
+  {
+   "en": "Yueyue said: \"Yes! It's called Dabai.\"",
+   "t": [
+    {
+     "z": "月月",
+     "p": "Yuè yue",
+     "d": "Yuèyue",
+     "g": "Yueyue (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call out"
+    },
+    {
+     "z": "大白",
+     "p": "Dà bái",
+     "d": "Dàbái",
+     "g": "Dabai (the snowman)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Lele said: \"I'm sorry. The doctor said it was her doing. I didn't know.\"",
+   "t": [
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "对不起",
+     "p": "duì bu qǐ",
+     "d": "duìbuqǐ",
+     "g": "sorry"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I haven't been outside for a year. I really want to make a snowman.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一年",
+     "p": "yì nián",
+     "d": "yì nián",
+     "g": "a year"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "外边",
+     "p": "wài bian",
+     "d": "wàibian",
+     "g": "outside"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Yueyue thought for a moment, then said: \"You can have Dabai!\"",
+   "t": [
+    {
+     "z": "月月",
+     "p": "Yuè yue",
+     "d": "Yuèyue",
+     "g": "Yueyue (a name)"
+    },
+    {
+     "z": "想了想",
+     "p": "xiǎng le xiǎng",
+     "d": "xiǎng le xiǎng",
+     "g": "thought for a moment"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "大白",
+     "p": "Dà bái",
+     "d": "Dàbái",
+     "g": "Dabai (the snowman)"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "吧",
+     "p": "ba",
+     "d": "ba",
+     "g": "(let's; suggests)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Lele was overjoyed: \"Really? Thank you!\"",
+   "t": [
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "真",
+     "p": "zhēn",
+     "d": "zhēn",
+     "g": "really"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "吗",
+     "p": "ma",
+     "d": "ma",
+     "g": "(makes a question)"
+    },
+    {
+     "z": "？"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "I said: \"Let's make Lele another snowman, a little one! He can look at it in his room.\"",
+   "t": [
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "再",
+     "p": "zài",
+     "d": "zài",
+     "g": "another, again",
+     "k": 1
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "房间",
+     "p": "fáng jiān",
+     "d": "fángjiān",
+     "g": "room"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "We went outside and made a tiny snowman.",
+   "t": [
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "外边",
+     "p": "wài bian",
+     "d": "wàibian",
+     "g": "outside"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "非常",
+     "p": "fēi cháng",
+     "d": "fēicháng",
+     "g": "very, extremely"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "The doctor gave us a big cup. The little snowman sat in the cup.",
+   "t": [
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "大杯子",
+     "p": "dà bēi zi",
+     "d": "dà bēizi",
+     "g": "big cup"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "小",
+     "p": "xiǎo",
+     "d": "xiǎo",
+     "g": "small"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "at, on, in"
+    },
+    {
+     "z": "杯子",
+     "p": "bēi zi",
+     "d": "bēizi",
+     "g": "cup",
+     "k": 1
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "We gave it to Lele. Lele said: \"It's called Xiaobai!\"",
+   "t": [
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give; to"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "叫",
+     "p": "jiào",
+     "d": "jiào",
+     "g": "call out"
+    },
+    {
+     "z": "小白",
+     "p": "Xiǎo bái",
+     "d": "Xiǎobái",
+     "g": "Xiaobai (the little snowman)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "By the afternoon, Xiaobai was gone. The cup was full of water.",
+   "t": [
+    {
+     "z": "下午",
+     "p": "xià wǔ",
+     "d": "xiàwǔ",
+     "g": "afternoon"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小白",
+     "p": "Xiǎo bái",
+     "d": "Xiǎobái",
+     "g": "Xiaobai (the little snowman)"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "杯子",
+     "p": "bēi zi",
+     "d": "bēizi",
+     "g": "cup",
+     "k": 1
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "always; all"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "水",
+     "p": "shuǐ",
+     "d": "shuǐ",
+     "g": "water",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Yueyue was upset. Lele said: \"It's fine. Xiaobai went home.\"",
+   "t": [
+    {
+     "z": "月月",
+     "p": "Yuè yue",
+     "d": "Yuèyue",
+     "g": "Yueyue (a name)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "没事",
+     "p": "méi shì",
+     "d": "méishì",
+     "g": "it's nothing"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "小白",
+     "p": "Xiǎo bái",
+     "d": "Xiǎobái",
+     "g": "Xiaobai (the little snowman)"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "The doctor said: \"Lele is a bit better. Next month he can go home.\"",
+   "t": [
+    {
+     "z": "医生",
+     "p": "yī shēng",
+     "d": "yīshēng",
+     "g": "doctor",
+     "k": 1
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "一点儿",
+     "p": "yì diǎn r",
+     "d": "yìdiǎnr",
+     "g": "a bit"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "下个月",
+     "p": "xià ge yuè",
+     "d": "xià ge yuè",
+     "g": "next month",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "可以",
+     "p": "kě yǐ",
+     "d": "kěyǐ",
+     "g": "can, may",
+     "k": 1
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Yueyue said: \"Lele, after you go home, when it snows, we'll make a snowman with you!\"",
+   "t": [
+    {
+     "z": "月月",
+     "p": "Yuè yue",
+     "d": "Yuèyue",
+     "g": "Yueyue (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home",
+     "k": 1
+    },
+    {
+     "z": "后",
+     "p": "hòu",
+     "d": "hòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "下雪",
+     "p": "xià xuě",
+     "d": "xià xuě",
+     "g": "snow"
+    },
+    {
+     "z": "的时候",
+     "p": "de shí hou",
+     "d": "de shíhou",
+     "g": "when"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "雪人",
+     "p": "xuě rén",
+     "d": "xuěrén",
+     "g": "snowman"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Lele said: \"Okay! We'll make a Dabai, and a Xiaobai too!\"",
+   "t": [
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "我们",
+     "p": "wǒ men",
+     "d": "wǒmen",
+     "g": "we"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "大白",
+     "p": "Dà bái",
+     "d": "Dàbái",
+     "g": "Dabai (the snowman)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "make"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "小白",
+     "p": "Xiǎo bái",
+     "d": "Xiǎobái",
+     "g": "Xiaobai (the little snowman)"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Dabai is still there, in front of the hospital.",
+   "t": [
+    {
+     "z": "现在",
+     "p": "xiàn zài",
+     "d": "xiànzài",
+     "g": "now"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "前边",
+     "p": "qián bian",
+     "d": "qiánbian",
+     "g": "in front of"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "大白",
+     "p": "Dà bái",
+     "d": "Dàbái",
+     "g": "Dabai (the snowman)"
+    },
+    {
+     "z": "还在",
+     "p": "hái zài",
+     "d": "hái zài",
+     "g": "is still there"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "When Lele gets up in the morning, he always says to it: \"Good morning!\"",
+   "t": [
+    {
+     "z": "乐乐",
+     "p": "Lè le",
+     "d": "Lèle",
+     "g": "Lele (a name)"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "起床",
+     "p": "qǐ chuáng",
+     "d": "qǐchuáng",
+     "g": "get up"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "always; all"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "它",
+     "p": "tā",
+     "d": "tā",
+     "g": "it"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "早上好",
+     "p": "zǎo shang hǎo",
+     "d": "zǎoshang hǎo",
+     "g": "good morning"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "可以": {
+   "py": "kěyǐ",
+   "en": "can, may",
+   "lit": [
+    [
+     "可",
+     "may, can, -able"
+    ],
+    [
+     "以",
+     "according to"
+    ]
+   ],
+   "p": "kě yǐ",
+   "hsk": "1"
+  },
+  "请": {
+   "py": "qǐng",
+   "en": "to treat (to a meal etc)",
+   "lit": [
+    [
+     "请",
+     "to ask, to request"
+    ]
+   ],
+   "p": "qǐng",
+   "hsk": "1"
+  },
+  "穿": {
+   "py": "chuān",
+   "en": "to wear",
+   "lit": [
+    [
+     "穿",
+     "to drill, to pierce"
+    ]
+   ],
+   "p": "chuān",
+   "hsk": "1"
+  },
+  "医生": {
+   "py": "yīshēng",
+   "en": "doctor",
+   "lit": [
+    [
+     "医",
+     "to cure, to heal, to treat"
+    ],
+    [
+     "生",
+     "life, lifetime"
+    ]
+   ],
+   "p": "yī shēng",
+   "hsk": "1"
+  },
+  "谢谢": {
+   "py": "xièxie",
+   "en": "to thank",
+   "lit": [
+    [
+     "谢",
+     "to thank"
+    ],
+    [
+     "谢",
+     "to thank"
+    ]
+   ],
+   "p": "xiè xie",
+   "hsk": "1"
+  },
+  "再": {
+   "py": "zài",
+   "en": "again, another",
+   "lit": [
+    [
+     "再",
+     "again, twice, re-"
+    ]
+   ],
+   "p": "zài",
+   "hsk": "1"
+  },
+  "杯子": {
+   "py": "bēizi",
+   "en": "cup",
+   "lit": [
+    [
+     "杯",
+     "cup, glass"
+    ],
+    [
+     "子",
+     "son, child"
+    ]
+   ],
+   "p": "bēi zi",
+   "hsk": "1"
+  },
+  "水": {
+   "py": "shuǐ",
+   "en": "water",
+   "lit": [
+    [
+     "水",
+     "water, liquid, lotion, juice"
+    ]
+   ],
+   "p": "shuǐ",
+   "hsk": "1"
+  },
+  "下个月": {
+   "py": "xiàgeyuè",
+   "en": "next month",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "个",
+     "this, that"
+    ],
+    [
+     "月",
+     "moon"
+    ]
+   ],
+   "p": "xià ge yuè"
+  },
+  "回家": {
+   "py": "huíjiā",
+   "en": "go home",
+   "lit": [
+    [
+     "回",
+     "to return, to turn around"
+    ],
+    [
+     "家",
+     "house, home, residence"
+    ]
+   ],
+   "p": "huí jiā"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Meeting Lele and giving him the snowmen",
+    "Building a snowman at school",
+    "Dad getting his clothes back"
+   ],
+   "ok": 0,
+   "why": "大白给你吧！"
+  },
+  {
+   "type": "detail",
+   "q": "How old is Lele?",
+   "a": [
+    "Seven",
+    "Six",
+    "Ten"
+   ],
+   "ok": 0,
+   "why": "那个小朋友叫乐乐，今年七岁。"
+  },
+  {
+   "type": "detail",
+   "q": "How long has Lele been inside?",
+   "a": [
+    "A year",
+    "A month",
+    "A week"
+   ],
+   "ok": 0,
+   "why": "我一年没有去外边了。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Yueyue decide?",
+   "a": [
+    "To give Dabai to Lele",
+    "To take Dabai home",
+    "To make a new phone"
+   ],
+   "ok": 0,
+   "why": "大白给你吧！"
+  },
+  {
+   "type": "detail",
+   "q": "Where did the little snowman sit?",
+   "a": [
+    "In a big cup",
+    "On a chair",
+    "In the snow"
+   ],
+   "ok": 0,
+   "why": "小雪人坐在杯子里。"
+  },
+  {
+   "type": "inference",
+   "q": "What happened to Xiaobai?",
+   "a": [
+    "It melted into water",
+    "Someone took it",
+    "Lele ate it"
+   ],
+   "ok": 0,
+   "why": "杯子里都是水。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 再 means…",
+   "a": [
+    "another, again",
+    "goodbye",
+    "still"
+   ],
+   "ok": 0,
+   "why": "我们再做一个小雪人给乐乐！"
+  },
+  {
+   "type": "detail",
+   "q": "When can Lele go home?",
+   "a": [
+    "Next month",
+    "Tomorrow",
+    "Next year"
+   ],
+   "ok": 0,
+   "why": "下个月，他可以回家了。"
+  },
+  {
+   "type": "order",
+   "q": "Which happened last?",
+   "a": [
+    "Lele says \"Good morning\" to Dabai",
+    "They made Xiaobai",
+    "Xiaobai melted"
+   ],
+   "ok": 0,
+   "why": "乐乐早上起床，都和它说：“早上好！”"
+  },
+  {
+   "type": "vocab",
+   "q": "小白回家了 means…",
+   "a": [
+    "Xiaobai went home",
+    "Xiaobai came back",
+    "Xiaobai is at home"
+   ],
+   "ok": 0,
+   "why": "没事，小白回家了。"
+  }
+ ],
+ "series": {
+  "id": "snow",
+  "zh": "雪人",
+  "en": "The Snowman",
+  "ch": 3,
+  "last": true
+ },
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 1,
+ "audio": false
+}

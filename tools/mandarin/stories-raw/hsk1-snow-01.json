@@ -1,0 +1,1429 @@
+{
+ "id": "hsk1-snow-01",
+ "lang": "zh-Hans",
+ "zh": "下雪了",
+ "en": "It's Snowing",
+ "hsk": 1,
+ "level": "HSK 1",
+ "track": "The Snowman",
+ "genre": "The Snowman",
+ "minutes": 4,
+ "summary": "The first snow falls on a Saturday, and Dongdong and his little sister Yueyue spend the morning building a snowman they call Dabai.",
+ "surprise": "The next morning Dabai is gone: no snowman, no apples, no Dad's clothes. Just a phone lying in the snow.",
+ "exceptions": [
+  "东东",
+  "月月",
+  "大白",
+  "小白",
+  "乐乐"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "On Saturday morning, after I got up, I looked outside. It was snowing!",
+   "t": [
+    [
+     "星期六",
+     "xīngqīliù",
+     "Saturday"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "起床",
+     "qǐchuáng",
+     "get up",
+     1
+    ],
+    [
+     "后",
+     "hòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "。"
+    ],
+    [
+     "下雪",
+     "xià xuě",
+     "snow",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Everything outside was covered in snow. It was beautiful.",
+   "t": [
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "都",
+     "dōu",
+     "always; all"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "雪",
+     "xuě",
+     "snow"
+    ],
+    [
+     "，"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "beautiful"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "I'm Dongdong, and I'm ten. My little sister is Yueyue, and she's six.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "东东",
+     "Dōngdong",
+     "Dongdong (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "十岁",
+     "shí suì",
+     "ten years old"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "妹妹",
+     "mèimei",
+     "little sister"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "this year"
+    ],
+    [
+     "六岁",
+     "liù suì",
+     "six years old"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue said: \"Brother, let's go and play outside!\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "玩",
+     "wán",
+     "play"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Mom said: \"It's cold outside. Put on more clothes.\"",
+   "t": [
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "冷",
+     "lěng",
+     "cold",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "多",
+     "duō",
+     "more"
+    ],
+    [
+     "穿",
+     "chuān",
+     "put on"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "a bit"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "We put on lots of clothes and went out in front of our home. We wanted to make a snowman.",
+   "t": [
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "穿",
+     "chuān",
+     "put on"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "前边",
+     "qiánbian",
+     "in front of"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "做",
+     "zuò",
+     "make"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "We worked for an hour. The snowman was huge!",
+   "t": [
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "做",
+     "zuò",
+     "make"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一个小时",
+     "yí gè xiǎoshí",
+     "an hour"
+    ],
+    [
+     "。"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "大",
+     "dà",
+     "big"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue went inside and fetched two little apples and a bread roll, and Dad's clothes too.",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "look for"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "两个",
+     "liǎng gè",
+     "two"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "small"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apples",
+     1
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "面包",
+     "miànbāo",
+     "bread roll",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "still; also"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "We dressed the snowman in Dad's clothes. It looked wonderful!",
+   "t": [
+    [
+     "我们",
+     "wǒmen",
+     "we"
+    ],
+    [
+     "给",
+     "gěi",
+     "give; to"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "穿",
+     "chuān",
+     "put on"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "beautiful"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue said: \"What's its name?\" I said: \"Let's call it Dabai.\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "什么",
+     "shénme",
+     "what"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "name",
+     1
+    ],
+    [
+     "？”"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "吧",
+     "ba",
+     "(let's; suggests)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "In the evening it was bitterly cold. Yueyue asked: \"Is Dabai cold?\"",
+   "t": [
+    [
+     "晚上",
+     "wǎnshang",
+     "evening"
+    ],
+    [
+     "，"
+    ],
+    [
+     "天气",
+     "tiānqì",
+     "weather",
+     1
+    ],
+    [
+     "非常",
+     "fēicháng",
+     "very, extremely"
+    ],
+    [
+     "冷",
+     "lěng",
+     "cold",
+     1
+    ],
+    [
+     "。"
+    ],
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "问",
+     "wèn",
+     "ask"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "冷不冷",
+     "lěng bu lěng",
+     "is it cold"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I said: \"It's a snowman. It doesn't get cold.\"",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "it"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "冷",
+     "lěng",
+     "cold",
+     1
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Before going to sleep, Yueyue looked out at Dabai: \"Dabai, see you tomorrow!\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "睡觉",
+     "shuìjiào",
+     "go to sleep",
+     1
+    ],
+    [
+     "前",
+     "qián",
+     "before"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天见",
+     "míngtiān jiàn",
+     "see you tomorrow"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "The next morning, I heard Yueyue calling: \"Brother! Brother!\"",
+   "t": [
+    [
+     "第二天",
+     "dì èr tiān",
+     "the next day"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "听见",
+     "tīngjiàn",
+     "hear"
+    ],
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "叫",
+     "jiào",
+     "call out"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "！"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "big brother"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "I went outside to look. Dabai was gone!",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "外边",
+     "wàibian",
+     "outside"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "不在",
+     "bú zài",
+     "not be there"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "en": "There was no snowman, no apples and no Dad's clothes.",
+   "t": [
+    [
+     "那里",
+     "nàlǐ",
+     "there"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "雪人",
+     "xuěrén",
+     "snowman"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "apples",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "dad"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "clothes",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Yueyue was very upset: \"Where has Dabai gone?\"",
+   "t": [
+    [
+     "月月",
+     "Yuèyue",
+     "Yueyue (a name)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "大白",
+     "Dàbái",
+     "Dabai (the snowman)"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "where"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "？”"
+    ]
+   ]
+  },
+  {
+   "en": "I looked at the snow. There was something in it.",
+   "t": [
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "雪",
+     "xuě",
+     "snow"
+    ],
+    [
+     "。"
+    ],
+    [
+     "雪里",
+     "xuě li",
+     "in the snow"
+    ],
+    [
+     "有",
+     "yǒu",
+     "there is; have"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "thing"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "It was a phone.",
+   "t": [
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "mobile phone",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "起床": {
+   "py": "qǐchuáng",
+   "en": "to get out of bed",
+   "lit": [
+    [
+     "起",
+     "to begin, to initiate"
+    ],
+    [
+     "床",
+     "bed, couch"
+    ]
+   ]
+  },
+  "下雪": {
+   "py": "xiàxuě",
+   "en": "to snow",
+   "lit": [
+    [
+     "下",
+     "below, underneath"
+    ],
+    [
+     "雪",
+     "snow"
+    ]
+   ]
+  },
+  "冷": {
+   "py": "lěng",
+   "en": "cold",
+   "lit": [
+    [
+     "冷",
+     "cold, cool"
+    ]
+   ]
+  },
+  "衣服": {
+   "py": "yīfu",
+   "en": "clothes",
+   "lit": [
+    [
+     "衣",
+     "cloth"
+    ],
+    [
+     "服",
+     "clothes"
+    ]
+   ]
+  },
+  "苹果": {
+   "py": "píngguǒ",
+   "en": "apple",
+   "lit": [
+    [
+     "苹",
+     "apple"
+    ],
+    [
+     "果",
+     "fruit, nut"
+    ]
+   ]
+  },
+  "面包": {
+   "py": "miànbāo",
+   "en": "bread",
+   "lit": [
+    [
+     "面",
+     "face"
+    ],
+    [
+     "包",
+     "wrap, pack, bundle"
+    ]
+   ]
+  },
+  "名字": {
+   "py": "míngzi",
+   "en": "name (of a person or thing)",
+   "lit": [
+    [
+     "名",
+     "name"
+    ],
+    [
+     "字",
+     "character, letter, symbol, word"
+    ]
+   ]
+  },
+  "天气": {
+   "py": "tiānqì",
+   "en": "weather",
+   "lit": [
+    [
+     "天",
+     "sky, heaven"
+    ],
+    [
+     "气",
+     "air, gas"
+    ]
+   ]
+  },
+  "睡觉": {
+   "py": "shuìjiào",
+   "en": "to go to bed",
+   "lit": [
+    [
+     "睡",
+     "to sleep, to doze"
+    ],
+    [
+     "觉",
+     "conscious"
+    ]
+   ]
+  },
+  "手机": {
+   "py": "shǒujī",
+   "en": "cell phone",
+   "lit": [
+    [
+     "手",
+     "hand"
+    ],
+    [
+     "机",
+     "desk"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Building a snowman that disappears",
+    "A snowy trip to school",
+    "Buying a new phone"
+   ],
+   "ok": 0,
+   "why": "大白不在了！"
+  },
+  {
+   "type": "detail",
+   "q": "How old is Yueyue?",
+   "a": [
+    "Six",
+    "Ten",
+    "Eight"
+   ],
+   "ok": 0,
+   "why": "我妹妹叫月月，今年六岁。"
+  },
+  {
+   "type": "detail",
+   "q": "What did Mom tell them?",
+   "a": [
+    "Put on more clothes",
+    "Don't go outside",
+    "Come back at noon"
+   ],
+   "ok": 0,
+   "why": "外边很冷，多穿一点儿衣服。"
+  },
+  {
+   "type": "detail",
+   "q": "How long did they work on the snowman?",
+   "a": [
+    "An hour",
+    "Ten minutes",
+    "All day"
+   ],
+   "ok": 0,
+   "why": "我们做了一个小时。"
+  },
+  {
+   "type": "detail",
+   "q": "Whose clothes did the snowman wear?",
+   "a": [
+    "Dad's",
+    "Mom's",
+    "Dongdong's"
+   ],
+   "ok": 0,
+   "why": "我们给雪人穿了爸爸的衣服。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 冷不冷 means…",
+   "a": [
+    "is it cold?",
+    "very cold",
+    "not cold at all"
+   ],
+   "ok": 0,
+   "why": "大白冷不冷？"
+  },
+  {
+   "type": "detail",
+   "q": "What did Yueyue say before bed?",
+   "a": [
+    "\"Dabai, see you tomorrow!\"",
+    "\"Goodnight, Mom!\"",
+    "\"I'm cold!\""
+   ],
+   "ok": 0,
+   "why": "大白，明天见！"
+  },
+  {
+   "type": "order",
+   "q": "Which happened first?",
+   "a": [
+    "They named the snowman",
+    "Yueyue called \"Brother!\"",
+    "Dongdong found a phone"
+   ],
+   "ok": 0,
+   "why": "叫大白吧。"
+  },
+  {
+   "type": "detail",
+   "q": "What was left in the snow?",
+   "a": [
+    "A phone",
+    "An apple",
+    "Dad's clothes"
+   ],
+   "ok": 0,
+   "why": "是一个手机。"
+  },
+  {
+   "type": "vocab",
+   "q": "大白不在了 means…",
+   "a": [
+    "Dabai was gone",
+    "Dabai was not big",
+    "Dabai was not cold"
+   ],
+   "ok": 0,
+   "why": "大白不在了！"
+  }
+ ],
+ "series": {
+  "id": "snow",
+  "zh": "雪人",
+  "en": "The Snowman",
+  "ch": 1
+ },
+ "qn": 10
+}
