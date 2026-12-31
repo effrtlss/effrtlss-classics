@@ -1,0 +1,2698 @@
+{
+ "id": "hsk3-song-03",
+ "lang": "zh-Hans",
+ "zh": "四十年前",
+ "en": "Forty Years Ago",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "The Song Upstairs",
+ "genre": "The Song Upstairs",
+ "minutes": 7,
+ "summary": "Auntie Zhou tells Gao Shan how an old neighbour once heard her singing through the wall. As the nights go by, the whole building starts to listen.",
+ "surprise": "Then one night Gao Shan doesn't come, and when he does, he says he's going home and won't sing in the competition.",
+ "exceptions": [
+  "李",
+  "周阿姨",
+  "高山",
+  "王叔叔"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Auntie Zhou smiled: \"It's me. Forty years ago, I entered a singing competition too.\"",
+   "t": [
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "笑",
+     "p": "xiào",
+     "d": "xiào",
+     "g": "smile, laugh"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "四十年前",
+     "p": "sì shí nián qián",
+     "d": "sìshí nián qián",
+     "g": "forty years ago"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "参加",
+     "p": "cān jiā",
+     "d": "cānjiā",
+     "g": "take part in"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "唱歌",
+     "p": "chàng gē",
+     "d": "chànggē",
+     "g": "sing"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Back then I was like you: in my twenties, thin, and with no money.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "那时候",
+     "p": "nà shí hou",
+     "d": "nà shíhou",
+     "g": "back then"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "跟",
+     "p": "gēn",
+     "d": "gēn",
+     "g": "with, like"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "一样",
+     "p": "yí yàng",
+     "d": "yíyàng",
+     "g": "the same, like"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "二十多",
+     "p": "èr shí duō",
+     "d": "èrshí duō",
+     "g": "twenty-something"
+    },
+    {
+     "z": "岁",
+     "p": "suì",
+     "d": "suì",
+     "g": "years old"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "瘦",
+     "p": "shòu",
+     "d": "shòu",
+     "g": "thin"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "钱",
+     "p": "qián",
+     "d": "qián",
+     "g": "money"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I worked in a restaurant during the day and practised singing at night.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "白天",
+     "p": "bái tiān",
+     "d": "báitiān",
+     "g": "daytime"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "饭馆",
+     "p": "fàn guǎn",
+     "d": "fànguǎn",
+     "g": "restaurant"
+    },
+    {
+     "z": "工作",
+     "p": "gōng zuò",
+     "d": "gōngzuò",
+     "g": "job"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "练习",
+     "p": "liàn xí",
+     "d": "liànxí",
+     "g": "practise"
+    },
+    {
+     "z": "唱歌",
+     "p": "chàng gē",
+     "d": "chànggē",
+     "g": "sing"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"My neighbour was an old man, and he heard me singing every night.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "邻居",
+     "p": "lín jū",
+     "d": "línjū",
+     "g": "neighbour",
+     "k": 1
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "老人",
+     "p": "lǎo rén",
+     "d": "lǎorén",
+     "g": "old man"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "听见",
+     "p": "tīng jiàn",
+     "d": "tīngjiàn",
+     "g": "to hear"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "唱歌",
+     "p": "chàng gē",
+     "d": "chànggē",
+     "g": "sing"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"One day he came to see me. I thought he was angry.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "有一天",
+     "p": "yǒu yì tiān",
+     "d": "yǒu yì tiān",
+     "g": "one day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "找",
+     "p": "zhǎo",
+     "d": "zhǎo",
+     "g": "come to see"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "以为",
+     "p": "yǐ wéi",
+     "d": "yǐwéi",
+     "g": "thought (wrongly)"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "生气",
+     "p": "shēng qì",
+     "d": "shēngqì",
+     "g": "angry"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"But he said: 'You sing well, but your technique is wrong. Come to my place, and I'll teach you.'\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：‘"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "不错",
+     "p": "bú cuò",
+     "d": "búcuò",
+     "g": "not bad, good"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "方法",
+     "p": "fāng fǎ",
+     "d": "fāngfǎ",
+     "g": "method, technique"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bú",
+     "g": "not"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "我家",
+     "p": "wǒ jiā",
+     "d": "wǒ jiā",
+     "g": "my home"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "教",
+     "p": "jiāo",
+     "d": "jiāo",
+     "g": "teach",
+     "k": 1
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "。’”"
+    }
+   ]
+  },
+  {
+   "en": "Gao Shan said: \"Just like you and me!\"",
+   "t": [
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "跟",
+     "p": "gēn",
+     "d": "gēn",
+     "g": "with, like"
+    },
+    {
+     "z": "您",
+     "p": "nín",
+     "d": "nín",
+     "g": "you (polite)"
+    },
+    {
+     "z": "和",
+     "p": "hé",
+     "d": "hé",
+     "g": "and; with"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一样",
+     "p": "yí yàng",
+     "d": "yíyàng",
+     "g": "the same, like"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Auntie Zhou said: \"Yes. He used to be a famous music teacher.\"",
+   "t": [
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "对",
+     "p": "duì",
+     "d": "duì",
+     "g": "right, correct"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "以前",
+     "p": "yǐ qián",
+     "d": "yǐqián",
+     "g": "before, formerly"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "一个",
+     "p": "yí gè",
+     "d": "yí gè",
+     "g": "a, one"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "有名",
+     "p": "yǒu míng",
+     "d": "yǒumíng",
+     "g": "famous",
+     "k": 1
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "音乐",
+     "p": "yīn yuè",
+     "d": "yīnyuè",
+     "g": "music"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "Teacher (the cat); teacher"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"He taught me for twenty days. On the day of the competition, I won first place.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "教",
+     "p": "jiāo",
+     "d": "jiāo",
+     "g": "teach",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "二十天",
+     "p": "èr shí tiān",
+     "d": "èrshí tiān",
+     "g": "twenty days"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "拿",
+     "p": "ná",
+     "d": "ná",
+     "g": "win, get"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "第一名",
+     "p": "dì yī míng",
+     "d": "dì yī míng",
+     "g": "first place"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"Later, I went to music college and became a music teacher.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "后来",
+     "p": "hòu lái",
+     "d": "hòulái",
+     "g": "later",
+     "k": 1
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "上",
+     "p": "shàng",
+     "d": "shàng",
+     "g": "on; go to (university)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "音乐",
+     "p": "yīn yuè",
+     "d": "yīnyuè",
+     "g": "music"
+    },
+    {
+     "z": "大学",
+     "p": "dà xué",
+     "d": "dàxué",
+     "g": "university"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "做",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "be, work as"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "音乐",
+     "p": "yīn yuè",
+     "d": "yīnyuè",
+     "g": "music"
+    },
+    {
+     "z": "老师",
+     "p": "lǎo shī",
+     "d": "lǎoshī",
+     "g": "Teacher (the cat); teacher"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I always wanted to thank him. But after the competition he moved away, and I never saw him again.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一直",
+     "p": "yì zhí",
+     "d": "yìzhí",
+     "g": "always, all along",
+     "k": 1
+    },
+    {
+     "z": "想",
+     "p": "xiǎng",
+     "d": "xiǎng",
+     "g": "miss; think; want"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "但是",
+     "p": "dàn shì",
+     "d": "dànshì",
+     "g": "but"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "以后",
+     "p": "yǐ hòu",
+     "d": "yǐhòu",
+     "g": "after"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "搬家",
+     "p": "bān jiā",
+     "d": "bānjiā",
+     "g": "move house",
+     "k": 1
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "再",
+     "p": "zài",
+     "d": "zài",
+     "g": "and then"
+    },
+    {
+     "z": "见到",
+     "p": "jiàn dào",
+     "d": "jiàn dào",
+     "g": "see"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"All I know is that his surname was Li.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "只",
+     "p": "zhǐ",
+     "d": "zhǐ",
+     "g": "only",
+     "k": 1
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "姓",
+     "p": "xìng",
+     "d": "xìng",
+     "g": "be surnamed",
+     "k": 1
+    },
+    {
+     "z": "李",
+     "p": "Lǐ",
+     "d": "Lǐ",
+     "g": "Li (a surname)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "From then on, Gao Shan came to Auntie Zhou's every evening to practise.",
+   "t": [
+    {
+     "z": "以后",
+     "p": "yǐ hòu",
+     "d": "yǐhòu",
+     "g": "after"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "每天",
+     "p": "měi tiān",
+     "d": "měi tiān",
+     "g": "every day"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "练习",
+     "p": "liàn xí",
+     "d": "liànxí",
+     "g": "practise"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Auntie Zhou taught him how to stand, how to use his hands, and how to sing slowly.",
+   "t": [
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "教",
+     "p": "jiāo",
+     "d": "jiāo",
+     "g": "teach",
+     "k": 1
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how"
+    },
+    {
+     "z": "站",
+     "p": "zhàn",
+     "d": "zhàn",
+     "g": "stand"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how"
+    },
+    {
+     "z": "用",
+     "p": "yòng",
+     "d": "yòng",
+     "g": "use"
+    },
+    {
+     "z": "手",
+     "p": "shǒu",
+     "d": "shǒu",
+     "g": "hand"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "怎么",
+     "p": "zěn me",
+     "d": "zěnme",
+     "g": "how"
+    },
+    {
+     "z": "慢慢",
+     "p": "màn màn",
+     "d": "mànmàn",
+     "g": "slowly"
+    },
+    {
+     "z": "地",
+     "p": "de",
+     "d": "de",
+     "g": "(-ly)"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Even when he was out delivering food, he sang softly on the road.",
+   "t": [
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "送",
+     "p": "sòng",
+     "d": "sòng",
+     "g": "deliver"
+    },
+    {
+     "z": "外卖",
+     "p": "wài mài",
+     "d": "wàimài",
+     "g": "takeaway food"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "时候",
+     "p": "shí hou",
+     "d": "shíhou",
+     "g": "moment, time"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "路上",
+     "p": "lù shang",
+     "d": "lùshang",
+     "g": "on the road"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "小声",
+     "p": "xiǎo shēng",
+     "d": "xiǎo shēng",
+     "g": "quietly"
+    },
+    {
+     "z": "地",
+     "p": "de",
+     "d": "de",
+     "g": "(-ly)"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "He sang better and better. He could even reach that note now.",
+   "t": [
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "越",
+     "p": "yuè",
+     "d": "yuè",
+     "g": "the more…"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "越",
+     "p": "yuè",
+     "d": "yuè",
+     "g": "the more…"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "那个",
+     "p": "nà ge",
+     "d": "nàge",
+     "g": "that"
+    },
+    {
+     "z": "地方",
+     "p": "dì fang",
+     "d": "dìfang",
+     "g": "place, part"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, may"
+    },
+    {
+     "z": "唱上去",
+     "p": "chàng shang qu",
+     "d": "chàng shangqu",
+     "g": "sing up to (a note)"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Everyone in the estate came to know about it.",
+   "t": [
+    {
+     "z": "小区",
+     "p": "xiǎo qū",
+     "d": "xiǎoqū",
+     "g": "housing estate"
+    },
+    {
+     "z": "里",
+     "p": "lǐ",
+     "d": "lǐ",
+     "g": "inside"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "邻居",
+     "p": "lín jū",
+     "d": "línjū",
+     "g": "neighbour",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "知道",
+     "p": "zhī dào",
+     "d": "zhīdào",
+     "g": "know"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Uncle Wang from downstairs said: \"I can hear it from my place at night. It's lovely!\"",
+   "t": [
+    {
+     "z": "楼下",
+     "p": "lóu xià",
+     "d": "lóu xià",
+     "g": "downstairs"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "王叔叔",
+     "p": "Wáng shū shu",
+     "d": "Wáng shūshu",
+     "g": "Uncle Wang"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "家里",
+     "p": "jiā li",
+     "d": "jiā li",
+     "g": "at home"
+    },
+    {
+     "z": "也",
+     "p": "yě",
+     "d": "yě",
+     "g": "also; either"
+    },
+    {
+     "z": "能",
+     "p": "néng",
+     "d": "néng",
+     "g": "can, may"
+    },
+    {
+     "z": "听见",
+     "p": "tīng jiàn",
+     "d": "tīngjiàn",
+     "g": "to hear"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "真",
+     "p": "zhēn",
+     "d": "zhēn",
+     "g": "really"
+    },
+    {
+     "z": "好听",
+     "p": "hǎo tīng",
+     "d": "hǎotīng",
+     "g": "nice to listen to"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "One evening, lots of neighbours sat outside Auntie Zhou's door to listen.",
+   "t": [
+    {
+     "z": "有一天",
+     "p": "yǒu yì tiān",
+     "d": "yǒu yì tiān",
+     "g": "one day"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "很多",
+     "p": "hěn duō",
+     "d": "hěn duō",
+     "g": "lots of"
+    },
+    {
+     "z": "邻居",
+     "p": "lín jū",
+     "d": "línjū",
+     "g": "neighbour",
+     "k": 1
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "坐",
+     "p": "zuò",
+     "d": "zuò",
+     "g": "sit"
+    },
+    {
+     "z": "在",
+     "p": "zài",
+     "d": "zài",
+     "g": "in, at; be (doing)"
+    },
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "家",
+     "p": "jiā",
+     "d": "jiā",
+     "g": "home"
+    },
+    {
+     "z": "门口",
+     "p": "mén kǒu",
+     "d": "ménkǒu",
+     "g": "doorway"
+    },
+    {
+     "z": "听",
+     "p": "tīng",
+     "d": "tīng",
+     "g": "listen"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "When Gao Shan finished, everyone called out: \"Bravo!\"",
+   "t": [
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "完",
+     "p": "wán",
+     "d": "wán",
+     "g": "finish"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "都",
+     "p": "dōu",
+     "d": "dōu",
+     "g": "all"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Some neighbours brought him fruit, and some brought dumplings.",
+   "t": [
+    {
+     "z": "有的",
+     "p": "yǒu de",
+     "d": "yǒude",
+     "g": "some"
+    },
+    {
+     "z": "邻居",
+     "p": "lín jū",
+     "d": "línjū",
+     "g": "neighbour",
+     "k": 1
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "带",
+     "p": "dài",
+     "d": "dài",
+     "g": "bring"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "水果",
+     "p": "shuǐ guǒ",
+     "d": "shuǐguǒ",
+     "g": "fruit"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "有的",
+     "p": "yǒu de",
+     "d": "yǒude",
+     "g": "some"
+    },
+    {
+     "z": "带",
+     "p": "dài",
+     "d": "dài",
+     "g": "bring"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "饺子",
+     "p": "jiǎo zi",
+     "d": "jiǎozi",
+     "g": "dumplings"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Gao Shan said: \"Thank you, everyone! On the day of the competition, I'll sing really well!\"",
+   "t": [
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "谢谢",
+     "p": "xiè xie",
+     "d": "xièxie",
+     "g": "thank you"
+    },
+    {
+     "z": "大家",
+     "p": "dà jiā",
+     "d": "dàjiā",
+     "g": "everyone"
+    },
+    {
+     "z": "！"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "一定",
+     "p": "yí dìng",
+     "d": "yídìng",
+     "g": "surely, definitely"
+    },
+    {
+     "z": "唱",
+     "p": "chàng",
+     "d": "chàng",
+     "g": "sing"
+    },
+    {
+     "z": "得",
+     "p": "de",
+     "d": "de",
+     "g": "(links a verb to how it is done)"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "！”"
+    }
+   ]
+  },
+  {
+   "en": "Auntie Zhou was very happy. She hadn't been this happy in a long time.",
+   "t": [
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "已经",
+     "p": "yǐ jīng",
+     "d": "yǐjīng",
+     "g": "already"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "久",
+     "p": "jiǔ",
+     "d": "jiǔ",
+     "g": "(of a period of time) long"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "这么",
+     "p": "zhè me",
+     "d": "zhème",
+     "g": "so much"
+    },
+    {
+     "z": "高兴",
+     "p": "gāo xìng",
+     "d": "gāoxìng",
+     "g": "happy"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Five days were left until the competition.",
+   "t": [
+    {
+     "z": "还有",
+     "p": "hái yǒu",
+     "d": "hái yǒu",
+     "g": "there are still"
+    },
+    {
+     "z": "五天",
+     "p": "wǔ tiān",
+     "d": "wǔ tiān",
+     "g": "five days"
+    },
+    {
+     "z": "就",
+     "p": "jiù",
+     "d": "jiù",
+     "g": "then; already"
+    },
+    {
+     "z": "是",
+     "p": "shì",
+     "d": "shì",
+     "g": "be"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "That evening, Gao Shan didn't come.",
+   "t": [
+    {
+     "z": "那天",
+     "p": "nà tiān",
+     "d": "nà tiān",
+     "g": "that day"
+    },
+    {
+     "z": "晚上",
+     "p": "wǎn shang",
+     "d": "wǎnshang",
+     "g": "in the evening, at night"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Eight, nine, ten o'clock… Auntie Zhou called him, but he didn't answer.",
+   "t": [
+    {
+     "z": "八点",
+     "p": "bā diǎn",
+     "d": "bā diǎn",
+     "g": "eight o'clock"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "九点",
+     "p": "jiǔ diǎn",
+     "d": "jiǔ diǎn",
+     "g": "nine o'clock"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "十点",
+     "p": "shí diǎn",
+     "d": "shí diǎn",
+     "g": "ten o'clock"
+    },
+    {
+     "z": "……"
+    },
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "接",
+     "p": "jiē",
+     "d": "jiē",
+     "g": "answer (the phone)",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "At half past ten, Gao Shan came. He looked very upset.",
+   "t": [
+    {
+     "z": "十点半",
+     "p": "shí diǎn bàn",
+     "d": "shí diǎn bàn",
+     "g": "half past ten"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "来",
+     "p": "lái",
+     "d": "lái",
+     "g": "come"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "看",
+     "p": "kàn",
+     "d": "kàn",
+     "g": "look at; read"
+    },
+    {
+     "z": "上去",
+     "p": "shàng qù",
+     "d": "shàngqù",
+     "g": "to go up"
+    },
+    {
+     "z": "很",
+     "p": "hěn",
+     "d": "hěn",
+     "g": "very"
+    },
+    {
+     "z": "难过",
+     "p": "nán guò",
+     "d": "nánguò",
+     "g": "sad",
+     "k": 1
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "\"Auntie, the hospital called me. My mom has taken a turn for the worse.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "阿姨",
+     "p": "ā yí",
+     "d": "āyí",
+     "g": "Auntie (polite for an older woman)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "医院",
+     "p": "yī yuàn",
+     "d": "yīyuàn",
+     "g": "hospital"
+    },
+    {
+     "z": "给",
+     "p": "gěi",
+     "d": "gěi",
+     "g": "give"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "打电话",
+     "p": "dǎ diàn huà",
+     "d": "dǎ diànhuà",
+     "g": "make a phone call"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "妈妈",
+     "p": "mā ma",
+     "d": "māma",
+     "g": "mom"
+    },
+    {
+     "z": "的",
+     "p": "de",
+     "d": "de",
+     "g": "(links words; 's)"
+    },
+    {
+     "z": "病",
+     "p": "bìng",
+     "d": "bìng",
+     "g": "illness"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "好",
+     "p": "hǎo",
+     "d": "hǎo",
+     "g": "well, good"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "\"I'm taking the train home tomorrow morning. The competition… I'm not going to enter.\"",
+   "t": [
+    {
+     "z": "“"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "明天",
+     "p": "míng tiān",
+     "d": "míngtiān",
+     "g": "tomorrow"
+    },
+    {
+     "z": "早上",
+     "p": "zǎo shang",
+     "d": "zǎoshang",
+     "g": "morning"
+    },
+    {
+     "z": "坐火车",
+     "p": "zuò huǒ chē",
+     "d": "zuò huǒchē",
+     "g": "take the train"
+    },
+    {
+     "z": "回家",
+     "p": "huí jiā",
+     "d": "huí jiā",
+     "g": "go home"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "比赛",
+     "p": "bǐ sài",
+     "d": "bǐsài",
+     "g": "competition"
+    },
+    {
+     "z": "……"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "不",
+     "p": "bù",
+     "d": "bù",
+     "g": "not"
+    },
+    {
+     "z": "参加",
+     "p": "cān jiā",
+     "d": "cānjiā",
+     "g": "take part in"
+    },
+    {
+     "z": "了",
+     "p": "le",
+     "d": "le",
+     "g": "(marks a change or finished action)"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  },
+  {
+   "en": "Auntie Zhou looked at him and said nothing for a moment.",
+   "t": [
+    {
+     "z": "周阿姨",
+     "p": "Zhōu ā yí",
+     "d": "Zhōu āyí",
+     "g": "Auntie Zhou"
+    },
+    {
+     "z": "看着",
+     "p": "kàn zhe",
+     "d": "kàn zhe",
+     "g": "watching"
+    },
+    {
+     "z": "他",
+     "p": "tā",
+     "d": "tā",
+     "g": "he"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "一会儿",
+     "p": "yí huì r",
+     "d": "yíhuìr",
+     "g": "a moment"
+    },
+    {
+     "z": "没有",
+     "p": "méi yǒu",
+     "d": "méiyǒu",
+     "g": "did not; not have"
+    },
+    {
+     "z": "说话",
+     "p": "shuō huà",
+     "d": "shuōhuà",
+     "g": "speak"
+    },
+    {
+     "z": "。"
+    }
+   ]
+  },
+  {
+   "en": "Then she said: \"Gao Shan, wait a moment. I'm coming with you.\"",
+   "t": [
+    {
+     "z": "然后",
+     "p": "rán hòu",
+     "d": "ránhòu",
+     "g": "then"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "她",
+     "p": "tā",
+     "d": "tā",
+     "g": "she, her"
+    },
+    {
+     "z": "说",
+     "p": "shuō",
+     "d": "shuō",
+     "g": "say"
+    },
+    {
+     "z": "：“"
+    },
+    {
+     "z": "高山",
+     "p": "Gāo Shān",
+     "d": "Gāo Shān",
+     "g": "Gao Shan (a name)"
+    },
+    {
+     "z": "，"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "等",
+     "p": "děng",
+     "d": "děng",
+     "g": "wait for"
+    },
+    {
+     "z": "一下",
+     "p": "yí xià",
+     "d": "yíxià",
+     "g": "(a quick) bit"
+    },
+    {
+     "z": "。"
+    },
+    {
+     "z": "我",
+     "p": "wǒ",
+     "d": "wǒ",
+     "g": "I, me"
+    },
+    {
+     "z": "跟",
+     "p": "gēn",
+     "d": "gēn",
+     "g": "with, like"
+    },
+    {
+     "z": "你",
+     "p": "nǐ",
+     "d": "nǐ",
+     "g": "you"
+    },
+    {
+     "z": "一起",
+     "p": "yì qǐ",
+     "d": "yìqǐ",
+     "g": "together"
+    },
+    {
+     "z": "去",
+     "p": "qù",
+     "d": "qù",
+     "g": "go"
+    },
+    {
+     "z": "。”"
+    }
+   ]
+  }
+ ],
+ "words": {
+  "有名": {
+   "py": "yǒumíng",
+   "en": "famous",
+   "lit": [
+    [
+     "有",
+     "to have, to own, to possess"
+    ],
+    [
+     "名",
+     "name"
+    ]
+   ],
+   "p": "yǒu míng",
+   "hsk": "3"
+  },
+  "教": {
+   "py": "jiāo",
+   "en": "to teach",
+   "lit": [
+    [
+     "教",
+     "school, education"
+    ]
+   ],
+   "p": "jiāo",
+   "hsk": "2"
+  },
+  "后来": {
+   "py": "hòulái",
+   "en": "later, afterwards",
+   "lit": [
+    [
+     "后",
+     "after"
+    ],
+    [
+     "来",
+     "to arrive, to come, to return"
+    ]
+   ],
+   "p": "hòu lái",
+   "hsk": "3"
+  },
+  "搬家": {
+   "py": "bānjiā",
+   "en": "to move house",
+   "lit": [
+    [
+     "搬",
+     "to move, to remove, to shift, to transfer"
+    ],
+    [
+     "家",
+     "house, home, residence"
+    ]
+   ],
+   "p": "bān jiā",
+   "hsk": "3"
+  },
+  "一直": {
+   "py": "yìzhí",
+   "en": "straight (in a straight line)",
+   "lit": [
+    [
+     "一",
+     "one"
+    ],
+    [
+     "直",
+     "straight, vertical"
+    ]
+   ],
+   "p": "yì zhí",
+   "hsk": "3"
+  },
+  "只": {
+   "py": "zhǐ",
+   "en": "only",
+   "lit": [
+    [
+     "只",
+     "only, merely, just"
+    ]
+   ],
+   "p": "zhǐ",
+   "hsk": "1"
+  },
+  "姓": {
+   "py": "xìng",
+   "en": "to be surnamed; surname",
+   "lit": [
+    [
+     "姓",
+     "name, family name, surname"
+    ]
+   ],
+   "p": "xìng",
+   "hsk": "2"
+  },
+  "接": {
+   "py": "jiē",
+   "en": "to answer (a call); to pick up",
+   "lit": [
+    [
+     "接",
+     "to connect, to join"
+    ]
+   ],
+   "p": "jiē",
+   "hsk": "3"
+  },
+  "难过": {
+   "py": "nánguò",
+   "en": "sad, upset",
+   "lit": [
+    [
+     "难",
+     "hard, difficult, arduous"
+    ],
+    [
+     "过",
+     "pass"
+    ]
+   ],
+   "p": "nán guò",
+   "hsk": "3"
+  },
+  "邻居": {
+   "py": "línjū",
+   "en": "neighbor",
+   "lit": [
+    [
+     "邻",
+     "neighbor"
+    ],
+    [
+     "居",
+     "to live, to reside"
+    ]
+   ],
+   "p": "lín jū",
+   "hsk": "3"
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Auntie Zhou's own story, and bad news for Gao Shan",
+    "Gao Shan winning the competition",
+    "A neighbour complaining about noise"
+   ],
+   "ok": 0,
+   "why": "四十年前，我也参加了一个唱歌比赛。"
+  },
+  {
+   "type": "detail",
+   "q": "Who taught young Auntie Zhou?",
+   "a": [
+    "An old neighbour who heard her sing",
+    "Her mother",
+    "A teacher at school"
+   ],
+   "ok": 0,
+   "why": "我的邻居是一个老人，他每天晚上都听见我唱歌。"
+  },
+  {
+   "type": "detail",
+   "q": "What did she win forty years ago?",
+   "a": [
+    "First place",
+    "Second place",
+    "Nothing"
+   ],
+   "ok": 0,
+   "why": "比赛那天，我拿了第一名。"
+  },
+  {
+   "type": "detail",
+   "q": "Why couldn't she thank her teacher?",
+   "a": [
+    "He moved away",
+    "He was angry",
+    "He was too busy"
+   ],
+   "ok": 0,
+   "why": "他搬家了，我没有再见到他。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 他越唱越好 means…",
+   "a": [
+    "he sang better and better",
+    "he sang more and more",
+    "he sang more and more loudly"
+   ],
+   "ok": 0,
+   "why": "他越唱越好。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the neighbours do one evening?",
+   "a": [
+    "Sat outside her door to listen",
+    "Complained about the noise",
+    "Called the police"
+   ],
+   "ok": 0,
+   "why": "很多邻居都坐在周阿姨家门口听。"
+  },
+  {
+   "type": "inference",
+   "q": "What does Auntie Zhou's story have in common with Gao Shan's?",
+   "a": [
+    "A neighbour heard them sing and taught them",
+    "They both work in restaurants",
+    "They both come from the north"
+   ],
+   "ok": 0,
+   "why": "跟您和我一样！"
+  },
+  {
+   "type": "order",
+   "q": "Which happened last?",
+   "a": [
+    "Gao Shan came with red eyes",
+    "The neighbours sat and listened",
+    "Auntie Zhou called him"
+   ],
+   "ok": 0,
+   "why": "十点半，高山来了。"
+  },
+  {
+   "type": "detail",
+   "q": "Why does Gao Shan want to go home?",
+   "a": [
+    "His mother has taken a turn for the worse",
+    "He lost his job",
+    "He doesn't like singing"
+   ],
+   "ok": 0,
+   "why": "我妈妈的病不好了。"
+  },
+  {
+   "type": "vocab",
+   "q": "然后 means…",
+   "a": [
+    "then, after that",
+    "before",
+    "because"
+   ],
+   "ok": 0,
+   "why": "然后，她说……"
+  }
+ ],
+ "series": {
+  "id": "song",
+  "zh": "楼上的歌",
+  "en": "The Song Upstairs",
+  "ch": 3
+ },
+ "qn": 10,
+ "onList": 100.0,
+ "ceiling": 3,
+ "audio": false
+}

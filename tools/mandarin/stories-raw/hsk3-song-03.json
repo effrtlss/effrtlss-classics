@@ -1,0 +1,2352 @@
+{
+ "id": "hsk3-song-03",
+ "lang": "zh-Hans",
+ "zh": "四十年前",
+ "en": "Forty Years Ago",
+ "hsk": 3,
+ "level": "HSK 3",
+ "track": "The Song Upstairs",
+ "genre": "The Song Upstairs",
+ "minutes": 7,
+ "summary": "Auntie Zhou tells Gao Shan how an old neighbour once heard her singing through the wall. As the nights go by, the whole building starts to listen.",
+ "surprise": "Then one night Gao Shan doesn't come, and when he does, he says he's going home and won't sing in the competition.",
+ "exceptions": [
+  "李",
+  "周阿姨",
+  "高山",
+  "王叔叔"
+ ],
+ "pinyin_note": "Pinyin shows the tones as they are said: 一 and 不 change before some tones. The word panel gives each character's own tone.",
+ "sentences": [
+  {
+   "en": "Auntie Zhou smiled: \"It's me. Forty years ago, I entered a singing competition too.\"",
+   "t": [
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "笑",
+     "xiào",
+     "smile, laugh"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "。"
+    ],
+    [
+     "四十年前",
+     "sìshí nián qián",
+     "forty years ago"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "参加",
+     "cānjiā",
+     "take part in"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "唱歌",
+     "chànggē",
+     "sing"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Back then I was like you: in my twenties, thin, and with no money.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "那时候",
+     "nà shíhou",
+     "back then"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跟",
+     "gēn",
+     "with, like"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "the same, like"
+    ],
+    [
+     "，"
+    ],
+    [
+     "二十多",
+     "èrshí duō",
+     "twenty-something"
+    ],
+    [
+     "岁",
+     "suì",
+     "years old"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "瘦",
+     "shòu",
+     "thin"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "钱",
+     "qián",
+     "money"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I worked in a restaurant during the day and practised singing at night.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "白天",
+     "báitiān",
+     "daytime"
+    ],
+    [
+     "在",
+     "zài",
+     "in, at; be (doing)"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "饭馆",
+     "fànguǎn",
+     "restaurant"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "job"
+    ],
+    [
+     "，"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "练习",
+     "liànxí",
+     "practise"
+    ],
+    [
+     "唱歌",
+     "chànggē",
+     "sing"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"My neighbour was an old man, and he heard me singing every night.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "neighbour",
+     1
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "old man"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "听见",
+     "tīngjiàn",
+     "to hear"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "唱歌",
+     "chànggē",
+     "sing"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"One day he came to see me. I thought he was angry.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "有一天",
+     "yǒu yì tiān",
+     "one day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "come to see"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "以为",
+     "yǐwéi",
+     "thought (wrongly)"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "生气",
+     "shēngqì",
+     "angry"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"But he said: 'You sing well, but your technique is wrong. Come to my place, and I'll teach you.'\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：‘"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "不错",
+     "búcuò",
+     "not bad, good"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "方法",
+     "fāngfǎ",
+     "method, technique"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "。"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "我家",
+     "wǒ jiā",
+     "my home"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "教",
+     "jiāo",
+     "teach",
+     1
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "。’”"
+    ]
+   ]
+  },
+  {
+   "en": "Gao Shan said: \"Just like you and me!\"",
+   "t": [
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "跟",
+     "gēn",
+     "with, like"
+    ],
+    [
+     "您",
+     "nín",
+     "you (polite)"
+    ],
+    [
+     "和",
+     "hé",
+     "and; with"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "the same, like"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Auntie Zhou said: \"Yes. He used to be a famous music teacher.\"",
+   "t": [
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "对",
+     "duì",
+     "right, correct"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "before, formerly"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "一个",
+     "yí gè",
+     "a, one"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "有名",
+     "yǒumíng",
+     "famous",
+     1
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "音乐",
+     "yīnyuè",
+     "music"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"He taught me for twenty days. On the day of the competition, I won first place.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "教",
+     "jiāo",
+     "teach",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "二十天",
+     "èrshí tiān",
+     "twenty days"
+    ],
+    [
+     "。"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "拿",
+     "ná",
+     "win, get"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "第一名",
+     "dì yī míng",
+     "first place"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"Later, I went to music college and became a music teacher.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "后来",
+     "hòulái",
+     "later",
+     1
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "上",
+     "shàng",
+     "on; go to (university)"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "音乐",
+     "yīnyuè",
+     "music"
+    ],
+    [
+     "大学",
+     "dàxué",
+     "university"
+    ],
+    [
+     "，"
+    ],
+    [
+     "做",
+     "zuò",
+     "be, work as"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "音乐",
+     "yīnyuè",
+     "music"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "Teacher (the cat); teacher"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I always wanted to thank him. But after the competition he moved away, and I never saw him again.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "always, all along",
+     1
+    ],
+    [
+     "想",
+     "xiǎng",
+     "miss; think; want"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "thank you"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "。"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "but"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "after"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "搬家",
+     "bānjiā",
+     "move house",
+     1
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "再",
+     "zài",
+     "and then"
+    ],
+    [
+     "见到",
+     "jiàn dào",
+     "see"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"All I know is that his surname was Li.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "only",
+     1
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "姓",
+     "xìng",
+     "be surnamed",
+     1
+    ],
+    [
+     "李",
+     "Lǐ",
+     "Li (a surname)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "From then on, Gao Shan came to Auntie Zhou's every evening to practise.",
+   "t": [
+    [
+     "以后",
+     "yǐhòu",
+     "after"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "every day"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "，"
+    ],
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "练习",
+     "liànxí",
+     "practise"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Auntie Zhou taught him how to stand, how to use his hands, and how to sing slowly.",
+   "t": [
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "教",
+     "jiāo",
+     "teach",
+     1
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how"
+    ],
+    [
+     "站",
+     "zhàn",
+     "stand"
+    ],
+    [
+     "，"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how"
+    ],
+    [
+     "用",
+     "yòng",
+     "use"
+    ],
+    [
+     "手",
+     "shǒu",
+     "hand"
+    ],
+    [
+     "，"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "how"
+    ],
+    [
+     "慢慢",
+     "mànmàn",
+     "slowly"
+    ],
+    [
+     "地",
+     "de",
+     "(-ly)"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Even when he was out delivering food, he sang softly on the road.",
+   "t": [
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "送",
+     "sòng",
+     "deliver"
+    ],
+    [
+     "外卖",
+     "wàimài",
+     "takeaway food"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "moment, time"
+    ],
+    [
+     "，"
+    ],
+    [
+     "在",
+     "zài",
+     "in, at; be (doing)"
+    ],
+    [
+     "路上",
+     "lùshang",
+     "on the road"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "小声",
+     "xiǎo shēng",
+     "quietly"
+    ],
+    [
+     "地",
+     "de",
+     "(-ly)"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "He sang better and better. He could even reach that note now.",
+   "t": [
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "越",
+     "yuè",
+     "the more…"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "越",
+     "yuè",
+     "the more…"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那个",
+     "nàge",
+     "that"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "place, part"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "能",
+     "néng",
+     "can, may"
+    ],
+    [
+     "唱上去",
+     "chàng shangqu",
+     "sing up to (a note)"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Everyone in the estate came to know about it.",
+   "t": [
+    [
+     "小区",
+     "xiǎoqū",
+     "housing estate"
+    ],
+    [
+     "里",
+     "lǐ",
+     "inside"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "neighbour",
+     1
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "know"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Uncle Wang from downstairs said: \"I can hear it from my place at night. It's lovely!\"",
+   "t": [
+    [
+     "楼下",
+     "lóu xià",
+     "downstairs"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "王叔叔",
+     "Wáng shūshu",
+     "Uncle Wang"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "在",
+     "zài",
+     "in, at; be (doing)"
+    ],
+    [
+     "家里",
+     "jiā li",
+     "at home"
+    ],
+    [
+     "也",
+     "yě",
+     "also; either"
+    ],
+    [
+     "能",
+     "néng",
+     "can, may"
+    ],
+    [
+     "听见",
+     "tīngjiàn",
+     "to hear"
+    ],
+    [
+     "，"
+    ],
+    [
+     "真",
+     "zhēn",
+     "really"
+    ],
+    [
+     "好听",
+     "hǎotīng",
+     "nice to listen to"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "One evening, lots of neighbours sat outside Auntie Zhou's door to listen.",
+   "t": [
+    [
+     "有一天",
+     "yǒu yì tiān",
+     "one day"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "lots of"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "neighbour",
+     1
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "坐",
+     "zuò",
+     "sit"
+    ],
+    [
+     "在",
+     "zài",
+     "in, at; be (doing)"
+    ],
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "家",
+     "jiā",
+     "home"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "doorway"
+    ],
+    [
+     "听",
+     "tīng",
+     "listen"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "When Gao Shan finished, everyone called out: \"Bravo!\"",
+   "t": [
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "完",
+     "wán",
+     "finish"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "都",
+     "dōu",
+     "all"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Some neighbours brought him fruit, and some brought dumplings.",
+   "t": [
+    [
+     "有的",
+     "yǒude",
+     "some"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "neighbour",
+     1
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "带",
+     "dài",
+     "bring"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "水果",
+     "shuǐguǒ",
+     "fruit"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有的",
+     "yǒude",
+     "some"
+    ],
+    [
+     "带",
+     "dài",
+     "bring"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "dumplings"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Gao Shan said: \"Thank you, everyone! On the day of the competition, I'll sing really well!\"",
+   "t": [
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "thank you"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "everyone"
+    ],
+    [
+     "！"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "一定",
+     "yídìng",
+     "surely, definitely"
+    ],
+    [
+     "唱",
+     "chàng",
+     "sing"
+    ],
+    [
+     "得",
+     "de",
+     "(links a verb to how it is done)"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "！”"
+    ]
+   ]
+  },
+  {
+   "en": "Auntie Zhou was very happy. She hadn't been this happy in a long time.",
+   "t": [
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "already"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "久",
+     "jiǔ",
+     "(of a period of time) long"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "这么",
+     "zhème",
+     "so much"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "happy"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Five days were left until the competition.",
+   "t": [
+    [
+     "还有",
+     "hái yǒu",
+     "there are still"
+    ],
+    [
+     "五天",
+     "wǔ tiān",
+     "five days"
+    ],
+    [
+     "就",
+     "jiù",
+     "then; already"
+    ],
+    [
+     "是",
+     "shì",
+     "be"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "That evening, Gao Shan didn't come.",
+   "t": [
+    [
+     "那天",
+     "nà tiān",
+     "that day"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "in the evening, at night"
+    ],
+    [
+     "，"
+    ],
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Eight, nine, ten o'clock… Auntie Zhou called him, but he didn't answer.",
+   "t": [
+    [
+     "八点",
+     "bā diǎn",
+     "eight o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "九点",
+     "jiǔ diǎn",
+     "nine o'clock"
+    ],
+    [
+     "，"
+    ],
+    [
+     "十点",
+     "shí diǎn",
+     "ten o'clock"
+    ],
+    [
+     "……"
+    ],
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "接",
+     "jiē",
+     "answer (the phone)",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "At half past ten, Gao Shan came. He looked very upset.",
+   "t": [
+    [
+     "十点半",
+     "shí diǎn bàn",
+     "half past ten"
+    ],
+    [
+     "，"
+    ],
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "来",
+     "lái",
+     "come"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "看",
+     "kàn",
+     "look at; read"
+    ],
+    [
+     "上去",
+     "shàngqù",
+     "to go up"
+    ],
+    [
+     "很",
+     "hěn",
+     "very"
+    ],
+    [
+     "难过",
+     "nánguò",
+     "sad",
+     1
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "\"Auntie, the hospital called me. My mom has taken a turn for the worse.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "阿姨",
+     "āyí",
+     "Auntie (polite for an older woman)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "医院",
+     "yīyuàn",
+     "hospital"
+    ],
+    [
+     "给",
+     "gěi",
+     "give"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "打电话",
+     "dǎ diànhuà",
+     "make a phone call"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mom"
+    ],
+    [
+     "的",
+     "de",
+     "(links words; 's)"
+    ],
+    [
+     "病",
+     "bìng",
+     "illness"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "好",
+     "hǎo",
+     "well, good"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "\"I'm taking the train home tomorrow morning. The competition… I'm not going to enter.\"",
+   "t": [
+    [
+     "“"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "tomorrow"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "morning"
+    ],
+    [
+     "坐火车",
+     "zuò huǒchē",
+     "take the train"
+    ],
+    [
+     "回家",
+     "huí jiā",
+     "go home"
+    ],
+    [
+     "。"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "competition"
+    ],
+    [
+     "……"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "不",
+     "bù",
+     "not"
+    ],
+    [
+     "参加",
+     "cānjiā",
+     "take part in"
+    ],
+    [
+     "了",
+     "le",
+     "(marks a change or finished action)"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  },
+  {
+   "en": "Auntie Zhou looked at him and said nothing for a moment.",
+   "t": [
+    [
+     "周阿姨",
+     "Zhōu āyí",
+     "Auntie Zhou"
+    ],
+    [
+     "看着",
+     "kàn zhe",
+     "watching"
+    ],
+    [
+     "他",
+     "tā",
+     "he"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "a moment"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "did not; not have"
+    ],
+    [
+     "说话",
+     "shuōhuà",
+     "speak"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "en": "Then she said: \"Gao Shan, wait a moment. I'm coming with you.\"",
+   "t": [
+    [
+     "然后",
+     "ránhòu",
+     "then"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "she, her"
+    ],
+    [
+     "说",
+     "shuō",
+     "say"
+    ],
+    [
+     "：“"
+    ],
+    [
+     "高山",
+     "Gāo Shān",
+     "Gao Shan (a name)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "等",
+     "děng",
+     "wait for"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "(a quick) bit"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "I, me"
+    ],
+    [
+     "跟",
+     "gēn",
+     "with, like"
+    ],
+    [
+     "你",
+     "nǐ",
+     "you"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "together"
+    ],
+    [
+     "去",
+     "qù",
+     "go"
+    ],
+    [
+     "。”"
+    ]
+   ]
+  }
+ ],
+ "words": {
+  "有名": {
+   "py": "yǒumíng",
+   "en": "famous",
+   "lit": [
+    [
+     "有",
+     "to have, to own, to possess"
+    ],
+    [
+     "名",
+     "name"
+    ]
+   ]
+  },
+  "教": {
+   "py": "jiāo",
+   "en": "to teach",
+   "lit": [
+    [
+     "教",
+     "school, education"
+    ]
+   ]
+  },
+  "后来": {
+   "py": "hòulái",
+   "en": "later, afterwards",
+   "lit": [
+    [
+     "后",
+     "after"
+    ],
+    [
+     "来",
+     "to arrive, to come, to return"
+    ]
+   ]
+  },
+  "搬家": {
+   "py": "bānjiā",
+   "en": "to move house",
+   "lit": [
+    [
+     "搬",
+     "to move, to remove, to shift, to transfer"
+    ],
+    [
+     "家",
+     "house, home, residence"
+    ]
+   ]
+  },
+  "一直": {
+   "py": "yìzhí",
+   "en": "straight (in a straight line)",
+   "lit": [
+    [
+     "一",
+     "one"
+    ],
+    [
+     "直",
+     "straight, vertical"
+    ]
+   ]
+  },
+  "只": {
+   "py": "zhǐ",
+   "en": "only",
+   "lit": [
+    [
+     "只",
+     "only, merely, just"
+    ]
+   ]
+  },
+  "姓": {
+   "py": "xìng",
+   "en": "to be surnamed; surname",
+   "lit": [
+    [
+     "姓",
+     "name, family name, surname"
+    ]
+   ]
+  },
+  "接": {
+   "py": "jiē",
+   "en": "to answer (a call); to pick up",
+   "lit": [
+    [
+     "接",
+     "to connect, to join"
+    ]
+   ]
+  },
+  "难过": {
+   "py": "nánguò",
+   "en": "sad, upset",
+   "lit": [
+    [
+     "难",
+     "hard, difficult, arduous"
+    ],
+    [
+     "过",
+     "pass"
+    ]
+   ]
+  },
+  "邻居": {
+   "py": "línjū",
+   "en": "neighbor",
+   "lit": [
+    [
+     "邻",
+     "neighbor"
+    ],
+    [
+     "居",
+     "to live, to reside"
+    ]
+   ]
+  }
+ },
+ "quizPool": [
+  {
+   "type": "gist",
+   "q": "What is this chapter mostly about?",
+   "a": [
+    "Auntie Zhou's own story, and bad news for Gao Shan",
+    "Gao Shan winning the competition",
+    "A neighbour complaining about noise"
+   ],
+   "ok": 0,
+   "why": "四十年前，我也参加了一个唱歌比赛。"
+  },
+  {
+   "type": "detail",
+   "q": "Who taught young Auntie Zhou?",
+   "a": [
+    "An old neighbour who heard her sing",
+    "Her mother",
+    "A teacher at school"
+   ],
+   "ok": 0,
+   "why": "我的邻居是一个老人，他每天晚上都听见我唱歌。"
+  },
+  {
+   "type": "detail",
+   "q": "What did she win forty years ago?",
+   "a": [
+    "First place",
+    "Second place",
+    "Nothing"
+   ],
+   "ok": 0,
+   "why": "比赛那天，我拿了第一名。"
+  },
+  {
+   "type": "detail",
+   "q": "Why couldn't she thank her teacher?",
+   "a": [
+    "He moved away",
+    "He was angry",
+    "He was too busy"
+   ],
+   "ok": 0,
+   "why": "他搬家了，我没有再见到他。"
+  },
+  {
+   "type": "vocab",
+   "q": "In this story, 他越唱越好 means…",
+   "a": [
+    "he sang better and better",
+    "he sang more and more",
+    "he sang more and more loudly"
+   ],
+   "ok": 0,
+   "why": "他越唱越好。"
+  },
+  {
+   "type": "detail",
+   "q": "What did the neighbours do one evening?",
+   "a": [
+    "Sat outside her door to listen",
+    "Complained about the noise",
+    "Called the police"
+   ],
+   "ok": 0,
+   "why": "很多邻居都坐在周阿姨家门口听。"
+  },
+  {
+   "type": "inference",
+   "q": "What does Auntie Zhou's story have in common with Gao Shan's?",
+   "a": [
+    "A neighbour heard them sing and taught them",
+    "They both work in restaurants",
+    "They both come from the north"
+   ],
+   "ok": 0,
+   "why": "跟您和我一样！"
+  },
+  {
+   "type": "order",
+   "q": "Which happened last?",
+   "a": [
+    "Gao Shan came with red eyes",
+    "The neighbours sat and listened",
+    "Auntie Zhou called him"
+   ],
+   "ok": 0,
+   "why": "十点半，高山来了。"
+  },
+  {
+   "type": "detail",
+   "q": "Why does Gao Shan want to go home?",
+   "a": [
+    "His mother has taken a turn for the worse",
+    "He lost his job",
+    "He doesn't like singing"
+   ],
+   "ok": 0,
+   "why": "我妈妈的病不好了。"
+  },
+  {
+   "type": "vocab",
+   "q": "然后 means…",
+   "a": [
+    "then, after that",
+    "before",
+    "because"
+   ],
+   "ok": 0,
+   "why": "然后，她说……"
+  }
+ ],
+ "series": {
+  "id": "song",
+  "zh": "楼上的歌",
+  "en": "The Song Upstairs",
+  "ch": 3
+ },
+ "qn": 10
+}

@@ -238,3 +238,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Dec 31: HSK 3 opens with The Song Upstairs (楼上的歌), an HSK 3 serial. Chapter 1, 十一点的歌 (about 555 characters, every word on the HSK 1–3 lists).
 
 - Dec 31: The Song Upstairs chapter 2, 八点的课, HSK 3.
+
+- Dec 31: The Song Upstairs chapter 3, 四十年前, HSK 3. storygen composes a gloss for a word made of known parts.
