@@ -267,6 +267,8 @@ nav .menu:last-child .panel{left:auto;right:-14px}
 nav .panel.grp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4px;width:min(500px,calc(100vw - 32px));max-width:none;padding:4px 0 8px}
 nav .panel .plab{display:block;padding:12px 16px 2px;font-family:var(--disp);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 nav .panel.grp a{min-height:38px;padding:7px 16px}
+/* the menu sits at the right of the header, so every panel opens leftward from its item and stays on screen */
+nav .menu .panel{left:auto;right:-14px}
 /* Native Voices header: two covers, with the circle sized to sit behind them */
 #v-mohican-history .chead .fan,#v-markets-money .chead .fan{padding:48px 0}
 #v-mohican-history .chead .fan img,#v-markets-money .chead .fan img{width:clamp(128px,16vw,200px)}

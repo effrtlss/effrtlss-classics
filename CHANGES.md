@@ -265,4 +265,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 
 - Joel chose five menu items, in order: Learn, Read, Listen, Goods, About, on all 739 pages with the site menu.
 - Learn groups Mandarin readers, Korean readers, Explore Chengyu and Explore Mohican; Read groups the three Classics Collections with Reading room and Webtoons; Listen is new, with the two Spotify podcasts (effrtlss thoughts; The Uncarved Block: effrtlss thoughts with Winston), opening in a new tab. Every earlier menu link is still in one dropdown.
-- `site.css`: styles for grouped panels (small labels, two columns on wide screens, a stacked list in the phone menu).
+- `site.css`: styles for grouped panels (small labels, two columns on wide screens, a stacked list in the phone menu); every dropdown now opens leftward from its item so it stays on screen.
