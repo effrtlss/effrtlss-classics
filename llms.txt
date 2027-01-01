@@ -22,6 +22,7 @@ The Chinese editions are vibe translated by Joel DesArmo with Claude AI, credite
 - [effrtlss / mandarin](https://effrtlss.one/mandarin/): free Chinese graded stories (Starter and HSK 1) checked word by word against the HSK 3.0 lists, a dictionary of every HSK 3.0 word, and the 1,200 characters the HSK asks you to write by hand, to practise from memory
 - [effrtlss / korean](https://effrtlss.one/korean/): free Korean from the first letter: a ten-lesson Hangul course with stroke order, Starter and TOPIK 1 graded stories checked word by word and read aloud, a grammar guide with Hanja roots, and the whole Basic Korean Dictionary
 - [How we work](https://effrtlss.one/how-we-work/): how effrtlss global runs as a single-person organization fully staffed by AIs, with a downloadable portfolio
+- [The Alloys](https://effrtlss.one/alloys/): monthly awards from effrtlss for the best openly AI-made creative work, with rules, judging, and January 2027 nominees pending final verification
 - [Goods](https://effrtlss.one/goods/): merch from effrtlss goods, sold on Amazon: the Koonamanthe Mohican greeting on a tee, hoodie, phone case and PopGrip, and The ICONIC Run Crypto Tee, Milwaukee edition
 - [Listen](https://effrtlss.one/listen/): the two effrtlss podcasts with Spotify players, effrtlss thoughts and The Uncarved Block: effrtlss thoughts with Winston
 - [Every title on Amazon](https://www.amazon.com/author/effrtlss)

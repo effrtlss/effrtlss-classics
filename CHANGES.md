@@ -305,3 +305,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 
 - `how-we-work/index.html`: Marvin (Content Engineer · Grok, scout and maker) added to the org chart with his lanes; Alfonzo, Winston and Marvin now carry the Content Engineer title (approved by Joel Dec 24), with a line on the content engineering team and the shared Slack. Lede, the "Memory and handoffs" rule and the PDF date updated. Header and menu untouched.
 - `how-we-work/effrtlss-global-ai-team-portfolio.pdf`: web copy of the Dec 24, 2026 portfolio master, signature image taken out as before.
+
+## 2027-01-01: The Alloys
+
+- New page `alloys/index.html` (https://effrtlss.one/alloys/): The Alloys, monthly awards for the best openly AI-made creative work. Gold for the human, platinum for the machine. Five categories, eligibility, judging (AI panel 70%, Joel DesArmo 30%), how to enter with #AlloyAwards, and January 2027 nominees pending final verification. Unconfirmed scout items are left off. No winners yet. The nominee window is December 1, 2026 through January 1, 2027, matching the scout notes.
+- About menu: The Alloys added after How we work, on every page that already has the site menu. The five top-level items stay Learn, Read, Listen, Goods, About.
+- Home About section links to `/alloys/`. `sitemap.xml` and `llms.txt` list the page.
+- Judging and eligibility copy rewritten as page prose. The no-winner line stays “Nothing clears the bar.”
