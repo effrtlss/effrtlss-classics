@@ -286,6 +286,6 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 ## 2027-01-01: Liezi on Webtoons
 
 - Riding on Clouds: The Wisdom of Liezi, Volume I, Chapter 1 (four episodes) is live at `webtoons/liezi/ch01/ep01/` to `ep04/`, from Joel's Drive files named "fixed 2026-12-31" (the trimmed, split-speech versions, with the redrawn Rong Qiqi panels P3_02 and P3_03).
-- Built like the Zhuangzi episodes: pictures moved out of the HTML into each episode's `panels/` folder, the shared `../../../ewu.css?v=4` in place of the embedded copy, previous/next links between episodes and to the Webtoons page. The "Ch. 2 Coming Soon" pill on Episode 4 is dropped.
+- Built like the Zhuangzi episodes (same reading column, `main.book`): pictures moved out of the HTML into each episode's `panels/` folder, the shared `../../../ewu.css?v=4` in place of the embedded copy, previous/next links between episodes and to the Webtoons page. The "Ch. 2 Coming Soon" pill on Episode 4 is dropped.
 - The Webtoons page has a Series 02 card for Liezi under Zhuangzi, with its own "Continue reading" button (kept in the browser as `ewu-last-liezi`, so it doesn't replace Zhuangzi's).
 - `sitemap.xml` lists the four episodes.
