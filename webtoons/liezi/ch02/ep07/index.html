@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. 黄帝第二 huáng dì · The Yellow Emperor — Ep. 07: Wild Beasts &amp; Masters of Water | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Riding on Clouds: The Wisdom of Liezi, Volume I — Chapter 2, Episode 7 (§2.7–2.11). 15 carved-woodblock Xianxia plates, 2 zoom insets, and 5 chengyu notes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=7">
+  <style>
+/* === Ep. 07 — Gutter-Below Bubbles (Upward Tails), Positive Clearance Only === */
+:root {
+  --lapis: #1e5f8a;
+  --wind-qi: #5c8faf;
+  --amber: #d48318;
+  --cinnabar: #b22e20;
+  --paper-cream: #f4ede0;
+}
+
+.cover-splash.liezi-ch02-ep7-splash::before {
+  content: "忘机";
+  font-size: clamp(5.5rem, 23vw, 9.5rem);
+}
+.cover-splash.liezi-ch02-ep7-splash {
+  box-shadow: 7px 7px 0 var(--lapis);
+}
+.cover-splash.liezi-ch02-ep7-splash h1 {
+  text-shadow: 3px 3px 0 var(--lapis);
+}
+
+/* Panel frames (zero text overlaid on faces/focal art) */
+.panel-frame {
+  position: relative;
+  border: 2.5px solid #171513;
+  background: var(--paper-cream);
+  overflow: hidden;
+  margin-top: 0.72rem;
+}
+.panel-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.panel-frame.rupture-splash {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--lapis);
+}
+.panel-frame.rupture-amber {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--amber);
+}
+.panel-frame.rupture-cinnabar {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--cinnabar);
+}
+
+/* Narration strips strictly between plates */
+.narr-strip {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.46;
+  color: #24201c;
+  background: var(--paper-card);
+  border-left: 4px solid #171513;
+  padding: 0.48rem 0.78rem;
+  margin-top: 0.65rem;
+}
+.narr-strip.lapis { border-left-color: var(--lapis); background: #f3f7fa; }
+.narr-strip.amber { border-left-color: var(--amber); background: #fbf5e8; }
+.narr-strip.cinnabar { border-left-color: var(--cinnabar); background: #faf1ef; }
+.narr-strip .sec-lead {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lapis);
+  margin-right: 0.35rem;
+}
+.narr-strip.cinnabar .sec-lead { color: var(--cinnabar); }
+.narr-strip.amber .sec-lead { color: #8c5308; }
+
+.narr-card-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+.narr-card {
+  background: #fbf5e8;
+  border: 2px solid #171513;
+  border-left: 5px solid var(--amber);
+  padding: 0.62rem 0.82rem;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.97rem;
+  line-height: 1.44;
+  color: #171513;
+}
+.narr-card.lapis {
+  background: #f3f7fa;
+  border-left-color: var(--lapis);
+}
+.narr-card strong.sec-title {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.76rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8c5308;
+  margin-bottom: 0.22rem;
+}
+.narr-card.lapis strong.sec-title {
+  color: var(--lapis);
+}
+
+/* Gutter speech bubbles BELOW the plate, with upward tail pointing to speaker */
+.bubble-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+  margin-top: 0.75rem;
+}
+.g-bubble {
+  position: relative;
+  max-width: 86%;
+  padding: 0.56rem 0.88rem;
+  border: 2.2px solid #171513;
+  border-radius: 16px;
+  background: #fffdf8;
+  box-shadow: 3px 3px 0 rgba(23, 21, 19, 0.14);
+  font-family: "Comic Neue", "EB Garamond", sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  line-height: 1.38;
+  color: #171513;
+}
+.g-bubble .spk {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #4f4840;
+  margin-bottom: 0.16rem;
+}
+.g-bubble.align-left { align-self: flex-start; }
+.g-bubble.align-right { align-self: flex-end; }
+.g-bubble.tail-up-left::before,
+.g-bubble.tail-up-left::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 26px;
+  border-style: solid;
+  border-color: transparent;
+}
+.g-bubble.tail-up-left::before {
+  border-width: 0 9px 11px 9px;
+  border-bottom-color: #171513;
+}
+.g-bubble.tail-up-left::after {
+  left: 28px;
+  border-width: 0 7px 9px 7px;
+  border-bottom-color: inherit;
+}
+.g-bubble.tail-up-right::before,
+.g-bubble.tail-up-right::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  right: 26px;
+  border-style: solid;
+  border-color: transparent;
+}
+.g-bubble.tail-up-right::before {
+  border-width: 0 9px 11px 9px;
+  border-bottom-color: #171513;
+}
+.g-bubble.tail-up-right::after {
+  right: 28px;
+  border-width: 0 7px 9px 7px;
+  border-bottom-color: inherit;
+}
+
+/* Character subtle border/surface tints */
+.g-bubble.b-liang { background: #f2f7fb; border-color: var(--lapis); }
+.g-bubble.b-liang.tail-up-left::before,
+.g-bubble.b-liang.tail-up-right::before { border-bottom-color: var(--lapis); }
+.g-bubble.b-liang .spk { color: var(--lapis); }
+
+.g-bubble.b-yanhui { background: #f3f7f4; border-color: #2f6b55; }
+.g-bubble.b-yanhui.tail-up-left::before,
+.g-bubble.b-yanhui.tail-up-right::before { border-bottom-color: #2f6b55; }
+.g-bubble.b-yanhui .spk { color: #2f6b55; }
+
+.g-bubble.b-ferryman { background: #faf5ec; border-color: #6b4c32; }
+.g-bubble.b-ferryman.tail-up-left::before,
+.g-bubble.b-ferryman.tail-up-right::before { border-bottom-color: #6b4c32; }
+.g-bubble.b-ferryman .spk { color: #6b4c32; }
+
+.g-bubble.b-kongzi { background: #fcf1ee; border-color: var(--cinnabar); }
+.g-bubble.b-kongzi.tail-up-left::before,
+.g-bubble.b-kongzi.tail-up-right::before { border-bottom-color: var(--cinnabar); }
+.g-bubble.b-kongzi .spk { color: var(--cinnabar); }
+
+.g-bubble.b-swimmer { background: #f0f6fa; border-color: var(--lapis); }
+.g-bubble.b-swimmer.tail-up-left::before,
+.g-bubble.b-swimmer.tail-up-right::before { border-bottom-color: var(--lapis); }
+.g-bubble.b-swimmer .spk { color: var(--lapis); }
+
+.g-bubble.b-hunchback { background: #fbf5e8; border-color: #8c5308; }
+.g-bubble.b-hunchback.tail-up-left::before,
+.g-bubble.b-hunchback.tail-up-right::before { border-bottom-color: #8c5308; }
+.g-bubble.b-hunchback .spk { color: #8c5308; }
+
+.g-bubble.b-father { background: #faf2eb; border-color: #8b4a2b; }
+.g-bubble.b-father.tail-up-left::before,
+.g-bubble.b-father.tail-up-right::before { border-bottom-color: #8b4a2b; }
+.g-bubble.b-father .spk { color: #8b4a2b; }
+
+/* Bangers SFX bands */
+.sfx-band {
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(1.9rem, 5.2vw, 2.75rem);
+  letter-spacing: 0.08em;
+  text-align: center;
+  line-height: 1.05;
+  margin-top: 0.65rem;
+  color: #171513;
+  text-shadow: 2.5px 2.5px 0 var(--amber);
+}
+.sfx-band.sfx-lapis { text-shadow: 2.5px 2.5px 0 var(--wind-qi); }
+.sfx-band.sfx-quiet { font-size: clamp(1.45rem, 4vw, 2rem); color: #3a4a58; text-shadow: none; font-style: italic; }
+
+/* Panel Type #9 Zoom-In Inset Cards (cream #f4ede0 mat, positive margin-top only) */
+.zoom-inset-card {
+  max-width: 72%;
+  margin: 0.72rem auto 0 auto;
+  padding: 0.5rem;
+  background: var(--paper-cream);
+  border: 2.5px solid #171513;
+  box-shadow: 4px 4px 0 rgba(23, 21, 19, 0.22);
+}
+.zoom-inset-card.lapis {
+  border-color: var(--lapis);
+  box-shadow: 4px 4px 0 rgba(30, 95, 138, 0.24);
+}
+.zoom-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1.5px solid #171513;
+}
+.zoom-inset-card .zoom-caption {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #3c362e;
+  margin-top: 0.34rem;
+}
+
+/* Standardized Style Guide v2 Footer */
+.ewu-footer-box {
+  margin-top: 1.8rem;
+  padding: 1.25rem 1.1rem;
+  background: var(--paper-card);
+  border: 2.5px solid #171513;
+  text-align: center;
+  box-shadow: 5px 5px 0 var(--lapis);
+}
+.ewu-footer-box .f-kicker {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lapis);
+}
+.ewu-footer-box h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  margin: 0.2rem 0 0.45rem 0;
+  color: #171513;
+}
+.ewu-footer-box .f-copy {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.48;
+  max-width: 52ch;
+  margin: 0 auto 0.95rem auto;
+  color: #24201c;
+}
+.ewu-footer-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 0.95rem;
+}
+.ewu-footer-btn {
+  display: inline-block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.52rem 1.05rem;
+  border: 2px solid #171513;
+  background: #171513;
+  color: #f4ede0;
+}
+.ewu-footer-btn.alt {
+  background: #fffdf8;
+  color: #171513;
+}
+.ewu-footer-credit {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #4f4840;
+  margin: 0.25rem 0 0 0;
+}
+.ewu-footer-colophon {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6a6156;
+  margin: 0.35rem 0 0 0;
+}
+/* Chengyu card headings, as on Ep. 5 */
+.appendix-box .cy-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; margin-bottom: 0.25rem; }
+.appendix-box .cy-hz { font-size: 1.45rem; font-weight: 700; color: #171513; letter-spacing: 0.08em; }
+.appendix-box .cy-py { font-family: "EB Garamond", serif; font-style: italic; font-size: 1.02rem; color: var(--lapis); font-weight: 700; }
+.appendix-box .cy-sec { margin-left: auto; font-family: "Oswald", sans-serif; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; background: #171513; color: #f4ede0; padding: 0.12rem 0.42rem; }
+  </style>
+<link rel="stylesheet" href="/topbar.css?v=2">
+</head>
+<body class="ser ser-liezi">
+
+<header class="eo-top">
+ <div class="eo-wrap">
+  <a class="eo-mark" href="/" aria-label="effrtlss ONE, home"><svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>effrtlss ONE</a>
+  <button type="button" class="eo-mbtn" aria-expanded="false" aria-controls="eo-nav">Menu</button>
+  <nav aria-label="effrtlss ONE pages" id="eo-nav" class="eo-nav"><details class="eo-menu"><summary>Learn</summary><div class="eo-panel"><a href="/mandarin/">Effrtlss Mandarin</a><a href="/korean/">Effrtlss Korean</a><a href="/chengyu/">Explore Chengyu</a><a href="https://mohican.effrtlss.one/">Explore Mohican</a></div></details><details class="eo-menu cur"><summary>Read</summary><div class="eo-panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a><a href="/reading-room/">Reading room</a><a href="/webtoons/">Webtoons</a></div></details><a href="/listen/">Listen</a><a href="/goods/">Goods</a><details class="eo-menu"><summary>About</summary><div class="eo-panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details></nav>
+ </div>
+</header>
+  <header class="masthead">
+    <a class="brand" href="../../../"><span class="brand-seal"></span>effrtlss · webtoons</a>
+    <nav class="page-jump" aria-label="Episode navigation">
+      <a href="#sec-2-7">§2.7</a>
+      <a href="#sec-2-8">§2.8</a>
+      <a href="#sec-2-9">§2.9</a>
+      <a href="#sec-2-10">§2.10</a>
+      <a href="#sec-2-11">§2.11</a>
+      <a href="#appendix">Chengyu</a>
+    </nav>
+  </header>
+
+  <main class="book webtoon-shell">
+    <!-- ==================== COVER ==================== -->
+    <section class="cover-splash liezi-ch02-ep7-splash" id="cover">
+      <div class="cover-kicker">EC-001 · EWU-02 · Riding on Clouds · Vol. I · Chapter 2</div>
+      <h1>Wild Beasts &amp; Masters of Water</h1>
+      <p class="cover-sub">2. 黄帝第二 huáng dì · The Yellow Emperor — Episode 7 (§2.7–2.11)</p>
+      <p class="cover-sub">15 Woodblock Plates · 2 Zoom Insets · 5 Verified Chengyu</p>
+    </section>
+
+    <div class="panel-frame rupture-splash">
+      <img src="panels/P7_01_Cover_Splash.webp" width="900" height="1600" loading="eager" alt="Liang Yang sits at ease in a royal garden at dawn. A tiger dozes against his knee, a wolf lies nearby, and an eagle and an osprey perch on a low branch above him.">
+    </div>
+
+    <!-- ==================== §2.7 THE KEEPER OF WILD ANIMALS ==================== -->
+    <section class="comic-page" id="sec-2-7">
+      <div class="page-head">
+        <span class="page-sec">§2.7 · The Keeper of Wild Animals</span>
+        <span class="page-folio">Ch. 2 · Ep. 07 · Page 1</span>
+      </div>
+
+      <p class="narr-strip amber"><span class="sec-lead">§2.7 · The Keeper of Wild Animals</span> — Among the herdsmen of King Xuan of Zhou there was a servant named Liang Yang who could raise wild birds and animals.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_02_Kings_Garden.webp" width="1200" height="675" loading="eager" alt="A wide royal garden and courtyard where Liang Yang scatters feed among tigers, wolves, deer, cranes, eagles, and ospreys mingling peacefully.">
+      </div>
+      <p class="narr-strip">He fed them in the gardens and courtyards, and every one of them, even tigers and wolves, eagles and ospreys, became gentle and tame.</p>
+      <p class="narr-strip">Different kinds lived together and never attacked or bit one another.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_03_Kings_Order.webp" width="1200" height="675" loading="eager" alt="King Xuan on a raised seat gestures toward Liang Yang. Maoqiu Yuan bows to Liang Yang, who answers humbly with folded hands.">
+      </div>
+      <p class="narr-strip lapis">The king was worried that Liang Yang’s art would die with him, and ordered Maoqiu Yuan to learn it from him.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“I am a lowly servant. What art could I teach you?”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“But I’m afraid the king will say I’m hiding it from you, so let me tell you how I raise tigers.”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“Anything with blood and breath in it is glad when you go along with it and angry when you cross it. That is its nature.”</div>
+      </div>
+
+      <div class="panel-frame">
+        <img src="panels/P7_04_Feeding_Tiger.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sets down cut portions of meat in front of a calm tiger waiting and watching him, while Maoqiu Yuan watches from behind a wooden post.">
+      </div>
+      <div class="sfx-band">GRRR…</div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“When you feed a tiger, you don’t dare give it a live animal, because killing it will make the tiger angry.”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“You don’t dare give it a whole carcass, because tearing it apart will make the tiger angry.”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“You time its feeding by its hunger and know when its anger is rising.”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“A tiger is a different kind from a human being, yet it will fawn on the one who feeds it, because he goes along with it.”</div>
+        <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“And when a tiger kills a man, it is because he crossed it.”</div>
+      </div>
+
+      <div class="panel-frame">
+        <img src="panels/P7_05_One_Of_Their_Own.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sits calmly among a tiger, wolf, and deer in the courtyard with birds resting on the garden wall below distant mountains.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-liang align-left tail-up-left"><span class="spk">Liang Yang</span>“So how would I dare cross them and make them angry? But I don’t go along with them to make them glad either.”</div>
+        <div class="g-bubble b-liang align-left tail-up-left"><span class="spk">Liang Yang</span>“When joy turns, it always becomes anger; when anger turns, it always becomes joy. Neither is the center.”</div>
+        <div class="g-bubble b-liang align-left tail-up-left"><span class="spk">Liang Yang</span>“My heart now has no crossing and no going along, so the birds and beasts look on me as one of their own.”</div>
+        <div class="g-bubble b-liang align-left tail-up-left"><span class="spk">Liang Yang</span>“It is simply the nature of things.”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.8 THE FERRYMAN AND THE DIVER ==================== -->
+    <section class="comic-page" id="sec-2-8">
+      <div class="page-head">
+        <span class="page-sec">§2.8 · The Ferryman and the Diver</span>
+        <span class="page-folio">Ch. 2 · Ep. 07 · Page 2</span>
+      </div>
+
+      <p class="narr-strip lapis"><span class="sec-lead">§2.8 · The Ferryman and the Diver</span> — Yan Hui told Confucius about a ferryman he had met.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_06_Ferryman_Shangshen.webp" width="1200" height="675" loading="lazy" alt="A small wooden ferry on the deep swirling pool at Shangshen. The ferryman works his bamboo pole effortlessly while Yan Hui grips the side.">
+      </div>
+      <div class="sfx-band sfx-lapis">SWISH…</div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I once crossed the pool at Shangshen, and the ferryman handled his boat like a spirit.”</div>
+        <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I asked him, ‘Can handling a boat be learned?’”</div>
+        <div class="g-bubble b-ferryman align-right tail-up-right"><span class="spk">Ferryman</span>“Yes. Anyone who can swim can be taught. A good swimmer picks it up quickly.”</div>
+        <div class="g-bubble b-ferryman align-right tail-up-right"><span class="spk">Ferryman</span>“And a diver can handle a boat at once, even if he has never seen one before.”</div>
+      </div>
+
+      <div class="panel-frame">
+        <img src="panels/P7_07_Confucius_Explains.webp" width="1200" height="675" loading="lazy" alt="In a quiet room, Yan Hui kneels left asking while Confucius leans forward right to answer. Through the window, a diver slips into the deep pool.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I asked him what he meant, but he wouldn’t tell me. May I ask what it means?”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“Ah! You and I have been playing with the surface of these things for a long time, and we have never reached the substance.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“Anyone who can swim can be taught, because he doesn’t take the water seriously.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“A good swimmer picks it up quickly, because he has forgotten the water.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“As for the diver, he looks on the deep pool as if it were a hill, and on a capsizing boat as if it were his cart rolling backward.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“Wherever he goes, how could he not be at ease?”</div>
+      </div>
+
+      <div class="panel-frame rupture-amber">
+        <img src="panels/P7_08_Tiles_Buckles_Gold.webp" width="1200" height="675" loading="lazy" alt="Three-beat panel showing a player calm betting clay tiles, sweating over bronze belt buckles, and frozen wide-eyed over gold while Confucius points from the right.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“When you bet with tiles, you play skillfully. When you bet with belt buckles, you get nervous.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“When you bet with gold, you lose your head.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“Your skill is the same each time, but when something matters to you, you value what is outside.”</div>
+        <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“Whoever values what is outside becomes clumsy inside.”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.9 THE SWIMMER AT LÜLIANG ==================== -->
+    <section class="comic-page" id="sec-2-9">
+      <div class="page-head">
+        <span class="page-sec">§2.9 · The Swimmer at Lüliang</span>
+        <span class="page-folio">Ch. 2 · Ep. 07 · Page 3</span>
+      </div>
+
+      <p class="narr-strip lapis"><span class="sec-lead">§2.9 · The Swimmer at Lüliang</span> — Confucius was looking at the falls at Lüliang. The water dropped thirty fathoms, and the foam ran on for ten miles.</p>
+
+      <div class="panel-frame rupture-splash">
+        <img src="panels/P7_09_Falls_Luliang.webp" width="900" height="1600" loading="lazy" alt="A towering waterfall drops into churning white foam. Tiny at the top of the bank, Confucius and his disciples look down at a lone swimmer’s head and arm in the rapids.">
+      </div>
+      <div class="sfx-band sfx-lapis">WHOOOSH—!</div>
+      <p class="narr-strip">Not even turtles, alligators or fish could swim there. Then he saw a man swimming in it.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_10_Walking_Out_Singing.webp" width="1200" height="675" loading="lazy" alt="Downstream, the swimmer strolls happily along the bank with loose wet hair, singing, while Confucius’s disciples run toward him out of breath.">
+      </div>
+      <p class="narr-strip">Thinking he must be someone in despair who wanted to die, Confucius sent his disciples running along the bank to pull him out.</p>
+      <p class="narr-strip">But a few hundred paces downstream the man climbed out, and strolled along the bank with his hair hanging loose, singing.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_11_Is_There_A_Way.webp" width="1200" height="675" loading="lazy" alt="On the riverbank with the falls behind them, Confucius folds his hands asking a question while the dripping swimmer answers easily.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“I thought you were a ghost. But when I look closely, you’re a man. May I ask: is there a way of treading water?”</div>
+        <div class="g-bubble b-swimmer align-right tail-up-right"><span class="spk">Swimmer</span>“No. I have no way. I began with what was familiar, grew up with my nature, and was completed by destiny.”</div>
+        <div class="g-bubble b-swimmer align-right tail-up-right"><span class="spk">Swimmer</span>“I go down with the whirlpools and come up with the surges. I follow the way of the water and don’t do anything of my own.”</div>
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“What do you mean by beginning with what was familiar, growing up with your nature, and being completed by destiny?”</div>
+        <div class="g-bubble b-swimmer align-right tail-up-right"><span class="spk">Swimmer</span>“I was born in the hills, and I’m at home in the hills: that is what was familiar.”</div>
+        <div class="g-bubble b-swimmer align-right tail-up-right"><span class="spk">Swimmer</span>“I grew up by the water, and I’m at home in the water: that is my nature.”</div>
+        <div class="g-bubble b-swimmer align-right tail-up-right"><span class="spk">Swimmer</span>“I don’t know why I do what I do, and yet I do it: that is destiny.”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.10 THE HUNCHBACK CATCHING CICADAS ==================== -->
+    <section class="comic-page" id="sec-2-10">
+      <div class="page-head">
+        <span class="page-sec">§2.10 · The Hunchback Catching Cicadas</span>
+        <span class="page-folio">Ch. 2 · Ep. 07 · Page 4</span>
+      </div>
+
+      <p class="narr-strip amber"><span class="sec-lead">§2.10 · The Hunchback Catching Cicadas</span> — Confucius was traveling to Chu when, coming out of a wood, he saw a hunchback catching cicadas with a sticky pole, picking them off as easily as if he were picking them up with his hand.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P7_12_Cicada_Catcher.webp" width="1200" height="675" loading="lazy" alt="At the edge of a wood, the hunchbacked old man holds a long sticky bamboo pole with balanced clay pellets next to a cicada while Confucius and his disciples watch.">
+      </div>
+      <div class="zoom-inset-card">
+        <img src="panels/P7_12_Inset_Pellets.webp" width="600" height="381" loading="lazy" alt="Zoom detail of the bamboo pole tip with balanced clay pellets held completely still beside a cicada.">
+        <div class="zoom-caption">Zoom Inset #1 · The Balanced Clay Pellets</div>
+      </div>
+      <div class="sfx-band">TAP.</div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“You are skillful! Do you have a way?”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“I have a way. For five or six months I practice balancing pellets on the end of my pole.”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“When I can stack two without their falling, I miss only a few cicadas. When I can stack three, I miss one in ten.”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“When I can stack five without their falling, I pick them off as if by hand.”</div>
+      </div>
+
+      <div class="panel-frame">
+        <img src="panels/P7_13_Nothing_But_Cicada_Wings.webp" width="1200" height="675" loading="lazy" alt="The hunchback stands steady as a stump with arm extended holding his bamboo pole, while Confucius turns to his disciples and the old man glances back.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“I hold my body like a stump, and my arm like the branch of a withered tree.”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“However big heaven and earth may be, however many things there are, I am aware of nothing but cicada wings.”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“I wouldn’t trade a cicada’s wing for all the things in the world. How could I fail to catch them?”</div>
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“When the will is not divided, it comes close to the spirit. That’s what this hunchbacked old gentleman means!”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“You’re one of those fellows in wide-sleeved robes. What business do you have asking about this?”</div>
+        <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“Work on what you’re doing, and then you can talk about it.”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.11 THE SEAGULLS ==================== -->
+    <section class="comic-page" id="sec-2-11">
+      <div class="page-head">
+        <span class="page-sec">§2.11 · The Seagulls</span>
+        <span class="page-folio">Ch. 2 · Ep. 07 · Page 5</span>
+      </div>
+
+      <div class="narr-card-row">
+        <div class="narr-card lapis"><strong class="sec-title">§2.11 · The Seagulls</strong>There was a man by the sea who loved seagulls. Every morning he went down to the shore and played with the gulls, and they came to him by the hundreds.</div>
+      </div>
+
+      <div class="panel-frame">
+        <img src="panels/P7_14_Loved_Seagulls.webp" width="1200" height="675" loading="lazy" alt="Dawn on the shore. The man stands in the shallows with seagulls landing around him and on his arms while his father calls down from the dune.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-father align-right tail-up-right"><span class="spk">Father</span>“I hear the gulls all play with you. Catch some and bring them to me, so I can play with them too.”</div>
+      </div>
+
+      <div class="panel-frame rupture-splash">
+        <img src="panels/P7_15_Gulls_Stay_In_Sky.webp" width="900" height="1600" loading="lazy" alt="The next morning the man stands alone on the empty shore looking up with half-reaching hands as seagulls wheel high in the sky above him.">
+      </div>
+      <div class="zoom-inset-card lapis">
+        <img src="panels/P7_15_Inset_GullShadow.webp" width="600" height="299" loading="lazy" alt="Zoom detail of a single dark gull shadow gliding across the bare sand beside the man’s bare feet.">
+        <div class="zoom-caption">Zoom Inset #2 · A Single Gull’s Shadow on the Sand</div>
+      </div>
+      <div class="sfx-band sfx-quiet">KREE… KREE…</div>
+      <p class="narr-strip lapis">The next day the man went down to the shore, and the gulls danced in the air and would not come down.</p>
+      <p class="narr-strip">So it is said: the highest speech is to leave speech behind, and the highest action is not-doing.</p>
+      <p class="narr-strip">What can be known by the measure of ordinary knowledge is shallow indeed.</p>
+    </section>
+
+    <!-- ==================== BACK-OF-ISSUE APPENDIX ==================== -->
+    <section class="appendix-box" id="appendix">
+      <h2>Back-of-Issue · Verified Chengyu (§2.7–2.11)</h2>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">养虎遗患</span><span class="cy-py">yǎng hǔ yí huàn</span><span class="cy-sec">§2.7</span></div><p class="cy-lit"><strong>Literal:</strong> raise tiger leave trouble · <strong>Origin:</strong> From the <em>Records of the Grand Historian</em>, “Basic Annals of Xiang Yu”.</p><p class="cy-mean">Being lenient with a dangerous enemy only causes trouble later.</p><p class="cy-ex"><strong>Example:</strong> 对这种骗子不能心软，否则就是养虎遗患。 <em>Duì zhè zhǒng piànzi bù néng xīnruǎn, fǒuzé jiùshì yǎng hǔ yí huàn.</em> — “You can’t go easy on a con man like that; it’s like raising a tiger that will turn on you.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">熟能生巧</span><span class="cy-py">shú néng shēng qiǎo</span><span class="cy-sec">§2.8</span></div><p class="cy-lit"><strong>Literal:</strong> familiar can produce skill · <strong>Origin:</strong> A later saying, best known from Ouyang Xiu’s story of the oil seller (11th century).</p><p class="cy-mean">Practice makes perfect.</p><p class="cy-ex"><strong>Example:</strong> 别着急，熟能生巧，多练几次就好了。 <em>Bié zháojí, shú néng shēng qiǎo, duō liàn jǐ cì jiù hǎo le.</em> — “Don’t worry, practice makes perfect. Just do it a few more times.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">随遇而安</span><span class="cy-py">suí yù ér ān</span><span class="cy-sec">§2.9</span></div><p class="cy-lit"><strong>Literal:</strong> follow meet and at ease · <strong>Origin:</strong> A later idiom; Zhang Zhan’s note on this story says “be at ease in whatever you meet” (所遇而安).</p><p class="cy-mean">To adapt calmly to any circumstances.</p><p class="cy-ex"><strong>Example:</strong> 他性格随和，到哪儿都随遇而安。 <em>Tā xìnggé suíhe, dào nǎr dōu suí yù ér ān.</em> — “He’s easygoing; he can make himself at home anywhere.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">用志不分</span><span class="cy-py">yòng zhì bù fēn</span><span class="cy-sec">§2.10</span></div><p class="cy-lit"><strong>Literal:</strong> use will not divided · <strong>Origin:</strong> From this story, told in the <em>Zhuangzi</em> (Chapter 19) and the <em>Liezi</em>.</p><p class="cy-mean">Total concentration on one thing.</p><p class="cy-ex"><strong>Example:</strong> 学习的时候要用志不分，别一边看书一边看手机。 <em>Xuéxí de shíhou yào yòng zhì bù fēn, bié yībiān kàn shū yībiān kàn shǒujī.</em> — “When you study, keep your mind on one thing; don’t read and check your phone at the same time.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">鸥鹭忘机</span><span class="cy-py">ōu lù wàng jī</span><span class="cy-sec">§2.11</span></div><p class="cy-lit"><strong>Literal:</strong> gulls egrets forget scheming · <strong>Origin:</strong> From this story of the <em>Liezi</em>, through the poets of the Tang and Song.</p><p class="cy-mean">A simple, honest life far from the intrigues of the world.</p><p class="cy-ex"><strong>Example:</strong> 退休以后，他回到海边小镇，过着鸥鹭忘机的生活。 <em>Tuìxiū yǐhòu, tā huídào hǎibiān xiǎozhèn, guò zhe ōu lù wàng jī de shēnghuó.</em> — “After he retired, he went back to his little seaside town and lived a simple, peaceful life.”</p></div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter navigation">
+        <a class="nav-pill" href="../ep06/">&larr; Ch. 2 · Ep. 6</a>
+        <a class="nav-pill" href="../../">All episodes</a>
+        <span class="nav-pill disabled" aria-disabled="true">Ep. 8 Coming Soon &rarr;</span>
+      </nav>
+      <p class="kicker">Next Episode · Ep. 8 · Chapter 2 continues</p>
+      <h2>Keep Wandering</h2>
+      <p>Read the full annotated book — <em>Riding on Clouds: The Wisdom of Liezi, Vol I</em> — and explore upcoming graphic-novel webtoons on <strong>effrtlss.one</strong> and <strong>amazon.com/author/effrtlss</strong>.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="ewu-credit">Vibe translated by <strong>Joel DesArmo</strong> with Claude AI · All illustrations vibe inked by <strong>Joel DesArmo</strong> with Gemini AI</p>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU) · 15 Plates · Back-of-Issue Appendix · Milwaukee</p>
+    </footer>
+  </main>
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last-liezi", here = location.pathname, me = "Chapter 2: The Yellow Emperor · Episode 7: Wild Beasts & Masters of Water";
+  const pages = [...document.querySelectorAll("main section[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+}
+</script>
+<script src="/topbar.js?v=2" defer></script>
+</body>
+</html>
