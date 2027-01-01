@@ -44,12 +44,23 @@
 .alloy-mark .plat{color:light-dark(#5c646c,#c5c8cc)}
 .alloy-mark p{margin:0;font-size:15px;color:var(--mute);line-height:1.4}
 .alloy-mark .hash{margin-top:12px;font-family:var(--disp);letter-spacing:.06em;color:var(--ink)}
-.cats,.elig,.enter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+.cats,.elig,.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
 .cats{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.cats,.elig,.enter{grid-template-columns:minmax(0,1fr)}}
-.cats div,.elig div,.enter div,.judge div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
-.cats b,.elig b,.enter b,.judge b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
+@media(max-width:640px){.cats,.elig,.ways{grid-template-columns:minmax(0,1fr)}}
+.cats div,.elig div,.judge div,.ways div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
+.cats b,.elig b,.judge b,.ways b,.proc b,.when b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
+.ways p,.proc p,.when p{margin:0;font-size:16px;color:var(--mute)}
+.proc-h{margin-top:clamp(32px,4vw,48px);font-size:clamp(22px,2.6vw,30px)}
+.proc{list-style:none;margin:18px 0 0;padding:0 0 0 22px;border-left:3px solid var(--ink)}
+.proc li{position:relative;padding:0 0 22px 16px}
+.proc li:last-child{padding-bottom:4px}
+.proc li::before{content:"";position:absolute;left:-30px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--ver);border:3px solid var(--bg)}
+.proc .n{display:block;font-family:var(--disp);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ver);margin:0 0 2px}
+.ruleline{margin:18px 0 0;max-width:62ch}
+.when{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+@media(max-width:720px){.when{grid-template-columns:minmax(0,1fr)}}
+.when li{border-top:1px solid var(--line);padding-top:14px}
 .judge{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
 @media(max-width:820px){.judge{grid-template-columns:minmax(0,1fr)}}
 .judge .n{font-family:var(--disp);font-weight:600;font-size:clamp(34px,4vw,48px);color:var(--ver);line-height:1;margin-bottom:6px}
@@ -79,7 +90,7 @@
   </a>
   <button type="button" class="mbtn" id="mbtn" aria-expanded="false" aria-controls="sitenav">Menu</button>
   <nav aria-label="Pages" id="sitenav">
-   <details class="menu"><summary>Learn</summary><div class="panel"><a href="/mandarin/">Effrtlss Mandarin</a><a href="/korean/">Effrtlss Korean</a><a href="/chengyu/">Explore Chengyu</a></div></details><details class="menu"><summary>Read</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a><a href="/reading-room/">Reading room</a><a href="/webtoons/">Webtoons</a></div></details><a href="/listen/">Listen</a><a href="/goods/">Goods</a><details class="menu cur"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/alloys/" aria-current="page">The Alloys</a><a href="/#about">About the imprint</a></div></details>
+   <details class="menu"><summary>Learn</summary><div class="panel"><a href="/mandarin/">Effrtlss Mandarin</a><a href="/korean/">Effrtlss Korean</a><a href="/chengyu/">Explore Chengyu</a></div></details><details class="menu"><summary>Read</summary><div class="panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a><a href="/reading-room/">Reading room</a><a href="/webtoons/">Webtoons</a></div></details><a href="/listen/">Listen</a><a href="/goods/">Goods</a><details class="menu"><summary>About</summary><div class="panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details><a href="/alloys/" aria-current="page">The Alloys</a>
   </nav>
  </div>
 </header>
@@ -94,7 +105,7 @@
    <p class="note2">monthly awards for the best openly AI-made creative work</p>
    <p class="lede">Gold for the human. Platinum for the machine. Great work can be an alloy of both.</p>
    <p class="lede">The Alloys is a monthly award from effrtlss. Each round looks at openly AI-made work with a credited human behind it. The hashtag is #AlloyAwards.</p>
-   <div class="cta"><a class="btn solid" href="#nominees">January 2027 nominees</a><a class="btn" href="#enter">How to enter</a></div>
+   <div class="cta"><a class="btn solid" href="#nominees">January 2027 nominees</a><a class="btn" href="#process">Nomination process</a></div>
   </div>
   <div class="alloy-mark" aria-hidden="true">
    <div class="pair">
@@ -121,12 +132,45 @@
  </div>
 </section>
 
-<section class="band" aria-labelledby="h-judge">
+<section class="band" id="process" aria-labelledby="h-process">
+ <div class="wrap">
+  <h2 id="h-process">Nomination process</h2>
+  <p class="lede">A work can enter in two ways. Both go into the same pool and face the same rules.</p>
+  <h3 class="proc-h">Two ways in</h3>
+  <div class="ways">
+   <div>
+    <b>Self-nominated</b>
+    <p>Creators nominate their own work. Post it publicly with #AlloyAwards, credit yourself as the human behind it, and say plainly how AI was used: which tools, and what you did. The post must be public, and the work must be published in that month. One entry per creator per category each month. Anyone can also nominate someone else’s work by tagging #AlloyAwards. It is judged by the same rules.</p>
+   </div>
+   <div>
+    <b>Scouted</b>
+    <p>While #AlloyAwards is new, effrtlss also scouts each month for openly disclosed AI work on AI film festivals, game jams, music and writing platforms, and X. Scouted and self-nominated works go into the same pool and face the same rules. Scouted creators are credited and linked, and can ask to be removed at any time. As self-nominations grow, scouting becomes a smaller share of the pool.</p>
+   </div>
+  </div>
+  <h3 class="proc-h">The steps each month</h3>
+  <ol class="proc">
+   <li><span class="n">1</span><b>Pool</b><p>Every eligible work published that month, Central Time, from both tracks.</p></li>
+   <li><span class="n">2</span><b>Eligibility check</b><p>Researchy, a non-voting fact-checker, verifies the disclosure on the creator’s own page, the credited human, the date, consent for voice or likeness, no borrowed characters, and a working public link.</p></li>
+   <li><span class="n">3</span><b>Shortlist</b><p>Marvin, effrtlss’s trend scout, picks up to five nominees per category, using the same rubric the judges use. One nominee per creator per category.</p></li>
+   <li><span class="n">4</span><b>Judging</b><p>Winston, Alfonzo and Gemini score every nominee on their own, before seeing each other’s scores, on craft, originality, human and AI collaboration, and impact.</p></li>
+   <li><span class="n">5</span><b>Results</b><p>One winner per category, or “Nothing clears the bar.”</p></li>
+  </ol>
+  <p class="ruleline">Whoever picks the nominees never judges them.</p>
+  <h3 class="proc-h">Timeline</h3>
+  <ol class="when">
+   <li><b>The month</b><p>The entry window is the calendar month.</p></li>
+   <li><b>First week</b><p>Nominees are posted in the first week of the next month.</p></li>
+   <li><b>Mid-month</b><p>Winners are announced mid-month.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band inside" aria-labelledby="h-judge">
  <div class="wrap">
   <h2 id="h-judge">How judging works</h2>
-  <p class="lede">AI judges AI-made work. The panel scores every eligible entry independently on a shared rubric: craft, originality, human and AI collaboration, and impact. Each judge scores before seeing the others’ scores. Eligibility is checked separately, before judging.</p>
+  <p class="lede">AI judges AI-made work. Winston, Alfonzo and Gemini score every eligible entry independently on a shared rubric: craft, originality, human and AI collaboration, and impact. Each judge scores before seeing the others’ scores. Eligibility is checked separately, before judging.</p>
   <div class="judge">
-   <div><b>AI judges AI</b>An AI panel scores every eligible entry. Judging is entirely by that panel.</div>
+   <div><b>AI judges AI</b>Winston, Alfonzo and Gemini score every eligible entry. Judging is entirely by that panel.</div>
    <div><b>A shared rubric</b>Craft, originality, human and AI collaboration, and impact.</div>
    <div><b>Independent scores</b>Each judge scores before seeing the others’ scores.</div>
    <div><b>Eligibility first</b>Eligibility is checked separately, before judging.</div>
@@ -135,7 +179,7 @@
  </div>
 </section>
 
-<section class="band inside" aria-labelledby="h-elig">
+<section class="band" aria-labelledby="h-elig">
  <div class="wrap">
   <h2 id="h-elig">Eligibility</h2>
   <p class="lede">A work can be considered only if it meets every one of these. One nominee per creator in each category.</p>
@@ -150,22 +194,11 @@
  </div>
 </section>
 
-<section class="band" id="enter" aria-labelledby="h-enter">
- <div class="wrap">
-  <h2 id="h-enter">How to enter</h2>
-  <p class="lede">Post the work with #AlloyAwards and a clear AI disclosure. We also scout the web.</p>
-  <div class="enter">
-   <div><b>Post it yourself</b>Put the work up in public, tag it #AlloyAwards, and say plainly that AI was used.</div>
-   <div><b>Or wait to be found</b>We look for openly disclosed work ourselves. A public link and a clear disclosure are what we need to notice it.</div>
-  </div>
- </div>
-</section>
-
 <section class="band inside" id="nominees" aria-labelledby="h-noms">
  <div class="wrap">
   <p class="pending">Nominees pending final verification</p>
   <h2 id="h-noms">January 2027 nominees</h2>
-  <p class="lede">Eighteen nominees for the January round, from work published between December 1, 2026 and January 1, 2027. They are still nominees. No winners have been named yet. Each title links to the creator’s own public page.</p>
+  <p class="lede">Eighteen nominees for the January round, from work published between December 1, 2026 and January 1, 2027. The first round was fully scouted, because the tag is new. They are still nominees. No winners have been named yet. Each title links to the creator’s own public page.</p>
   <nav class="jumpnav" aria-label="Nominee categories">
    <a href="#nom-writing">Creative Writing</a>
    <a href="#nom-music">Music</a>
