@@ -48,6 +48,12 @@
 .why h2+p{margin-top:14px}
 .why p{max-width:62ch;color:var(--mute);font-size:clamp(17px,1.6vw,20px)}
 .why p:last-child{margin-bottom:0}
+.trophy{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.trophy h2+p{margin-top:14px}
+.trophy p{max-width:62ch;color:var(--mute);font-size:clamp(17px,1.6vw,20px)}
+.trophy p.trophy-note{margin:18px 0 0;max-width:38ch;font-family:var(--disp);font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:var(--ink)}
+.trophy img{width:min(100%,340px);height:auto;justify-self:center;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+@media(max-width:720px){.trophy{grid-template-columns:minmax(0,1fr)}.trophy img{width:min(100%,280px)}}
 .cats,.elig,.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
 .cats{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -157,6 +163,18 @@
   <p>Silver is the best conductor there is. Its job is to carry the current faithfully from one place to another, and that's what the machine does: it executes the human's vision. Gold is the vision, the rare and valuable part. Silver conducts it into the world.</p>
   <p>Together, gold and silver make electrum, one of humanity's first stores of value. Electrum was struck into some of the earliest coins ever made, in Lydia, in what is now Turkey, in the late 600s BC. Ancient Egyptians prized it too, capping obelisks and pyramids with it so they would catch the sun.</p>
   <p>Gold is the vision. Silver is the execution. The winning work is the electrum.</p>
+ </div>
+</section>
+
+<section class="band" id="trophy" aria-labelledby="h-trophy">
+ <div class="wrap trophy">
+  <div>
+   <h2 id="h-trophy">The Electrum CAT</h2>
+   <p>The Electrum CAT, the Electrum Creative Alloy Trophy, is the emblem of The Alloys: a cat cast in electrum, the natural alloy of gold and silver.</p>
+   <p>It takes the form of a maneki-neko, the Japanese lucky cat, with its paw raised like a champion's, for good fortune.</p>
+   <p class="trophy-note">There is no physical trophy and nothing is sent to winners. The Electrum CAT is a symbol. Winning means being named.</p>
+  </div>
+  <img src="/alloys/assets/electrum-cat-maneki.webp" width="720" height="960" alt="A faceted electrum maneki-neko with closed eyes and one paw raised, seated on a dark stone base engraved Au + Ag and THE ELECTRUM CAT.">
  </div>
 </section>
 
