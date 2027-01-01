@@ -1,6 +1,6 @@
-/* effrtlss.one/chengyu/cards/ : flash cards for the chengyu, the same system as Explore Mohican's.
+/* effrtlss.one/chengyu/cards/ : flash cards for the chengyu.
    Scheduling is FSRS (Free Spaced Repetition Scheduler, version 5, the method Anki uses by default) with its standard
-   default parameters, written from the published algorithm (open-spaced-repetition, MIT licence), as on mohican.effrtlss.one.
+   default parameters, written from the published algorithm (open-spaced-repetition, MIT licence).
    Progress lives in this browser's storage ("cy-srs-v1"). A card keeps s (stability, days), d (difficulty, 1 to 10),
    last (day of the last answer), due (day), ivl (days until due), n (answers) and miss (Again answers).
    Decks: every chengyu, your saved chengyu (cyx.js), one of the seventeen themes, or one book.

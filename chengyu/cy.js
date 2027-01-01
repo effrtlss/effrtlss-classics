@@ -182,7 +182,7 @@ function card(e) {
     <p class="acts"><a class="lk ac" href="${esc(pageUrl(e.zh))}"${EXT}>Open its page</a><button type="button" class="lk" data-copy="${esc(e.zh)}">Copy link</button></p></div>`;
 }
 
-/* ---------------------------------------------------------- find (like Explore Mohican's Phrases page) */
+/* ---------------------------------------------------------- find */
 const TRIES = ["never give up", "a true friend", "don't show off", "be careful", "good luck", "practice makes perfect", "too late", "stay calm", "心", "shui"];
 let lastQ = "", groups = [];
 function sylScore(e, pq) {

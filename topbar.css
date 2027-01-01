@@ -1,4 +1,4 @@
-/* effrtlss ONE top bar for pages with their own look (Webtoons, the Mandarin and Korean readers, Explore Mohican).
+/* effrtlss ONE top bar for pages with their own look (Webtoons, the Mandarin and Korean readers).
    The same wordmark and Menu as the home page's header in site.css, with every class prefixed eo- so it never
    touches the page's own styles. When the home header changes, change this file and topbar.html to match. */
 @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Literata:opsz,wght@7..72,400&display=swap");
