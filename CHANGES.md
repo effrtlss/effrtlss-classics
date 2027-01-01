@@ -290,3 +290,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - The Webtoons page has a Series 02 card for Liezi under Zhuangzi, with its own "Continue reading" button (kept in the browser as `ewu-last-liezi`, so it doesn't replace Zhuangzi's).
 - `sitemap.xml` lists the four episodes.
 - Speech bubbles (Joel, Jan 1). Liezi Ch. 1, all four episodes: every bubble now names its speaker, and the first bubble of each turn points up at the panel above, with no tail on the rest of the turn (styles in each episode's own `<style>`; `ewu.css` unchanged). Zhuangzi Ch. 1: on page 6 Zhuangzi's "tangleweed" shout moved off Huizi and points left at Zhuangzi in the boat; on page 4 Xu You's tail points down at Xu You, not back at Yao. Both are HTML bubbles, so no art changed.
+- 2027-01-01: Webtoons header: added a small "← effrtlss ONE" link back to the site home on the Webtoons home and all 20 episode pages (ewu.css v5).
