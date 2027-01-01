@@ -308,8 +308,11 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 
 ## 2027-01-01: The Alloys
 
-- New page `alloys/index.html` (https://effrtlss.one/alloys/): The Alloys, monthly awards for the best openly AI-made creative work. Gold for the human, platinum for the machine. Five categories, eligibility, judging (AI panel 70%, Joel DesArmo 30%), how to enter with #AlloyAwards, and January 2027 nominees pending final verification. Unconfirmed scout items are left off. No winners yet. The nominee window is December 1, 2026 through January 1, 2027, matching the scout notes.
+- New page `alloys/index.html` (https://effrtlss.one/alloys/): The Alloys, monthly awards for the best openly AI-made creative work. Gold for the human, platinum for the machine. Five categories, eligibility, judging by an AI panel, how to enter with #AlloyAwards, and January 2027 nominees pending final verification. Unconfirmed scout items are left off. No winners yet. The nominee window is December 1, 2026 through January 1, 2027, matching the scout notes.
 - About menu: The Alloys added after How we work, on every page that already has the site menu. The five top-level items stay Learn, Read, Listen, Goods, About.
 - Home About section links to `/alloys/`. `sitemap.xml` and `llms.txt` list the page.
 - Judging and eligibility copy rewritten as page prose. The no-winner line stays “Nothing clears the bar.”
 - Tagline on `/alloys/` changed from “Great work is an alloy of both.” to “Great work can be an alloy of both.” (Joel, Jan 1).
+- Fact-check corrections on the January nominees: Harriet Moser’s Christmas disclosure quote matches her YouTube description; Claudia Quits Anthropic credited to Erik Jessen (Claudia Unsupervised); CONTACT credited to Michael Allingag (DIFFRACT.STUDIO); bycatch dated Dec 21, 2026 CT; Act Natural dated Dec 9, 2026 CT; Peace Was Never That Hard quotes the AI-tooling disclosure instead of the section heading. Dates on the page are Central Time.
+- One nominee per creator in each category (Joel). Creative Writing keeps An Abacus in the Fog; Music keeps A Very Merry Christmas. The January list is now 18 nominees.
+- Judging is now 100% by an AI panel (Joel). The 70% / 30% split and Joel as a judge are gone. The panel scores every eligible entry independently on craft, originality, human and AI collaboration, and impact, before seeing the others’ scores. Eligibility is checked separately, before judging. The no-winner line stays “Nothing clears the bar.” Panelists are not named yet.

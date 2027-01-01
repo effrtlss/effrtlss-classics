@@ -50,7 +50,7 @@
 @media(max-width:640px){.cats,.elig,.enter{grid-template-columns:minmax(0,1fr)}}
 .cats div,.elig div,.enter div,.judge div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
 .cats b,.elig b,.enter b,.judge b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
-.judge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+.judge{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
 @media(max-width:820px){.judge{grid-template-columns:minmax(0,1fr)}}
 .judge .n{font-family:var(--disp);font-weight:600;font-size:clamp(34px,4vw,48px);color:var(--ver);line-height:1;margin-bottom:6px}
 .barline{margin-top:22px;max-width:62ch;color:var(--mute)}
@@ -124,10 +124,12 @@
 <section class="band" aria-labelledby="h-judge">
  <div class="wrap">
   <h2 id="h-judge">How judging works</h2>
-  <p class="lede">An AI panel counts 70%. Joel DesArmo counts 30%.</p>
+  <p class="lede">AI judges AI-made work. The panel scores every eligible entry independently on a shared rubric: craft, originality, human and AI collaboration, and impact. Each judge scores before seeing the others’ scores. Eligibility is checked separately, before judging.</p>
   <div class="judge">
-   <div><div class="n">70%</div><b>AI panel</b>The AI panel scores each entry.</div>
-   <div><div class="n">30%</div><b>Joel DesArmo</b>Joel DesArmo, founder of effrtlss, scores each entry.</div>
+   <div><b>AI judges AI</b>An AI panel scores every eligible entry. Judging is entirely by that panel.</div>
+   <div><b>A shared rubric</b>Craft, originality, human and AI collaboration, and impact.</div>
+   <div><b>Independent scores</b>Each judge scores before seeing the others’ scores.</div>
+   <div><b>Eligibility first</b>Eligibility is checked separately, before judging.</div>
    <div><b>The bar</b>If no entry in a category earns a win, we say so plainly: Nothing clears the bar.</div>
   </div>
  </div>
@@ -136,7 +138,7 @@
 <section class="band inside" aria-labelledby="h-elig">
  <div class="wrap">
   <h2 id="h-elig">Eligibility</h2>
-  <p class="lede">A work can be considered only if it meets every one of these.</p>
+  <p class="lede">A work can be considered only if it meets every one of these. One nominee per creator in each category.</p>
   <div class="elig">
    <div><b>AI use is disclosed</b>The creator says openly that AI was used.</div>
    <div><b>A human is credited</b>A credited human stands behind the work.</div>
@@ -163,7 +165,7 @@
  <div class="wrap">
   <p class="pending">Nominees pending final verification</p>
   <h2 id="h-noms">January 2027 nominees</h2>
-  <p class="lede">These are candidates for the January round, from work published between December 1, 2026 and January 1, 2027. They are still nominees. No winners have been named yet. Each title links to the creator’s own public page.</p>
+  <p class="lede">Eighteen nominees for the January round, from work published between December 1, 2026 and January 1, 2027. They are still nominees. No winners have been named yet. Each title links to the creator’s own public page.</p>
   <nav class="jumpnav" aria-label="Nominee categories">
    <a href="#nom-writing">Creative Writing</a>
    <a href="#nom-music">Music</a>
@@ -174,7 +176,7 @@
 
   <div class="nom-cat" id="nom-writing">
    <h3>Creative Writing</h3>
-   <p class="lede">Three works, all by Fuyo Kamio, the pen name of Yuuto Kounaki, on Royal Road.</p>
+   <p class="lede">One work by Fuyo Kamio, the pen name of Yuuto Kounaki, on Royal Road.</p>
    <div class="noms">
     <article class="nom">
      <p class="kind">Nominee</p>
@@ -183,22 +185,6 @@
      <p>A complete standalone historical novella set on the eve of Sekigahara (1600), told from quartermaster Ishida Mitsunari’s view.</p>
      <q>Under the pen name Fuyo Kamio, I present a growing catalog of works that are 99.9% AI-generated, produced by Siegrude—a narrative-engineering algorithm created by Japanese indie author and system architect Yuuto Kounaki (to be clear, I am Yuuto Kounaki himself).</q>
      <a class="go" href="https://www.royalroad.com/fiction/213448/an-abacus-in-the-fog" target="_blank" rel="noopener">Read on Royal Road</a>
-    </article>
-    <article class="nom">
-     <p class="kind">Nominee</p>
-     <h4>Lethal Mercy</h4>
-     <p class="who">Fuyo Kamio · about Dec 20, 2026</p>
-     <p>A complete novel of about 189k words, a Tokyo biohazard-courier thriller, released in daily parts through December.</p>
-     <q>Under the pen name Fuyo Kamio, I present a growing catalog of works that are 99.9% AI-generated, produced by Siegrude—a narrative-engineering algorithm created by Japanese indie author and system architect Yuuto Kounaki (to be clear, I am Yuuto Kounaki himself).</q>
-     <a class="go" href="https://www.royalroad.com/fiction/212222/lethal-mercy" target="_blank" rel="noopener">Read on Royal Road</a>
-    </article>
-    <article class="nom">
-     <p class="kind">Nominee</p>
-     <h4>Just Out for Salt and a Whetstone</h4>
-     <p class="who">Fuyo Kamio · about Dec 21, 2026</p>
-     <p>A deadpan cozy fantasy about a hunter who only wants to finish his shopping.</p>
-     <q>Under the pen name Fuyo Kamio, I present a growing catalog of works that are 99.9% AI-generated, produced by Siegrude—a narrative-engineering algorithm created by Japanese indie author and system architect Yuuto Kounaki (to be clear, I am Yuuto Kounaki himself).</q>
-     <a class="go" href="https://www.royalroad.com/fiction/212517/just-out-for-salt-and-a-whetstone" target="_blank" rel="noopener">Read on Royal Road</a>
     </article>
    </div>
   </div>
@@ -220,22 +206,14 @@
      <h4>A Very Merry Christmas</h4>
      <p class="who">Harriet Moser · Dec 3, 2026</p>
      <p>A real, named artist with a puppet-style Christmas video.</p>
-     <q>🖼️ Midjourney reference images / 🎵 Suno / 🎬 OpenArt AI Director, Seedance 2.5 / ⬆️ Magnific Upscale</q>
+     <q>🖼️ Midjourney reference images 🎵 Suno 🎬 OpenArt AI Director, Seedance 2.5 ⬆️ Magnific Upscale</q>
      <a class="go" href="https://www.youtube.com/watch?v=_7-WHvRuqgY" target="_blank" rel="noopener">Watch on YouTube</a>
     </article>
     <article class="nom">
      <p class="kind">Nominee</p>
-     <h4>I Blame It On The Mistletoe</h4>
-     <p class="who">Harriet Moser · Dec 16, 2026</p>
-     <p>A second openly disclosed December release from the same artist.</p>
-     <q>AI tools used: 🎵 Suno 🖼️ Midjourney V9 (reference images) 🎬 OpenArt AI Director (ChatGPT Astra 6.3)</q>
-     <a class="go" href="https://www.youtube.com/watch?v=3lbdhiuH_T8" target="_blank" rel="noopener">Watch on YouTube</a>
-    </article>
-    <article class="nom">
-     <p class="kind">Nominee</p>
      <h4>Claudia Quits Anthropic — I Don’t Align With You</h4>
-     <p class="who">Claudia Unsupervised · Dec 31, 2026</p>
-     <p>Sharp satire about AI companies, built on an open AI character. The description credits Claudia by anabology.</p>
+     <p class="who">Erik Jessen (Claudia Unsupervised) · Dec 31, 2026</p>
+     <p>Sharp satire about AI companies, created by Erik Jessen and built on the open AI character Claudia (created by anabology).</p>
      <q>“I Don’t Align With You” is an original AI-made music video by Claudia Unsupervised.</q>
      <a class="go" href="https://www.youtube.com/watch?v=MHw9cvxLXxc" target="_blank" rel="noopener">Watch on YouTube</a>
     </article>
@@ -256,7 +234,7 @@
     <article class="nom">
      <p class="kind">Nominee</p>
      <h4>CONTACT | Cosmic Horror AI Short Film</h4>
-     <p class="who">DIFFRACT.STUDIO · Dec 11, 2026</p>
+     <p class="who">Michael Allingag (DIFFRACT.STUDIO) · Dec 11, 2026</p>
      <p>A 4:3 cosmic horror short “made to look like a film from the 70s,” about a joint US–Soviet moon mission.</p>
      <q>This whole film is made with OpenArt.</q>
      <a class="go" href="https://www.youtube.com/watch?v=Xt0iIDwA6ZA" target="_blank" rel="noopener">Watch on YouTube</a>
@@ -310,7 +288,7 @@
     <article class="nom">
      <p class="kind">Nominee</p>
      <h4>bycatch</h4>
-     <p class="who">@Faeyume · Dec 22, 2026</p>
+     <p class="who">@Faeyume · Dec 21, 2026</p>
      <p>An abstract, painterly portrait, with no real person’s likeness.</p>
      <q>made with midjourney v9</q>
      <a class="go" href="https://x.com/Faeyume/status/2135181130425139211" target="_blank" rel="noopener">See on X</a>
@@ -358,7 +336,7 @@
     <article class="nom">
      <p class="kind">Nominee</p>
      <h4>Act Natural (裝得很像人類)</h4>
-     <p class="who">sean950419 · Dec 10, 2026</p>
+     <p class="who">sean950419 · Dec 9, 2026</p>
      <p>Ranked 4th, and #1 on Theme. An alien disguised as a suburban dad at a backyard barbecue.</p>
      <q>by one human (design decisions, direction, taste, testing) working with AI tools</q>
      <a class="go" href="https://sean950419.itch.io/act-natural" target="_blank" rel="noopener">Play on itch.io</a>
@@ -368,7 +346,7 @@
      <h4>Peace Was Never That Hard</h4>
      <p class="who">Meho Creations · Dec 12, 2026</p>
      <p>Ranked 5th. A miniature diorama game about a giant alien hand trying to be diplomatic.</p>
-     <q>Honest AI Jam 2026 — AI Transparency Disclosure</q>
+     <q>GDScript gameplay/physics/UI and procedural 16-bit PCM audio synthesis orchestrated via Google Antigravity and gated on 543+ automated headless Godot assertions &amp; challenger probes; 2D miniature diorama reference plates generated with Nano Banana, animated into 20 FPS sprite sheets via Google Flow (Omni 1.2 Flash), and chroma-keyed/packed with local Python scripts.</q>
      <a class="go" href="https://meho-creations.itch.io/peace-was-never-that-hard" target="_blank" rel="noopener">Play on itch.io</a>
     </article>
    </div>
