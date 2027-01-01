@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+TC:wght@500&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
 <link rel="stylesheet" href="reader.css?v=1">
-<link rel="stylesheet" href="ko.css?v=4">
+<link rel="stylesheet" href="ko.css?v=5">
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
 <body>
@@ -42,7 +42,10 @@
   <p class="crumbs"><a class="home" href="#">korean</a></p>
   <div class="mark"><h1 id="wm">effrtlss<span>/</span>korean</h1><span class="hsk" id="lvl">Hangul to TOPIK 2</span></div>
   <p class="sub">Learn to read Korean from the first letter: syllable blocks, sound changes, Hanja roots &amp; sentence audio</p>
-  <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+  <div class="tbtns">
+   <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+   <button type="button" class="mylist romtg" id="romtg" aria-pressed="true" title="Show or hide romanization under the Hangul everywhere"><span lang="ko" class="rzk">가</span>Romanization <b class="st">On</b></button>
+  </div>
  </div>
 </header>
 
@@ -138,7 +141,7 @@
 <script src="strokes.js?v=1"></script>
 <script src="grammar.js?v=1"></script>
 <script src="course.js?v=1"></script>
-<script src="reader-ko.js?v=6"></script>
+<script src="reader-ko.js?v=7"></script>
 <script src="/topbar.js?v=2" defer></script>
 </body>
 </html>

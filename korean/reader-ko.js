@@ -113,8 +113,17 @@ const MODES = ["li", "ko", "ro", "bi"];
 const set = {mode: MODES.includes(store.get("ko-mode")) ? store.get("ko-mode") : "bi", ro: store.get("ko-ro") !== "0", gl: store.get("ko-gl") !== "0",
   zs: +store.get("ko-zs") || 24, rate: [0, 0.25, 0.5, 0.75, 1, 2].includes(+store.get("ko-rate")) && store.get("ko-rate") !== null ? +store.get("ko-rate") : 0.75};
 if (IOS && set.rate === 0.25) set.rate = 0;
+const JAMO_R = {"ㄱ": "g", "ㄴ": "n", "ㄷ": "d", "ㄹ": "l", "ㅁ": "m", "ㅂ": "b", "ㅅ": "s", "ㅆ": "ss", "ㅇ": "ng"};
+const romOf = ko => HG.rom(String(ko)).replace(/[ㄱ-ㅎ]/g, c => JAMO_R[c] || "");
+const RZ = ko => `<span class="rz" aria-hidden="true">${esc(romOf(ko))}</span>`;   // the spoken-form romanization line, hidden site-wide by the toggle
+function syncRom() {
+  document.body.classList.toggle("romoff", !set.ro);
+  const b = $("romtg"); if (b) { b.setAttribute("aria-pressed", set.ro); b.querySelector(".st").textContent = set.ro ? "On" : "Off"; }
+  document.querySelectorAll("[data-wl]").forEach(x => { if (x.dataset.wl !== "li") x.setAttribute("aria-pressed", (localStorage.getItem("ko-wlayer") || "ro") !== "li" && (x.dataset.wl === "ro") === set.ro); });
+}
 const RATE_LABEL = {0: "Slow", 0.25: "¼x", 0.5: "½x", 0.75: "¾x", 1: "1x", 2: "2x"};
 function paint() {
+  syncRom();
   const sens = $("sens"); if (!sens) return;
   const li = set.mode === "li";
   sens.classList.toggle("listen", li); sens.classList.toggle("noro", !set.ro); sens.classList.toggle("nogl", !set.gl);
@@ -136,6 +145,7 @@ $("zs").addEventListener("input", ev => { set.zs = +ev.target.value; paint(); })
 $("zs-").addEventListener("click", () => { set.zs = Math.max(18, set.zs - 2); paint(); });
 $("zs+").addEventListener("click", () => { set.zs = Math.min(40, set.zs + 2); paint(); });
 $("rsetb").addEventListener("click", () => { const r = $("rset"), open = r.hidden; r.hidden = !open; $("rsetb").setAttribute("aria-expanded", open); if (open) { $("speeds").hidden = true; $("rate").setAttribute("aria-expanded", false); } });
+$("romtg").addEventListener("click", () => { set.ro = !set.ro; if (set.mode !== "li") set.mode = !set.ro && !set.gl ? "ko" : set.ro && !set.gl ? "ro" : set.ro && set.gl ? "bi" : "custom"; store.set("ko-ro", set.ro ? "1" : "0"); store.set("ko-mode", set.mode); paint(); });
 $("rate").addEventListener("click", () => { $("rset").hidden = true; $("rsetb").setAttribute("aria-expanded", false); const s = $("speeds"), open = s.hidden; s.hidden = !open; $("rate").setAttribute("aria-expanded", open); });
 document.querySelectorAll("[data-rate]").forEach(b => { if (IOS && b.dataset.rate === "0.25") b.hidden = true; b.addEventListener("click", () => { set.rate = +b.dataset.rate; paint(); $("speeds").hidden = true; $("rate").setAttribute("aria-expanded", false); }); });
 
@@ -233,14 +243,14 @@ function renderStory() {
   $("story").innerHTML = `
     <p class="meta"><span class="pill">${esc(S.level)} · ${esc(S.track)}</span><span>~${esc(S.minutes)} min read</span><span>${S.words} words · ${blocks} syllable blocks</span><span>${S.onList === 100 ? `Every word on the ${esc(S.level)} list` : ""}</span></p>
     <p class="hint">· Tap any word to see its letters, how it's said, its parts and its Hanja roots. Underlined words are the story's key words.</p>
-    <h2 lang="ko">${esc(S.title)}</h2><p class="en-t">${esc(S.en)}</p>
+    <h2 lang="ko">${esc(S.title)}</h2>${RZ(S.title)}<p class="en-t">${esc(S.en)}</p>
     <p class="sum">${esc(S.summary)}</p>
     <ol class="sens" id="sens">${S.sentences.map((s, si) => `<li class="sen">
       <button type="button" class="sp" data-sen="${si}" aria-label="Listen to sentence ${si + 1}">${SAY}</button>
       <div class="lrow"><span class="num">${si + 1}</span><button type="button" class="lk mini" data-sen="${si}">${AGAIN}Replay</button><button type="button" class="lk mini" data-peek="${si}" aria-pressed="false">Peek</button></div>
       <div class="zl" lang="ko">${s.t.map((t, ti) => tokenHtml(t, si, ti)).join("")}</div>
       <p class="rtr">${esc(s.en)}</p></li>`).join("")}</ol>
-    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next story</span><b lang="ko">${esc(nx.title)}</b><i>${esc(nx.en)} · ${esc(nx.level)}</i></a>` : ""}`;
+    ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next story</span><b lang="ko">${esc(nx.title)}</b>${RZ(nx.title)}<i>${esc(nx.en)} · ${esc(nx.level)}</i></a>` : ""}`;
   newSet(); lexicon(); paint(); mark(); ladderLine();
   setState(S.id, "reading");
 }
@@ -276,7 +286,7 @@ function sajaHtml(e) {
     ${ce ? `<p class="kind">In Chinese it's the chengyu <b lang="zh-Hans">${esc(zh)}</b>.</p>` : `<p class="kind">A Korean saying: Chinese doesn't use it as a chengyu.</p>`}
     ${cy ? `<p class="cylinks"><a class="lk" href="https://effrtlss.one/chengyu/${encodeURIComponent(zh)}/" target="_blank" rel="noopener">Open in Explore Chengyu ›</a><a class="lk" href="${esc(ZH)}#dict/${encodeURIComponent(zh)}" target="_blank" rel="noopener">Open in effrtlss / mandarin ›</a></p>` : ""}</div>`;
 }
-function grammarNote(g) { return `<b>${esc(g.t)}</b> <i>${esc(g.n)}</i><p>${esc(g.e)}</p>${(g.x || []).map(([k, e]) => `<p class="gx"><span lang="ko">${esc(k)}</span> ${esc(e)}</p>`).join("")}`; }
+function grammarNote(g) { return `<b>${esc(g.t)}</b> <i>${esc(g.n)}</i><p>${esc(g.e)}</p>${(g.x || []).map(([k, e]) => `<p class="gx"><span lang="ko">${esc(k)}</span>${RZ(k)} ${esc(e)}</p>`).join("")}`; }
 function blocksHtml(word) {
   const bl = HG.blocks(word); if (!bl.length) return "";
   return `<div class="ins-blocks">${bl.map(b => `<div class="blk"><b lang="ko" data-tts="${esc(b.ch)}" role="button" tabindex="0">${esc(b.ch)}</b><span class="eq">=</span>${b.parts.map((p, i) => `${i ? `<span class="plus">+</span>` : ""}<button type="button" class="jm${i === 0 ? " c" : i === 1 ? " v" : " f"}" data-letter="${esc(p)}"><span lang="ko">${esc(p)}</span><i>${esc((HG.LETTERS[p] || ["", ""])[1])}</i></button>`).join("")}</div>`).join("")}</div>`;
@@ -444,11 +454,11 @@ function lesson(id) {
   const cons = HG.CHO.filter(c => known.has(c)), vows = HG.JUNG.filter(v => known.has(v));
   const newCons = [...L.letters].filter(c => HG.CHO.includes(c)), newVows = [...L.letters].filter(v => HG.JUNG.includes(v));
   const gridC = i === 0 ? ["ㅇ"] : (newCons.length ? newCons : (newVows.includes("ㅑ") ? ["ㅇ", "ㄱ", "ㅅ", "ㅎ"] : ["ㅇ", "ㄱ", "ㅎ"]).filter(c => known.has(c))), gridV = newVows.length ? newVows : ["ㅏ", "ㅓ", "ㅗ", "ㅜ", "ㅡ", "ㅣ"], NOGRID = new Set(["햬", "홰", "훠"]);
-  const lay = localStorage.getItem("ko-wlayer") || "ro";
+  const lay = localStorage.getItem("ko-wlayer") === "li" ? "li" : set.ro ? "ro" : "ko";
   $("hangul").innerHTML = `<p class="crumb2"><a href="#hangul">‹ Hangul from zero</a></p>
     <div class="libhead"><div><p class="eyebrow">Lesson ${i + 1}</p><h2 id="hangul-h" class="libh">${esc(L.title)}</h2></div></div>
     <p class="lead">${esc(L.lead)}</p>
-    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b></p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><span class="lex">as in <b lang="ko">${esc(ex)}</b></span><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
+    ${L.letters ? `<div class="letters">${[...L.letters].map(c => { const info = HG.LETTERS[c] || ["", "", ""], isV = HG.JUNG.includes(c), ex = isV ? HG.join("ㅇ", c, "") : HG.join(c, "ㅏ", ""); return `<div class="lcard"><button type="button" class="lbig" data-letter="${esc(c)}" lang="ko" aria-label="${esc(c)}: tap for more">${esc(c)}</button><p class="lrom">${esc(info[1])}</p>${!isV && info[0] ? `<p class="lname">name <b lang="ko" data-tts="${esc(info[0])}" role="button" tabindex="0">${esc(info[0])}</b> ${RZ(info[0])}</p>` : ""}<p class="lhint">${esc(info[2])}</p><p class="lacts"><span class="lex">as in <b lang="ko">${esc(ex)}</b> ${RZ(ex)}</span><a class="lk mini" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}">Write</a></p></div>`; }).join("")}</div>` : ""}
     <ul class="notes">${L.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
     ${L.letters && i < 8 ? `<div class="rbox"><p class="eyebrow">Build blocks</p><h3>Read the blocks</h3><p class="hint">Tall vowels sit to the right of the consonant; flat vowels sit underneath.</p>
       <table class="bgrid"><thead><tr><th></th>${gridV.map(v => `<th lang="ko">${esc(v)}</th>`).join("")}</tr></thead><tbody>${gridC.map(c => `<tr><th lang="ko">${esc(c)}</th>${gridV.map(v => { const b = HG.join(c, v, ""); if (NOGRID.has(b)) return `<td></td>`; return `<td><span class="bt" lang="ko">${esc(b)}<i>${esc(HG.romanize(b))}</i></span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : ""}
@@ -458,7 +468,7 @@ function lesson(id) {
       <p class="hint">Tap a word to hear it. In Hangul only, tap Show to check yourself. In Listen first, hear it, say it, then Show.</p></div>
     <div class="rbox"><p class="eyebrow">Check yourself</p><h3>Six quick questions</h3><div id="cquiz"></div></div>
     <nav class="lnav">${i > 0 ? `<a class="lk" href="#hangul-${KCOURSE[i - 1].id}">‹ Lesson ${i}</a>` : ""}${i < KCOURSE.length - 1 ? `<a class="lk solid" href="#hangul-${KCOURSE[i + 1].id}">Lesson ${i + 2}: ${esc(KCOURSE[i + 1].title)} ›</a>` : `<a class="lk solid" href="#stories">On to the stories ›</a>`}</nav>`;
-  $("hangul").querySelectorAll("[data-wl]").forEach(b => b.addEventListener("click", () => { localStorage.setItem("ko-wlayer", b.dataset.wl); lesson(id); }));
+  $("hangul").querySelectorAll("[data-wl]").forEach(b => b.addEventListener("click", () => { localStorage.setItem("ko-wlayer", b.dataset.wl); if (b.dataset.wl !== "li") { set.ro = b.dataset.wl === "ro"; store.set("ko-ro", set.ro ? "1" : "0"); syncRom(); } lesson(id); }));
   $("hangul").querySelectorAll(".reveal").forEach(b => b.addEventListener("click", () => { b.closest("li").classList.toggle("shown"); }));
   courseQuiz(L, i);
 }
@@ -489,7 +499,7 @@ function newSet() {
   const pool = S.quizPool || [], by = t => shuffle(pool.filter(q => q.type === t));
   qset = (pool.length >= 10 ? pool.slice(0, 10) : [by("detail")[0], by("inference")[0], by("vocab")[0]].filter(Boolean)).map(q => { const order = shuffle(q.a.map((a, i) => i)); return {...q, a: order.map(i => q.a[i]), ok: order.indexOf(q.ok)}; });
   qright = 0; qans = 0; $("score").textContent = 0; $("of").textContent = qset.length;
-  $("quiz").innerHTML = qset.map((q, k) => `<div class="q" data-k="${k}"><p class="qt">${k + 1}. ${esc(q.q)}</p>${q.a.map((a, j) => `<button type="button" class="opt" data-j="${j}">${esc(a)}</button>`).join("")}<p class="why" hidden lang="ko">${esc(q.why)}</p></div>`).join("");
+  $("quiz").innerHTML = qset.map((q, k) => `<div class="q" data-k="${k}"><p class="qt">${k + 1}. ${esc(q.q)}</p>${q.a.map((a, j) => `<button type="button" class="opt" data-j="${j}">${esc(a)}</button>`).join("")}<p class="why" hidden><span lang="ko">${esc(q.why)}</span>${RZ(q.why)}</p></div>`).join("");
   $("quiz").querySelectorAll(".q").forEach(div => div.addEventListener("click", ev => {
     const b = ev.target.closest(".opt"); if (!b || div.classList.contains("qdone")) return;
     const q = qset[+div.dataset.k], j = +b.dataset.j; div.classList.add("qdone"); qans++;
@@ -537,8 +547,8 @@ async function stories() {
   const done = IDX.filter(e => state[e.id] === "done").length, hdone = KCOURSE.filter(x => CDONE[x.id]).length;
   const sealN = IDX.reduce((n, e) => n + Object.keys((prog[e.id] || {}).m || {}).length, 0);
   $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${IDX.length} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, IDX.length))}%"></i></span></span><span class="pg"><b>${sealN}</b> of ${IDX.length * LADDER.length} seals</span><span class="pg"><b>${hdone}</b> of ${KCOURSE.length} Hangul lessons</span>`;
-  $("shelf").innerHTML = (hdone < KCOURSE.length ? `<li><a class="card hstart" href="#hangul"><span class="ctop"><span class="pill">Start here</span></span><b lang="ko">한글</b><i>Hangul from zero</i><span class="cs">New to Korean? Learn the letters first: ten short lessons, then come back to the stories.</span></a></li>` : "") +
-    L.map(e => { const st = state[e.id] === "done" ? "Read" : state[e.id] === "reading" ? "In progress" : ""; return `<li><a class="card" href="#${esc(e.id)}"><span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span><b lang="ko">${esc(e.title)}</b><i>${esc(e.en)}</i><span class="cs">${esc(e.summary)}</span><span class="cfoot"><span>~${esc(e.minutes)} min · ${esc(e.words)} words · ${esc(e.blocks)} blocks</span>${st ? `<span class="stt ${st === "Read" ? "done" : "mid"}">${st === "Read" ? "✓ " : ""}${st}</span>` : ""}${prog[e.id] && Object.keys(prog[e.id].m || {}).length ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}</span></a></li>`; }).join("");
+  $("shelf").innerHTML = (hdone < KCOURSE.length ? `<li><a class="card hstart" href="#hangul"><span class="ctop"><span class="pill">Start here</span></span><b lang="ko">한글</b>${RZ("한글")}<i>Hangul from zero</i><span class="cs">New to Korean? Learn the letters first: ten short lessons, then come back to the stories.</span></a></li>` : "") +
+    L.map(e => { const st = state[e.id] === "done" ? "Read" : state[e.id] === "reading" ? "In progress" : ""; return `<li><a class="card" href="#${esc(e.id)}"><span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span><b lang="ko">${esc(e.title)}</b>${RZ(e.title)}<i>${esc(e.en)}</i><span class="cs">${esc(e.summary)}</span><span class="cfoot"><span>~${esc(e.minutes)} min · ${esc(e.words)} words · ${esc(e.blocks)} blocks</span>${st ? `<span class="stt ${st === "Read" ? "done" : "mid"}">${st === "Read" ? "✓ " : ""}${st}</span>` : ""}${prog[e.id] && Object.keys(prog[e.id].m || {}).length ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}</span></a></li>`; }).join("");
 }
 
 /* ---------------------------------------------- dictionary */
@@ -587,7 +597,7 @@ function write(L) {
   L = L && KSTROKES.B[L] ? L : null;
   const step = jget("ko-wstep", {})[L] || 0;
   $("write").innerHTML = `<div class="libhead"><div><p class="eyebrow">Write</p><h2 id="write-h" class="libh">Write the letters</h2></div><span class="libn">${Object.keys(WKNOWN).length} of 40 written from memory</span></div>
-    ${L ? `<div class="wcard"><div class="wtop"><b lang="ko">${esc(L)}</b><span>${esc((HG.LETTERS[L] || ["", ""])[1])} · <span lang="ko">${esc((HG.LETTERS[L] || [""])[0])}</span></span><button type="button" class="lk mini" data-letter="${esc(L)}">About this letter</button></div>
+    ${L ? `<div class="wcard"><div class="wtop"><b lang="ko">${esc(L)}</b><span>${esc((HG.LETTERS[L] || ["", ""])[1])} · <span lang="ko">${esc((HG.LETTERS[L] || [""])[0])}</span> ${RZ((HG.LETTERS[L] || [""])[0])}</span><button type="button" class="lk mini" data-letter="${esc(L)}">About this letter</button></div>
       <div class="rseg kws" role="group" aria-label="How much help">${WSTEPS.map(([k, n], i) => `<button type="button" data-ws="${i}" aria-pressed="${i === step}">${i + 1}. ${n}</button>`).join("")}</div>
       <div class="wpad" id="wpad"></div><p class="wmsg" aria-live="polite"></p><div id="wdone"></div>
       <p class="wacts"><button type="button" class="lk" id="wagain">${AGAIN}Start over</button>${(() => { const all = groups.map(g => g[1]).join(""), j = all.indexOf(L); return j < all.length - 1 ? `<a class="lk solid" href="#write-${KSTROKES.ORDER.indexOf(all[j + 1]) + 1}">Next: ${esc(all[j + 1])} ›</a>` : ""; })()}</p></div>` : `<p class="lead">Pick a letter. Each one goes from watching the strokes, to tracing over them, to writing with hints, to writing from memory.</p>`}
@@ -731,7 +741,7 @@ async function grammarIndex() {
   $("glist").innerHTML = KGROUPS.map(gr => {
     const on = gr.keys.filter(k => use[k] || ["order", "levels", "counters", "nums_native", "nums_sino"].includes(k)), later = gr.keys.filter(k => !on.includes(k));
     used += on.length;
-    const row = k => { const g = KGRAMMAR[k], u = use[k]; return `<li><a class="grow" href="#grammar-${k}"><b lang="ko">${esc(g.t)}</b><span class="gn">${esc(g.n)}</span><span class="gu">${u ? `${gStories(u)} ${gStories(u) === 1 ? "story" : "stories"}` : esc(gLevel(g.lv))}</span></a></li>`; };
+    const row = k => { const g = KGRAMMAR[k], u = use[k]; return `<li><a class="grow" href="#grammar-${k}"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span class="gn">${esc(g.n)}</span><span class="gu">${u ? `${gStories(u)} ${gStories(u) === 1 ? "story" : "stories"}` : esc(gLevel(g.lv))}</span></a></li>`; };
     return `<section class="ggroup"><h3>${esc(gr.t)}</h3><p class="gd">${esc(gr.d)}</p><ul class="glist">${on.map(row).join("")}</ul>${later.length ? `<details class="glater"><summary>${later.length} more for later stories</summary><ul class="glist">${later.map(row).join("")}</ul></details>` : ""}</section>`;
   }).join("");
   $("gn").textContent = `${used} cards in use`;
@@ -742,10 +752,10 @@ async function grammarCard(k) {
   const gr = KGROUPS.find(x => x.keys.includes(k)), keys = KGROUPS.flatMap(x => x.keys), i = keys.indexOf(k);
   const ex = (g.x || []).map(([ko, en]) => `<li><button type="button" class="sp gsp" data-tts="${esc(ko)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div><p lang="ko">${esc(ko)}</p><p class="gr">${esc(HG.rom(ko))}</p><p class="ge">${esc(en)}</p></div></li>`).join("");
   const fm = (window.KGFORMS || {})[k];
-  const forms = fm ? `<table class="gforms"><tbody>${fm.map(([w, f, e]) => `<tr><th>${esc(w)}</th><td lang="ko"><b>${esc(f)}</b></td>${fm.some(r => r[2]) ? `<td lang="ko">${e ? `<span data-tts="${esc(e.split(/[ ,→]+/).pop())}" role="button" tabindex="0">${esc(e)}</span>` : ""}</td>` : ""}</tr>`).join("")}</tbody></table>` : "";
+  const forms = fm ? `<table class="gforms"><tbody>${fm.map(([w, f, e]) => `<tr><th>${esc(w)}</th><td lang="ko"><b>${esc(f)}</b>${RZ(f)}</td>${fm.some(r => r[2]) ? `<td lang="ko">${e ? `<span data-tts="${esc(e.split(/[ ,→]+/).pop())}" role="button" tabindex="0">${esc(e)}</span>` : ""}</td>` : ""}</tr>`).join("")}</tbody></table>` : "";
   $("grammar").innerHTML = `<p class="crback"><a href="#grammar">‹ Grammar</a></p>
     <p class="eyebrow">${esc(gr ? gr.t : "Grammar")} · ${esc(gLevel(g.lv))}</p>
-    <h2 class="gtitle" id="grammar-h"><b lang="ko">${esc(g.t)}</b><span>${esc(g.n)}</span></h2>
+    <h2 class="gtitle" id="grammar-h"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span>${esc(g.n)}</span></h2>
     <p class="lead">${esc(g.e)}</p>${forms}
     ${ex ? `<p class="eyebrow">Examples</p><ul class="gex">${ex}</ul>` : ""}
     <div id="guse"></div>
@@ -756,7 +766,7 @@ async function grammarCard(k) {
   $("guse").innerHTML = `<p class="eyebrow">In the stories</p><p class="gcount">${use.length} ${use.length === 1 ? "time" : "times"} in ${byStory.size} ${byStory.size === 1 ? "story" : "stories"}</p><ul class="guse">${[...byStory.values()].map(list => {
     const st = list[0].st, shown = list.slice(0, 2);
     return `<li><a class="gst" href="#${esc(st.id)}"><span lang="ko">${esc(st.title)}</span><i>${esc(st.en)}</i></a>${shown.map(u => { const sen = st.sentences[u.si]; const ko = sen.t.map((t, ti) => { const w = esc(t.z) + esc(t.p || ""); return ti >= u.ti && ti < u.ti + u.n ? `<mark>${w}</mark>` : w; }).join(" ");
-      return `<p class="gsen"><span lang="ko" data-tts="${esc(sen.t.map(t => t.z + (t.p || "")).join(" "))}" role="button" tabindex="0">${ko}</span><span class="ge">${esc(sen.en)}</span></p>`; }).join("")}${list.length > 2 ? `<p class="gmore">and ${list.length - 2} more</p>` : ""}</li>`;
+      return `<p class="gsen"><span lang="ko" data-tts="${esc(sen.t.map(t => t.z + (t.p || "")).join(" "))}" role="button" tabindex="0">${ko}</span>${RZ(sen.t.map(t => t.z + (t.p || "")).join(" "))}<span class="ge">${esc(sen.en)}</span></p>`; }).join("")}${list.length > 2 ? `<p class="gmore">and ${list.length - 2} more</p>` : ""}</li>`;
   }).join("")}</ul>`;
 }
 
@@ -917,5 +927,5 @@ async function route() {
   cur = -1; renderStory();
 }
 addEventListener("hashchange", () => route().then(svgLabels));
-count(); route().then(svgLabels);
+syncRom(); count(); route().then(svgLabels);
 (window.requestIdleCallback || (f => setTimeout(f, 4000)))(() => loadHanja(), {timeout: 8000});
