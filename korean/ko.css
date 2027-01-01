@@ -466,13 +466,19 @@ h2 + .rz{font-size:14px;margin:-2px 0 4px}
 .why .rz{margin-top:2px}
 .gforms .rz{font-size:11.5px}
 body.romoff .rz,body.romoff .bgrid .bt i,body.romoff .cw i,body.romoff .gr,body.romoff .lx .z i{display:none}
-/* word parts: stem in ink, endings blue, particles green, blended chunks violet with a dotted line (Jan 2027) */
-:root{--wp-e:light-dark(#2C5F95,#8DB6E6);--wp-p:light-dark(#2F7A55,#7CCBA2);--wp-x:light-dark(#7A4BA0,#C3A1E3)}
-.wp.e{color:var(--wp-e)}.wp.p{color:var(--wp-p)}.wp.x{color:var(--wp-x);text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.18em}
-body.wpoff .wp{color:inherit;text-decoration:none}body.wpoff .wplegend{display:none}
-.wplegend{display:flex;flex-wrap:wrap;gap:4px 12px;margin:2px 0 10px;font:500 12px var(--font-ui)}
-.wplegend .wp::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:2px;background:currentColor;margin-right:5px;vertical-align:.02em}
-.wplegend .wp.s{color:var(--ink-muted)}.wplegend .wp.x{text-decoration:none}
+/* word parts: stem in ink; endings, particles and blended pieces in vivid colours on a soft highlighter tint (Jan 2027) */
+:root{--wp-e:light-dark(#1560DC,#6FAEFF);--wp-p:light-dark(#0B8F47,#4FD68E);--wp-x:light-dark(#8A35D6,#C593FF);
+--wp-eb:light-dark(rgba(21,96,220,.11),rgba(111,174,255,.18));--wp-pb:light-dark(rgba(11,143,71,.12),rgba(79,214,142,.18));--wp-xb:light-dark(rgba(138,53,214,.12),rgba(197,147,255,.2))}
+.wp.e,.wp.p,.wp.x{border-radius:3px;padding:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.wp.e{color:var(--wp-e);background:var(--wp-eb)}.wp.p{color:var(--wp-p);background:var(--wp-pb)}
+.wp.x{color:var(--wp-x);background:var(--wp-xb);text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.18em}
+body.wpoff .wp{color:inherit;background:none;text-decoration:none}body.wpoff .wplegend{display:none}
+.wplegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 10px;font:600 12px var(--font-ui)}
+.wplegend .wp{padding:1px 6px}.wplegend .wp.s{color:var(--ink-muted);background:var(--bg-ivory);border:1px solid var(--hair);border-radius:3px}.wplegend .wp.x{text-decoration:none}
 .part.c-e span[lang]{color:var(--wp-e)}.part.c-p span[lang]{color:var(--wp-p)}
 body.wpoff .part span[lang]{color:inherit}
-.wpnote{margin:8px 0 0;font-size:12.5px;color:var(--ink-muted)}.wpnote b{color:var(--wp-x);font-weight:500}
+.wpnote{margin:8px 0 0;font-size:12.5px;color:var(--ink-muted)}.wpnote b{color:var(--wp-x);font-weight:600}
+/* nothing wider than the screen: long lines wrap, iOS keeps text at its set size */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;min-width:0}.meta span{min-width:0;overflow-wrap:anywhere}
+.hint,.cs,.en-t,.tr{overflow-wrap:anywhere}
