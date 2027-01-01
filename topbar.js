@@ -1,6 +1,6 @@
 /* effrtlss ONE top bar: the phone Menu button, and dropdowns that close on an outside click or Escape. */
 (() => {
- const hdr = document.querySelector("header.eo-top"); if (!hdr) return;
+ const hdr = document.querySelector(".eo-top"); if (!hdr) return;
  const mb = hdr.querySelector(".eo-mbtn"), menus = [...hdr.querySelectorAll("details.eo-menu")];
  const set = on => { hdr.classList.toggle("open", on); mb.setAttribute("aria-expanded", String(on)); mb.textContent = on ? "Close" : "Menu"; };
  if (mb) mb.addEventListener("click", () => set(!hdr.classList.contains("open")));

@@ -6,7 +6,7 @@
  --eo-bg:light-dark(#f4efe6,#15130f);--eo-paper:light-dark(#fbf8f2,#1e1b16);--eo-ink:light-dark(#141414,#ece5d8);
  --eo-mute:light-dark(#5d564c,#b2a898);--eo-line:light-dark(#d9d0c1,#3a342b);--eo-ver:light-dark(#b8441a,#e8703f);
  --eo-disp:"Oswald","Arial Narrow",Impact,sans-serif;--eo-serif:"Literata",Georgia,"Times New Roman",serif;
- position:relative;z-index:1000;margin:0;padding:0;background:var(--eo-bg);color:var(--eo-ink);
+ position:relative;top:auto;left:auto;right:auto;bottom:auto;z-index:1000;margin:0;padding:0;width:auto;max-width:none;background:var(--eo-bg);color:var(--eo-ink);
  border-bottom:1px solid var(--eo-line);font:400 16px/1.4 var(--eo-serif);text-align:left;letter-spacing:normal;text-transform:none}
 .eo-top *,.eo-top *::before,.eo-top *::after{box-sizing:border-box}
 .eo-top .eo-wrap{max-width:1240px;margin:0 auto;display:flex;align-items:center;flex-wrap:wrap;gap:4px 28px;padding:6px max(5vw,16px)}
