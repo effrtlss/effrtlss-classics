@@ -123,17 +123,27 @@ function syncRom() {
   document.querySelectorAll("[data-wl]").forEach(x => { if (x.dataset.wl !== "li") x.setAttribute("aria-pressed", (localStorage.getItem("ko-wlayer") || "ro") !== "li" && (x.dataset.wl === "ro") === set.ro); });
 }
 const RATE_LABEL = {0: "Slow", 0.25: "¼x", 0.5: "½x", 0.75: "¾x", 1: "1x", 2: "2x"};
+// one text size for the whole Korean resource, remembered on this device
+const TZ = [0.9, 1, 1.12, 1.25, 1.4, 1.6, 1.8, 2];
+let tzi = Math.max(0, TZ.indexOf(+store.get("ko-tz"))); if (store.get("ko-tz") === null) tzi = 1;
+function applyTz() {
+  document.documentElement.style.setProperty("--tz", TZ[tzi]);
+  document.querySelectorAll(".tzv").forEach(x => { x.textContent = Math.round(TZ[tzi] * 100) + "%"; });
+  document.querySelectorAll(".tzb[data-tz='-1']").forEach(b => { b.disabled = tzi === 0; });
+  document.querySelectorAll(".tzb[data-tz='1']").forEach(b => { b.disabled = tzi === TZ.length - 1; });
+}
+document.addEventListener("click", ev => { const b = ev.target.closest(".tzb"); if (!b) return; tzi = Math.min(TZ.length - 1, Math.max(0, tzi + +b.dataset.tz)); store.set("ko-tz", TZ[tzi]); applyTz(); });
+applyTz();
 function paint() {
   syncRom();
   const sens = $("sens"); if (!sens) return;
   const li = set.mode === "li";
   sens.classList.toggle("listen", li); sens.classList.toggle("noro", !set.ro); sens.classList.toggle("nogl", !set.gl);
-  sens.style.setProperty("--zs", set.zs + "px");
   $("tg-ro").setAttribute("aria-pressed", !li && set.ro); $("tg-gl").setAttribute("aria-pressed", !li && set.gl);
   $("tg-ro").querySelector(".st").textContent = !li && set.ro ? "On" : "Off"; $("tg-gl").querySelector(".st").textContent = !li && set.gl ? "On" : "Off";
   $("tg-ro").disabled = $("tg-gl").disabled = li;
   document.querySelectorAll("[data-mode]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === set.mode));
-  $("zs").value = set.zs; $("rate").textContent = RATE_LABEL[set.rate];
+  $("rate").textContent = RATE_LABEL[set.rate];
   document.querySelectorAll("[data-rate]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.rate === set.rate));
   store.set("ko-mode", set.mode); store.set("ko-ro", set.ro ? "1" : "0"); store.set("ko-gl", set.gl ? "1" : "0"); store.set("ko-zs", set.zs); store.set("ko-rate", set.rate);
 }
@@ -143,9 +153,6 @@ const fromToggles = () => { set.mode = !set.ro && !set.gl ? "ko" : set.ro && !se
 $("tg-ro").addEventListener("click", () => { set.ro = !set.ro; fromToggles(); });
 $("tg-gl").addEventListener("click", () => { set.gl = !set.gl; fromToggles(); });
 $("tg-wp").addEventListener("click", () => { set.wp = !set.wp; store.set("ko-wp", set.wp ? "1" : "0"); syncRom(); });
-$("zs").addEventListener("input", ev => { set.zs = +ev.target.value; paint(); });
-$("zs-").addEventListener("click", () => { set.zs = Math.max(18, set.zs - 2); paint(); });
-$("zs+").addEventListener("click", () => { set.zs = Math.min(40, set.zs + 2); paint(); });
 $("rsetb").addEventListener("click", () => { const r = $("rset"), open = r.hidden; r.hidden = !open; $("rsetb").setAttribute("aria-expanded", open); if (open) { $("speeds").hidden = true; $("rate").setAttribute("aria-expanded", false); } });
 $("romtg").addEventListener("click", () => { set.ro = !set.ro; if (set.mode !== "li") set.mode = !set.ro && !set.gl ? "ko" : set.ro && !set.gl ? "ro" : set.ro && set.gl ? "bi" : "custom"; store.set("ko-ro", set.ro ? "1" : "0"); store.set("ko-mode", set.mode); paint(); });
 $("rate").addEventListener("click", () => { $("rset").hidden = true; $("rsetb").setAttribute("aria-expanded", false); const s = $("speeds"), open = s.hidden; s.hidden = !open; $("rate").setAttribute("aria-expanded", open); });
@@ -426,7 +433,13 @@ async function fromStory(si, ti) {
     const head = t.m.find(m => m[2]) || null, e = head ? BYID.get(head[2]) : null;
     const name = t.m.find(m => m[1] === "N" && !m[2] && S.names && S.names[m[0]]);
     const blends = wparts(t).filter(p => p.c === "x"), wpc = m => PCLS(m[1]);
-    const parts = t.m.filter(m => !/^S/.test(m[1])).map(m => m[3] ? `<button type="button" class="part g c-${wpc(m)}" data-gk="${esc(m[3])}"><span lang="ko">${esc(m[0].replace(/[ᆫᆯᆸ]/g, c => ({"ᆫ": "-ㄴ", "ᆯ": "-ㄹ", "ᆸ": "-ㅂ"})[c]))}</span><i>${esc((KGRAMMAR[m[3]] || {}).n || "ending")}</i></button>`
+    const mms = t.m.filter(m => !/^S/.test(m[1]));
+    const endForm = (m, k) => { const pv = mms[k - 1]; if (!pv || /^(E|J|VCP)/.test(pv[1]) || !/^E/.test(m[1]) || !/^[어었]/.test(m[0])) return m[0];
+      const ls = [...pv[0]].filter(HG.isSyl), sl = ls[ls.length - 1]; if (!sl) return m[0]; const [, v, f] = HG.split(sl);
+      const vv = v === "ㅡ" && ls.length > 1 ? HG.split(ls[ls.length - 2])[1] : v;
+      const ah = /하$/.test(pv[0]) ? "여" : /[ㅏㅗ]/.test(vv) && (f !== "ㅂ" || /^(돕|곱)$/.test(sl)) ? "아" : "";
+      return ah ? m[0].replace(/^어/, ah).replace(/^었/, ah === "여" ? "였" : "았") : m[0]; };
+    const parts = mms.map((m, k) => [endForm(m, k), ...m.slice(1)]).map(m => m[3] ? `<button type="button" class="part g c-${wpc(m)}" data-gk="${esc(m[3])}"><span lang="ko">${esc(m[0].replace(/[ᆫᆯᆸ]/g, c => ({"ᆫ": "-ㄴ", "ᆯ": "-ㄹ", "ᆸ": "-ㅂ"})[c]))}</span><i>${esc((KGRAMMAR[m[3]] || {}).n || "ending")}</i></button>`
       : m[2] ? `<button type="button" class="part w c-${wpc(m)}" data-entry="${m[2]}"><span lang="ko">${esc(m[4])}</span><i>${esc((BYID.get(m[2]) || {}).en || "")}</i></button>`
       : `<span class="part w c-${wpc(m)}"><span lang="ko">${esc(m[0])}</span><i>${esc(S.names && S.names[m[0]] || "")}</i></span>`).join(`<span class="plus">+</span>`);
     const d = e ? (await loadDetail(e.id))[e.id] : null;
