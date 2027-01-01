@@ -110,14 +110,15 @@ function count() { $("myn").textContent = BANK.length; }
 
 /* ---------------------------------------------- settings */
 const MODES = ["li", "ko", "ro", "bi"];
-const set = {mode: MODES.includes(store.get("ko-mode")) ? store.get("ko-mode") : "bi", ro: store.get("ko-ro") !== "0", gl: store.get("ko-gl") !== "0",
+const set = {mode: MODES.includes(store.get("ko-mode")) ? store.get("ko-mode") : "bi", ro: store.get("ko-ro") !== "0", gl: store.get("ko-gl") !== "0", wp: store.get("ko-wp") !== "0",
   zs: +store.get("ko-zs") || 24, rate: [0, 0.25, 0.5, 0.75, 1, 2].includes(+store.get("ko-rate")) && store.get("ko-rate") !== null ? +store.get("ko-rate") : 0.75};
 if (IOS && set.rate === 0.25) set.rate = 0;
 const JAMO_R = {"ㄱ": "g", "ㄴ": "n", "ㄷ": "d", "ㄹ": "l", "ㅁ": "m", "ㅂ": "b", "ㅅ": "s", "ㅆ": "ss", "ㅇ": "ng"};
 const romOf = ko => HG.rom(String(ko)).replace(/[ㄱ-ㅎ]/g, c => JAMO_R[c] || "");
 const RZ = ko => `<span class="rz" aria-hidden="true">${esc(romOf(ko))}</span>`;   // the spoken-form romanization line, hidden site-wide by the toggle
 function syncRom() {
-  document.body.classList.toggle("romoff", !set.ro);
+  document.body.classList.toggle("romoff", !set.ro); document.body.classList.toggle("wpoff", !set.wp);
+  const w = $("tg-wp"); if (w) { w.setAttribute("aria-pressed", set.wp); w.querySelector(".st").textContent = set.wp ? "On" : "Off"; }
   const b = $("romtg"); if (b) { b.setAttribute("aria-pressed", set.ro); b.querySelector(".st").textContent = set.ro ? "On" : "Off"; }
   document.querySelectorAll("[data-wl]").forEach(x => { if (x.dataset.wl !== "li") x.setAttribute("aria-pressed", (localStorage.getItem("ko-wlayer") || "ro") !== "li" && (x.dataset.wl === "ro") === set.ro); });
 }
@@ -141,6 +142,7 @@ document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click"
 const fromToggles = () => { set.mode = !set.ro && !set.gl ? "ko" : set.ro && !set.gl ? "ro" : set.ro && set.gl ? "bi" : "custom"; paint(); };
 $("tg-ro").addEventListener("click", () => { set.ro = !set.ro; fromToggles(); });
 $("tg-gl").addEventListener("click", () => { set.gl = !set.gl; fromToggles(); });
+$("tg-wp").addEventListener("click", () => { set.wp = !set.wp; store.set("ko-wp", set.wp ? "1" : "0"); syncRom(); });
 $("zs").addEventListener("input", ev => { set.zs = +ev.target.value; paint(); });
 $("zs-").addEventListener("click", () => { set.zs = Math.max(18, set.zs - 2); paint(); });
 $("zs+").addEventListener("click", () => { set.zs = Math.min(40, set.zs + 2); paint(); });
@@ -232,8 +234,33 @@ function seals(id, label) {
 }
 
 /* ---------------------------------------------- the story */
+/* word parts: stem, endings and particles in their own colours; pieces that fuse when spoken show as one blended chunk */
+const FIN_J = {"ᆨ": "ㄱ", "ᆫ": "ㄴ", "ᆯ": "ㄹ", "ᆷ": "ㅁ", "ᆸ": "ㅂ", "ᆻ": "ㅆ", "ᆼ": "ㅇ"};
+const jamOf = s => [...s].flatMap(c => HG.isSyl(c) ? HG.split(c).filter(Boolean) : [FIN_J[c] || c]);
+const PCLS = tag => /^J/.test(tag) ? "p" : /^(E|X|VCP)/.test(tag) ? "e" : "s";
+const PNAME = {s: "stem", e: "ending", p: "particle", x: "blended"};
+function wparts(t) {
+  const ms = (t.m || []).filter(m => !/^S/.test(m[1])), chars = [...t.z];
+  if (!ms.length) return [{tx: t.z, c: "s", ms: []}];
+  const S = [], M = [];
+  chars.forEach((c, i) => (HG.isSyl(c) ? HG.split(c).filter(Boolean) : [c]).forEach(j => S.push({j, i, k: []})));
+  ms.forEach((m, k) => jamOf(m[0]).forEach(j => M.push({j, k})));
+  let a = 0; while (a < S.length && a < M.length && S[a].j === M[a].j) { S[a].k = [M[a].k]; a++; }
+  let b = 0; while (b < S.length - a && b < M.length - a && S[S.length - 1 - b].j === M[M.length - 1 - b].j) { S[S.length - 1 - b].k = [M[M.length - 1 - b].k]; b++; }
+  const mid = [...new Set(M.slice(a, M.length - b).map(x => x.k))];
+  for (let i = a; i < S.length - b; i++) S[i].k = mid.slice();
+  const syl = chars.map((ch, i) => ({ch, k: [...new Set(S.filter(x => x.i === i).flatMap(x => x.k))].sort((p, q) => p - q)}));
+  const out = [];
+  syl.forEach(y => {
+    const c = y.k.length === 1 ? PCLS(ms[y.k[0]][1]) : y.k.length ? "x" : "s", key = y.k.join(",");
+    const last = out[out.length - 1];
+    if (last && last.key === key && (c !== "x" || last.c === "x")) last.tx += y.ch; else out.push({tx: y.ch, c, key, ms: y.k.map(k => ms[k])});
+  });
+  return out;
+}
+const wpHtml = t => wparts(t).map(p => `<span class="wp ${p.c}">${esc(p.tx)}</span>`).join("");
 function tokenHtml(t, si, ti) {
-  return `<span class="gp">${t.l ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.l)}</b><em> </em></span>` : ""}<span class="tk${t.k ? " k" : ""}" role="button" tabindex="0" data-w="${si}.${ti}" aria-label="${esc(t.z)}, ${esc(t.g)}"><i>${esc(t.r)}</i><b lang="ko">${esc(t.z)}</b><em>${esc(t.g)}</em></span>${t.p ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.p)}</b><em> </em></span>` : ""}</span>`;
+  return `<span class="gp">${t.l ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.l)}</b><em> </em></span>` : ""}<span class="tk${t.k ? " k" : ""}" role="button" tabindex="0" data-w="${si}.${ti}" aria-label="${esc(t.z)}, ${esc(t.g)}"><i>${esc(t.r)}</i><b lang="ko">${wpHtml(t)}</b><em>${esc(t.g)}</em></span>${t.p ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.p)}</b><em> </em></span>` : ""}</span>`;
 }
 function renderStory() {
   document.title = `${S.title} · effrtlss / korean`;
@@ -243,6 +270,7 @@ function renderStory() {
   $("story").innerHTML = `
     <p class="meta"><span class="pill">${esc(S.level)} · ${esc(S.track)}</span><span>~${esc(S.minutes)} min read</span><span>${S.words} words · ${blocks} syllable blocks</span><span>${S.onList === 100 ? `Every word on the ${esc(S.level)} list` : ""}</span></p>
     <p class="hint">· Tap any word to see its letters, how it's said, its parts and its Hanja roots. Underlined words are the story's key words.</p>
+    <p class="wplegend" aria-hidden="true"><span class="wp s">stem</span><span class="wp e">ending</span><span class="wp p">particle</span><span class="wp x">blended</span></p>
     <h2 lang="ko">${esc(S.title)}</h2>${RZ(S.title)}<p class="en-t">${esc(S.en)}</p>
     <p class="sum">${esc(S.summary)}</p>
     <ol class="sens" id="sens">${S.sentences.map((s, si) => `<li class="sen">
@@ -330,14 +358,15 @@ async function fromStory(si, ti) {
     if (!BYID.size) await Promise.all([loadDict(), loadHanja()]);
     const head = t.m.find(m => m[2]) || null, e = head ? BYID.get(head[2]) : null;
     const name = t.m.find(m => m[1] === "N" && !m[2] && S.names && S.names[m[0]]);
-    const parts = t.m.filter(m => !/^S/.test(m[1])).map(m => m[3] ? `<button type="button" class="part g" data-gk="${esc(m[3])}"><span lang="ko">${esc(m[0].replace(/[ᆫᆯᆸ]/g, c => ({"ᆫ": "-ㄴ", "ᆯ": "-ㄹ", "ᆸ": "-ㅂ"})[c]))}</span><i>${esc((KGRAMMAR[m[3]] || {}).n || "ending")}</i></button>`
-      : m[2] ? `<button type="button" class="part w" data-entry="${m[2]}"><span lang="ko">${esc(m[4])}</span><i>${esc((BYID.get(m[2]) || {}).en || "")}</i></button>`
-      : `<span class="part w"><span lang="ko">${esc(m[0])}</span><i>${esc(S.names && S.names[m[0]] || "")}</i></span>`).join(`<span class="plus">+</span>`);
+    const blends = wparts(t).filter(p => p.c === "x"), wpc = m => PCLS(m[1]);
+    const parts = t.m.filter(m => !/^S/.test(m[1])).map(m => m[3] ? `<button type="button" class="part g c-${wpc(m)}" data-gk="${esc(m[3])}"><span lang="ko">${esc(m[0].replace(/[ᆫᆯᆸ]/g, c => ({"ᆫ": "-ㄴ", "ᆯ": "-ㄹ", "ᆸ": "-ㅂ"})[c]))}</span><i>${esc((KGRAMMAR[m[3]] || {}).n || "ending")}</i></button>`
+      : m[2] ? `<button type="button" class="part w c-${wpc(m)}" data-entry="${m[2]}"><span lang="ko">${esc(m[4])}</span><i>${esc((BYID.get(m[2]) || {}).en || "")}</i></button>`
+      : `<span class="part w c-${wpc(m)}"><span lang="ko">${esc(m[0])}</span><i>${esc(S.names && S.names[m[0]] || "")}</i></span>`).join(`<span class="plus">+</span>`);
     const d = e ? (await loadDetail(e.id))[e.id] : null;
     openSheet("Word Inspector", `
       <div class="ins-head"><b class="ins-w" lang="ko">${esc(t.z)}</b><span class="ins-r">${esc(t.r)}</span><span class="ins-meta">${esc(t.g)}</span></div>
       <div class="cyt"><button type="button" class="lk say" data-tts="${esc(t.z)}">${SAY}Listen</button>${e ? `<button type="button" class="lk save" data-save="${esc(e.w)}" data-id="${e.id}" data-en="${esc(e.en)}" aria-pressed="${isSaved(e.w)}">${STAR}Save</button>` : ""}<button type="button" class="lk" data-readfrom="${si}.${ti}">${PLAY}Read from here</button></div>
-      <div class="ins-sec ins-parts"><p class="eyebrow">How it's built</p><div class="parts">${parts}</div><div class="gnote" hidden></div></div>
+      <div class="ins-sec ins-parts"><p class="eyebrow">How it's built</p><div class="parts">${parts}</div>${blends.length ? `<p class="wpnote">${blends.map(p => `<b lang="ko">${esc(p.tx)}</b> = <span lang="ko">${esc(p.ms.map(m => m[0].replace(/[ᆨᆫᆯᆷᆸᆻᆼ]/g, c => "-" + FIN_J[c])).join(" + "))}</span>`).join("; ")}: these pieces melt together when spoken.</p>` : ""}<div class="gnote" hidden></div></div>
       <div class="ins-sec"><p class="eyebrow">Letters</p>${blocksHtml(t.z)}</div>
       <div class="ins-sec"><p class="eyebrow">How it's said</p>${saidHtml(t.z, t.s, t.ru)}</div>
       ${e ? hanjaHtml(e.o, e.id) : ""}
