@@ -342,7 +342,7 @@ function renderStory() {
   const same = IDX.filter(e => e.track === S.track), i = same.findIndex(e => e.id === S.id), nx = i >= 0 && i < same.length - 1 ? same[i + 1] : IDX[IDX.findIndex(e => e.id === S.id) + 1];
   const blocks = S.sentences.flatMap(x => x.t).reduce((a, t) => a + HG.blocks(t.z).length, 0);
   $("story").innerHTML = `
-    <p class="meta"><span class="pill">${esc(S.level)} · ${esc(S.track)}</span><span>~${esc(S.minutes)} min read</span><span>${S.words} words · ${blocks} syllable blocks</span><span>${S.onList === 100 ? `Every word on the ${esc(S.level)} list` : ""}</span></p>
+    <p class="meta"><span class="pill">${esc(S.level)} · ${esc(S.track)}</span><span>~${esc(S.minutes)} min read</span><span>${S.words} words · ${(S.vocab || []).length} unique · ${blocks} syllable blocks</span><span>${S.onList === 100 ? `Every word on the ${esc(S.level)} list` : ""}</span></p>
     <p class="hint">· Tap any word to see its letters, how it's said, its parts and its Hanja roots. Underlined words are the story's key words.</p>
     <p class="wplegend" aria-hidden="true"><span class="wp s">stem</span><span class="wp e">ending</span><span class="wp p">particle</span><span class="wp x">blended</span></p>
     <h2 lang="ko">${esc(S.title)}</h2>${RZ(S.title)}<p class="en-t">${esc(S.en)}</p>
