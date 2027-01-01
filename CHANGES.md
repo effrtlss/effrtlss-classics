@@ -275,3 +275,9 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - `sitemap.xml` and `llms.txt` list the page.
 - Learn menu labels (Joel): effrtlss mandarin, effrtlss korean, Explore Chengyu, Explore Mohican.
 - Learn menu labels in Title Caps (Joel): Effrtlss Mandarin, Effrtlss Korean, Explore Chengyu, Explore Mohican. Page titles unchanged.
+
+## 2027-01-01: Design fixes (Joel, Dec 31)
+
+- Home: the book covers show once, in the shelf. The fan of covers beside the intro and the covers on the three collection cards are gone, so the intro is never under a cover. The shelf is a grid that wraps (6 across on a computer, 4 on a tablet, 3 on a phone), with no sideways scrolling. On wide screens the rust 为无为 sits to the left of the intro. Commits 5293b07 and 1f97819.
+- Mandarin stories: one compact reading bar, as in effrtlss / korean: play, stop, position, Aa and speed. Reading mode, Pinyin, Gloss and character size open under Aa (`mandarin/index.html`, `reader.js?v=8`, `reader.css?v=6`). Commit c004237.
+- Webtoons page (`webtoons/index.html` only, episodes and `ewu.css` untouched): the effrtlss ONE header and menu, site colours (rust accent) and type (Oswald and Literata), and "effrtlss" in lowercase. Joel likes the old Webtoons look and may want it back: to undo, revert commits 95562ad and b03b9e1 (`git revert 95562ad b03b9e1`). Until then, leave `webtoons/index.html` out of site-wide `site.css?v=` bumps so the revert stays clean.
