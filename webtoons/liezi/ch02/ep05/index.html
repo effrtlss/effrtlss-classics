@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. 黄帝第二 huáng dì · The Yellow Emperor — Ep. 05: The Dreaming Emperor &amp; Riding the Wind | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="EWU-02 Riding on Clouds: The Wisdom of Liezi, Volume I — Chapter 2, Episode 5 (§2.1–2.3). 14 carved-woodblock Xianxia plates, 2 nested zoom-in insets, and 3 verified chengyu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=6">
+  <style>
+/* === Ep. 05 Mineral Palette & Visual-First Webtoon Extensions (Positive Clearance Only) === */
+:root {
+  --lapis: #1e5f8a;
+  --wind-qi: #5c8faf;
+  --amber: #d48318;
+  --cinnabar: #b22e20;
+  --paper-cream: #f4ede0;
+}
+
+.cover-splash.liezi-ch02-ep5-splash::before {
+  content: "乘风";
+  font-size: clamp(5.5rem, 23vw, 9.5rem);
+}
+.cover-splash.liezi-ch02-ep5-splash {
+  box-shadow: 7px 7px 0 var(--lapis);
+}
+.cover-splash.liezi-ch02-ep5-splash h1 {
+  text-shadow: 3px 3px 0 var(--lapis);
+}
+
+/* Crisp micro-captions (visual-first pacing) */
+.micro-cap {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2f2a24;
+  background: var(--paper-card);
+  border-left: 4px solid #171513;
+  padding: 0.36rem 0.65rem;
+  margin-top: 0.65rem;
+  line-height: 1.35;
+}
+.micro-cap.lapis { border-left-color: var(--lapis); background: #f3f7fa; color: #163f5b; }
+.micro-cap.amber { border-left-color: var(--amber); background: #fbf5e8; color: #5c3706; }
+.micro-cap.cinnabar { border-left-color: var(--cinnabar); background: #faf1ef; color: #681a12; }
+
+.micro-cap-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.75rem 0.85rem;
+  margin-top: 0.65rem;
+  background: var(--paper-card);
+  border: 2px solid #171513;
+  border-left: 5px solid var(--amber);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.38;
+  color: #171513;
+}
+.micro-cap-card.lapis { border-left-color: var(--lapis); background: #f3f7fa; }
+.micro-cap-card.cinnabar { border-left-color: var(--cinnabar); background: #faf1ef; }
+.micro-cap-card .tag {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cinnabar);
+  margin-bottom: 0.28rem;
+}
+.micro-cap-card.lapis .tag { color: var(--lapis); }
+.micro-cap-card.amber .tag { color: #8c5308; }
+
+/* Frame-breaking parchment-gutter speech bubbles (positive clearance, zero face overlap) */
+.fb-bubble {
+  position: relative;
+  background: #fbf7ef;
+  border: 2.2px solid #171513;
+  box-shadow: 4px 4px 0 rgba(23, 21, 19, 0.16);
+  padding: 0.62rem 0.88rem;
+  margin-top: 0.68rem;
+  font-family: "Comic Neue", "EB Garamond", serif;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.4;
+  color: #171513;
+}
+.fb-bubble .spk {
+  display: inline-block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.08rem 0.42rem;
+  margin-right: 0.4rem;
+  background: #171513;
+  color: #f4ede0;
+  vertical-align: middle;
+}
+.fb-bubble.bubble-emperor { border-color: var(--cinnabar); background: #fcf6f3; }
+.fb-bubble.bubble-emperor .spk { background: var(--cinnabar); }
+.fb-bubble.bubble-liezi { border-color: var(--lapis); background: #f0f6fa; }
+.fb-bubble.bubble-liezi .spk { background: var(--lapis); }
+.fb-bubble.bubble-yin { border-color: #6b4c3b; background: #f8f3ee; }
+.fb-bubble.bubble-yin .spk { background: #6b4c3b; }
+.fb-bubble.bubble-minister { border-color: #4b555f; background: #f4f5f6; }
+.fb-bubble.bubble-minister .spk { background: #4b555f; }
+.fb-bubble.bubble-master { border-color: #8c5308; background: #fcf7eb; }
+.fb-bubble.bubble-master .spk { background: #8c5308; }
+.fb-bubble.align-right { margin-left: 1.5rem; }
+.fb-bubble.align-left { margin-right: 1.5rem; }
+.gutter-dialogue-finale {
+  margin-top: 0.72rem;
+  padding: 0.15rem 0.25rem 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+/* Dynamic panel rows */
+.row-65-35 {
+  display: grid;
+  grid-template-columns: 65fr 35fr;
+  gap: 0.65rem;
+  margin-top: 0.7rem;
+  align-items: stretch;
+}
+.row-38-62 {
+  display: grid;
+  grid-template-columns: 38fr 62fr;
+  gap: 0.65rem;
+  margin-top: 0.7rem;
+  align-items: stretch;
+}
+.row-4-beats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.42rem;
+  margin-top: 0.62rem;
+}
+.beat-pill {
+  background: var(--paper-card);
+  border: 1.8px solid #171513;
+  border-top: 4px solid var(--lapis);
+  padding: 0.42rem 0.45rem;
+  text-align: center;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.88rem;
+  line-height: 1.25;
+  color: #171513;
+}
+.beat-pill strong {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lapis);
+  margin-bottom: 0.12rem;
+}
+@media (max-width: 560px) {
+  .row-65-35, .row-38-62 { grid-template-columns: 1fr; }
+  .row-4-beats { grid-template-columns: repeat(2, 1fr); }
+}
+
+.panel-frame {
+  position: relative;
+  border: 2.5px solid #171513;
+  background: #f4ede0;
+  overflow: hidden;
+  margin-top: 0.65rem;
+}
+.panel-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.panel-frame.strip-wide {
+  aspect-ratio: 2.35 / 1;
+  border-width: 1.8px;
+}
+.panel-frame.strip-wide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+.panel-frame.diag-cut {
+  clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%);
+  border-width: 3.5px;
+}
+.panel-frame.borderless-still {
+  border: none;
+  background: transparent;
+}
+.panel-frame.rupture-splash {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--lapis);
+}
+.panel-frame.rupture-amber {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--amber);
+}
+.panel-frame.rupture-clean {
+  border: 3px solid #171513;
+  box-shadow: 6px 6px 0 rgba(23, 21, 19, 0.85);
+}
+
+/* Panel Type #9 — Nested Zoom-In Inset (pure-CSS crop-and-zoom reuse, #f4ede0 mat) */
+.zoom-inset-card {
+  margin-top: 0.78rem;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 440px;
+  padding: 7px;
+  background: var(--paper-cream);
+  border: 2.5px solid #171513;
+  outline: 2px solid var(--lapis);
+  outline-offset: -4px;
+  box-shadow: 5px 5px 0 rgba(30, 95, 138, 0.28);
+}
+.zoom-crop-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1.5px solid var(--lapis);
+  background: #e8dfd0;
+}
+.zoom-crop-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.zoom-crop-box.focus-eye img {
+  object-position: 58% 36%;
+  transform-origin: 58% 36%;
+  transform: scale(2.25);
+}
+.zoom-crop-box.focus-sleeve img {
+  object-position: 40% 56%;
+  transform-origin: 40% 56%;
+  transform: scale(2.0);
+}
+.zoom-caption {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lapis);
+  padding: 0.35rem 0.2rem 0.08rem;
+  text-align: center;
+}
+
+/* Border-crossing Bangers SFX */
+.sfx-band {
+  margin-top: 0.65rem;
+  margin-bottom: 0.15rem;
+  text-align: center;
+  font-family: "Bangers", "Impact", sans-serif;
+  letter-spacing: 0.09em;
+  font-size: clamp(1.55rem, 6.2vw, 2.3rem);
+  line-height: 1;
+  text-transform: uppercase;
+  padding: 0.18rem 0;
+}
+.sfx-band.sfx-lapis { color: var(--lapis); text-shadow: 2px 2px 0 #171513; transform: rotate(-1.5deg); }
+.sfx-band.sfx-amber { color: var(--amber); text-shadow: 2px 2px 0 #171513; transform: rotate(1.2deg); }
+
+/* Designed Absence (xu) — generous breathing-room parchment pauses */
+.pause-beat {
+  margin-top: 1.9rem;
+  margin-bottom: 1.9rem;
+  padding: 1.35rem 1.1rem;
+  text-align: center;
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.18rem;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+  color: #3a342e;
+  background: var(--paper-cream);
+  border-top: 1.5px solid rgba(23, 21, 19, 0.2);
+  border-bottom: 1.5px solid rgba(23, 21, 19, 0.2);
+}
+
+/* Back-of-issue appendix */
+.appendix-box {
+  margin-top: 1.9rem;
+  background: var(--paper-card);
+  border: 3px solid #171513;
+  box-shadow: 6px 6px 0 rgba(23, 21, 19, 0.88);
+  padding: 1.2rem 1.05rem;
+}
+.appendix-box h2 {
+  font-family: "Bangers", "Impact", sans-serif;
+  font-size: 1.7rem;
+  letter-spacing: 0.05em;
+  color: #171513;
+  border-bottom: 2px solid #171513;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.85rem;
+}
+.cy-card {
+  border: 2px solid #171513;
+  border-left: 6px solid var(--lapis);
+  background: var(--paper-cream);
+  padding: 0.85rem 0.9rem;
+  margin-top: 0.75rem;
+}
+.cy-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+.cy-hz {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #171513;
+  letter-spacing: 0.08em;
+}
+.cy-py {
+  font-family: "EB Garamond", serif;
+  font-style: italic;
+  font-size: 1.02rem;
+  color: var(--lapis);
+  font-weight: 700;
+}
+.cy-sec {
+  margin-left: auto;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #171513;
+  color: #f4ede0;
+  padding: 0.12rem 0.42rem;
+}
+.cy-lit {
+  font-size: 0.88rem;
+  color: #554c41;
+  margin-bottom: 0.28rem;
+}
+.cy-mean {
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #171513;
+  margin-bottom: 0.3rem;
+}
+.cy-ex {
+  font-size: 0.9rem;
+  line-height: 1.42;
+  color: #3a342e;
+  padding-top: 0.3rem;
+  border-top: 1px dashed rgba(23, 21, 19, 0.2);
+}
+
+.ep-nav {
+  margin-top: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+.ep-pill {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid #171513;
+  background: var(--paper-card);
+  text-decoration: none;
+  color: #171513;
+}
+.ep-pill:hover { background: var(--lapis); color: #fff; border-color: var(--lapis); }
+.ep-pill.disabled { opacity: 0.5; pointer-events: none; background: #e8e0d0; }
+
+
+/* House style (Dec 31): narration strips like Ch. 1, every bubble named, tails point up to the speaker's panel */
+.narration-strip.cerulean { border-left-color: #1f5c91; }
+.fb-bubble { margin-top: 0.95rem; max-width: 92%; }
+.fb-bubble::after { content: ""; position: absolute; top: -7px; bottom: auto; width: 10px; height: 10px; background: inherit; border: 0; border-left: 2.2px solid; border-top: 2.2px solid; border-color: inherit; transform: rotate(45deg); }
+.fb-bubble.tail-left::after { left: 18px; right: auto; }
+.fb-bubble.tail-right { margin-left: auto; }
+.fb-bubble.tail-right::after { right: 18px; left: auto; }
+  </style>
+</head>
+<body class="ser ser-liezi">
+
+  <header class="masthead">
+    <a class="ewu-home" href="/">&larr; effrtlss ONE</a>
+    <a class="brand" href="../../../"><span class="brand-seal"></span>effrtlss · webtoons</a>
+    <nav class="page-jump" aria-label="Episode navigation">
+      <a href="#sec-2-1">§2.1</a>
+      <a href="#sec-2-2">§2.2</a>
+      <a href="#sec-2-3">§2.3</a>
+      <a href="#appendix">Chengyu</a>
+    </nav>
+  </header>
+
+  <main class="book">
+
+    <section class="cover-splash liezi-ch02-ep5-splash" aria-label="Episode Cover">
+      <p class="kicker">EC-001 · EWU-02 · Riding on Clouds · Vol. I · Chapter 2</p>
+      <h1>The Dreaming Emperor &amp; Riding the Wind</h1>
+      <p class="cover-sub">2. 黄帝第二 huáng dì · The Yellow Emperor — Episode 5 (§2.1–2.3)</p>
+      <p class="cover-meta">14 Woodblock Plates · 2 Zoom Insets · 3 Verified Chengyu</p>
+    </section>
+
+    <div class="panel-frame rupture-splash">
+      <img src="panels/P5_01_Cover_Splash.webp" width="900" height="1600" loading="eager" alt="Liezi soaring effortlessly across dawn clouds on luminous lapis-cerulean and slate-blue wind qi above misty peaks.">
+    </div>
+
+    <!-- ==================== §2.1 THE YELLOW EMPEROR'S DREAM ==================== -->
+    <section class="comic-page" id="sec-2-1">
+      <div class="page-head">
+        <span class="page-sec">§2.1 · The Yellow Emperor’s Dream</span>
+        <span class="page-folio">Ch. 2 · Ep. 05 · Page 1</span>
+      </div>
+      <div class="row-65-35">
+        <div class="panel-frame">
+          <img src="panels/P5_02_Emperor_Indulgence.webp" width="1200" height="675" loading="eager" alt="Yellow Emperor in cinnabar and amber silk reclining amid bronze chime bells and feast bowls, dulled by sensory excess.">
+        </div>
+        <div class="micro-cap-card cinnabar">
+          <span class="tag">Years 1–15</span>
+          For his first fifteen years on the throne, the Yellow Emperor pleased his ears and eyes, and gave his nose and mouth whatever they wanted.
+        </div>
+      </div>
+      <div class="panel-frame diag-cut">
+        <img src="panels/P5_03_Emperor_Exhausted_Duty.webp" width="1200" height="675" loading="eager" alt="Aged Yellow Emperor hunched over towering stacks of bamboo scroll slips under flickering amber oil lamps.">
+      </div>
+      <p class="narration-strip cerulean">For the next fifteen years he labored for the people. Either way, his skin grew withered and dark, and his five feelings were dulled and confused.</p>
+      <div class="fb-bubble bubble-emperor tail-left"><span class="spk">Yellow Emperor</span>“My mistake goes deep. Looking after myself brings trouble like this, and governing all things brings trouble like this.”</div>
+      <div class="panel-frame strip-wide">
+        <img src="panels/P5_04_Great_Courtyard_Fast.webp" width="1200" height="675" loading="lazy" alt="Empty bell racks pushed aside; the Yellow Emperor in cream hemp meditating beside a lone pine in morning wind.">
+      </div>
+      <div class="pause-beat">He took down the racks of bells, withdrew to a lodge in the Great Courtyard, and for three months took no part in government.</div>
+      <div class="panel-frame">
+        <img src="panels/P5_05_Emperor_Dream_Eye.webp" width="1200" height="675" loading="lazy" alt="Yellow Emperor resting in daytime stillness, half-open eye catching golden light as lapis dream wisps rise.">
+      </div>
+      <div class="zoom-inset-card">
+        <div class="zoom-crop-box focus-eye">
+          <img src="panels/P5_05_Emperor_Dream_Eye.webp" width="1200" height="675" loading="lazy" alt="Zoom detail of the Yellow Emperor's waking eye catching amber-gold light.">
+        </div>
+        <div class="zoom-caption">Zoom Inset #1 · The Waking Eye</div>
+      </div>
+      <p class="narration-strip cerulean">One day he fell asleep in the daytime and dreamed that he traveled to the Land of Huaxu, farther than any boat or cart could go.</p>
+      <div class="sfx-band sfx-amber">DRIFT…</div>
+      <div class="panel-frame rupture-amber">
+        <img src="panels/P5_06_Huaxu_Dream_Splash.webp" width="900" height="1600" loading="lazy" alt="The Land of Huaxu: floating cloud terraces, glowing amber skies, lapis wind ribbons, people walking air and sleeping on empty space.">
+      </div>
+      <p class="narration-strip cerulean">In that land there are no rulers or leaders, and its people have no cravings or desires: everything is simply as it is of itself.</p>
+      <p class="narration-strip cerulean">They ride on the air as if walking on solid ground, and sleep on empty space as if lying in bed. They move by spirit alone.</p>
+      <div class="row-38-62">
+        <div class="micro-cap-card amber">
+          <span class="tag">Awakened</span>
+          When he woke, he was happy and content. He summoned his ministers, Heaven Elder, Limu and Ji of Mount Tai.
+        </div>
+        <div class="panel-frame">
+          <img src="panels/P5_07_Ministers_Summoned.webp" width="1200" height="675" loading="lazy" alt="Three ministers bowing calmly in a sunlit courtyard as the awakened Yellow Emperor gestures toward the open sky.">
+        </div>
+      </div>
+      <div class="fb-bubble bubble-emperor tail-right"><span class="spk">Yellow Emperor</span>“For three months I lived in quiet, trying to find a way to look after myself and govern things, and I found no method at all.”</div>
+      <div class="fb-bubble bubble-emperor tail-right"><span class="spk">Yellow Emperor</span>“Then I grew tired and fell asleep, and dreamed what I have told you.”</div>
+      <div class="fb-bubble bubble-emperor tail-right"><span class="spk">Yellow Emperor</span>“Now I know that the highest Way cannot be sought with the feelings. I know it! I have got it! But I cannot tell it to you.”</div>
+      <p class="narration-strip cerulean">For twenty-eight more years the world was perfectly governed, almost like the Land of Huaxu. Then the Emperor rose up and went far away.</p>
+    </section>
+
+    <!-- ==================== §2.2 THE SPIRIT PEOPLE OF THE GU-YE MOUNTAINS ==================== -->
+    <section class="comic-page" id="sec-2-2">
+      <div class="page-head">
+        <span class="page-sec">§2.2 · Spirit People of Gu-ye</span>
+        <span class="page-folio">Ch. 2 · Ep. 05 · Page 2</span>
+      </div>
+      <div class="panel-frame rupture-splash">
+        <img src="panels/P5_08_Guye_Island_Splash.webp" width="900" height="1600" loading="lazy" alt="Island peaks of Mount Gu-ye rising where mighty rivers meet a vast lapis-cerulean sea beneath cinnabar cloud bands.">
+      </div>
+      <p class="narration-strip cerulean">The Gu-ye Mountains lie on an island where the rivers meet the sea. On those mountains live spirit people.</p>
+      <div class="panel-frame">
+        <img src="panels/P5_09_Spirit_People_Dew.webp" width="1200" height="675" loading="lazy" alt="Spirit people floating along mossy cliffs, cupping golden dew from lotus leaves beside serene deer and cranes.">
+      </div>
+      <p class="narration-strip cerulean">They breathe the wind and drink the dew, and do not eat the five grains. Their hearts are like a deep spring.</p>
+      <div class="pause-beat">They give nothing, and yet everything has enough. They gather nothing, and yet they themselves never lack anything.</div>
+    </section>
+
+    <!-- ==================== §2.3 RIDING THE WIND ==================== -->
+    <section class="comic-page" id="sec-2-3">
+      <div class="page-head">
+        <span class="page-sec">§2.3 · Riding the Wind</span>
+        <span class="page-folio">Ch. 2 · Ep. 05 · Page 3</span>
+      </div>
+      <div class="panel-frame">
+        <img src="panels/P5_10_Master_Laoshang_Bogao.webp" width="1200" height="675" loading="lazy" alt="Master Laoshang and Master Bogao conversing beneath a pine while young Liezi listens humbly across from them.">
+      </div>
+      <p class="narration-strip cerulean">Liezi studied under Master Laoshang and was friends with Master Bogao. When he had mastered the Way of both, he rode home on the wind.</p>
+      <div class="row-65-35">
+        <div class="panel-frame diag-cut">
+          <img src="panels/P5_11_Student_Yin_Gate.webp" width="1200" height="675" loading="lazy" alt="Impatient Student Yin in dusty plum-brown hemp glaring at the closed wooden gate as wind swirls past.">
+        </div>
+        <div class="micro-cap-card amber">
+          <span class="tag">Student Yin</span>
+          Ten times Student Yin asked Liezi for the secret, and ten times Liezi didn’t tell him. Resentful, he went away.
+        </div>
+      </div>
+      <p class="narration-strip cerulean">But after a few months he still couldn’t put it out of his mind, and he came back to follow Liezi again.</p>
+      <div class="fb-bubble bubble-liezi tail-right"><span class="spk">Liezi</span>“Why all this coming and going?”</div>
+      <div class="fb-bubble bubble-yin tail-left"><span class="spk">Student Yin</span>“Before, I asked you for something, and you wouldn’t tell me, so of course I was annoyed with you.”</div>
+      <div class="fb-bubble bubble-yin tail-left"><span class="spk">Student Yin</span>“Now I’ve gotten over it, so I’ve come back.”</div>
+      <div class="fb-bubble bubble-liezi tail-right"><span class="spk">Liezi</span>“Before, I thought you had some understanding. Are you really as crude as this?”</div>
+      <div class="fb-bubble bubble-liezi tail-right"><span class="spk">Liezi</span>“Sit down. I will tell you what I learned from my teacher.”</div>
+      <div class="panel-frame">
+        <img src="panels/P5_12_Nine_Years_Sequence.webp" width="1200" height="675" loading="lazy" alt="Four carved-woodblock beats of Liezi's nine years: stern stillness, faint smile, sitting beside his master, dissolving into wind qi.">
+      </div>
+      <div class="row-4-beats">
+        <div class="beat-pill"><strong>Year 3</strong>No thought of right and wrong. One glance.</div>
+        <div class="beat-pill"><strong>Year 5</strong>Right and wrong return. A first smile.</div>
+        <div class="beat-pill"><strong>Year 7</strong>No more right and wrong. A seat on the mat.</div>
+        <div class="beat-pill"><strong>Year 9</strong>Inside and outside used up.</div>
+      </div>
+      <div class="fb-bubble bubble-liezi tail-left"><span class="spk">Liezi</span>“After nine years I no longer knew that my teacher was my teacher, or that the other gentleman was my friend.”</div>
+      <div class="sfx-band sfx-lapis">WHOOOSH—!</div>
+      <div class="panel-frame borderless-still">
+        <img src="panels/P5_13_Drifting_Like_Chaff.webp" width="1200" height="675" loading="lazy" alt="Liezi floating horizontally across lapis-cerulean air, robes billowing like a dry autumn leaf on wind ribbons.">
+      </div>
+      <div class="zoom-inset-card">
+        <div class="zoom-crop-box focus-sleeve">
+          <img src="panels/P5_13_Drifting_Like_Chaff.webp" width="1200" height="675" loading="lazy" alt="Zoom detail of Liezi's wind-lifted sleeve and brass bell drifting like a dry leaf.">
+        </div>
+        <div class="zoom-caption">Zoom Inset #2 · Carried Like a Dry Leaf</div>
+      </div>
+      <div class="fb-bubble bubble-liezi tail-left"><span class="spk">Liezi</span>“My heart became still and my body loosened. I drifted east and west with the wind like a dry leaf or a husk.”</div>
+      <div class="fb-bubble bubble-liezi tail-left"><span class="spk">Liezi</span>“In the end I couldn’t tell whether the wind was riding me or I was riding the wind.”</div>
+      <div class="fb-bubble bubble-liezi tail-left"><span class="spk">Liezi</span>“Now you have been at your teacher’s door for less than a season, and already you’ve been resentful two or three times.”</div>
+      <div class="fb-bubble bubble-liezi tail-left"><span class="spk">Liezi</span>“How could you hope to walk on emptiness and ride the wind?”</div>
+      <div class="panel-frame rupture-splash">
+        <img src="panels/P5_14_Ch02_Ep05_Finale_Wind_Splash.webp" width="900" height="1600" loading="lazy" alt="Liezi soaring away across boundless sunlit clouds on surging lapis wind qi while Student Yin stands humbled by the distant gate below.">
+      </div>
+      <div class="pause-beat">Student Yin was deeply ashamed. He held his breath for a long time and didn’t dare say another word.</div>
+    </section>
+
+    <!-- ==================== BACK-OF-ISSUE APPENDIX ==================== -->
+    <section class="appendix-box" id="appendix">
+      <h2>Back-of-Issue · Verified Chengyu (§2.1–2.3)</h2>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">无为而治</span><span class="cy-py">wú wéi ér zhì</span><span class="cy-sec">§2.1 · The Yellow Emperor’s Dream</span></div><p class="cy-lit"><strong>Literal:</strong> no action and order · <strong>Origin:</strong> From the Lunyu of Confucius, 15.5</p><p class="cy-mean">To govern by doing nothing: rule so light that order arises by itself.</p><p class="cy-ex"><strong>Modern use:</strong> 好的管理者懂得无为而治，让员工自己发挥才能。 <em>Hǎo de guǎnlǐzhě dǒngde wú wéi ér zhì, ràng yuángōng zìjǐ fāhuī cáinéng.</em> — “A good manager knows how to govern by doing nothing, and lets employees use their own talents.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">餐风饮露</span><span class="cy-py">cān fēng yǐn lù</span><span class="cy-sec">§2.2 · The Spirit People of the Gu-ye Mountains</span></div><p class="cy-lit"><strong>Literal:</strong> eat wind drink dew · <strong>Origin:</strong> Built on this passage and the Zhuangzi, Chapter 1</p><p class="cy-mean">To eat the wind and drink the dew: originally the life of immortals; now, the hardships of a traveler sleeping out in the open.</p><p class="cy-ex"><strong>Modern use:</strong> 他们餐风饮露，走了三个月才到达拉萨。 <em>Tāmen cān fēng yǐn lù, zǒu le sān gè yuè cái dàodá Lāsà.</em> — “They roughed it for three months, sleeping in the open, before they reached Lhasa.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">乘风破浪</span><span class="cy-py">chéng fēng pò làng</span><span class="cy-sec">§2.3 · Riding the Wind</span></div><p class="cy-lit"><strong>Literal:</strong> ride wind break waves · <strong>Origin:</strong> From the Book of Song (late 5th century), the biography of Zong Que</p><p class="cy-mean">To ride the wind and break through the waves: to forge ahead boldly toward a great goal, overcoming every obstacle.</p><p class="cy-ex"><strong>Modern use:</strong> 祝你在新的一年里乘风破浪，一帆风顺！ <em>Zhù nǐ zài xīn de yī nián lǐ chéng fēng pò làng, yī fān fēng shùn!</em> — “Wishing you a new year of riding the wind and breaking through the waves, with fair winds all the way!”</p></div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter navigation">
+        <a class="nav-pill" href="../../ch01/ep04/">&larr; Ch. 1 · Ep. 4</a>
+        <a class="nav-pill" href="../../">All episodes</a>
+        <span class="nav-pill disabled" aria-disabled="true">Ep. 6 Coming Soon &rarr;</span>
+      </nav>
+      <p class="kicker">Next Episode · Ep. 6 · Chapter 2 continues</p>
+      <h2>Keep Wandering</h2>
+      <p>Read the full annotated book — <em>Riding on Clouds: The Wisdom of Liezi, Vol I</em> — and explore upcoming graphic-novel webtoons on <strong>effrtlss.one</strong> and <strong>amazon.com/author/effrtlss</strong>.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="ewu-credit">Vibe translated by <strong>Joel DesArmo</strong> with Claude AI · All illustrations vibe inked by <strong>Joel DesArmo</strong> with Gemini AI</p>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU) · 14 Plates · Back-of-Issue Appendix · Milwaukee</p>
+    </footer>
+
+  </main>
+
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last-liezi", here = location.pathname, me = "Chapter 2: The Yellow Emperor · Episode 5: The Dreaming Emperor & Riding the Wind";
+  const pages = [...document.querySelectorAll("main section[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+}
+</script>
+</body>
+</html>

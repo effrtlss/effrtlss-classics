@@ -1236,3 +1236,46 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .masthead-inner > .ewu-home { margin-right: 0.5rem; }
 .masthead-inner > .brand { display: inline-flex; vertical-align: middle; }
 .masthead-inner > .page-jump { margin-top: 0.3rem; }
+
+/* Credit line in every episode footer (Jan 1) */
+.book-footer p.ewu-credit { font-size: 0.8rem; line-height: 1.45; color: #cfc4b2; margin: 1.1rem auto 0; max-width: 520px; }
+.book-footer p.ewu-credit strong { color: #f4ede0; font-weight: 700; }
+
+/* One accent colour per series (Jan 1): Zhuangzi crimson, Liezi sky blue */
+.ser-zhuangzi { --series: #a8261e; --series-soft: rgba(168, 38, 30, 0.28); }
+.ser-liezi { --series: #2a7ab8; --series-soft: rgba(42, 122, 184, 0.3); }
+body.ser .masthead { border-bottom: 2.5px solid var(--ink); box-shadow: 0 3px 0 var(--series); }
+body.ser .brand-seal { background: var(--series); }
+body.ser .brand:hover { color: var(--series); }
+body.ser .page-jump a:hover { background: var(--series); border-color: var(--series); color: #fff; }
+body.ser .book-footer { box-shadow: 7px 7px 0 var(--series); }
+body.ser .nav-pill:hover { background: var(--series); border-color: var(--series); }
+body.ser .nav-pill.next { background: var(--series); border-color: var(--series); color: #fff; }
+body.ser .series-head .kicker { color: var(--series); }
+body.ser .ch-item.live { border-left-color: var(--series); box-shadow: 4px 4px 0 var(--series-soft); }
+body.ser .ch-item .btn-teal, body.ser .ewu-continue { background: var(--series); }
+
+/* Series cards on the Webtoons home (Jan 1): they wrap, never scroll sideways */
+.sv-shelf { margin: 0 0 1.9rem; }
+.sv-shelf-kicker { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--crimson); margin: 0 0 0.6rem; }
+.sv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1.1rem; }
+.sv-card { display: flex; gap: 0.85rem; align-items: flex-start; background: var(--paper); border: 3px solid var(--ink); border-top: 7px solid var(--series); box-shadow: 6px 6px 0 rgba(26, 24, 22, 0.88); padding: 0.85rem; min-width: 0; }
+.sv-cover { flex: 0 0 92px; display: block; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--series-soft); line-height: 0; }
+.sv-cover img { width: 100%; height: auto; display: block; }
+.sv-body { flex: 1 1 auto; min-width: 0; }
+.sv-kicker { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--series); margin: 0 0 0.2rem; }
+.sv-card h2 { font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; font-weight: 700; line-height: 1.2; margin: 0 0 0.25rem; }
+.sv-card h2 a { color: var(--ink); text-decoration: none; }
+.sv-card h2 a:hover { color: var(--series); }
+.sv-meta { font-size: 0.86rem; color: var(--ink-muted); margin: 0 0 0.6rem; }
+.sv-card .ewu-continue.sv-go { background: var(--series); margin: 0 0 0.55rem; padding: 0.5rem 0.7rem; box-shadow: 3px 3px 0 var(--ink); border-width: 2px; }
+.sv-card .ewu-continue.sv-go b { font-size: 0.95rem; line-height: 1.25; display: block; }
+.sv-new { font-size: 0.86rem; line-height: 1.35; color: var(--ink-muted); margin: 0 0 0.45rem; }
+.sv-new a { color: var(--ink); text-decoration-color: var(--series); text-underline-offset: 3px; }
+.sv-all { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--series); text-decoration: none; }
+.sv-all:hover { text-decoration: underline; }
+
+/* A book's own page */
+.sv-bookhead { display: flex; align-items: flex-end; gap: 0.8rem; margin: 0 0 1.1rem; }
+.sv-bookhead img { width: 96px; height: auto; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--series); display: block; }
+.sv-bookhead a { font-family: "Oswald", "Arial Narrow", sans-serif; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--series); text-decoration: none; }
