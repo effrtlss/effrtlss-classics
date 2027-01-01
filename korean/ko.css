@@ -507,3 +507,33 @@ main.wrap>*,#sh-body{zoom:var(--tz,1)}
 .tzf{position:fixed;z-index:60;right:max(10px,env(safe-area-inset-right));bottom:calc(120px + env(safe-area-inset-bottom));flex-direction:column;gap:2px;padding:4px;border:1px solid var(--hair);border-radius:999px;background:color-mix(in srgb,var(--bg-ivory) 92%,transparent);box-shadow:0 2px 10px rgba(0,0,0,.12);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .tzf .tzb{border:0;min-width:36px;height:34px;font-size:15px}.tzf .tzb.big{font-size:20px}.tzf .tzv{min-width:0;font-size:10.5px}
 @media(min-width:900px){.tzf{bottom:24px;right:24px}}
+/* finishing a quiz or lesson: a calm state change (Jan 2027) */
+.chop{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:9px;background:#C8321F;color:#FFF6EE;box-shadow:inset 0 0 0 3px #C8321F,inset 0 0 0 5px rgba(255,246,238,.85);font:700 32px/1 var(--ko);transform:rotate(-6deg)}
+.kfin{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;background:rgba(26,22,18,.42);animation:fmin .25s ease-out}
+.kfin-box{zoom:var(--tz,1);width:min(380px,100%);max-height:calc(100dvh - 32px);overflow:auto;display:grid;justify-items:center;gap:6px;text-align:center;padding:22px 20px 16px;border-radius:16px;background:var(--bg-ivory);color:var(--ink-carbon);box-shadow:0 18px 50px rgba(0,0,0,.25);animation:fmup .35s cubic-bezier(.2,.8,.2,1)}
+.kfin-box .eyebrow{margin:0}
+.kfin-title{margin:2px 0 0;font:600 22px/1.25 var(--ko)}
+.kfin-box .rz{margin:0}
+.kfin-score{position:relative;display:flex;align-items:center;justify-content:center;gap:16px;min-height:84px;margin:6px 0 2px}
+.kfin-n{font:500 52px/1 var(--font-display);letter-spacing:.02em}
+.kfin-n span{margin-left:6px;font-size:22px;color:var(--ink-muted)}
+.kfin-chop{opacity:0;transform:scale(1.9) rotate(-18deg)}
+.kfin-chop.down{animation:stamp .32s cubic-bezier(.3,1.5,.5,1) forwards}
+.kfin-chop.still{opacity:1;transform:rotate(-6deg)}
+.kfin-msg{margin:0;font-size:14px;line-height:1.5;max-width:32ch}
+.kfin-gain{margin:4px 0 0;padding:8px 12px;border-radius:10px;background:var(--bg-surface,rgba(0,0,0,.04));font-size:13.5px;line-height:1.45}
+.kfin-miss{width:100%;margin-top:6px;text-align:left}
+.kfin-miss ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.kfin-miss li{font-size:13px;line-height:1.4;padding:6px 10px;border-left:2px solid var(--accent-ox);background:rgba(0,0,0,.025);border-radius:0 6px 6px 0}
+.kfin-acts{display:grid;justify-items:center;gap:8px;width:100%;margin-top:10px}
+.kfin-next{width:100%;justify-content:center;text-decoration:none;min-height:44px;font-size:15px}
+.kfin-stay{font-size:13px}
+.kfin-box.soft .kfin-n b{color:var(--ink-muted)}
+@keyframes stamp{0%{opacity:0;transform:scale(1.9) rotate(-18deg)}60%{opacity:1;transform:scale(.92) rotate(-5deg)}100%{opacity:1;transform:scale(1) rotate(-6deg)}}
+@keyframes fmin{from{opacity:0}}@keyframes fmup{from{transform:translateY(18px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.kfin,.kfin-box{animation:none}.kfin-chop{opacity:1;transform:rotate(-6deg)}}
+/* the lasting mark on library and lesson cards */
+.card.stamped{position:relative}
+.cchop{position:absolute;top:10px;right:6px;width:30px;height:30px;border-radius:5px;font-size:15px;box-shadow:inset 0 0 0 2px #C8321F,inset 0 0 0 3px rgba(255,246,238,.85);opacity:.92}
+.card.stamped .ctop{padding-right:38px}
+.best{padding:1px 7px;border-radius:6px;border:1px solid var(--hair);color:var(--ink-carbon)}

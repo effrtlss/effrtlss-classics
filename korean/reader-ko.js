@@ -553,7 +553,7 @@ function hangulIndex() {
   $("hangul").innerHTML = `<div class="libhead"><div><p class="eyebrow">Start here</p><h2 id="hangul-h" class="libh">Hangul from zero</h2></div><span class="libn">${n} of ${KCOURSE.length} lessons done</span></div>
     <p class="lead">Korean's alphabet, Hangul, has 40 letters, and most people learn to read it in a few sittings. Each lesson adds a few letters, then gives you real words made only of letters you know. After lesson 10 you can read the first stories.</p>
     <a class="startbtn" href="#hangul-${nextL.id}">${n ? "Continue with" : "Begin with"} lesson ${KCOURSE.indexOf(nextL) + 1}: ${esc(nextL.title)} ›</a>
-    <ol class="clist">${KCOURSE.map((L, i) => `<li><a class="card lesson${CDONE[L.id] ? " done" : ""}" href="#hangul-${L.id}"><span class="ctop"><span class="pill">Lesson ${i + 1}</span>${CDONE[L.id] ? `<span class="stt done">Done</span>` : ""}</span><b lang="ko">${esc(L.letters ? [...L.letters].join(" ") : i === 8 ? "책 · 밥 · 강" : "학교 [학꾜]")}</b><i>${esc(L.title)}</i></a></li>`).join("")}</ol>
+    <ol class="clist">${KCOURSE.map((L, i) => `<li><a class="card lesson${CDONE[L.id] ? " done stamped" : ""}" href="#hangul-${L.id}">${CDONE[L.id] ? CHOP("완", "cchop") : ""}<span class="ctop"><span class="pill">Lesson ${i + 1}</span>${CDONE[L.id] ? `<span class="stt done">Done</span>` : ""}</span><b lang="ko">${esc(L.letters ? [...L.letters].join(" ") : i === 8 ? "책 · 밥 · 강" : "학교 [학꾜]")}</b><i>${esc(L.title)}</i></a></li>`).join("")}</ol>
     <p class="listnote">Then: <a href="#stories">the stories</a>, starting with three Starter stories that use only 150 first words.</p>`;
 }
 let cq = null;
@@ -599,7 +599,14 @@ function courseQuiz(L, i) {
     if (q.kind !== "hear") sayOnce(q.show, 0.6);
     if (answered === qs.length) { const pass = right >= 5; if (pass) { CDONE[L.id] = Date.now(); jset("ko-course", CDONE); }
       $("cres").innerHTML = `${right} of ${qs.length} right. ${pass ? `Lesson ${i + 1} is done.` : "Five right marks the lesson done."} <button type="button" class="lnk" id="cagain">Another set</button>`;
-      $("cagain").addEventListener("click", () => courseQuiz(L, i)); }
+      $("cagain").addEventListener("click", () => courseQuiz(L, i));
+      const nL = KCOURSE[i + 1], nH = KCOURSE.filter(x => CDONE[x.id]).length;
+      const missed = [...box.querySelectorAll(".q")].filter(div => div.querySelector(".opt.no")).map(div => { const q = qs[+div.dataset.k]; return `${q.kind === "hear" ? "The word you heard" : `<span lang="ko">${esc(q.show)}</span>`}: <b${q.kind === "hear" ? ' lang="ko"' : ""}>${esc(q.a[q.ok])}</b>`; });
+      finishMoment({pass, right, total: qs.length, kicker: pass ? `Lesson ${i + 1} done` : `Lesson ${i + 1} quiz`,
+        msg: pass ? `${nH} of ${KCOURSE.length} Hangul lessons done.` : "Five right finishes the lesson. Try another set.",
+        gained: pass ? `You can now read <b>${L.words.length}</b> new words with these letters.` : "", missed,
+        next: pass ? (nL ? {href: `#hangul-${nL.id}`, label: `Lesson ${i + 2}`} : {href: "#stories", label: "Start the stories"}) : null,
+        stay: pass ? "Stay here" : "Try another set", onStay: pass ? null : () => courseQuiz(L, i)}); }
   }));
 }
 
@@ -622,17 +629,26 @@ $("qreset").addEventListener("click", () => newSet());
 function finish() {
   const need = qset.length >= 10 ? 8 : qset.length - 1, pass = qright >= need, p = prog[S.id] || (prog[S.id] = {m: {}}), m = set.mode === "custom" ? "bi" : set.mode;
   if (pass && (m !== "li" || (qright === qset.length && !peeks))) p.m[m] = Date.now();
-  if (pass) setState(S.id, "done");
+  if (!p.best || qright / qset.length > p.best[0] / p.best[1]) p.best = [qright, qset.length];
+  let gained = "";
+  if (pass) {
+    setState(S.id, "done");
+    const seen = jget("ko-seen", {w: {}, g: {}}), ms = S.sentences.flatMap(x => x.t).flatMap(t => t.m || []);
+    const ws = [...new Set(ms.map(x => x[2]).filter(Boolean))], gs = [...new Set(ms.map(x => x[3]).filter(Boolean))];
+    const nw = ws.filter(x => !seen.w[x]).length, ng = gs.filter(x => !seen.g[x]).length;
+    ws.forEach(x => seen.w[x] = 1); gs.forEach(x => seen.g[x] = 1); jset("ko-seen", seen);
+    gained = nw || ng ? `You picked up <b>${nw}</b> new ${nw === 1 ? "word" : "words"} and <b>${ng}</b> new ${ng === 1 ? "ending" : "endings"}.` : `Every word here was one you'd met before.`;
+  }
   jset("ko-prog", prog); ladderLine();
-  const nx = IDX[IDX.findIndex(e => e.id === S.id) + 1];
+  const same = IDX.filter(e => e.track === S.track), si = same.findIndex(e => e.id === S.id);
+  const nx = si >= 0 && si < same.length - 1 ? same[si + 1] : IDX[IDX.findIndex(e => e.id === S.id) + 1];
   const modeName = {bi: "Bilingual", ro: "Guided Romanization", ko: "Hangul Only", li: "Listening Only"}[m], seal = (LADDER.find(x => x[0] === m) || LADDER[0])[1];
-  const nextMode = {bi: "ro", ro: "ko", ko: "li"}[m], nDone = IDX.filter(e => state[e.id] === "done").length;
-  const earned = pass && p.m[m];
-  $("quiz").insertAdjacentHTML("beforeend", doneCard({soft: !pass, t: `${qright} of ${qset.length} right`,
-    sub: earned ? `You earned the <b>${esc(seal)}</b> seal for reading in ${esc(modeName)}. ${seals(S.id)}` : pass ? `Listening Only seals need every answer right with no Peek.` : `${need} right earns this mode's seal. Read it again, or try another set.`,
-    prog: [nDone, IDX.length, "stories read"],
-    acts: `${nx ? `<a class="lk solid" href="#${esc(nx.id)}">Next story ›</a>` : ""}${earned && nextMode ? `<button type="button" class="lk" data-harder="${nextMode}">Try it in ${esc({ro: "Guided Romanization", ko: "Hangul Only", li: "Listening Only"}[nextMode])}</button>` : ""}<a class="lk" href="#stories">All stories</a>`}));
-  const hb = $("quiz").querySelector("[data-harder]"); if (hb) hb.addEventListener("click", () => { mode(hb.dataset.harder); newSet(); window.scrollTo({top: 0, behavior: "smooth"}); });
+  const nDone = IDX.filter(e => state[e.id] === "done").length, earned = pass && p.m[m];
+  const missed = [...$("quiz").querySelectorAll(".q")].filter(div => div.querySelector(".opt.no")).map(div => { const q = qset[+div.dataset.k]; return `${esc(q.q)} <b>${esc(q.a[q.ok])}</b>`; });
+  finishMoment({pass, right: qright, total: qset.length, title: S.title, kicker: pass ? "Story read" : "Quiz done",
+    msg: pass ? `${earned ? `You earned the <b>${esc(seal)}</b> seal for reading in ${esc(modeName)}.` : "Listening Only seals need every answer right with no Peek."} ${nDone} of ${IDX.length} stories read.` : `${need} right finishes the story. Read it once more, then try another set.`,
+    gained, missed, next: pass && nx ? {href: `#${nx.id}`, label: nx.track === S.track ? "Next chapter" : "Next story"} : null,
+    stay: pass ? "Stay on this story" : "Try another set", onStay: pass ? null : () => { newSet(); $("quiz").scrollIntoView({block: "start"}); }});
 }
 function ladderLine() { $("ladder").innerHTML = `<p class="hint"><span class="sl">Seals</span> ${seals(S.id, true)}</p><details class="lhow"><summary>How to earn them</summary><p>Get every question right in each mode, Bilingual, then Guided Romanization, Hangul Only and Listening Only, without peeking.</p></details>`; }
 
@@ -658,7 +674,7 @@ async function stories() {
   const sealN = IDX.reduce((n, e) => n + Object.keys((prog[e.id] || {}).m || {}).length, 0);
   $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${IDX.length} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, IDX.length))}%"></i></span></span><span class="pg"><b>${sealN}</b> of ${IDX.length * LADDER.length} seals</span><span class="pg"><b>${hdone}</b> of ${KCOURSE.length} Hangul lessons</span>`;
   $("shelf").innerHTML = (hdone < KCOURSE.length ? `<li><a class="card hstart" href="#hangul"><span class="ctop"><span class="pill">Start here</span></span><b lang="ko">한글</b>${RZ("한글")}<i>Hangul from zero</i><span class="cs">New to Korean? Learn the letters first: ten short lessons, then come back to the stories.</span></a></li>` : "") +
-    L.map(e => { const st = state[e.id] === "done" ? "Read" : state[e.id] === "reading" ? "In progress" : ""; return `<li><a class="card" href="#${esc(e.id)}"><span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span><b lang="ko">${esc(e.title)}</b>${RZ(e.title)}<i>${esc(e.en)}</i><span class="cs">${esc(e.summary)}</span><span class="cfoot"><span>~${esc(e.minutes)} min · ${esc(e.words)} words · ${esc(e.blocks)} blocks</span>${st ? `<span class="stt ${st === "Read" ? "done" : "mid"}">${st === "Read" ? "✓ " : ""}${st}</span>` : ""}${prog[e.id] && Object.keys(prog[e.id].m || {}).length ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}</span></a></li>`; }).join("");
+    L.map(e => { const st = state[e.id] === "done" ? "Read" : state[e.id] === "reading" ? "In progress" : ""; return `<li><a class="card${st === "Read" ? " stamped" : ""}" href="#${esc(e.id)}">${st === "Read" ? CHOP("완", "cchop") : ""}<span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span><b lang="ko">${esc(e.title)}</b>${RZ(e.title)}<i>${esc(e.en)}</i><span class="cs">${esc(e.summary)}</span><span class="cfoot"><span>~${esc(e.minutes)} min · ${esc(e.words)} words · ${esc(e.blocks)} blocks</span>${st ? `<span class="stt ${st === "Read" ? "done" : "mid"}">${st === "Read" ? "✓ " : ""}${st}</span>` : ""}${prog[e.id] && prog[e.id].best ? `<span class="best">Best ${prog[e.id].best[0]}/${prog[e.id].best[1]}</span>` : ""}${prog[e.id] && Object.keys(prog[e.id].m || {}).length ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}</span></a></li>`; }).join("");
 }
 
 /* ---------------------------------------------- dictionary */
@@ -985,6 +1001,34 @@ async function writeTest() {
     one();
   };
   next();
+}
+
+/* ---------------------------------------------- finishing: the score counts up, the red effrtlss chop stamps down, what you gained, one next step */
+const CHOP = (txt, cls) => `<span class="chop${cls ? " " + cls : ""}" aria-hidden="true"><span lang="ko">${txt}</span></span>`;
+function thud() {
+  try { ACX = ACX || new (window.AudioContext || window.webkitAudioContext)(); const t = ACX.currentTime, o = ACX.createOscillator(), g = ACX.createGain();
+    o.type = "sine"; o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(70, t + 0.18);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.16, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
+    o.connect(g); g.connect(ACX.destination); o.start(t); o.stop(t + 0.3); } catch {}
+}
+function finishMoment(o) {
+  const old = $("kfin"); if (old) old.remove();
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const d = document.createElement("div"); d.id = "kfin"; d.className = "kfin"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", o.label || "Finished");
+  d.innerHTML = `<div class="kfin-box${o.pass ? "" : " soft"}">
+    <p class="eyebrow">${esc(o.kicker || "Finished")}</p>${o.title ? `<p class="kfin-title" lang="ko">${esc(o.title)}</p>${RZ(o.title)}` : ""}
+    <div class="kfin-score"><span class="kfin-n"><b id="kfin-r">0</b><span>/ ${o.total}</span></span>${o.pass ? CHOP(o.chop || "완", "kfin-chop" + (calm ? " still" : "")) : ""}</div>
+    <p class="kfin-msg">${o.msg}</p>
+    ${o.gained ? `<p class="kfin-gain">${o.gained}</p>` : ""}
+    ${o.missed && o.missed.length ? `<div class="kfin-miss"><p class="eyebrow">To review</p><ul>${o.missed.map(m => `<li>${m}</li>`).join("")}</ul></div>` : ""}
+    <div class="kfin-acts">${o.next ? `<a class="lk solid kfin-next" href="${esc(o.next.href)}">${esc(o.next.label)} ›</a>` : ""}<button type="button" class="lnk kfin-stay">${esc(o.stay || "Stay here")}</button></div></div>`;
+  document.body.appendChild(d);
+  const close = () => d.remove();
+  d.addEventListener("click", ev => { if (ev.target === d || ev.target.closest(".kfin-stay")) { close(); if (ev.target.closest(".kfin-stay") && o.onStay) o.onStay(); } if (ev.target.closest(".kfin-next")) close(); });
+  const r = $("kfin-r"), steps = Math.max(1, o.right), dur = calm ? 0 : Math.min(900, 120 * steps);
+  if (!dur) r.textContent = o.right; else { const t0 = performance.now(); const tick = now => { const k = Math.min(1, (now - t0) / dur); r.textContent = Math.round(k * o.right); if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
+  if (o.pass) setTimeout(() => { d.querySelector(".kfin-chop")?.classList.add("down"); thud(); }, calm ? 0 : dur + 150); else chime();
+  setTimeout(() => d.querySelector(".kfin-next, .kfin-stay")?.focus({preventScroll: true}), 60);
 }
 
 /* ---------------------------------------------- the finish moment: a drawn check, a soft two-note chime, progress and what's next */
