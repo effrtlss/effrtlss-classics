@@ -752,7 +752,7 @@ async function grammarCard(k) {
   const gr = KGROUPS.find(x => x.keys.includes(k)), keys = KGROUPS.flatMap(x => x.keys), i = keys.indexOf(k);
   const ex = (g.x || []).map(([ko, en]) => `<li><button type="button" class="sp gsp" data-tts="${esc(ko)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div><p lang="ko">${esc(ko)}</p><p class="gr">${esc(HG.rom(ko))}</p><p class="ge">${esc(en)}</p></div></li>`).join("");
   const fm = (window.KGFORMS || {})[k];
-  const forms = fm ? `<table class="gforms"><tbody>${fm.map(([w, f, e]) => `<tr><th>${esc(w)}</th><td lang="ko"><b>${esc(f)}</b>${RZ(f)}</td>${fm.some(r => r[2]) ? `<td lang="ko">${e ? `<span data-tts="${esc(e.split(/[ ,→]+/).pop())}" role="button" tabindex="0">${esc(e)}</span>` : ""}</td>` : ""}</tr>`).join("")}</tbody></table>` : "";
+  const forms = fm ? `<table class="gforms"><tbody>${fm.map(([w, f, e]) => `<tr><th>${esc(w)}</th><td lang="ko"><b>${esc(f)}</b>${RZ(f)}</td>${fm.some(r => r[2]) ? `<td lang="ko">${e ? `<span data-tts="${esc(e.split(/[ ,→]+/).pop())}" role="button" tabindex="0">${esc(e)}</span>${RZ(e)}` : ""}</td>` : ""}</tr>`).join("")}</tbody></table>` : "";
   $("grammar").innerHTML = `<p class="crback"><a href="#grammar">‹ Grammar</a></p>
     <p class="eyebrow">${esc(gr ? gr.t : "Grammar")} · ${esc(gLevel(g.lv))}</p>
     <h2 class="gtitle" id="grammar-h"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span>${esc(g.n)}</span></h2>
