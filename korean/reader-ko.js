@@ -647,7 +647,7 @@ function finish() {
   const missed = [...$("quiz").querySelectorAll(".q")].filter(div => div.querySelector(".opt.no")).map(div => { const q = qset[+div.dataset.k]; return `${esc(q.q)} <b>${esc(q.a[q.ok])}</b>`; });
   finishMoment({pass, right: qright, total: qset.length, title: S.title, kicker: pass ? "Story read" : "Quiz done",
     msg: pass ? `${earned ? `You earned the <b>${esc(seal)}</b> seal for reading in ${esc(modeName)}.` : "Listening Only seals need every answer right with no Peek."} ${nDone} of ${IDX.length} stories read.` : `${need} right finishes the story. Read it once more, then try another set.`,
-    gained, missed, next: pass && nx ? {href: `#${nx.id}`, label: nx.track === S.track ? "Next chapter" : "Next story"} : null,
+    gained, missed, next: pass && nx ? {href: `#${nx.id}`, label: nx.track === S.track && /^chapter/i.test(nx.en || "") ? "Next chapter" : "Next story"} : null,
     stay: pass ? "Stay on this story" : "Try another set", onStay: pass ? null : () => { newSet(); $("quiz").scrollIntoView({block: "start"}); }});
 }
 function ladderLine() { $("ladder").innerHTML = `<p class="hint"><span class="sl">Seals</span> ${seals(S.id, true)}</p><details class="lhow"><summary>How to earn them</summary><p>Get every question right in each mode, Bilingual, then Guided Romanization, Hangul Only and Listening Only, without peeking.</p></details>`; }
