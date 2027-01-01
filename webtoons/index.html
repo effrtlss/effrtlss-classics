@@ -106,6 +106,26 @@
       </ul>
     </section>
 
+    <section class="series-card" aria-labelledby="liezi-vol1">
+      <div class="series-head">
+        <p class="kicker">Series 02 · Eastern Voices</p>
+        <h2 id="liezi-vol1">Riding on Clouds: The Wisdom of Liezi, Volume I</h2>
+        <p class="series-desc">Chapter 1, in book order, as comic webtoons in the words of the effrtlss classics translation, with narration strips below the art and full back-of-issue notes with toned pinyin and plain-English translations.</p>
+      </div>
+
+      <a class="ewu-continue" id="ewu-continue-liezi" href="liezi/ch01/ep01/"><small>Start reading</small><b>Chapter 1 · Episode 1: Before Heaven and Earth</b></a>
+      <ul class="ch-list">
+        <li class="ch-item live">
+          <div class="ch-info">
+            <div class="ch-title">1. 天瑞 · Heaven’s Auspicious Signs</div>
+            <div class="ch-py">Tiān ruì — “Heaven’s Auspicious Signs”</div>
+            <div class="ch-meta">4 parts: Before Heaven and Earth · Seeds of Change &amp; Going Home · Three Joys &amp; A Place to Rest · The Man of Qi &amp; The Final Chapter</div>
+          </div>
+          <div class="ch-parts"><a class="btn btn-teal btn-sm" href="liezi/ch01/ep01/">Part 1</a><a class="btn btn-teal btn-sm" href="liezi/ch01/ep02/">Part 2</a><a class="btn btn-teal btn-sm" href="liezi/ch01/ep03/">Part 3</a><a class="btn btn-teal btn-sm" href="liezi/ch01/ep04/">Part 4</a></div>
+        </li>
+      </ul>
+    </section>
+
     <footer class="book-footer">
       <p class="kicker">effrtlss classics · Milwaukee</p>
       <h2>Explore the Books</h2>
@@ -127,6 +147,15 @@
     a.href = s.u + (s.s ? "#" + s.s : "");
     a.querySelector("small").textContent = "Continue where you left off";
     a.querySelector("b").textContent = s.t || "Your last chapter";
+  }
+}
+{ /* the same for Liezi */
+  let s = null; try { s = JSON.parse(localStorage.getItem("ewu-last-liezi") || "null"); } catch (e) {}
+  const a = document.getElementById("ewu-continue-liezi");
+  if (a && s && s.u && s.u.indexOf("/webtoons/liezi/") === 0) {
+    a.href = s.u + (s.s ? "#" + s.s : "");
+    a.querySelector("small").textContent = "Continue where you left off";
+    a.querySelector("b").textContent = s.t || "Your last episode";
   }
 }
 </script>

@@ -282,3 +282,10 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Mandarin stories: one compact reading bar, as in effrtlss / korean: play, stop, position, Aa and speed. Reading mode, Pinyin, Gloss and character size open under Aa (`mandarin/index.html`, `reader.js?v=8`, `reader.css?v=6`). Commit c004237.
 - Webtoons page (`webtoons/index.html` only, episodes and `ewu.css` untouched): the effrtlss ONE header and menu, site colours (rust accent) and type (Oswald and Literata), and "effrtlss" in lowercase. Joel likes the old Webtoons look and may want it back: to undo, revert commits 95562ad and b03b9e1 (`git revert 95562ad b03b9e1`). Until then, leave `webtoons/index.html` out of site-wide `site.css?v=` bumps so the revert stays clean.
 - Later on Jan 1: Joel asked to revert the Webtoons look. Commits 95562ad and b03b9e1 are reverted, so `webtoons/index.html` is exactly as before (its own header, colours and type). The home page and Mandarin fixes stay.
+
+## 2027-01-01: Liezi on Webtoons
+
+- Riding on Clouds: The Wisdom of Liezi, Volume I, Chapter 1 (four episodes) is live at `webtoons/liezi/ch01/ep01/` to `ep04/`, from Joel's Drive files named "fixed 2026-12-31" (the trimmed, split-speech versions, with the redrawn Rong Qiqi panels P3_02 and P3_03).
+- Built like the Zhuangzi episodes: pictures moved out of the HTML into each episode's `panels/` folder, the shared `../../../ewu.css?v=4` in place of the embedded copy, previous/next links between episodes and to the Webtoons page. The "Ch. 2 Coming Soon" pill on Episode 4 is dropped.
+- The Webtoons page has a Series 02 card for Liezi under Zhuangzi, with its own "Continue reading" button (kept in the browser as `ewu-last-liezi`, so it doesn't replace Zhuangzi's).
+- `sitemap.xml` lists the four episodes.
