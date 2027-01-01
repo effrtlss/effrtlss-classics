@@ -258,6 +258,73 @@ function wparts(t) {
   });
   return out;
 }
+// unmelted view of a word whose pieces blend: stem + ending in their whole forms, and how they fuse
+const FUSE = {"ㅣㅓ":"ㅕ","ㅗㅏ":"ㅘ","ㅜㅓ":"ㅝ","ㅚㅓ":"ㅙ","ㅏㅏ":"ㅏ","ㅓㅓ":"ㅓ","ㅐㅓ":"ㅐ","ㅔㅓ":"ㅔ","ㅕㅓ":"ㅕ","ㅡㅓ":"ㅓ","ㅡㅏ":"ㅏ","ㅏㅕ":"ㅐ","ㅣㅔ":"ㅖ","ㅣㅑ":"ㅑ","ㅣㅕ":"ㅕ"};
+const FUSEWHY = {"ㅣㅓ":"ㅣ and ㅓ glide into ㅕ","ㅗㅏ":"ㅗ and ㅏ glide into ㅘ","ㅜㅓ":"ㅜ and ㅓ glide into ㅝ","ㅚㅓ":"ㅚ and ㅓ glide into ㅙ",
+  "ㅏㅏ":"the two ㅏ sounds merge","ㅓㅓ":"the two ㅓ sounds merge","ㅐㅓ":"ㅓ disappears after ㅐ","ㅔㅓ":"ㅓ disappears after ㅔ","ㅕㅓ":"ㅓ disappears after ㅕ",
+  "ㅡㅓ":"ㅡ drops out","ㅡㅏ":"ㅡ drops out","ㅏㅕ":"하 and 여 always fuse into 해"};
+const lastV = w => { const c = [...w].filter(HG.isSyl).pop(); return c ? HG.split(c)[1] : ""; };
+function unmelt(t) {
+  const ps = wparts(t); if (!ps.some(p => p.c === "x")) return null;
+  const ms = (t.m || []).filter(m => !/^S/.test(m[1]));
+  const isE = m => /^(E|J|VCP)/.test(m[1]);
+  let k0 = ms.length; while (k0 > 0 && isE(ms[k0 - 1])) k0--;
+  if (k0 < 1 || k0 >= ms.length) return null;
+  const stem = ms.slice(0, k0).map(m => m[0]).join(""), ends = ms.slice(k0), tags = ends.map(m => m[1]).join(" ");
+  const sy = [...stem].filter(HG.isSyl), sv = lastV(stem) === "ㅡ" && sy.length > 1 ? HG.split(sy[sy.length - 2])[1] : lastV(stem), hada = /하$/.test(stem), z = t.z;
+  let end = ends.map(m => m[0]).join("").replace(/^[ㄴㄹㅂㅁ]/, c => ({"ㄴ": "ᆫ", "ㄹ": "ᆯ", "ㅂ": "ᆸ", "ㅁ": "ᆷ"})[c]), note = "", cls = PCLS(ends[0][1]);
+  const sLast = [...stem].pop(), [c0, v0, f0] = HG.isSyl(sLast) ? HG.split(sLast) : ["", "", ""];
+  if (/^VCP/.test(ends[0][1])) {            // the copula 이: 이에요, 이야, 이요, 이었어요 ...
+    end = end.replace(/^이예요/, "이에요");
+    const short = end.replace(/^이에/, "예").replace(/^이었/, "였").replace(/^이(?=[야요])/, "");
+    if (z === stem + short) note = `After a vowel, ${end} shortens to ${short}.`;
+    cls = "e";
+  } else if (/^[ᆫᆯᆸᆷ]/.test(end)) {       // an ending letter that tucks under the last block
+    const j = FIN_J[end[0]] || {"ᆷ": "ㅁ"}[end[0]], shown = "-" + j + end.slice(1);
+    const fused = HG.isSyl(sLast) && !f0 ? HG.join(c0, v0, j) : "";
+    if (/^J/.test(ends[0][1])) {            // 이거 + 는 → 이건, 나 + 를 → 날
+      const full = {"ㄴ": "는", "ㄹ": "를"}[j] || shown;
+      if (fused && z === stem.slice(0, -1) + fused + end.slice(1)) note = `${stem}${full} shortens to ${z}: ${full} becomes ${j} and tucks under ${sLast}.`;
+      end = full;
+    } else {
+      if (f0 === "ㄹ" && j === "ㄴ" && z.startsWith(stem.slice(0, -1) + HG.join(c0, v0, "ㄴ"))) note = `The stem's ㄹ drops before ㄴ, and ㄴ tucks under in its place: ${sLast} → ${HG.join(c0, v0, "ㄴ")}.`;
+      else if (f0 === "ㅎ" && j === "ㄴ") note = `ㅎ at the end of the stem drops, and ㄴ tucks under in its place.`;
+      else if (fused && z.startsWith(stem.slice(0, -1) + fused)) note = `The ending's ${j} tucks under ${sLast} as its bottom letter: ${sLast} + ${j} → ${fused}.`;
+      end = shown;
+    }
+  } else if (/^J/.test(ends[0][1])) {       // particles that shorten a word: 저의 → 제, 누구가 → 누가
+    const S = {"저의": "제", "나의": "내", "너의": "네", "누구가": "누가", "이것이": "이게", "그것이": "그게", "저것이": "저게", "이것으로": "이걸로", "그것으로": "그걸로", "저것으로": "저걸로", "이것을": "이걸", "그것을": "그걸"}[stem + end];
+    if (S && z.startsWith(S)) note = `${stem}${end} shortens to ${S}.`;
+  } else {                                   // verb endings that start with 어/었
+    if (/^시어요$/.test(end)) end = "세요";
+    else if (/^[어었]/.test(end)) {
+      const ah = hada ? "여" : /[ㅏㅗ]/.test(sv) && (f0 !== "ㅂ" || /^(돕|곱)$/.test(sLast)) ? "아" : "어";
+      if (ah !== "어") end = end.replace(/^어/, ah).replace(/^었/, ah === "여" ? "였" : "았");
+    }
+    const e1 = [...end][0], [, ev, ef] = HG.isSyl(e1) ? HG.split(e1) : ["", "", ""];
+    const key = v0 + ev, fv = FUSE[key];
+    if (!f0 && HG.isSyl(e1) && HG.split(e1)[0] === "ㅇ" && fv) {
+      const fused = HG.join(c0, fv, ef);
+      if (z === stem.slice(0, -1) + fused + [...end].slice(1).join("")) note = `${sLast} + ${e1} → ${fused}: ${FUSEWHY[key]}.`;
+    }
+    if (!note && /^시었/.test(end) && z.includes("셨")) note = "시 + 었 → 셨: ㅣ and ㅓ glide into ㅕ.";
+    if (!note) {
+      if (/르$/.test(stem) && /[ㄹ]/.test(jamOf(z).join(""))) note = "르 verbs drop ㅡ and add an extra ㄹ before 어 or 아.";
+      else if (f0 === "ㅂ") note = "ㅂ at the end of this stem turns into 우 before 어.";
+      else if (f0 === "ㅎ" && /^[어아]/.test(end)) note = "ㅎ at the end of this stem drops, and the vowels blend into ㅐ.";
+      else if (f0 === "ㅎ" && /^은/.test(end)) note = "ㅎ at the end of this stem drops, and 은 shrinks to ㄴ under the block.";
+      else if (f0 === "ㄷ") note = "ㄷ at the end of this stem turns into ㄹ before a vowel.";
+      else if (f0 === "ㄹ" && /^세|^셨/.test(end)) note = "ㄹ at the end of the stem drops before ㅅ.";
+      else if (f0 === "ㅅ") note = "ㅅ at the end of this stem drops before a vowel.";
+    }
+  }
+  return {stem, end, cls, note, z};
+}
+function unmeltHtml(t) {
+  const u = unmelt(t); if (!u) return "";
+  const rz = x => romOf(x.replace(/^-/, "")).replace(/^/, /^-/.test(x) ? "-" : "");
+  return `<div class="ins-sec unm"><p class="eyebrow">Unmelted</p><p class="unm-f" lang="ko"><span class="wp s">${esc(u.stem)}</span><span class="plus">+</span><span class="wp ${u.cls}">${esc(u.end)}</span><span class="arr" aria-hidden="true">→</span><b>${wpHtml(t)}</b></p><span class="rz" aria-hidden="true">${esc(rz(u.stem))} + ${esc(rz(u.end))} → ${esc(romOf(t.z))}</span>${u.note ? `<p class="wpnote">${esc(u.note)}</p>` : ""}</div>`;
+}
 const wpHtml = t => wparts(t).map(p => `<span class="wp ${p.c}">${esc(p.tx)}</span>`).join("");
 function tokenHtml(t, si, ti) {
   return `<span class="gp">${t.l ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.l)}</b><em> </em></span>` : ""}<span class="tk${t.k ? " k" : ""}" role="button" tabindex="0" data-w="${si}.${ti}" aria-label="${esc(t.z)}, ${esc(t.g)}"><i>${esc(t.r)}</i><b lang="ko">${wpHtml(t)}</b><em>${esc(t.g)}</em></span>${t.p ? `<span class="tk pu" aria-hidden="true"><i> </i><b>${esc(t.p)}</b><em> </em></span>` : ""}</span>`;
@@ -366,7 +433,8 @@ async function fromStory(si, ti) {
     openSheet("Word Inspector", `
       <div class="ins-head"><b class="ins-w" lang="ko">${esc(t.z)}</b><span class="ins-r">${esc(t.r)}</span><span class="ins-meta">${esc(t.g)}</span></div>
       <div class="cyt"><button type="button" class="lk say" data-tts="${esc(t.z)}">${SAY}Listen</button>${e ? `<button type="button" class="lk save" data-save="${esc(e.w)}" data-id="${e.id}" data-en="${esc(e.en)}" aria-pressed="${isSaved(e.w)}">${STAR}Save</button>` : ""}<button type="button" class="lk" data-readfrom="${si}.${ti}">${PLAY}Read from here</button></div>
-      <div class="ins-sec ins-parts"><p class="eyebrow">How it's built</p><div class="parts">${parts}</div>${blends.length ? `<p class="wpnote">${blends.map(p => `<b lang="ko">${esc(p.tx)}</b> = <span lang="ko">${esc(p.ms.map(m => m[0].replace(/[ᆨᆫᆯᆷᆸᆻᆼ]/g, c => "-" + FIN_J[c])).join(" + "))}</span>`).join("; ")}: these pieces melt together when spoken.</p>` : ""}<div class="gnote" hidden></div></div>
+      ${unmeltHtml(t)}
+      <div class="ins-sec ins-parts"><p class="eyebrow">How it's built</p><div class="parts">${parts}</div>${blends.length && !unmelt(t) ? `<p class="wpnote">${blends.map(p => `<b lang="ko">${esc(p.tx)}</b> = <span lang="ko">${esc(p.ms.map(m => m[0].replace(/[ᆨᆫᆯᆷᆸᆻᆼ]/g, c => "-" + FIN_J[c])).join(" + "))}</span>`).join("; ")}: these pieces melt together when spoken.</p>` : ""}<div class="gnote" hidden></div></div>
       <div class="ins-sec"><p class="eyebrow">Letters</p>${blocksHtml(t.z)}</div>
       <div class="ins-sec"><p class="eyebrow">How it's said</p>${saidHtml(t.z, t.s, t.ru)}</div>
       ${e ? hanjaHtml(e.o, e.id) : ""}

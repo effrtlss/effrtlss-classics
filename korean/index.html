@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+TC:wght@500&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
 <link rel="stylesheet" href="reader.css?v=1">
-<link rel="stylesheet" href="ko.css?v=7">
+<link rel="stylesheet" href="ko.css?v=9">
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
 <body>
@@ -60,10 +60,11 @@
    <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
    <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
    <span class="pos">Sentence <span id="pos">0 / 0</span></span>
-   <button type="button" class="rsetb" id="rsetb" aria-expanded="false" aria-controls="rset" aria-label="Reading settings">Aa</button>
+   <button type="button" class="rsetb" id="rsetb" aria-expanded="false" aria-controls="rset" aria-label="Text size and reading settings"><span class="aa" aria-hidden="true">Aa</span><span class="aat" aria-hidden="true">Text size</span></button>
    <button type="button" class="rate" id="rate" aria-label="Reading speed" aria-expanded="false" aria-controls="speeds">1x</button>
   </div>
   <div class="rset" id="rset" hidden>
+   <div class="rsrow"><span class="vlab">Text size</span><span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller text">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Text size"><button type="button" class="lnk" id="zs+" aria-label="Larger text">A+</button></span></div>
   <div class="rseg" role="group" aria-label="How to read">
    <button type="button" data-mode="li" aria-pressed="false">Listening Only</button><button type="button" data-mode="ko" aria-pressed="false">Hangul Only</button><button type="button" data-mode="ro" aria-pressed="false">Guided Romanization</button><button type="button" data-mode="bi" aria-pressed="true">Bilingual</button>
   </div>
@@ -72,7 +73,6 @@
    <button type="button" class="tg" id="tg-gl" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Gloss <span class="st">On</span></button>
    <button type="button" class="tg" id="tg-wp" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Word parts <span class="st">On</span></button>
   </div>
-   <div class="rsrow"><span class="vlab">Text size</span><span class="size"><button type="button" class="lnk" id="zs-" aria-label="Smaller text">A-</button><input type="range" id="zs" min="18" max="40" step="1" value="24" aria-label="Text size"><button type="button" class="lnk" id="zs+" aria-label="Larger text">A+</button></span></div>
   </div>
   <div class="speeds" id="speeds" role="group" aria-label="Reading speed" hidden><span>Speed</span><button type="button" data-rate="0" aria-label="Word by word, slowest">Word by word</button><button type="button" data-rate="0.25" class="q25" aria-label="Quarter speed">¼x</button><button type="button" data-rate="0.5" aria-label="Half speed">½x</button><button type="button" data-rate="0.75" aria-label="Three-quarter speed">¾x</button><button type="button" data-rate="1" aria-label="Normal speed">1x</button><button type="button" data-rate="2" aria-label="Double speed">2x</button></div>
  </div>
@@ -142,7 +142,7 @@
 <script src="strokes.js?v=1"></script>
 <script src="grammar.js?v=1"></script>
 <script src="course.js?v=1"></script>
-<script src="reader-ko.js?v=9"></script>
+<script src="reader-ko.js?v=10"></script>
 <script src="/topbar.js?v=2" defer></script>
 </body>
 </html>
