@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. 黄帝第二 huáng dì · The Yellow Emperor — Ep. 06: Whole Spirit &amp; The Cliff’s Edge | Effrtlss Webtoon Universe</title>
+  <meta name="description" content="Riding on Clouds: The Wisdom of Liezi, Volume I — Chapter 2, Episode 6 (§2.4–2.6). 14 carved-woodblock Xianxia plates, 2 zoom insets, and 3 chengyu notes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../ewu.css?v=7">
+  <style>
+/* === Ep. 06 — Gutter-Below Bubbles (Upward Tails), Positive Clearance Only === */
+:root {
+  --lapis: #1e5f8a;
+  --wind-qi: #5c8faf;
+  --amber: #d48318;
+  --cinnabar: #b22e20;
+  --paper-cream: #f4ede0;
+}
+
+.cover-splash.liezi-ch02-ep6-splash::before {
+  content: "神全";
+  font-size: clamp(5.5rem, 23vw, 9.5rem);
+}
+.cover-splash.liezi-ch02-ep6-splash {
+  box-shadow: 7px 7px 0 var(--lapis);
+}
+.cover-splash.liezi-ch02-ep6-splash h1 {
+  text-shadow: 3px 3px 0 var(--lapis);
+}
+
+/* Panel frames (zero text overlaid on faces/focal art) */
+.panel-frame {
+  position: relative;
+  border: 2.5px solid #171513;
+  background: var(--paper-cream);
+  overflow: hidden;
+  margin-top: 0.72rem;
+}
+.panel-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.panel-frame.diag-cut {
+  clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%);
+  border-width: 3.5px;
+}
+.panel-frame.strip-wide {
+  aspect-ratio: 2.35 / 1;
+  border-width: 1.8px;
+}
+.panel-frame.strip-wide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 48%;
+}
+.panel-frame.rupture-splash {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--lapis);
+}
+.panel-frame.rupture-amber {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--amber);
+}
+.panel-frame.rupture-cinnabar {
+  border: 3.5px solid #171513;
+  box-shadow: 6px 6px 0 var(--cinnabar);
+}
+
+/* Narration strips strictly between plates */
+.narr-strip {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.46;
+  color: #24201c;
+  background: var(--paper-card);
+  border-left: 4px solid #171513;
+  padding: 0.48rem 0.78rem;
+  margin-top: 0.65rem;
+}
+.narr-strip.lapis { border-left-color: var(--lapis); background: #f3f7fa; }
+.narr-strip.amber { border-left-color: var(--amber); background: #fbf5e8; }
+.narr-strip.cinnabar { border-left-color: var(--cinnabar); background: #faf1ef; }
+.narr-strip .sec-lead {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lapis);
+  margin-right: 0.35rem;
+}
+.narr-strip.cinnabar .sec-lead { color: var(--cinnabar); }
+.narr-strip.amber .sec-lead { color: #8c5308; }
+
+.narr-card-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+.narr-card {
+  background: #fbf5e8;
+  border: 2px solid #171513;
+  border-left: 5px solid var(--amber);
+  padding: 0.62rem 0.82rem;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.97rem;
+  line-height: 1.44;
+  color: #171513;
+}
+.narr-card strong.sec-title {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.76rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8c5308;
+  margin-bottom: 0.22rem;
+}
+
+/* Gutter speech bubbles BELOW the plate, with upward tail pointing to speaker */
+.bubble-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+  margin-top: 0.75rem;
+}
+.g-bubble {
+  position: relative;
+  max-width: 86%;
+  padding: 0.56rem 0.88rem;
+  border: 2.2px solid #171513;
+  border-radius: 16px;
+  background: #fffdf8;
+  box-shadow: 3px 3px 0 rgba(23, 21, 19, 0.14);
+  font-family: "Comic Neue", "EB Garamond", sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  line-height: 1.38;
+  color: #171513;
+}
+.g-bubble .spk {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #4f4840;
+  margin-bottom: 0.16rem;
+}
+.g-bubble.align-left {
+  align-self: flex-start;
+}
+.g-bubble.align-right {
+  align-self: flex-end;
+}
+.g-bubble.tail-up-left::before,
+.g-bubble.tail-up-left::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 26px;
+  border-style: solid;
+  border-color: transparent;
+}
+.g-bubble.tail-up-left::before {
+  border-width: 0 9px 11px 9px;
+  border-bottom-color: #171513;
+}
+.g-bubble.tail-up-left::after {
+  left: 28px;
+  border-width: 0 7px 9px 7px;
+  border-bottom-color: inherit;
+}
+.g-bubble.tail-up-right::before,
+.g-bubble.tail-up-right::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  right: 26px;
+  border-style: solid;
+  border-color: transparent;
+}
+.g-bubble.tail-up-right::before {
+  border-width: 0 9px 11px 9px;
+  border-bottom-color: #171513;
+}
+.g-bubble.tail-up-right::after {
+  right: 28px;
+  border-width: 0 7px 9px 7px;
+  border-bottom-color: inherit;
+}
+
+/* Character subtle border/surface tints */
+.g-bubble.b-liezi { background: #f2f7fb; border-color: var(--lapis); }
+.g-bubble.b-liezi.tail-up-left::before,
+.g-bubble.b-liezi.tail-up-right::before { border-bottom-color: var(--lapis); }
+.g-bubble.b-liezi .spk { color: var(--lapis); }
+
+.g-bubble.b-keeper { background: #f6f4ef; border-color: #3e4c59; }
+.g-bubble.b-keeper.tail-up-left::before,
+.g-bubble.b-keeper.tail-up-right::before { border-bottom-color: #3e4c59; }
+
+.g-bubble.b-nobody { background: #f4f6f4; border-color: #3d5248; }
+.g-bubble.b-nobody.tail-up-left::before,
+.g-bubble.b-nobody.tail-up-right::before { border-bottom-color: #3d5248; }
+.g-bubble.b-nobody .spk { color: #2f4339; }
+
+.g-bubble.b-fan { background: #fdf6ea; border-color: #8c5308; }
+.g-bubble.b-fan.tail-up-left::before,
+.g-bubble.b-fan.tail-up-right::before { border-bottom-color: #8c5308; }
+.g-bubble.b-fan .spk { color: #8c5308; }
+
+.g-bubble.b-zihua { background: #faf0ee; border-color: var(--cinnabar); }
+.g-bubble.b-zihua.tail-up-left::before,
+.g-bubble.b-zihua.tail-up-right::before { border-bottom-color: var(--cinnabar); }
+.g-bubble.b-zihua .spk { color: var(--cinnabar); }
+
+.g-bubble.b-kai { background: #fbf8f1; border-color: #4f463b; }
+.g-bubble.b-kai.tail-up-left::before,
+.g-bubble.b-kai.tail-up-right::before { border-bottom-color: #4f463b; }
+
+.g-bubble.b-kongzi { background: #fcf1ee; border-color: var(--cinnabar); }
+.g-bubble.b-kongzi.tail-up-left::before,
+.g-bubble.b-kongzi.tail-up-right::before { border-bottom-color: var(--cinnabar); }
+.g-bubble.b-kongzi .spk { color: var(--cinnabar); }
+
+/* Bangers SFX bands */
+.sfx-band {
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(1.9rem, 5.2vw, 2.75rem);
+  letter-spacing: 0.08em;
+  text-align: center;
+  line-height: 1.05;
+  margin-top: 0.65rem;
+  color: #171513;
+  text-shadow: 2.5px 2.5px 0 var(--amber);
+}
+.sfx-band.sfx-lapis { text-shadow: 2.5px 2.5px 0 var(--wind-qi); }
+.sfx-band.sfx-fire { color: var(--cinnabar); text-shadow: 2.5px 2.5px 0 #f3c168; }
+.sfx-band.sfx-quiet { font-size: clamp(1.35rem, 3.8vw, 1.85rem); color: #3a4a58; text-shadow: none; font-style: italic; }
+
+/* Panel Type #9 Zoom-In Inset Cards (cream #f4ede0 mat, positive margin-top only) */
+.zoom-inset-card {
+  max-width: 72%;
+  margin: 0.72rem auto 0 auto;
+  padding: 0.5rem;
+  background: var(--paper-cream);
+  border: 2.5px solid #171513;
+  box-shadow: 4px 4px 0 rgba(23, 21, 19, 0.22);
+}
+.zoom-inset-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1.5px solid #171513;
+}
+.zoom-inset-card .zoom-caption {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #3c362e;
+  margin-top: 0.34rem;
+}
+
+/* Standardized Style Guide Footer */
+.ewu-footer-box {
+  margin-top: 1.8rem;
+  padding: 1.25rem 1.1rem;
+  background: var(--paper-card);
+  border: 2.5px solid #171513;
+  text-align: center;
+  box-shadow: 5px 5px 0 var(--lapis);
+}
+.ewu-footer-box .f-kicker {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lapis);
+}
+.ewu-footer-box h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  margin: 0.2rem 0 0.45rem 0;
+  color: #171513;
+}
+.ewu-footer-box .f-copy {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.48;
+  max-width: 52ch;
+  margin: 0 auto 0.95rem auto;
+  color: #24201c;
+}
+.ewu-footer-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 0.95rem;
+}
+.ewu-footer-btn {
+  display: inline-block;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.52rem 1.05rem;
+  border: 2px solid #171513;
+  background: #171513;
+  color: #f4ede0;
+}
+.ewu-footer-btn.alt {
+  background: #fffdf8;
+  color: #171513;
+}
+.ewu-footer-credit {
+  font-family: "Oswald", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #4f4840;
+  margin: 0;
+}
+  .ewu-footer-credit + .ewu-footer-credit { margin-top: 0.45rem; }
+  </style>
+<link rel="stylesheet" href="/topbar.css?v=2">
+</head>
+<body class="ser ser-liezi">
+
+<header class="eo-top">
+ <div class="eo-wrap">
+  <a class="eo-mark" href="/" aria-label="effrtlss ONE, home"><svg viewBox="0 0 40 22" aria-hidden="true"><g fill="currentColor"><rect x="0" width="3" height="22"/><rect x="5" width="1.5" height="22"/><rect x="8.5" width="4" height="22"/><rect x="14.5" width="1.5" height="22"/><rect x="18" width="2.5" height="22"/><rect x="22.5" width="1.5" height="22"/><rect x="26" width="4" height="22"/><rect x="32" width="1.5" height="22"/><rect x="35.5" width="3" height="22" fill="#c84b1c"/></g></svg>effrtlss ONE</a>
+  <button type="button" class="eo-mbtn" aria-expanded="false" aria-controls="eo-nav">Menu</button>
+  <nav aria-label="effrtlss ONE pages" id="eo-nav" class="eo-nav"><details class="eo-menu"><summary>Learn</summary><div class="eo-panel"><a href="/mandarin/">Effrtlss Mandarin</a><a href="/korean/">Effrtlss Korean</a><a href="/chengyu/">Explore Chengyu</a><a href="https://mohican.effrtlss.one/">Explore Mohican</a></div></details><details class="eo-menu cur"><summary>Read</summary><div class="eo-panel"><a href="/#eastern-voices">Eastern Voices Collection</a><a href="/#markets-money">Money, Markets &amp; Speculation Collection</a><a href="/#mohican-history">Native Voices Collection</a><a href="/reading-room/">Reading room</a><a href="/webtoons/">Webtoons</a></div></details><a href="/listen/">Listen</a><a href="/goods/">Goods</a><details class="eo-menu"><summary>About</summary><div class="eo-panel"><a href="/#made">How they’re made</a><a href="/how-we-work/">How we work</a><a href="/#about">About the imprint</a></div></details></nav>
+ </div>
+</header>
+  <header class="masthead">
+    <a class="brand" href="../../../"><span class="brand-seal"></span>effrtlss · webtoons</a>
+    <nav class="page-jump" aria-label="Episode navigation">
+      <a href="#sec-2-4">§2.4</a>
+      <a href="#sec-2-5">§2.5</a>
+      <a href="#sec-2-6">§2.6</a>
+      <a href="#appendix">Chengyu</a>
+    </nav>
+  </header>
+
+  <main class="book webtoon-shell">
+    <!-- ==================== COVER ==================== -->
+    <section class="cover-splash liezi-ch02-ep6-splash" id="cover">
+      <div class="cover-kicker">EC-001 · EWU-02 · Riding on Clouds · Vol. I · Chapter 2</div>
+      <h1>Whole Spirit &amp; The Cliff’s Edge</h1>
+      <p class="cover-sub">2. 黄帝第二 huáng dì · The Yellow Emperor — Episode 6 (§2.4–2.6)</p>
+      <p class="cover-sub">14 Woodblock Plates · 2 Zoom Insets · 3 Verified Chengyu</p>
+    </section>
+
+    <div class="panel-frame rupture-splash">
+      <img src="panels/P6_01_Cliff_Cover_Splash.webp" width="900" height="1600" loading="eager" alt="Elder Murky Nobody stands calm on a teetering rock at the lip of a sheer cliff, his back to the drop. Behind him, young Liezi lies flat gripping the rock, sweating.">
+    </div>
+
+    <!-- ==================== §2.4 DRUNK MEN FALL UNHURT ==================== -->
+    <section class="comic-page" id="sec-2-4">
+      <div class="page-head">
+        <span class="page-sec">§2.4 · Drunk Men Fall Unhurt</span>
+        <span class="page-folio">Ch. 2 · Ep. 06 · Page 1</span>
+      </div>
+
+      <p class="narr-strip lapis"><span class="sec-lead">§2.4 · Drunk Men Fall Unhurt</span> — Liezi asked the Keeper of the Pass about the perfect man.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P6_02_Keeper_Of_The_Pass.webp" width="1200" height="675" loading="eager" alt="Stone gatehouse at a mountain border pass. Young Liezi sits left across a low table from the Keeper of the Pass on the right as pale wind qi drifts through the archway.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-liezi align-left tail-up-left"><span class="spk">Liezi</span>“The perfect man can travel underwater, walk through fire without being burned, and walk high above all things without trembling.”</div>
+        <div class="g-bubble b-liezi align-left tail-up-left"><span class="spk">Liezi</span>“How does he manage it?”</div>
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“It comes from holding on to the pure energy. It has nothing to do with knowledge or skill, decisiveness or daring.”</div>
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“Someone like this keeps what heaven gave him whole; his spirit has no cracks in it. How could anything get in?”</div>
+      </div>
+
+      <div class="sfx-band">CLACK-THUMP!</div>
+
+      <div class="panel-frame diag-cut">
+        <img src="panels/P6_03_Drunk_Man_Fall.webp" width="1200" height="675" loading="eager" alt="A two-wheeled cart jolts on a rutted road as a cheerful drunk traveler tumbles out completely relaxed, wine gourd spinning away into slate-blue wind and amber dust.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“When a drunk man falls out of a cart, he may be hurt, but he will not be killed, because his spirit is whole.”</div>
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“He didn’t know he was riding, and he doesn’t know he is falling.”</div>
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“If he can be kept whole like this by wine, how much more someone who is kept whole by heaven!”</div>
+        <div class="g-bubble b-keeper align-right tail-up-right"><span class="spk">Keeper of the Pass</span>“The sage hides himself in heaven, and so nothing can harm him.”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.5 THE ARCHER ON THE CLIFF ==================== -->
+    <section class="comic-page" id="sec-2-5">
+      <div class="page-head">
+        <span class="page-sec">§2.5 · The Archer on the Cliff</span>
+        <span class="page-folio">Ch. 2 · Ep. 06 · Page 2</span>
+      </div>
+
+      <p class="narr-strip amber"><span class="sec-lead">§2.5 · The Archer on the Cliff</span> — Lie Yukou (Liezi) was showing his archery to Elder Murky Nobody, with a cup of water set on his elbow.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P6_04_Archer_Full_Draw.webp" width="1200" height="675" loading="lazy" alt="Sunlit mountain clearing. Young Liezi stands still as a statue at full draw with a small cup of water balanced on his elbow and arrows flying in a staggered line.">
+      </div>
+      <p class="narr-strip">As soon as one arrow was gone, another followed it. All the while he stood as still as a statue.</p>
+      <div class="sfx-band sfx-lapis">THWIP! THWIP! THWIP!</div>
+
+      <div class="panel-frame">
+        <img src="panels/P6_05_Still_Cup_Close.webp" width="1200" height="675" loading="lazy" alt="Close-up of young Liezi’s forearm at full draw with taut tendons and a celadon cup of perfectly still water balanced on his arm catching amber light.">
+      </div>
+      <div class="zoom-inset-card">
+        <img src="panels/P6_05_Inset_Meniscus.webp" width="600" height="323" loading="lazy" alt="Zoom detail of the celadon cup brim showing the still water catching amber light without a ripple.">
+        <div class="zoom-caption">Zoom Inset #1 · The Brim of the Cup</div>
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-nobody align-right tail-up-right"><span class="spk">Elder Murky Nobody</span>“This is the archery of someone who is shooting, not the archery of someone who is not shooting.”</div>
+        <div class="g-bubble b-nobody align-right tail-up-right"><span class="spk">Elder Murky Nobody</span>“Suppose you and I stood on a teetering rock, and looked down into an abyss a hundred fathoms deep. Could you shoot then?”</div>
+      </div>
+
+      <div class="sfx-band sfx-lapis">WHOOOOSH—!</div>
+
+      <div class="panel-frame rupture-splash">
+        <img src="panels/P6_06_Hundred_Fathom_Abyss.webp" width="900" height="1600" loading="lazy" alt="High angle looking down a sheer cliff into swirling lapis cloud. Elder Murky Nobody stands serene at the edge while young Liezi lies face down sweating.">
+      </div>
+      <p class="narr-strip lapis">So Nobody edged backward until two-thirds of his feet hung out over the edge. Then he invited Yukou to come forward.</p>
+      <p class="narr-strip">Yukou lay face down on the ground, sweat running down to his heels.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-nobody align-left tail-up-left"><span class="spk">Elder Murky Nobody</span>“The perfect man can peer up into the blue sky or dive down to the Yellow Springs, and his spirit never changes.”</div>
+        <div class="g-bubble b-nobody align-left tail-up-left"><span class="spk">Elder Murky Nobody</span>“Now you are trembling and blinking your eyes. Your chance of hitting anything is slim indeed!”</div>
+      </div>
+    </section>
+
+    <!-- ==================== §2.6 THE OLD FARMER WHO BELIEVED ==================== -->
+    <section class="comic-page" id="sec-2-6">
+      <div class="page-head">
+        <span class="page-sec">§2.6 · The Old Farmer Who Believed</span>
+        <span class="page-folio">Ch. 2 · Ep. 06 · Page 3</span>
+      </div>
+
+      <div class="narr-card-row">
+        <div class="narr-card"><strong class="sec-title">§2.6 · The Old Farmer Who Believed</strong>Zihua of the Fan family of Jin was so powerful that the whole state deferred to him.</div>
+      </div>
+      <p class="narr-strip">Old farmer Shangqiu Kai overheard two of Zihua’s guests say he could make the rich poor and the poor rich. So he went to Zihua’s gate.</p>
+
+      <div class="panel-frame">
+        <img src="panels/P6_07_Mocked_At_Zihua_Gate.webp" width="1200" height="675" loading="lazy" alt="Grand courtyard with carriages. Nobles in white silk point and laugh at weather-beaten old farmer Shangqiu Kai holding a grain basket calmly.">
+      </div>
+      <div class="sfx-band">HA-HA-HA!</div>
+      <p class="narr-strip">When Zihua’s followers saw Shangqiu Kai, old and feeble, his clothes and cap a mess, they all scorned him.</p>
+      <p class="narr-strip">Shangqiu Kai never looked annoyed, and in the end they grew tired of their own jokes.</p>
+
+      <div class="panel-frame rupture-amber">
+        <img src="panels/P6_08_Leap_From_The_Tower.webp" width="900" height="1600" loading="lazy" alt="Tall dark-timber tower against amber clouds. Nobles gawk from the top balcony while Shangqiu Kai floats calmly down like a gliding bird.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-fan align-right tail-up-right"><span class="spk">Fan Follower</span>“A hundred pieces of gold to anyone who jumps off!”</div>
+      </div>
+      <p class="narr-strip amber">Everyone pretended to compete for the chance. Shangqiu Kai believed it was true, and jumped first.</p>
+      <p class="narr-strip">He floated down like a flying bird and landed without a scratch on his body.</p>
+      <div class="sfx-band sfx-lapis">FWOOOOO—!</div>
+
+      <div class="panel-frame">
+        <img src="panels/P6_09_Pearl_In_River_Bend.webp" width="1200" height="675" loading="lazy" alt="Deep swirling pool at a river bend. Shangqiu Kai rises holding a glowing pearl in both hands as nobles crowd the bank stunned.">
+      </div>
+      <p class="narr-strip">The Fan crowd thought it was luck. Then they pointed to a deep pool at a bend in the river.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-fan align-right tail-up-right"><span class="spk">Fan Follower</span>“There’s a precious pearl down there. You can get it if you dive.”</div>
+      </div>
+      <p class="narr-strip lapis">Shangqiu Kai went in after it, and when he came out he had the pearl. Now Zihua gave him meat to eat and silk to wear.</p>
+      <div class="sfx-band sfx-lapis">SPLAAASH!</div>
+
+      <div class="panel-frame diag-cut rupture-cinnabar">
+        <img src="panels/P6_10_Into_Burning_Storehouse.webp" width="1200" height="675" loading="lazy" alt="Timber storehouse roaring with cinnabar and amber flame and black smoke. Shangqiu Kai walks calmly straight toward the doorway while nobles shield their faces.">
+      </div>
+      <p class="narr-strip cinnabar">Soon afterward the Fan family’s storehouse caught fire.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-zihua align-right tail-up-right"><span class="spk">Zihua</span>“If you can go into the fire and bring out the brocades, I’ll reward you for every piece you save.”</div>
+      </div>
+      <p class="narr-strip">Shangqiu Kai went without a sign of hesitation, into the fire and back again.</p>
+      <div class="sfx-band sfx-fire">ROOOOAR—!</div>
+
+      <div class="panel-frame">
+        <img src="panels/P6_11_Out_Of_The_Fire.webp" width="1200" height="675" loading="lazy" alt="Shangqiu Kai walks out of the burning storehouse carrying a bolt of unburned blue-and-gold brocade, calm and completely unmarked.">
+      </div>
+      <div class="zoom-inset-card">
+        <img src="panels/P6_11_Inset_Calm_Eyes.webp" width="600" height="318" loading="lazy" alt="Zoom detail of Shangqiu Kai’s calm, unmarked eyes reflecting embers.">
+        <div class="zoom-caption">Zoom Inset #2 · Unmarked &amp; Unblinking</div>
+      </div>
+      <p class="narr-strip">He came out without a smudge of soot or a burn on his body.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-fan align-right tail-up-right"><span class="spk">Fan Crowd</span>“We didn’t know you had the Way, and we fooled you. We didn’t know you were a spirit man, and we insulted you.”</div>
+        <div class="g-bubble b-fan align-right tail-up-right"><span class="spk">Fan Crowd</span>“May we ask what your Way is?”</div>
+      </div>
+      <div class="sfx-band sfx-fire">CRACKLE…</div>
+
+      <div class="panel-frame">
+        <img src="panels/P6_12_The_Confession.webp" width="1200" height="675" loading="lazy" alt="Late twilight cooling to slate blue. Zihua and nobles kneel on flagstones while Shangqiu Kai steps back, hands trembling as realization hits him.">
+      </div>
+      <div class="bubble-stack">
+        <div class="g-bubble b-kai align-right tail-up-right"><span class="spk">Shangqiu Kai</span>“I have no Way. I believed it with my whole heart, and so I came, however far it was.”</div>
+        <div class="g-bubble b-kai align-right tail-up-right"><span class="spk">Shangqiu Kai</span>“I didn’t think about where my body was going or what gain or harm might be waiting.”</div>
+        <div class="g-bubble b-kai align-right tail-up-right"><span class="spk">Shangqiu Kai</span>“My heart was simply one. That’s all it was: nothing stood in my way.”</div>
+        <div class="g-bubble b-kai align-right tail-up-right"><span class="spk">Shangqiu Kai</span>“But now I know your people were fooling me. How could I ever go near water or fire again?”</div>
+      </div>
+      <div class="sfx-band sfx-quiet">…SHIVER.</div>
+
+      <div class="panel-frame strip-wide">
+        <img src="panels/P6_13_Bowing_On_The_Road.webp" width="1200" height="675" loading="lazy" alt="Dusty country road with willows. Two richly dressed Fan followers bow deeply from beside their carriage to a surprised shabby beggar with a bamboo staff.">
+      </div>
+      <p class="narr-strip amber">From then on, whenever the Fan family’s followers met a beggar or a horse doctor on the road, they got down from their carriages and bowed.</p>
+
+      <div class="panel-frame rupture-cinnabar">
+        <img src="panels/P6_14_Finale_Confucius_Zai_Wo.webp" width="900" height="1600" loading="lazy" alt="Under an old pine at sunset, Confucius in a cinnabar robe with gold Greek-key trim raises a hand speaking while young disciple Zai Wo listens closely.">
+      </div>
+      <p class="narr-strip cinnabar">Zai Wo heard about this and told Confucius.</p>
+      <div class="bubble-stack">
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“Don’t you understand? A man of perfect faith can move things. He can move heaven and earth and stir ghosts and spirits.”</div>
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“If Shangqiu Kai could believe in something false and still nothing opposed him, how much more when both sides are sincere!”</div>
+        <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“Remember this, my young friends!”</div>
+      </div>
+    </section>
+
+    <!-- ==================== BACK-OF-ISSUE APPENDIX ==================== -->
+    <section class="appendix-box" id="appendix">
+      <h2>Back-of-Issue · Verified Chengyu (§2.4–2.6)</h2>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">全神贯注</span><span class="cy-py">quán shén guàn zhù</span><span class="cy-sec">§2.4</span></div><p class="cy-lit"><strong>Literal:</strong> whole spirit through pour · <strong>Origin:</strong> A later idiom, built on the ancient idea of keeping the spirit whole (神全), as in this section.</p><p class="cy-mean">Complete concentration, total absorption.</p><p class="cy-ex"><strong>Example:</strong> 他全神贯注地看着棋盘，连电话响了都没听见。 <em>Tā quán shén guàn zhù de kàn zhe qípán, lián diànhuà xiǎng le dōu méi tīngjiàn.</em> — “He was so absorbed in the chessboard that he didn’t even hear the phone ring.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">百步穿杨</span><span class="cy-py">bǎi bù chuān yáng</span><span class="cy-sec">§2.5</span></div><p class="cy-lit"><strong>Literal:</strong> hundred paces pierce willow · <strong>Origin:</strong> From the <em>Intrigues of the Warring States</em>, “Western Zhou”.</p><p class="cy-mean">Superb marksmanship, and by extension great skill in anything.</p><p class="cy-ex"><strong>Example:</strong> 他是篮球队的神射手，投篮简直百步穿杨。 <em>Tā shì lánqiú duì de shén shèshǒu, tóulán jiǎnzhí bǎi bù chuān yáng.</em> — “He’s the team’s sharpshooter: his shooting is deadly from anywhere on the court.”</p></div>
+      <div class="cy-card"><div class="cy-head"><span class="cy-hz">金石为开</span><span class="cy-py">jīn shí wéi kāi</span><span class="cy-sec">§2.6</span></div><p class="cy-lit"><strong>Literal:</strong> metal stone become open · <strong>Origin:</strong> From the <em>Miscellaneous Records of the Western Capital</em>, on the general Li Guang.</p><p class="cy-mean">Perfect sincerity can overcome any obstacle; usually in the saying 精诚所至，金石为开。</p><p class="cy-ex"><strong>Example:</strong> 精诚所至，金石为开，他终于说服了她的父母。 <em>Jīngchéng suǒ zhì, jīn shí wéi kāi, tā zhōngyú shuōfú le tā de fùmǔ.</em> — “Sincerity can move mountains: in the end he won over her parents.”</p></div>
+    </section>
+
+    <footer class="book-footer">
+      <nav class="chapter-nav" aria-label="Chapter navigation">
+        <a class="nav-pill" href="../ep05/">&larr; Ch. 2 · Ep. 5</a>
+        <a class="nav-pill" href="../../">All episodes</a>
+        <span class="nav-pill disabled" aria-disabled="true">Ep. 7 Coming Soon &rarr;</span>
+      </nav>
+      <p class="kicker">Next Episode · Ep. 7 · Chapter 2 continues</p>
+      <h2>Keep Wandering</h2>
+      <p>Read the full annotated book — <em>Riding on Clouds: The Wisdom of Liezi, Vol I</em> — and explore upcoming graphic-novel webtoons on <strong>effrtlss.one</strong> and <strong>amazon.com/author/effrtlss</strong>.</p>
+      <div class="cta-group">
+        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
+        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      </div>
+      <p class="ewu-credit">Vibe translated by <strong>Joel DesArmo</strong> with Claude AI · All illustrations vibe inked by <strong>Joel DesArmo</strong> with Gemini AI</p>
+      <p class="colophon">Effrtlss Webtoon Universe (EWU) · 14 Plates · Back-of-Issue Appendix · Milwaukee</p>
+    </footer>
+  </main>
+<script>
+{ /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
+  const KEY = "ewu-last-liezi", here = location.pathname, me = "Chapter 2: The Yellow Emperor · Episode 6: Whole Spirit & The Cliff’s Edge";
+  const pages = [...document.querySelectorAll("main section[id]")];
+  let cur = "", t = 0;
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({u: here, s: cur, t: me, at: Date.now()})); } catch (e) {} };
+  if (pages.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => { es.forEach(x => { if (x.isIntersecting) cur = x.target.id; }); clearTimeout(t); t = setTimeout(save, 400); }, {rootMargin: "-40% 0px -55% 0px"});
+    pages.forEach(p => io.observe(p));
+  }
+  save();
+}
+</script>
+<script src="/topbar.js?v=2" defer></script>
+</body>
+</html>
