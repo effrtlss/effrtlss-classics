@@ -6,7 +6,7 @@ Each round has a permanent page at `/alloys/YYYY/MM/`. January 2027 is `/alloys/
 
 1. Copy `alloys/2027/01/index.html` to `alloys/YYYY/MM/index.html`.
 2. Change the title, meta description, canonical URL, Open Graph tags, and Twitter tags to that month. Keep the canonical as `https://effrtlss.one/alloys/YYYY/MM/`.
-3. Keep the small `#AlloyAwards` line directly under the month title. Update the intro: the round window in Central Time, and whether the round was scouted, self-nominated, or both.
+3. Keep the small `#AlloyAwards` line directly under the month title. Update the intro: the round window in Central Time, and whether the round was scouted, self-nominated, or both. The machine metal is silver: gold for the human, silver for the machine. If the page shows the metal card, keep `GOLD` / the human and `SILVER` / the machine, in the bright silver tone. Any `Au + Pt` becomes `Au + Ag`.
 4. Keep the status line `Nominees pending final verification` until winners are named.
 5. Replace the nominee cards. Keep the same card markup. Leave `Winner: not yet named.` under each category until a winner is named. If a category has no winner, the slot should say `Nothing clears the bar.`
 6. Previous and next month links go in the round nav. Leave a link out when that month does not exist. Keep the links back to `/alloys/` and `/alloys/#archive`, and keep the category jump links.
