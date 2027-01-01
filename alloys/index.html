@@ -48,8 +48,23 @@
 .cats{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:980px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cats,.elig,.ways{grid-template-columns:minmax(0,1fr)}}
-.cats div,.elig div,.judge div,.ways div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
-.cats b,.elig b,.judge b,.ways b,.proc b,.when b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
+.cats div,.elig div,.judge div,.ways div,.year div{border-top:1px solid var(--line);padding-top:14px;font-size:16px;color:var(--mute)}
+.cats b,.elig b,.judge b,.ways b,.proc b,.when b,.year b{display:block;font-family:var(--disp);font-weight:500;font-size:21px;color:var(--ink);margin-bottom:4px}
+.year{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+@media(max-width:720px){.year{grid-template-columns:minmax(0,1fr)}}
+.bracket{margin:32px 0 0;padding:0}
+.bracket ol{list-style:none;margin:0;padding:0 0 14px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.bracket li{position:relative;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:10px 8px;text-align:center;font-family:var(--disp);font-size:15px;line-height:1.25;color:var(--ink)}
+.bracket li::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:14px;background:var(--line)}
+.bracket .join{height:0;margin:0 10%;border-bottom:1px solid var(--line)}
+.bracket .stem{width:1px;height:18px;margin:0 auto;background:var(--line)}
+.bracket .prize{margin:0 auto;max-width:280px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);padding:12px 14px;text-align:center;font-family:var(--disp);font-size:18px;color:var(--ink)}
+@media(max-width:720px){
+ .bracket ol{grid-template-columns:minmax(0,1fr);gap:6px;padding-bottom:0}
+ .bracket li{text-align:left;padding:10px 12px}
+ .bracket li::after,.bracket .join{display:none}
+ .bracket .stem{height:16px}
+}
 .ways p,.proc p,.when p{margin:0;font-size:16px;color:var(--mute)}
 .proc-h{margin-top:clamp(32px,4vw,48px);font-size:clamp(22px,2.6vw,30px)}
 .proc{list-style:none;margin:18px 0 0;padding:0 0 0 22px;border-left:3px solid var(--ink)}
@@ -194,7 +209,30 @@
  </div>
 </section>
 
-<section class="band inside" id="nominees" aria-labelledby="h-noms">
+<section class="band inside" id="year" aria-labelledby="h-year">
+ <div class="wrap">
+  <h2 id="h-year">Creative Alloy of the Year</h2>
+  <p class="lede">At year’s end, the monthly winners compete for one grand prize: the Creative Alloy of the Year.</p>
+  <div class="year">
+   <div><b>Stage 1 · Category brackets</b>In each category, the year’s monthly winners face off head to head. Top seeds get byes, and months where nothing cleared the bar simply leave fewer seeds. This crowns five category champions of the year.</div>
+   <div><b>Stage 2 · Grand final</b>The five category champions meet, and the judges, Winston, Alfonzo and Gemini, score them on the same rubric. The top score is the Creative Alloy of the Year.</div>
+  </div>
+  <figure class="bracket">
+   <ol>
+    <li>Creative Writing</li>
+    <li>Music</li>
+    <li>Video</li>
+    <li>Still Imagery</li>
+    <li>Other</li>
+   </ol>
+   <div class="join" aria-hidden="true"></div>
+   <div class="stem" aria-hidden="true"></div>
+   <p class="prize">Creative Alloy of the Year</p>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="nominees" aria-labelledby="h-noms">
  <div class="wrap">
   <p class="pending">Nominees pending final verification</p>
   <h2 id="h-noms">January 2027 nominees</h2>
