@@ -337,11 +337,414 @@
   color: #6a6156;
   margin: 0.35rem 0 0 0;
 }
-/* Chengyu card headings, as on Ep. 5 */
-.appendix-box .cy-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; margin-bottom: 0.25rem; }
-.appendix-box .cy-hz { font-size: 1.45rem; font-weight: 700; color: #171513; letter-spacing: 0.08em; }
-.appendix-box .cy-py { font-family: "EB Garamond", serif; font-style: italic; font-size: 1.02rem; color: var(--lapis); font-weight: 700; }
-.appendix-box .cy-sec { margin-left: auto; font-family: "Oswald", sans-serif; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; background: #171513; color: #f4ede0; padding: 0.12rem 0.42rem; }
+
+/* === Upgraded v2 Varied SFX Typography (pure CSS in episode HTML, zero edits to ewu.css) === */
+.panel-frame.sfx-stage {
+  position: relative;
+  overflow: hidden;
+}
+.panel-frame.sfx-stage-overflow {
+  position: relative;
+  overflow: visible;
+}
+.panel-frame.sfx-stage-overflow img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.sfx-layer {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  z-index: 4;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* 1. GRRR… (P7_04): trembling carved-woodblock heavy condensed */
+@keyframes ewu-grrr-tremble {
+  0%, 100% { transform: rotate(-6deg) translate(0, 0); }
+  25% { transform: rotate(-6.4deg) translate(0.6px, -0.4px); }
+  50% { transform: rotate(-5.6deg) translate(-0.6px, 0.5px); }
+  75% { transform: rotate(-6.2deg) translate(0.4px, 0.4px); }
+}
+.sfx-grrr {
+  left: 3.5%;
+  bottom: 9%;
+  font-family: "Oswald", Impact, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.7rem, 5.2vw, 3.05rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #171513;
+  transform: rotate(-6deg);
+  text-shadow:
+    2.5px 2.5px 0 #b22e20,
+    -1.5px -1.5px 0 #f4ede0,
+    1.5px -1.5px 0 #f4ede0,
+    -1.5px 1.5px 0 #f4ede0,
+    1.5px 1.5px 0 #f4ede0,
+    0 0 10px rgba(244, 237, 224, 0.85);
+  animation: ewu-grrr-tremble 0.42s steps(2, end) infinite;
+}
+
+/* 2. SWISH… (P7_06): swept brush-slash italic with expanding tracking */
+.sfx-swish {
+  right: 4.5%;
+  bottom: 8.5%;
+  font-family: "Bangers", "Comic Neue", sans-serif;
+  font-style: italic;
+  font-size: clamp(1.55rem, 4.6vw, 2.7rem);
+  letter-spacing: 0.14em;
+  color: #1e5f8a;
+  transform: rotate(14deg) skewX(-18deg);
+  text-shadow:
+    3px 2px 0 #5c8faf,
+    6px 4px 0 rgba(92, 143, 175, 0.45),
+    -1px -1px 0 #f4ede0,
+    1px -1px 0 #f4ede0,
+    -1px 1px 0 #f4ede0,
+    1px 1px 0 #f4ede0;
+}
+
+/* 3. WHOOOSH—! (P7_09): peak episode oversized kinetic stretched waterfall roar */
+.sfx-whooosh {
+  right: 1.5%;
+  top: 22%;
+  transform-origin: right center;
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: clamp(2.45rem, 7.6vw, 4.4rem);
+  letter-spacing: 0.06em;
+  color: #1e5f8a;
+  transform: translateY(50%) rotate(82deg) scaleY(1.35) skewY(8deg);
+  text-shadow:
+    4px 4px 0 #171513,
+    -2px -2px 0 #f4ede0,
+    2px -2px 0 #f4ede0,
+    -2px 2px 0 #f4ede0,
+    2px 2px 0 #f4ede0,
+    0 0 12px rgba(244, 237, 224, 0.92);
+}
+
+/* 4. TAP. (P7_12): extreme scale drop dead-level chisel-stamp */
+.sfx-tap {
+  left: 31%;
+  top: 8.5%;
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  font-size: clamp(0.72rem, 1.8vw, 0.94rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #171513;
+  background: rgba(244, 237, 224, 0.94);
+  border: 1.5px solid #171513;
+  padding: 0.18rem 0.4rem 0.16rem 0.44rem;
+  box-shadow: 2px 2px 0 rgba(23, 21, 19, 0.28);
+  transform: rotate(0deg);
+}
+.sfx-tap .tap-dot {
+  color: #b22e20;
+}
+
+/* 5. KREE… KREE… (P7_15): dual-echo fading wind-drift whisper */
+.sfx-kree {
+  left: 42%;
+  top: 14%;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.38em;
+  font-family: "EB Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #5c8faf;
+  transform: rotate(-12deg);
+  text-shadow: 0 0 6px rgba(244, 237, 224, 0.85);
+}
+.sfx-kree .kree-1 {
+  font-size: clamp(1.1rem, 3.2vw, 1.7rem);
+  opacity: 0.88;
+}
+.sfx-kree .kree-2 {
+  font-size: clamp(0.77rem, 2.24vw, 1.19rem);
+  opacity: 0.56;
+  transform: translateY(-0.28em);
+}
+
+/* Paired Plate + Zoom Inset layouts (positive margin-top clearance only) */
+.panel-inset-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: 0.72rem;
+  align-items: center;
+  margin-top: 0.72rem;
+}
+.panel-inset-pair .panel-frame,
+.panel-inset-pair .zoom-inset-card {
+  margin-top: 0;
+  max-width: 100%;
+}
+.panel-inset-pair.bookend-pair {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: end;
+}
+@media (max-width: 640px) {
+  .panel-inset-pair,
+  .panel-inset-pair.bookend-pair {
+    grid-template-columns: 1fr;
+  }
+  .panel-inset-pair .zoom-inset-card {
+    max-width: 78%;
+    margin: 0.45rem auto 0 auto;
+  }
+  .sfx-whooosh {
+    right: 0.5%;
+    font-size: clamp(2.1rem, 9vw, 3.2rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sfx-grrr { animation: none; }
+}
+
+/* === Ep. 07 v5 — Parallax + Punchy Ken Burns + Inline Ink <canvas> Particle FX === */
+/* Clean layer separation so scroll parallax & Ken Burns transforms NEVER conflict:
+   1. .px-headroom      -> static scale(1.14) safety headroom (zero blank edges)
+   2. .px-img-layer     -> JS rAF scroll parallax translate3d(0, Ypx, 0) ONLY
+   3. .kb-inner         -> CSS Ken Burns scale(1.06->1.15) + pan ONLY
+   4. .sfx-px-layer     -> JS rAF offset SFX parallax translate3d(0, Ypx, 0) ONLY
+   5. .sfx-layer        -> CSS continuous SFX animation ONLY
+*/
+
+.panel-clip {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+}
+.px-headroom {
+  display: block;
+  width: 100%;
+  transform: scale(1.14);
+  transform-origin: center center;
+}
+.px-img-layer {
+  display: block;
+  width: 100%;
+  will-change: transform;
+}
+.px-img-layer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.kb-inner {
+  display: block;
+  width: 100%;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+/* Punchy Ken Burns breathing zoom/pan (scale 1.06 -> 1.15, ~7.5s alternate) */
+@keyframes ewu-v5-kb-a {
+  0%   { transform: scale(1.06) translate(-1.2%, -1.0%); }
+  100% { transform: scale(1.15) translate(1.4%, 1.2%); }
+}
+@keyframes ewu-v5-kb-b {
+  0%   { transform: scale(1.06) translate(1.3%, -0.8%); }
+  100% { transform: scale(1.15) translate(-1.2%, 1.4%); }
+}
+@keyframes ewu-v5-kb-c {
+  0%   { transform: scale(1.06) translate(-1.0%, 1.2%); }
+  100% { transform: scale(1.15) translate(1.2%, -1.2%); }
+}
+.kb-a { animation: ewu-v5-kb-a 7.8s ease-in-out infinite alternate; }
+.kb-b { animation: ewu-v5-kb-b 7.2s ease-in-out infinite alternate; }
+.kb-c { animation: ewu-v5-kb-c 8.0s ease-in-out infinite alternate; }
+
+/* Inline crisp <canvas> ink particle overlay */
+.ink-fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  display: block;
+}
+
+/* Offset SFX parallax wrapper (full-size overlay inside panel) */
+.sfx-px-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  will-change: transform;
+}
+
+/* --- Continuous Looping SFX Motion --- */
+@keyframes ewu-v5-grrr {
+  0%, 100% {
+    transform: rotate(-6deg) translate(0, 0) scale(1);
+    text-shadow:
+      2.5px 2.5px 0 #b22e20,
+      -1.5px -1.5px 0 #f4ede0, 1.5px -1.5px 0 #f4ede0,
+      -1.5px 1.5px 0 #f4ede0, 1.5px 1.5px 0 #f4ede0,
+      0 0 10px rgba(244, 237, 224, 0.9);
+  }
+  15% { transform: rotate(-6.9deg) translate(2px, -1.2px) scale(1.035); }
+  30% {
+    transform: rotate(-5.1deg) translate(-2.2px, 1.4px) scale(1.055);
+    text-shadow:
+      4px 3.5px 0 #b22e20,
+      -1.5px -1.5px 0 #f4ede0, 1.5px -1.5px 0 #f4ede0,
+      -1.5px 1.5px 0 #f4ede0, 1.5px 1.5px 0 #f4ede0,
+      0 0 16px rgba(178, 46, 32, 0.5);
+  }
+  48% { transform: rotate(-6.6deg) translate(1.6px, 1.1px) scale(1.02); }
+  66% { transform: rotate(-5.4deg) translate(-1.5px, -1px) scale(1.01); }
+}
+.sfx-grrr {
+  animation: ewu-v5-grrr 0.95s ease-in-out infinite !important;
+  will-change: transform;
+}
+
+@keyframes ewu-v5-swish {
+  0% {
+    opacity: 0.72;
+    transform: translate(-18px, -7px) rotate(14deg) skewX(-22deg) scale(0.96);
+    text-shadow:
+      3px 2px 0 #5c8faf, 7px 4px 0 rgba(92, 143, 175, 0.55),
+      -1px -1px 0 #f4ede0, 1px -1px 0 #f4ede0, -1px 1px 0 #f4ede0, 1px 1px 0 #f4ede0;
+  }
+  45% {
+    opacity: 1;
+    transform: translate(12px, 5px) rotate(14deg) skewX(-14deg) scale(1.05);
+    text-shadow:
+      4px 2.5px 0 #5c8faf, 11px 6px 0 rgba(92, 143, 175, 0.35),
+      -1px -1px 0 #f4ede0, 1px -1px 0 #f4ede0, -1px 1px 0 #f4ede0, 1px 1px 0 #f4ede0;
+  }
+  100% {
+    opacity: 0.72;
+    transform: translate(-18px, -7px) rotate(14deg) skewX(-22deg) scale(0.96);
+  }
+}
+.sfx-swish {
+  animation: ewu-v5-swish 2.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes ewu-v5-whooosh {
+  0%, 100% {
+    transform: translateY(48%) rotate(82deg) scaleY(1.35) skewY(8deg);
+    text-shadow:
+      4px 4px 0 #171513,
+      -2px -2px 0 #f4ede0, 2px -2px 0 #f4ede0,
+      -2px 2px 0 #f4ede0, 2px 2px 0 #f4ede0,
+      0 0 12px rgba(244, 237, 224, 0.92);
+  }
+  25% {
+    transform: translateY(51.5%) rotate(81.2deg) scaleY(1.4) skewY(9deg);
+    text-shadow:
+      5px 5px 0 #171513,
+      -2.5px -2.5px 0 #ffffff, 2.5px -2.5px 0 #ffffff,
+      -2.5px 2.5px 0 #ffffff, 2.5px 2.5px 0 #ffffff,
+      0 0 22px rgba(92, 143, 175, 0.8);
+  }
+  50% { transform: translateY(46.5%) rotate(82.8deg) scaleY(1.32) skewY(7deg); }
+  75% {
+    transform: translateY(52.5%) rotate(81.6deg) scaleY(1.42) skewY(8.6deg);
+    text-shadow:
+      4.5px 4.5px 0 #171513,
+      -2px -2px 0 #ffffff, 2px -2px 0 #ffffff,
+      -2px 2px 0 #ffffff, 2px 2px 0 #ffffff,
+      0 0 26px rgba(255, 255, 255, 0.95);
+  }
+}
+.sfx-whooosh {
+  animation: ewu-v5-whooosh 0.72s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes ewu-v5-tap {
+  0%, 78%, 100% {
+    transform: rotate(0deg) scale(1);
+    box-shadow: 2px 2px 0 rgba(23, 21, 19, 0.28);
+  }
+  84% {
+    transform: rotate(0deg) scale(1.22);
+    box-shadow: 3px 3px 0 rgba(178, 46, 32, 0.55), 0 0 10px rgba(178, 46, 32, 0.45);
+  }
+  90% { transform: rotate(0deg) scale(0.96); }
+}
+@keyframes ewu-v5-tap-dot {
+  0%, 78%, 100% { text-shadow: none; }
+  84% { text-shadow: 0 0 8px #b22e20, 0 0 14px rgba(178, 46, 32, 0.8); }
+}
+.sfx-tap {
+  animation: ewu-v5-tap 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  will-change: transform;
+}
+.sfx-tap .tap-dot {
+  animation: ewu-v5-tap-dot 3.2s ease-in-out infinite;
+}
+
+@keyframes ewu-v5-kree-1 {
+  0% { opacity: 0.48; transform: translate(-8px, 6px) scale(0.96); }
+  50% { opacity: 1; transform: translate(14px, -12px) scale(1.06); }
+  100% { opacity: 0.48; transform: translate(-8px, 6px) scale(0.96); }
+}
+@keyframes ewu-v5-kree-2 {
+  0% { opacity: 0.92; transform: translate(10px, calc(-0.28em - 8px)) scale(1.04); }
+  50% { opacity: 0.24; transform: translate(28px, calc(-0.28em - 22px)) scale(0.88); }
+  100% { opacity: 0.92; transform: translate(10px, calc(-0.28em - 8px)) scale(1.04); }
+}
+.sfx-kree .kree-1 {
+  display: inline-block;
+  animation: ewu-v5-kree-1 4.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+.sfx-kree .kree-2 {
+  display: inline-block;
+  animation: ewu-v5-kree-2 4.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Preserve Joel's favorite springy scroll-in reveals for bubbles, narration & insets */
+.ewu-reveal-on .g-bubble,
+.ewu-reveal-on .narr-strip,
+.ewu-reveal-on .narr-card,
+.ewu-reveal-on .zoom-inset-card {
+  opacity: 0;
+  transform: translateY(28px) scale(0.97);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.34, 1.32, 0.64, 1);
+  will-change: opacity, transform;
+}
+.ewu-reveal-on .g-bubble.is-visible,
+.ewu-reveal-on .narr-strip.is-visible,
+.ewu-reveal-on .narr-card.is-visible,
+.ewu-reveal-on .zoom-inset-card.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Accessibility: cleanly disable all motion if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .px-headroom { transform: none !important; }
+  .px-img-layer, .sfx-px-layer { transform: none !important; }
+  .kb-inner { animation: none !important; transform: none !important; }
+  .ink-fx-canvas { display: none !important; }
+  .sfx-grrr, .sfx-swish, .sfx-whooosh, .sfx-tap, .sfx-tap .tap-dot,
+  .sfx-kree .kree-1, .sfx-kree .kree-2 { animation: none !important; }
+  .ewu-reveal-on .g-bubble,
+  .ewu-reveal-on .narr-strip,
+  .ewu-reveal-on .narr-card,
+  .ewu-reveal-on .zoom-inset-card {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
   </style>
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
@@ -376,7 +779,12 @@
     </section>
 
     <div class="panel-frame rupture-splash">
-      <img src="panels/P7_01_Cover_Splash.webp" width="900" height="1600" loading="eager" alt="Liang Yang sits at ease in a royal garden at dawn. A tiger dozes against his knee, a wolf lies nearby, and an eagle and an osprey perch on a low branch above him.">
+      <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="36">
+            <div class="kb-inner kb-a"><img src="panels/P7_01_Cover_Splash.webp" width="900" height="1600" loading="eager" alt="Liang Yang sits at ease in a royal garden at dawn. A tiger dozes against his knee, a wolf lies nearby, and an eagle and an osprey perch on a low branch above him."></div>
+          </div>
+        </div>
+        <canvas class="ink-fx-canvas" data-fx="cover" aria-hidden="true"></canvas>
     </div>
 
     <!-- ==================== §2.7 THE KEEPER OF WILD ANIMALS ==================== -->
@@ -389,13 +797,22 @@
       <p class="narr-strip amber"><span class="sec-lead">§2.7 · The Keeper of Wild Animals</span> — Among the herdsmen of King Xuan of Zhou there was a servant named Liang Yang who could raise wild birds and animals.</p>
 
       <div class="panel-frame">
-        <img src="panels/P7_02_Kings_Garden.webp" width="1200" height="675" loading="eager" alt="A wide royal garden and courtyard where Liang Yang scatters feed among tigers, wolves, deer, cranes, eagles, and ospreys mingling peacefully.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_02_Kings_Garden.webp" width="1200" height="675" loading="eager" alt="A wide royal garden and courtyard where Liang Yang scatters feed among tigers, wolves, deer, cranes, eagles, and ospreys mingling peacefully.">
+          </div>
+        </div>
+        <canvas class="ink-fx-canvas" data-fx="garden" aria-hidden="true"></canvas>
       </div>
       <p class="narr-strip">He fed them in the gardens and courtyards, and every one of them, even tigers and wolves, eagles and ospreys, became gentle and tame.</p>
       <p class="narr-strip">Different kinds lived together and never attacked or bit one another.</p>
 
       <div class="panel-frame">
-        <img src="panels/P7_03_Kings_Order.webp" width="1200" height="675" loading="eager" alt="King Xuan on a raised seat gestures toward Liang Yang. Maoqiu Yuan bows to Liang Yang, who answers humbly with folded hands.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_03_Kings_Order.webp" width="1200" height="675" loading="eager" alt="King Xuan on a raised seat gestures toward Liang Yang. Maoqiu Yuan bows to Liang Yang, who answers humbly with folded hands.">
+          </div>
+        </div>
       </div>
       <p class="narr-strip lapis">The king was worried that Liang Yang’s art would die with him, and ordered Maoqiu Yuan to learn it from him.</p>
       <div class="bubble-stack">
@@ -404,10 +821,14 @@
         <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“Anything with blood and breath in it is glad when you go along with it and angry when you cross it. That is its nature.”</div>
       </div>
 
-      <div class="panel-frame">
-        <img src="panels/P7_04_Feeding_Tiger.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sets down cut portions of meat in front of a calm tiger waiting and watching him, while Maoqiu Yuan watches from behind a wooden post.">
+      <div class="panel-frame sfx-stage">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <div class="kb-inner kb-b"><img src="panels/P7_04_Feeding_Tiger.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sets down cut portions of meat in front of a calm tiger waiting and watching him, while Maoqiu Yuan watches from behind a wooden post."></div>
+          </div>
+        </div>
+        <div class="sfx-px-layer" data-sfx-speed="-0.45"><span class="sfx-layer sfx-grrr" aria-hidden="true">GRRR…</span></div>
       </div>
-      <div class="sfx-band">GRRR…</div>
       <div class="bubble-stack">
         <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“When you feed a tiger, you don’t dare give it a live animal, because killing it will make the tiger angry.”</div>
         <div class="g-bubble b-liang align-right tail-up-right"><span class="spk">Liang Yang</span>“You don’t dare give it a whole carcass, because tearing it apart will make the tiger angry.”</div>
@@ -417,7 +838,11 @@
       </div>
 
       <div class="panel-frame">
-        <img src="panels/P7_05_One_Of_Their_Own.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sits calmly among a tiger, wolf, and deer in the courtyard with birds resting on the garden wall below distant mountains.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_05_One_Of_Their_Own.webp" width="1200" height="675" loading="lazy" alt="Liang Yang sits calmly among a tiger, wolf, and deer in the courtyard with birds resting on the garden wall below distant mountains.">
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-liang align-left tail-up-left"><span class="spk">Liang Yang</span>“So how would I dare cross them and make them angry? But I don’t go along with them to make them glad either.”</div>
@@ -436,10 +861,15 @@
 
       <p class="narr-strip lapis"><span class="sec-lead">§2.8 · The Ferryman and the Diver</span> — Yan Hui told Confucius about a ferryman he had met.</p>
 
-      <div class="panel-frame">
-        <img src="panels/P7_06_Ferryman_Shangshen.webp" width="1200" height="675" loading="lazy" alt="A small wooden ferry on the deep swirling pool at Shangshen. The ferryman works his bamboo pole effortlessly while Yan Hui grips the side.">
+      <div class="panel-frame sfx-stage">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <div class="kb-inner kb-c"><img src="panels/P7_06_Ferryman_Shangshen.webp" width="1200" height="675" loading="lazy" alt="A small wooden ferry on the deep swirling pool at Shangshen. The ferryman works his bamboo pole effortlessly while Yan Hui grips the side."></div>
+          </div>
+        </div>
+        <canvas class="ink-fx-canvas" data-fx="river" aria-hidden="true"></canvas>
+        <div class="sfx-px-layer" data-sfx-speed="-0.5"><span class="sfx-layer sfx-swish" aria-hidden="true">SWISH…</span></div>
       </div>
-      <div class="sfx-band sfx-lapis">SWISH…</div>
       <div class="bubble-stack">
         <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I once crossed the pool at Shangshen, and the ferryman handled his boat like a spirit.”</div>
         <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I asked him, ‘Can handling a boat be learned?’”</div>
@@ -448,7 +878,11 @@
       </div>
 
       <div class="panel-frame">
-        <img src="panels/P7_07_Confucius_Explains.webp" width="1200" height="675" loading="lazy" alt="In a quiet room, Yan Hui kneels left asking while Confucius leans forward right to answer. Through the window, a diver slips into the deep pool.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_07_Confucius_Explains.webp" width="1200" height="675" loading="lazy" alt="In a quiet room, Yan Hui kneels left asking while Confucius leans forward right to answer. Through the window, a diver slips into the deep pool.">
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-yanhui align-left tail-up-left"><span class="spk">Yan Hui</span>“I asked him what he meant, but he wouldn’t tell me. May I ask what it means?”</div>
@@ -460,7 +894,11 @@
       </div>
 
       <div class="panel-frame rupture-amber">
-        <img src="panels/P7_08_Tiles_Buckles_Gold.webp" width="1200" height="675" loading="lazy" alt="Three-beat panel showing a player calm betting clay tiles, sweating over bronze belt buckles, and frozen wide-eyed over gold while Confucius points from the right.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_08_Tiles_Buckles_Gold.webp" width="1200" height="675" loading="lazy" alt="Three-beat panel showing a player calm betting clay tiles, sweating over bronze belt buckles, and frozen wide-eyed over gold while Confucius points from the right.">
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-kongzi align-right tail-up-right"><span class="spk">Confucius</span>“When you bet with tiles, you play skillfully. When you bet with belt buckles, you get nervous.”</div>
@@ -479,20 +917,35 @@
 
       <p class="narr-strip lapis"><span class="sec-lead">§2.9 · The Swimmer at Lüliang</span> — Confucius was looking at the falls at Lüliang. The water dropped thirty fathoms, and the foam ran on for ten miles.</p>
 
-      <div class="panel-frame rupture-splash">
-        <img src="panels/P7_09_Falls_Luliang.webp" width="900" height="1600" loading="lazy" alt="A towering waterfall drops into churning white foam. Tiny at the top of the bank, Confucius and his disciples look down at a lone swimmer’s head and arm in the rapids.">
+      <div class="panel-frame rupture-splash sfx-stage-overflow" style="margin-bottom: 1.4rem;">
+        <div class="panel-clip">
+          <div class="px-headroom">
+            <div class="px-img-layer" data-parallax="36">
+              <div class="kb-inner kb-b"><img src="panels/P7_09_Falls_Luliang.webp" width="900" height="1600" loading="lazy" alt="A towering waterfall drops into churning white foam. Tiny at the top of the bank, Confucius and his disciples look down at a lone swimmer’s head and arm in the rapids."></div>
+            </div>
+          </div>
+        <canvas class="ink-fx-canvas" data-fx="falls" aria-hidden="true"></canvas>
+        </div>
+        <div class="sfx-px-layer" data-sfx-speed="-0.42"><span class="sfx-layer sfx-whooosh" aria-hidden="true">WHOOOSH—!</span></div>
       </div>
-      <div class="sfx-band sfx-lapis">WHOOOSH—!</div>
       <p class="narr-strip">Not even turtles, alligators or fish could swim there. Then he saw a man swimming in it.</p>
 
       <div class="panel-frame">
-        <img src="panels/P7_10_Walking_Out_Singing.webp" width="1200" height="675" loading="lazy" alt="Downstream, the swimmer strolls happily along the bank with loose wet hair, singing, while Confucius’s disciples run toward him out of breath.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_10_Walking_Out_Singing.webp" width="1200" height="675" loading="lazy" alt="Downstream, the swimmer strolls happily along the bank with loose wet hair, singing, while Confucius’s disciples run toward him out of breath.">
+          </div>
+        </div>
       </div>
       <p class="narr-strip">Thinking he must be someone in despair who wanted to die, Confucius sent his disciples running along the bank to pull him out.</p>
       <p class="narr-strip">But a few hundred paces downstream the man climbed out, and strolled along the bank with his hair hanging loose, singing.</p>
 
       <div class="panel-frame">
-        <img src="panels/P7_11_Is_There_A_Way.webp" width="1200" height="675" loading="lazy" alt="On the riverbank with the falls behind them, Confucius folds his hands asking a question while the dripping swimmer answers easily.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_11_Is_There_A_Way.webp" width="1200" height="675" loading="lazy" alt="On the riverbank with the falls behind them, Confucius folds his hands asking a question while the dripping swimmer answers easily.">
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“I thought you were a ghost. But when I look closely, you’re a man. May I ask: is there a way of treading water?”</div>
@@ -514,14 +967,21 @@
 
       <p class="narr-strip amber"><span class="sec-lead">§2.10 · The Hunchback Catching Cicadas</span> — Confucius was traveling to Chu when, coming out of a wood, he saw a hunchback catching cicadas with a sticky pole, picking them off as easily as if he were picking them up with his hand.</p>
 
-      <div class="panel-frame">
-        <img src="panels/P7_12_Cicada_Catcher.webp" width="1200" height="675" loading="lazy" alt="At the edge of a wood, the hunchbacked old man holds a long sticky bamboo pole with balanced clay pellets next to a cicada while Confucius and his disciples watch.">
+      <div class="panel-inset-pair">
+        <div class="panel-frame sfx-stage">
+          <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <div class="kb-inner kb-a"><img src="panels/P7_12_Cicada_Catcher.webp" width="1200" height="675" loading="lazy" alt="At the edge of a wood, the hunchbacked old man holds a long sticky bamboo pole with balanced clay pellets next to a cicada while Confucius and his disciples watch."></div>
+          </div>
+        </div>
+        <canvas class="ink-fx-canvas" data-fx="woodland" aria-hidden="true"></canvas>
+        <div class="sfx-px-layer" data-sfx-speed="-0.35"><span class="sfx-layer sfx-tap" aria-hidden="true">TAP<span class="tap-dot">.</span></span></div>
+        </div>
+        <div class="zoom-inset-card">
+          <img src="panels/P7_12_Inset_Pellets.webp" width="600" height="400" loading="lazy" alt="Zoom detail of the bamboo pole tip with five balanced clay pellets held completely still.">
+          <div class="zoom-caption">Zoom Inset #1 · Five Balanced Clay Pellets</div>
+        </div>
       </div>
-      <div class="zoom-inset-card">
-        <img src="panels/P7_12_Inset_Pellets.webp" width="600" height="381" loading="lazy" alt="Zoom detail of the bamboo pole tip with balanced clay pellets held completely still beside a cicada.">
-        <div class="zoom-caption">Zoom Inset #1 · The Balanced Clay Pellets</div>
-      </div>
-      <div class="sfx-band">TAP.</div>
       <div class="bubble-stack">
         <div class="g-bubble b-kongzi align-left tail-up-left"><span class="spk">Confucius</span>“You are skillful! Do you have a way?”</div>
         <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“I have a way. For five or six months I practice balancing pellets on the end of my pole.”</div>
@@ -530,7 +990,11 @@
       </div>
 
       <div class="panel-frame">
-        <img src="panels/P7_13_Nothing_But_Cicada_Wings.webp" width="1200" height="675" loading="lazy" alt="The hunchback stands steady as a stump with arm extended holding his bamboo pole, while Confucius turns to his disciples and the old man glances back.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <img src="panels/P7_13_Nothing_But_Cicada_Wings.webp" width="1200" height="675" loading="lazy" alt="The hunchback stands steady as a stump with arm extended holding his bamboo pole, while Confucius turns to his disciples and the old man glances back.">
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-hunchback align-right tail-up-right"><span class="spk">Hunchback</span>“I hold my body like a stump, and my arm like the branch of a withered tree.”</div>
@@ -554,20 +1018,31 @@
       </div>
 
       <div class="panel-frame">
-        <img src="panels/P7_14_Loved_Seagulls.webp" width="1200" height="675" loading="lazy" alt="Dawn on the shore. The man stands in the shallows with seagulls landing around him and on his arms while his father calls down from the dune.">
+        <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="24">
+            <div class="kb-inner kb-c"><img src="panels/P7_14_Loved_Seagulls.webp" width="1200" height="675" loading="lazy" alt="Dawn on the shore. The man stands in the shallows with seagulls landing around him and on his arms while his father calls down from the dune."></div>
+          </div>
+        </div>
       </div>
       <div class="bubble-stack">
         <div class="g-bubble b-father align-right tail-up-right"><span class="spk">Father</span>“I hear the gulls all play with you. Catch some and bring them to me, so I can play with them too.”</div>
       </div>
 
-      <div class="panel-frame rupture-splash">
-        <img src="panels/P7_15_Gulls_Stay_In_Sky.webp" width="900" height="1600" loading="lazy" alt="The next morning the man stands alone on the empty shore looking up with half-reaching hands as seagulls wheel high in the sky above him.">
+      <div class="panel-inset-pair bookend-pair">
+        <div class="panel-frame rupture-splash sfx-stage">
+          <div class="px-headroom">
+          <div class="px-img-layer" data-parallax="36">
+            <div class="kb-inner kb-a"><img src="panels/P7_15_Gulls_Stay_In_Sky.webp" width="900" height="1600" loading="lazy" alt="The next morning the man stands alone on the empty shore looking up with half-reaching hands as seagulls wheel high in the sky above him."></div>
+          </div>
+        </div>
+        <canvas class="ink-fx-canvas" data-fx="sky" aria-hidden="true"></canvas>
+        <div class="sfx-px-layer" data-sfx-speed="-0.55"><span class="sfx-layer sfx-kree" aria-hidden="true"><span class="kree-1">KREE…</span><span class="kree-2">KREE…</span></span></div>
+        </div>
+        <div class="zoom-inset-card lapis">
+          <img src="panels/P7_15_Inset_GullShadow.webp" width="600" height="338" loading="lazy" alt="Zoom detail of a single dark gull shadow gliding across the bare sand beside the man’s bare feet.">
+          <div class="zoom-caption">Zoom Inset #2 · A Single Gull’s Shadow on the Sand</div>
+        </div>
       </div>
-      <div class="zoom-inset-card lapis">
-        <img src="panels/P7_15_Inset_GullShadow.webp" width="600" height="299" loading="lazy" alt="Zoom detail of a single dark gull shadow gliding across the bare sand beside the man’s bare feet.">
-        <div class="zoom-caption">Zoom Inset #2 · A Single Gull’s Shadow on the Sand</div>
-      </div>
-      <div class="sfx-band sfx-quiet">KREE… KREE…</div>
       <p class="narr-strip lapis">The next day the man went down to the shore, and the gulls danced in the air and would not come down.</p>
       <p class="narr-strip">So it is said: the highest speech is to leave speech behind, and the highest action is not-doing.</p>
       <p class="narr-strip">What can be known by the measure of ordinary knowledge is shallow indeed.</p>
@@ -583,23 +1058,324 @@
       <div class="cy-card"><div class="cy-head"><span class="cy-hz">鸥鹭忘机</span><span class="cy-py">ōu lù wàng jī</span><span class="cy-sec">§2.11</span></div><p class="cy-lit"><strong>Literal:</strong> gulls egrets forget scheming · <strong>Origin:</strong> From this story of the <em>Liezi</em>, through the poets of the Tang and Song.</p><p class="cy-mean">A simple, honest life far from the intrigues of the world.</p><p class="cy-ex"><strong>Example:</strong> 退休以后，他回到海边小镇，过着鸥鹭忘机的生活。 <em>Tuìxiū yǐhòu, tā huídào hǎibiān xiǎozhèn, guò zhe ōu lù wàng jī de shēnghuó.</em> — “After he retired, he went back to his little seaside town and lived a simple, peaceful life.”</p></div>
     </section>
 
-    <footer class="book-footer">
-      <nav class="chapter-nav" aria-label="Chapter navigation">
-        <a class="nav-pill" href="../ep06/">&larr; Ch. 2 · Ep. 6</a>
-        <a class="nav-pill" href="../../">All episodes</a>
-        <span class="nav-pill disabled" aria-disabled="true">Ep. 8 Coming Soon &rarr;</span>
-      </nav>
-      <p class="kicker">Next Episode · Ep. 8 · Chapter 2 continues</p>
+    <nav class="ep-nav" aria-label="Episode pagination">
+      <a class="ep-pill" href="../ep06/">← Ch. 2 · Ep. 6</a>
+      <a class="ep-pill" href="../../">All episodes</a>
+      <a class="ep-pill" href="../ep08/">Next: Ep. 8 →</a>
+    </nav>
+
+    <footer class="ewu-footer-box">
+      <div class="f-kicker">Next Episode · Ep. 8 · Chapter 2 continues</div>
       <h2>Keep Wandering</h2>
-      <p>Read the full annotated book — <em>Riding on Clouds: The Wisdom of Liezi, Vol I</em> — and explore upcoming graphic-novel webtoons on <strong>effrtlss.one</strong> and <strong>amazon.com/author/effrtlss</strong>.</p>
-      <div class="cta-group">
-        <a class="btn btn-teal" href="https://www.effrtlss.one" target="_blank" rel="noopener">Visit effrtlss.one</a>
-        <a class="btn btn-crimson" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener">Books on Amazon</a>
+      <p class="f-copy">Read the full annotated book — <em>Riding on Clouds: The Wisdom of Liezi, Vol I</em> — and explore upcoming graphic-novel webtoons on <strong>effrtlss.one</strong> and <strong>amazon.com/author/effrtlss</strong>.</p>
+      <div class="ewu-footer-btns">
+        <a class="ewu-footer-btn" href="https://www.effrtlss.one" target="_blank" rel="noopener noreferrer">Visit effrtlss.one</a>
+        <a class="ewu-footer-btn alt" href="https://www.amazon.com/author/effrtlss" target="_blank" rel="noopener noreferrer">Books on Amazon</a>
       </div>
-      <p class="ewu-credit">Vibe translated by <strong>Joel DesArmo</strong> with Claude AI · All illustrations vibe inked by <strong>Joel DesArmo</strong> with Gemini AI</p>
-      <p class="colophon">Effrtlss Webtoon Universe (EWU) · 15 Plates · Back-of-Issue Appendix · Milwaukee</p>
+      <p class="ewu-footer-credit">Vibe translated by Joel DesArmo with Claude AI · All illustrations vibe inked by Joel DesArmo with Gemini AI</p>
+      <p class="ewu-footer-colophon">Effrtlss Webtoon Universe (EWU) · 15 Plates · Back-of-Issue Appendix · Milwaukee</p>
     </footer>
   </main>
+  <script>
+  (function () {
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion) return;
+
+    /* ----------------------------------------------------------
+       1. Safe Springy Scroll-Reveal (bubbles, narration, insets)
+       ---------------------------------------------------------- */
+    var revealTargets = Array.prototype.slice.call(
+      document.querySelectorAll('.g-bubble, .narr-strip, .narr-card, .zoom-inset-card')
+    );
+    function revealInView() {
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      revealTargets.forEach(function (el) {
+        if (el.classList.contains('is-visible')) return;
+        var rect = el.getBoundingClientRect();
+        if (rect.top < vh * 0.96 && rect.bottom > 0) {
+          el.classList.add('is-visible');
+        }
+      });
+    }
+    if ('IntersectionObserver' in window && revealTargets.length) {
+      document.documentElement.classList.add('ewu-reveal-on');
+      revealInView();
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealTargets.forEach(function (el) {
+        if (!el.classList.contains('is-visible')) io.observe(el);
+      });
+      window.addEventListener('scroll', revealInView, { passive: true });
+      window.addEventListener('resize', revealInView, { passive: true });
+      // Safety net so nothing stays hidden on fast open/jump
+      setTimeout(function () {
+        revealTargets.forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          if (rect.top < (window.innerHeight || 900) * 1.15) el.classList.add('is-visible');
+        });
+      }, 450);
+    }
+
+    /* ----------------------------------------------------------
+       2. True Scroll-Linked Parallax (art + offset SFX depth)
+       ---------------------------------------------------------- */
+    var pxLayers = Array.prototype.slice.call(document.querySelectorAll('.px-img-layer[data-parallax]'));
+    var sfxLayers = Array.prototype.slice.call(document.querySelectorAll('.sfx-px-layer[data-sfx-speed]'));
+
+    function updateParallax() {
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      pxLayers.forEach(function (layer) {
+        var frame = layer.closest('.panel-frame');
+        if (!frame) return;
+        var rect = frame.getBoundingClientRect();
+        if (rect.bottom < -120 || rect.top > vh + 120) return;
+        var center = rect.top + rect.height * 0.5;
+        var progress = Math.max(-1, Math.min(1, (center - vh * 0.5) / (vh * 0.65)));
+        var maxTarget = parseFloat(layer.getAttribute('data-parallax')) || 24;
+        // Clamp to 6% of rendered height so static scale(1.14) guarantees zero blank edges
+        var maxSafe = Math.min(maxTarget, rect.height * 0.06);
+        var shift = progress * maxSafe;
+        layer.style.transform = 'translate3d(0,' + shift.toFixed(2) + 'px,0)';
+      });
+      sfxLayers.forEach(function (sl) {
+        var frame = sl.closest('.panel-frame');
+        if (!frame) return;
+        var rect = frame.getBoundingClientRect();
+        if (rect.bottom < -120 || rect.top > vh + 120) return;
+        var center = rect.top + rect.height * 0.5;
+        var progress = Math.max(-1, Math.min(1, (center - vh * 0.5) / (vh * 0.65)));
+        var spd = parseFloat(sl.getAttribute('data-sfx-speed')) || -0.45;
+        var shift = progress * 22 * spd;
+        sl.style.transform = 'translate3d(0,' + shift.toFixed(2) + 'px,0)';
+      });
+    }
+
+    /* ----------------------------------------------------------
+       3. Crisp Inline <canvas> Ink-Styled Particle Engine
+       ---------------------------------------------------------- */
+    var canvases = Array.prototype.slice.call(document.querySelectorAll('.ink-fx-canvas[data-fx]'));
+    var scenes = [];
+
+    function rand(a, b) { return a + Math.random() * (b - a); }
+
+    function initParticles(type, w, h) {
+      var list = [];
+      var i, count;
+      if (type === 'cover') {
+        // Wind-qi wisps + crisp golden dawn flecks
+        for (i = 0; i < 8; i++) {
+          list.push({ kind: 'wisp', x: rand(-w * 0.2, w), y: rand(h * 0.06, h * 0.58), len: rand(70, 150), vx: rand(0.45, 1.15), vy: rand(-0.14, 0.14), alpha: rand(0.28, 0.52), amp: rand(4, 12), phase: rand(0, 6.28), lw: rand(1.6, 3.2) });
+        }
+        for (i = 0; i < 26; i++) {
+          list.push({ kind: 'gold', x: rand(0, w), y: rand(0, h), r: rand(1.8, 3.8), vx: rand(0.25, 0.7), vy: rand(-0.35, -0.1), alpha: rand(0.55, 0.92), phase: rand(0, 6.28) });
+        }
+      } else if (type === 'garden' || type === 'woodland') {
+        count = type === 'garden' ? 30 : 24;
+        for (i = 0; i < count; i++) {
+          var isLeaf = Math.random() < 0.34;
+          list.push({
+            kind: isLeaf ? 'leaf' : 'pollen',
+            x: rand(0, w), y: rand(0, h),
+            r: isLeaf ? rand(3.2, 5.8) : rand(1.8, 3.6),
+            vx: rand(0.32, 0.95), vy: isLeaf ? rand(0.22, 0.55) : rand(-0.28, 0.18),
+            rot: rand(0, 6.28), vr: rand(-0.025, 0.025),
+            alpha: isLeaf ? rand(0.48, 0.78) : rand(0.58, 0.92),
+            phase: rand(0, 6.28)
+          });
+        }
+      } else if (type === 'river' || type === 'falls') {
+        var dropCount = type === 'falls' ? 58 : 26;
+        var sprayCount = type === 'falls' ? 44 : 24;
+        for (i = 0; i < dropCount; i++) {
+          list.push({
+            kind: 'drop',
+            x: type === 'falls' ? rand(w * 0.14, w * 0.78) : rand(0, w),
+            y: rand(0, h),
+            len: type === 'falls' ? rand(14, 34) : rand(8, 18),
+            vx: type === 'falls' ? rand(-0.4, 0.6) : rand(0.8, 1.8),
+            vy: type === 'falls' ? rand(5.2, 9.8) : rand(0.9, 2.1),
+            alpha: rand(0.42, 0.78),
+            lw: rand(1.1, 2.2)
+          });
+        }
+        for (i = 0; i < sprayCount; i++) {
+          list.push({
+            kind: 'spray',
+            x: rand(0, w),
+            y: type === 'falls' ? rand(h * 0.58, h * 1.02) : rand(h * 0.48, h * 1.02),
+            r: type === 'falls' ? rand(3.5, 11.5) : rand(2.5, 7.5),
+            vx: rand(-0.55, 0.55),
+            vy: type === 'falls' ? rand(-1.9, -0.7) : rand(-1.1, -0.35),
+            alpha: rand(0.32, 0.68),
+            phase: rand(0, 6.28)
+          });
+        }
+      } else if (type === 'sky') {
+        for (i = 0; i < 12; i++) {
+          list.push({ kind: 'streak', x: rand(-w * 0.2, w), y: rand(h * 0.04, h * 0.62), len: rand(55, 130), vx: rand(0.65, 1.5), vy: rand(-0.26, -0.06), alpha: rand(0.28, 0.58), lw: rand(1.2, 2.5) });
+        }
+        for (i = 0; i < 20; i++) {
+          list.push({ kind: 'feather', x: rand(0, w), y: rand(0, h * 0.72), r: rand(2.2, 4.2), vx: rand(0.45, 1.1), vy: rand(-0.45, -0.1), rot: rand(0, 6.28), vr: rand(-0.02, 0.02), alpha: rand(0.48, 0.85), phase: rand(0, 6.28) });
+        }
+      }
+      return list;
+    }
+
+    function resizeScene(scene) {
+      var rect = scene.canvas.getBoundingClientRect();
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = Math.max(1, Math.round(rect.width));
+      var h = Math.max(1, Math.round(rect.height));
+      if (scene.w === w && scene.h === h && scene.dpr === dpr) return;
+      scene.w = w; scene.h = h; scene.dpr = dpr;
+      scene.canvas.width = w * dpr;
+      scene.canvas.height = h * dpr;
+      scene.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      scene.particles = initParticles(scene.type, w, h);
+    }
+
+    canvases.forEach(function (canvas) {
+      var ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      var s = { canvas: canvas, ctx: ctx, type: canvas.getAttribute('data-fx'), w: 0, h: 0, dpr: 1, particles: [] };
+      resizeScene(s);
+      scenes.push(s);
+    });
+
+    window.addEventListener('resize', function () {
+      scenes.forEach(resizeScene);
+      updateParallax();
+    }, { passive: true });
+
+    var t0 = performance.now();
+    function tick(now) {
+      var t = (now - t0) * 0.001;
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+
+      updateParallax();
+
+      scenes.forEach(function (s) {
+        var rect = s.canvas.getBoundingClientRect();
+        if (rect.bottom < -120 || rect.top > vh + 120) return;
+        if (s.w === 0 || Math.abs(rect.width - s.w) > 4) resizeScene(s);
+        var ctx = s.ctx, w = s.w, h = s.h;
+        ctx.clearRect(0, 0, w, h);
+
+        s.particles.forEach(function (p) {
+          if (p.kind === 'wisp') {
+            p.x += p.vx;
+            var wy = p.y + Math.sin(t * 0.9 + p.phase) * p.amp;
+            if (p.x - p.len > w) { p.x = -p.len * 0.6; p.y = rand(h * 0.06, h * 0.58); }
+            ctx.beginPath();
+            ctx.moveTo(p.x - p.len, wy);
+            ctx.quadraticCurveTo(p.x - p.len * 0.5, wy - p.amp * 1.1, p.x, wy);
+            ctx.strokeStyle = 'rgba(92, 143, 175, ' + p.alpha + ')';
+            ctx.lineWidth = p.lw;
+            ctx.lineCap = 'round';
+            ctx.stroke();
+          } else if (p.kind === 'gold' || p.kind === 'pollen') {
+            p.x += p.vx + Math.sin(t * 1.4 + p.phase) * 0.25;
+            p.y += p.vy;
+            if (p.x > w + 10) p.x = -10;
+            if (p.y < -10) p.y = h + 10;
+            if (p.y > h + 10) p.y = -10;
+            var twinkle = 0.72 + 0.28 * Math.sin(t * 2.8 + p.phase);
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(244, 198, 92, ' + (p.alpha * twinkle).toFixed(3) + ')';
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(255, 248, 224, ' + (p.alpha * 0.75 * twinkle).toFixed(3) + ')';
+            ctx.lineWidth = 0.7;
+            ctx.stroke();
+          } else if (p.kind === 'leaf') {
+            p.x += p.vx + Math.sin(t * 1.1 + p.phase) * 0.4;
+            p.y += p.vy;
+            p.rot += p.vr;
+            if (p.x > w + 12) p.x = -12;
+            if (p.y > h + 12) p.y = -12;
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.35, p.r * 0.52, 0, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(212, 131, 24, ' + p.alpha + ')';
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(23, 21, 19, ' + (p.alpha * 0.45) + ')';
+            ctx.lineWidth = 0.6;
+            ctx.stroke();
+            ctx.restore();
+          } else if (p.kind === 'drop') {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.y > h + p.len) {
+              p.y = -p.len;
+              p.x = s.type === 'falls' ? rand(w * 0.14, w * 0.78) : rand(-20, w);
+            }
+            if (p.x > w + 20) p.x = -20;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p.x - p.vx * 1.4, p.y - p.len);
+            ctx.strokeStyle = 'rgba(248, 251, 253, ' + p.alpha + ')';
+            ctx.lineWidth = p.lw;
+            ctx.lineCap = 'round';
+            ctx.stroke();
+          } else if (p.kind === 'spray') {
+            p.x += p.vx + Math.sin(t * 2.1 + p.phase) * 0.35;
+            p.y += p.vy;
+            if (p.y < (s.type === 'falls' ? h * 0.42 : h * 0.36)) {
+              p.y = h + p.r;
+              p.x = rand(0, w);
+            }
+            var fade = Math.min(1, Math.max(0.1, (p.y / h) * 1.15));
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(244, 248, 250, ' + (p.alpha * fade).toFixed(3) + ')';
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(92, 143, 175, ' + (p.alpha * 0.32 * fade).toFixed(3) + ')';
+            ctx.lineWidth = 0.75;
+            ctx.stroke();
+          } else if (p.kind === 'streak') {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x - p.len > w || p.y < -20) { p.x = -p.len * 0.8; p.y = rand(h * 0.14, h * 0.7); }
+            ctx.beginPath();
+            ctx.moveTo(p.x - p.len, p.y - p.vy * 16);
+            ctx.lineTo(p.x, p.y);
+            ctx.strokeStyle = 'rgba(92, 143, 175, ' + p.alpha + ')';
+            ctx.lineWidth = p.lw;
+            ctx.lineCap = 'round';
+            ctx.stroke();
+          } else if (p.kind === 'feather') {
+            p.x += p.vx + Math.sin(t * 1.5 + p.phase) * 0.3;
+            p.y += p.vy;
+            p.rot += p.vr;
+            if (p.x > w + 12 || p.y < -12) { p.x = -12; p.y = rand(h * 0.18, h * 0.78); }
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.45, 0, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 253, 248, ' + p.alpha + ')';
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(92, 143, 175, ' + (p.alpha * 0.6) + ')';
+            ctx.lineWidth = 0.7;
+            ctx.stroke();
+            ctx.restore();
+          }
+        });
+      });
+
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
+  </script>
 <script>
 { /* Remember where the reader is, so the series page can offer "Continue reading". Kept only in this browser. */
   const KEY = "ewu-last-liezi", here = location.pathname, me = "Chapter 2: The Yellow Emperor · Episode 7: Wild Beasts & Masters of Water";
