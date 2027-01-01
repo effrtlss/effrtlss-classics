@@ -1,0 +1,42 @@
+/* effrtlss ONE top bar for pages with their own look (Webtoons, the Mandarin and Korean readers, Explore Mohican).
+   The same wordmark and Menu as the home page's header in site.css, with every class prefixed eo- so it never
+   touches the page's own styles. When the home header changes, change this file and topbar.html to match. */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Literata:opsz,wght@7..72,400&display=swap");
+.eo-top{
+ --eo-bg:light-dark(#f4efe6,#15130f);--eo-paper:light-dark(#fbf8f2,#1e1b16);--eo-ink:light-dark(#141414,#ece5d8);
+ --eo-mute:light-dark(#5d564c,#b2a898);--eo-line:light-dark(#d9d0c1,#3a342b);--eo-ver:light-dark(#b8441a,#e8703f);
+ --eo-disp:"Oswald","Arial Narrow",Impact,sans-serif;--eo-serif:"Literata",Georgia,"Times New Roman",serif;
+ position:relative;z-index:1000;margin:0;padding:0;background:var(--eo-bg);color:var(--eo-ink);
+ border-bottom:1px solid var(--eo-line);font:400 16px/1.4 var(--eo-serif);text-align:left;letter-spacing:normal;text-transform:none}
+.eo-top *,.eo-top *::before,.eo-top *::after{box-sizing:border-box}
+.eo-top .eo-wrap{max-width:1240px;margin:0 auto;display:flex;align-items:center;flex-wrap:wrap;gap:4px 28px;padding:6px max(5vw,16px)}
+.eo-top .eo-mark{display:flex;align-items:center;gap:10px;color:var(--eo-ink);text-decoration:none;font:600 22px/1 var(--eo-disp);letter-spacing:normal;text-transform:none;min-height:44px}
+.eo-top .eo-mark svg{height:22px;width:auto;display:block;flex:none}
+.eo-top .eo-nav{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap;margin:0 0 0 auto;padding:0;font-size:16px}
+.eo-top .eo-nav>a{color:var(--eo-ink);text-decoration:none;padding:8px 0;min-height:44px;display:inline-flex;align-items:center;font:inherit;background:none;border:0}
+.eo-top .eo-nav a:hover,.eo-top .eo-nav a[aria-current=page]{color:var(--eo-ver)}
+.eo-top .eo-menu{position:relative;margin:0;padding:0}
+.eo-top .eo-menu>summary{list-style:none;cursor:pointer;color:var(--eo-ink);padding:8px 0;min-height:44px;display:inline-flex;align-items:center;gap:8px;user-select:none;font:inherit;background:none}
+.eo-top .eo-menu>summary::-webkit-details-marker{display:none}
+.eo-top .eo-menu>summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.eo-top .eo-menu[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.eo-top .eo-menu>summary:hover,.eo-top .eo-menu[open]>summary,.eo-top .eo-menu.cur>summary{color:var(--eo-ver)}
+.eo-top a:focus-visible,.eo-top summary:focus-visible,.eo-top button:focus-visible{outline:3px solid var(--eo-ver);outline-offset:3px;border-radius:4px}
+.eo-top .eo-panel{position:absolute;top:100%;right:-14px;left:auto;z-index:10;width:max-content;min-width:240px;max-width:min(380px,calc(100vw - 32px));background:var(--eo-paper);border:1px solid var(--eo-line);border-radius:6px;box-shadow:0 18px 40px -20px rgb(0 0 0/.45);padding:6px 0;margin:0}
+.eo-top .eo-panel a{display:flex;align-items:center;padding:10px 16px;min-height:44px;line-height:1.3;color:var(--eo-ink);text-decoration:none;font:inherit;background:none}
+.eo-top .eo-panel a:hover{background:var(--eo-bg);color:var(--eo-ver)}
+.eo-top .eo-mbtn{display:none}
+/* phones: the wordmark and one Menu button; the links open below, two levels, nothing scrolls sideways */
+@media(max-width:720px){
+ .eo-top .eo-wrap{padding:4px max(4vw,14px);gap:0 12px}
+ .eo-top .eo-mark{font-size:19px;min-height:42px;gap:8px}
+ .eo-top .eo-mark svg{height:19px}
+ .eo-top .eo-mbtn{display:inline-flex;align-items:center;margin:0 0 0 auto;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--eo-line);background:var(--eo-paper);color:var(--eo-ink);font:500 15px/1 var(--eo-disp);letter-spacing:.03em;text-transform:none;cursor:pointer}
+ .eo-top .eo-nav{display:none}
+ .eo-top.open .eo-nav{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;margin:0;padding:2px 0 8px}
+ .eo-top.open .eo-nav>a,.eo-top.open .eo-menu>summary{border-top:1px solid var(--eo-line);width:100%;font-size:17px;min-height:42px}
+ .eo-top.open .eo-panel{position:static;box-shadow:none;border:0;border-left:2px solid var(--eo-line);border-radius:0;background:none;min-width:0;max-width:none;width:auto;padding:0 0 8px;margin:0 0 0 4px}
+ .eo-top.open .eo-panel a{min-height:38px;padding:5px 0 5px 18px;font-size:15px;color:var(--eo-mute)}
+ .eo-top.open .eo-panel a[aria-current=page]{color:var(--eo-ver)}
+}
+@media print{.eo-top{display:none}}
