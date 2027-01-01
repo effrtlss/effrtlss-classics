@@ -96,6 +96,11 @@
 @media (max-width: 720px) {
   .panel-grid-2, .zoom-inset-row { grid-template-columns: 1fr; }
 }
+/* Speech bubbles between panels: every bubble names its speaker; the first bubble of each turn points up at the panel above, and the rest of the turn carries no tail */
+.fb-bubble.lz-turn::after { top: -7px; bottom: auto; left: 18px; right: auto; transform: rotate(225deg); }
+.fb-bubble.lz-turn { margin-top: 12px; }
+.fb-bubble.lz-cont::after { display: none; }
+.fb-bubble.lz-cont { margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -162,27 +167,27 @@
           <figcaption class="zoom-inset-cap">Detail · Clenched knuckles bracing for a sky that never falls.</figcaption>
         </figure>
       </div>
-      <div class="fb-bubble"><span class="spk">Friend of Qi</span> “The sky is just piled-up air. There is no place without air.”</div>
-      <div class="fb-bubble">“You are moving about in the sky all day long. Why worry about it falling down?”</div>
-      <div class="fb-bubble bubble-qi"><span class="spk">Man of Qi</span> “If the sky is really piled-up air, won’t the sun and moon and stars fall down?”</div>
-      <div class="fb-bubble"><span class="spk">Friend of Qi</span> “The sun and moon and stars are only bits of the piled-up air that happen to shine. Even if they did fall, they couldn’t hurt anybody.”</div>
-      <div class="fb-bubble bubble-qi"><span class="spk">Man of Qi</span> “What about the earth breaking up?”</div>
-      <div class="fb-bubble"><span class="spk">Friend of Qi</span> “The earth is just piled-up clods. There is no place without clods.”</div>
-      <div class="fb-bubble">“You are moving about on the earth all day long. Why worry about it breaking up?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Friend of Qi</span> “The sky is just piled-up air. There is no place without air.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Friend of Qi</span> “You are moving about in the sky all day long. Why worry about it falling down?”</div>
+      <div class="fb-bubble bubble-qi lz-turn"><span class="spk">Man of Qi</span> “If the sky is really piled-up air, won’t the sun and moon and stars fall down?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Friend of Qi</span> “The sun and moon and stars are only bits of the piled-up air that happen to shine. Even if they did fall, they couldn’t hurt anybody.”</div>
+      <div class="fb-bubble bubble-qi lz-turn"><span class="spk">Man of Qi</span> “What about the earth breaking up?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Friend of Qi</span> “The earth is just piled-up clods. There is no place without clods.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Friend of Qi</span> “You are moving about on the earth all day long. Why worry about it breaking up?”</div>
       <p class="narration-strip">The man was relieved and very glad, and so was the man who had set him straight.</p>
       <figure class="panel-frame">
         <img src="panels/P4_06_Master_Changlu_laughing_on_a_ridge_overl.webp" alt="Master Changlu laughing on a ridge overlooking rainbows, mist peaks, rivers, and fire-lit cliffs" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble"><span class="spk">Master Changlu</span> “Rainbows and clouds, wind and rain: these are piled-up air. Mountains and rivers, metal and stone: these are piled-up shapes.”</div>
-      <div class="fb-bubble">“If you know they are piled-up air and piled-up clods, how can you say they will never break up?”</div>
-      <div class="fb-bubble">“To worry that they will break up is to worry much too soon. But to say that they will never break up is not right either.”</div>
-      <div class="fb-bubble">“Heaven and earth cannot help breaking up in the end. When the time comes, how could we not worry?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Master Changlu</span> “Rainbows and clouds, wind and rain: these are piled-up air. Mountains and rivers, metal and stone: these are piled-up shapes.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Master Changlu</span> “If you know they are piled-up air and piled-up clods, how can you say they will never break up?”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Master Changlu</span> “To worry that they will break up is to worry much too soon. But to say that they will never break up is not right either.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Master Changlu</span> “Heaven and earth cannot help breaking up in the end. When the time comes, how could we not worry?”</div>
       <figure class="panel-frame splash">
         <img src="panels/P4_07_Liezi_floating_freely_amid_boundless_lap.webp" alt="Liezi floating freely amid boundless lapis-cerulean sky, cinnabar cloud wisps, and molten amber light" width="756" height="1344" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble bubble-liezi"><span class="spk">Liezi</span> “Saying that heaven and earth will break up is wrong. Saying that they won’t is also wrong. Whether they will or won’t, I cannot know.”</div>
-      <div class="fb-bubble bubble-liezi">“The living don’t know about being dead, and the dead don’t know about being alive.”</div>
-      <div class="fb-bubble bubble-liezi">“Whether they break up or not, why should I give it a thought?”</div>
+      <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “Saying that heaven and earth will break up is wrong. Saying that they won’t is also wrong. Whether they will or won’t, I cannot know.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “The living don’t know about being dead, and the dead don’t know about being alive.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “Whether they break up or not, why should I give it a thought?”</div>
     </section>
 
     <section id="sec-1-14" class="story-block">
@@ -190,14 +195,14 @@
       <figure class="panel-frame">
         <img src="panels/P4_08_Young_Shun_pausing_before_Teacher_Zheng.webp" alt="Young Shun pausing before Teacher Zheng as luminous cerulean qi currents stream through his outstretched hands" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble"><span class="spk">Zheng</span> “Your own body isn’t yours. How could you own the Way?”</div>
-      <div class="fb-bubble"><span class="spk">Shun</span> “If my body isn’t mine, whose is it?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Zheng</span> “Your own body isn’t yours. How could you own the Way?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Shun</span> “If my body isn’t mine, whose is it?”</div>
       <figure class="panel-frame splash">
         <img src="panels/P4_09_Tiny_traveler_beneath_immense_surging_ri.webp" alt="Tiny traveler beneath immense surging rivers of vivid lapis-cerulean wind and golden earth-energy" width="756" height="1344" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble"><span class="spk">Zheng</span> “It is a shape lent to you by heaven and earth. Your life isn’t yours: it is harmony lent to you by heaven and earth.”</div>
-      <div class="fb-bubble">“Your children and grandchildren aren’t yours: they are skins that heaven and earth have lent you to shed.”</div>
-      <div class="fb-bubble">“It is all the strong, surging energy of heaven and earth. How could you ever get it and own it?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Zheng</span> “It is a shape lent to you by heaven and earth. Your life isn’t yours: it is harmony lent to you by heaven and earth.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Zheng</span> “Your children and grandchildren aren’t yours: they are skins that heaven and earth have lent you to shed.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Zheng</span> “It is all the strong, surging energy of heaven and earth. How could you ever get it and own it?”</div>
     </section>
 
     <section id="sec-1-15" class="story-block">
@@ -205,7 +210,7 @@
       <figure class="panel-frame">
         <img src="panels/P4_10_Prosperous_Mr_Guo_of_Qi_smiling_beside_t.webp" alt="Prosperous Mr. Guo of Qi smiling beside terraced golden grainfields, soaking rain clouds, and mountain streams" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble"><span class="spk">Mr. Guo</span> “I’m good at stealing. After one year I had enough to live on, after two years I had plenty, and after three years I had a great abundance.”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Mr. Guo</span> “I’m good at stealing. After one year I had enough to live on, after two years I had plenty, and after three years I had a great abundance.”</div>
       <p class="narration-strip">Mr. Xiang was delighted. He understood the words “stealing,” but not the way of stealing.</p>
       <p class="narration-strip">So he went home and climbed over walls and broke into houses. Before long he was caught with the loot and punished.</p>
       <figure class="panel-frame">
@@ -220,19 +225,19 @@
         </figure>
       </div>
       <p class="narration-strip">Mr. Xiang thought Mr. Guo had tricked him, and went to complain. “How did you go about stealing?” asked Mr. Guo, and Mr. Xiang told him what he had done.</p>
-      <div class="fb-bubble"><span class="spk">Mr. Guo</span> “Oh dear! Did you get the way of stealing that wrong? I have heard that heaven has its seasons and earth has its riches.”</div>
-      <div class="fb-bubble">“I steal the seasons of heaven and the riches of earth, to grow my grain and raise my crops, to build my walls and put up my house.”</div>
-      <div class="fb-bubble">“Grain and crops, birds and animals, fish and turtles are all produced by heaven. How could they be mine?”</div>
-      <div class="fb-bubble">“Yet I steal from heaven and no harm comes to me. But gold and jade, grain and silk are things that people have collected.”</div>
-      <div class="fb-bubble">“If you steal them and get punished, whom can you blame?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Mr. Guo</span> “Oh dear! Did you get the way of stealing that wrong? I have heard that heaven has its seasons and earth has its riches.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Mr. Guo</span> “I steal the seasons of heaven and the riches of earth, to grow my grain and raise my crops, to build my walls and put up my house.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Mr. Guo</span> “Grain and crops, birds and animals, fish and turtles are all produced by heaven. How could they be mine?”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Mr. Guo</span> “Yet I steal from heaven and no harm comes to me. But gold and jade, grain and silk are things that people have collected.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Mr. Guo</span> “If you steal them and get punished, whom can you blame?”</div>
       <p class="narration-strip">Mr. Xiang was more confused than ever. He suspected that Mr. Guo was fooling him a second time, and went to ask Master Dongguo.</p>
       <figure class="panel-frame">
         <img src="panels/P4_12_Master_Dongguo_gesturing_gently_toward_t.webp" alt="Master Dongguo gesturing gently toward the bright open sky as humbled Mr. Xiang listens in stillness" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble bubble-dongguo"><span class="spk">Master Dongguo</span> “Isn’t your very body stolen? You steal the harmony of yin and yang to make your life and to carry your shape.”</div>
-      <div class="fb-bubble bubble-dongguo">“Mr. Guo’s stealing is the public way, so no harm comes to him. Your stealing came from a private heart, so you were punished.”</div>
-      <div class="fb-bubble bubble-dongguo">“To treat the public as public and the private as private is the virtue of heaven and earth.”</div>
-      <div class="fb-bubble bubble-dongguo">“Once you know the virtue of heaven and earth, who is a thief? And who is not?”</div>
+      <div class="fb-bubble bubble-dongguo lz-turn"><span class="spk">Master Dongguo</span> “Isn’t your very body stolen? You steal the harmony of yin and yang to make your life and to carry your shape.”</div>
+      <div class="fb-bubble bubble-dongguo lz-cont"><span class="spk">Master Dongguo</span> “Mr. Guo’s stealing is the public way, so no harm comes to him. Your stealing came from a private heart, so you were punished.”</div>
+      <div class="fb-bubble bubble-dongguo lz-cont"><span class="spk">Master Dongguo</span> “To treat the public as public and the private as private is the virtue of heaven and earth.”</div>
+      <div class="fb-bubble bubble-dongguo lz-cont"><span class="spk">Master Dongguo</span> “Once you know the virtue of heaven and earth, who is a thief? And who is not?”</div>
       <p class="pause-beat">End of Chapter 1 · 天瑞第一 · Heaven’s Auspicious Signs</p>
       <figure class="panel-frame splash">
         <img src="panels/P4_13_Liezi_drifting_lightly_along_a_sunlit_ri.webp" alt="Liezi drifting lightly along a sunlit ribbon of lapis-cerulean and molten amber-gold clouds above tranquil peaks" width="756" height="1344" loading="lazy" decoding="async">

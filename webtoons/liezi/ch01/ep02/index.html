@@ -47,6 +47,11 @@
   border-bottom: 1px solid rgba(20, 20, 18, 0.18);
 }
 @media (max-width: 720px) { .panel-grid-2 { grid-template-columns: 1fr; } }
+/* Speech bubbles between panels: every bubble names its speaker; the first bubble of each turn points up at the panel above, and the rest of the turn carries no tail */
+.fb-bubble.lz-turn::after { top: -7px; bottom: auto; left: 18px; right: auto; transform: rotate(225deg); }
+.fb-bubble.lz-turn { margin-top: 12px; }
+.fb-bubble.lz-cont::after { display: none; }
+.fb-bubble.lz-cont { margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -79,7 +84,7 @@
       <p class="narration-strip cerulean"><strong>1.4 · The Hundred-Year-Old Skull</strong> — Master Liezi was traveling to Wey, and he stopped to eat by the road. One of his followers spotted an old skull, a hundred years dead.</p>
       <p class="narration-strip cerulean">Liezi pulled the weeds aside, pointed at it, and turned to his disciple Bai Feng.</p>
       <div class="plate-frame"><img src="panels/P2_02_Liezi_parting_amber_weeds_beside_a_weath.webp" width="1200" height="675" loading="eager" alt="Liezi parting amber weeds beside a weathered skull as disciple Bai Feng recoils"></div>
-      <div class="fb-bubble bubble-liezi"><span class="spk">Liezi</span> “Only this skull and I know that we have never been born and never died. Is it a mistake to cling to life? Is it a mistake to rejoice in it?”</div>
+      <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “Only this skull and I know that we have never been born and never died. Is it a mistake to cling to life? Is it a mistake to rejoice in it?”</div>
     </section>
 
     <section id="sec-1-5" class="story-block">

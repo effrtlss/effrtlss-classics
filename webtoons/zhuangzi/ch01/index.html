@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../ewu.css?v=4">
+  <style>
+  /* page 4: Xu You's tail points down at Xu You (bottom right), not back at Yao */
+  .tail-xuyou.t-dl::before { left: 38%; }
+  .tail-xuyou.t-dl::after { left: calc(38% + 2px); }
+  /* page 6: the tangleweed shout points left at Zhuangzi in the boat */
+  .shout.t-l::after { border-color: transparent #fff7e6 transparent transparent; }
+  </style>
 </head>
 <body>
 
@@ -188,7 +195,7 @@
             <span class="spk">Yao</span>
             Master, if you took the throne, the world would be in order. Please, let me hand you the world.
           </div>
-          <div class="bubble t-dl" style="top: 29%; right: 3%; max-width: 40%;">
+          <div class="bubble t-dl tail-xuyou" style="top: 29%; right: 3%; max-width: 40%;">
             <span class="spk">Xu You</span>
             The wren needs only one branch. The mole drinks only enough to fill its belly. Go home and rest, my lord.
           </div>
@@ -259,7 +266,7 @@
             <span class="spk">Zhuangzi</span>
             Why not lash it on as a great float and drift around the rivers and lakes?
           </div>
-          <div class="bubble shout t-dl" style="top: 2%; right: 3%; max-width: 41%;">
+          <div class="bubble shout t-l" style="top: 44%; right: 3%; max-width: 38%;">
             <span class="spk">Zhuangzi</span>
             Your mind must still be full of tangleweed!
           </div>

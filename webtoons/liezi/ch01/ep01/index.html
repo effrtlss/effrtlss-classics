@@ -70,6 +70,11 @@
 @media (max-width: 720px) {
   .panel-grid-2, .panel-grid-62-38 { grid-template-columns: 1fr; }
 }
+/* Speech bubbles between panels: every bubble names its speaker; the first bubble of each turn points up at the panel above, and the rest of the turn carries no tail */
+.fb-bubble.lz-turn::after { top: -7px; bottom: auto; left: 18px; right: auto; transform: rotate(225deg); }
+.fb-bubble.lz-turn { margin-top: 12px; }
+.fb-bubble.lz-cont::after { display: none; }
+.fb-bubble.lz-cont { margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -113,20 +118,20 @@
       <div class="panel-grid-62-38">
         <div class="plate-frame"><img src="panels/P1_04_Disciples_bowing_at_the_wooden_gate_as_L.webp" width="1152" height="864" loading="lazy" alt="Disciples bowing at the wooden gate as Liezi prepares for the road to Wey"></div>
         <div>
-          <div class="fb-bubble bubble-disciple"><span class="spk">Disciples</span> “Master, you are leaving and there’s no telling when you’ll be back. What will you teach us before you go?”</div>
-          <div class="fb-bubble bubble-disciple">“Didn’t you once hear the words of your own teacher, Master Gourd?”</div>
-          <div class="fb-bubble bubble-liezi" style="margin-top:12px;"><span class="spk">Liezi</span> “What did Master Gourd ever say? Still, he did once talk with Elder Murky Nobody, and I happened to overhear. I’ll try to tell you what he said.”</div>
+          <div class="fb-bubble bubble-disciple lz-turn"><span class="spk">Disciples</span> “Master, you are leaving and there’s no telling when you’ll be back. What will you teach us before you go?”</div>
+          <div class="fb-bubble bubble-disciple lz-cont"><span class="spk">Disciples</span> “Didn’t you once hear the words of your own teacher, Master Gourd?”</div>
+          <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “What did Master Gourd ever say? Still, he did once talk with Elder Murky Nobody, and I happened to overhear. I’ll try to tell you what he said.”</div>
         </div>
       </div>
 
       <div class="plate-frame"><img src="panels/P1_05_Master_Gourd_and_Elder_Murky_Nobody_conv.webp" width="1200" height="675" loading="lazy" alt="Master Gourd and Elder Murky Nobody conversing beneath a gnarled pine"></div>
-      <div class="fb-bubble bubble-liezi"><span class="spk">Liezi</span> “He said: There is what is born and what is never born; there is what changes and what never changes.”</div>
-      <div class="fb-bubble bubble-liezi">“What is never born can give birth to all that is born. What never changes can change all that changes.”</div>
-      <div class="fb-bubble bubble-liezi">“So there is endless birth and endless change: no moment without birth, no moment without change.”</div>
-      <div class="fb-bubble bubble-liezi">“That is how it is with yin and yang, and with the four seasons.”</div>
+      <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “He said: There is what is born and what is never born; there is what changes and what never changes.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “What is never born can give birth to all that is born. What never changes can change all that changes.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “So there is endless birth and endless change: no moment without birth, no moment without change.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “That is how it is with yin and yang, and with the four seasons.”</div>
 
-      <div class="fb-bubble bubble-liezi" style="margin-top:12px;"><span class="spk">Liezi</span> “What is never born seems to stand alone. What never changes goes out and comes back.”</div>
-      <div class="fb-bubble bubble-liezi" style="margin-top:12px;">“Going out and coming back, it reaches no end; standing alone, its Way can never be used up.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “What is never born seems to stand alone. What never changes goes out and comes back.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “Going out and coming back, it reaches no end; standing alone, its Way can never be used up.”</div>
 
       <div class="splash-wrap">
         <img src="panels/P1_06_Rupture_Splash.webp" width="756" height="1344" loading="lazy" alt="Rupture Splash — carved sumi-black valley cavern opening around an unbroken glowing thread of qi">

@@ -98,6 +98,11 @@
 @media (max-width: 720px) {
   .panel-grid-2, .zoom-inset-row { grid-template-columns: 1fr; }
 }
+/* Speech bubbles between panels: every bubble names its speaker; the first bubble of each turn points up at the panel above, and the rest of the turn carries no tail */
+.fb-bubble.lz-turn::after { top: -7px; bottom: auto; left: 18px; right: auto; transform: rotate(225deg); }
+.fb-bubble.lz-turn { margin-top: 12px; }
+.fb-bubble.lz-cont::after { display: none; }
+.fb-bubble.lz-cont { margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -131,7 +136,7 @@
       <figure class="panel-frame">
         <img src="panels/P3_02_Confucius_halting_near_Mount_Tai_as_Rong.webp" alt="Confucius halting near Mount Tai as Rong Qiqi strolls joyfully through the fields of Cheng with his guqin zither" width="1200" height="675" loading="eager" decoding="async">
       </figure>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “Sir, what makes you so happy?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “Sir, what makes you so happy?”</div>
       <figure class="panel-frame">
         <img src="panels/P3_03_Rong_Qiqi_smiling_warmly_and_holding_up.webp" alt="Rong Qiqi smiling warmly and holding up three fingers with his guqin zither across his lap in sage-ochre patched hemp" width="1200" height="675" loading="eager" decoding="async">
       </figure>
@@ -143,11 +148,11 @@
           <figcaption class="zoom-inset-cap">Detail · Three joys counted on weathered fingers — human, male, and ninety years beneath the sun.</figcaption>
         </figure>
       </div>
-      <div class="fb-bubble bubble-rong"><span class="spk">Rong Qiqi</span> “I have many joys. Human beings are the most precious. I got to be a human being: that is my first joy.”</div>
-      <div class="fb-bubble bubble-rong">“Men are honored and women are held low, so being a man is counted more precious. I got to be a man: that is my second joy.”</div>
-      <div class="fb-bubble bubble-rong">“Some people never get out of their swaddling clothes. I have already walked this earth for ninety years: that is my third joy.”</div>
-      <div class="fb-bubble bubble-rong">“Poverty is the normal lot of a scholar, and death is the end that comes to everyone. What is there to worry about?”</div>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “Well said! Here is a man who knows how to put his own mind at ease.”</div>
+      <div class="fb-bubble bubble-rong lz-turn"><span class="spk">Rong Qiqi</span> “I have many joys. Human beings are the most precious. I got to be a human being: that is my first joy.”</div>
+      <div class="fb-bubble bubble-rong lz-cont"><span class="spk">Rong Qiqi</span> “Men are honored and women are held low, so being a man is counted more precious. I got to be a man: that is my second joy.”</div>
+      <div class="fb-bubble bubble-rong lz-cont"><span class="spk">Rong Qiqi</span> “Some people never get out of their swaddling clothes. I have already walked this earth for ninety years: that is my third joy.”</div>
+      <div class="fb-bubble bubble-rong lz-cont"><span class="spk">Rong Qiqi</span> “Poverty is the normal lot of a scholar, and death is the end that comes to everyone. What is there to worry about?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “Well said! Here is a man who knows how to put his own mind at ease.”</div>
     </section>
 
     <section id="sec-1-9" class="story-block">
@@ -174,22 +179,22 @@
           <figcaption class="zoom-inset-cap">Detail · Lin Lei’s easy grip on gleaned wheat — nothing left to prove.</figcaption>
         </figure>
       </div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “Sir, don’t you have any regrets, that you go along singing and picking up leftover grain?”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “Sir, don’t you have any regrets, that you go along singing and picking up leftover grain?”</div>
       <p class="narration-strip">Lin Lei kept walking and kept singing. Zigong pressed him again and again, and finally he looked up and answered:</p>
-      <div class="fb-bubble bubble-linlei"><span class="spk">Lin Lei</span> “What would I regret?”</div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “When you were young, you didn’t work hard at your conduct. When you grew up, you didn’t compete with the times.”</div>
-      <div class="fb-bubble bubble-zigong">“Now you are old and have no wife or children, and your death is not far off. What joy can you have?”</div>
-      <div class="fb-bubble bubble-linlei"><span class="spk">Lin Lei</span> “The things that make me happy, everyone has. They just treat them as things to worry about.”</div>
-      <div class="fb-bubble bubble-linlei">“I didn’t work hard at my conduct, and I didn’t compete with the times: that is why I have lived so long.”</div>
-      <div class="fb-bubble bubble-linlei">“I am old and have no wife or children, and my death is not far off: that is why I can be so happy.”</div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “Long life is what everyone wants, and death is what everyone hates. How can you find joy in death?”</div>
+      <div class="fb-bubble bubble-linlei lz-turn"><span class="spk">Lin Lei</span> “What would I regret?”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “When you were young, you didn’t work hard at your conduct. When you grew up, you didn’t compete with the times.”</div>
+      <div class="fb-bubble bubble-zigong lz-cont"><span class="spk">Zigong</span> “Now you are old and have no wife or children, and your death is not far off. What joy can you have?”</div>
+      <div class="fb-bubble bubble-linlei lz-turn"><span class="spk">Lin Lei</span> “The things that make me happy, everyone has. They just treat them as things to worry about.”</div>
+      <div class="fb-bubble bubble-linlei lz-cont"><span class="spk">Lin Lei</span> “I didn’t work hard at my conduct, and I didn’t compete with the times: that is why I have lived so long.”</div>
+      <div class="fb-bubble bubble-linlei lz-cont"><span class="spk">Lin Lei</span> “I am old and have no wife or children, and my death is not far off: that is why I can be so happy.”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “Long life is what everyone wants, and death is what everyone hates. How can you find joy in death?”</div>
       <figure class="panel-frame splash">
         <img src="panels/P3_06_Lin_Lei_v2_standing_calmly_beneath_twin.webp" alt="Lin Lei v2 standing calmly beneath twin figure-eight loops of lapis-cerulean and molten amber-gold wind" width="756" height="1344" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble bubble-linlei"><span class="spk">Lin Lei</span> “Death and life are one going out and one coming back. So when someone dies here, how do we know he isn’t born somewhere else?”</div>
-      <div class="fb-bubble bubble-linlei">“And how do I know that my death now won’t be better than my life before?”</div>
+      <div class="fb-bubble bubble-linlei lz-turn"><span class="spk">Lin Lei</span> “Death and life are one going out and one coming back. So when someone dies here, how do we know he isn’t born somewhere else?”</div>
+      <div class="fb-bubble bubble-linlei lz-cont"><span class="spk">Lin Lei</span> “And how do I know that my death now won’t be better than my life before?”</div>
       <p class="narration-strip">Zigong listened, but didn’t understand what he meant. He went back and told the Master.</p>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “I knew he was worth talking to, and so he is. But he has got hold of it without getting all of it.”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “I knew he was worth talking to, and so he is. But he has got hold of it without getting all of it.”</div>
     </section>
 
     <section id="sec-1-10" class="story-block">
@@ -202,13 +207,13 @@
           <img src="panels/P3_08_Confucius_gesturing_toward_high_rounded.webp" alt="Confucius gesturing toward high rounded ancient grave mounds under a luminous dusk sky" width="1200" height="675" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “I wish I could have some rest.”</div>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “In life there is no rest.”</div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “Then is there no rest for me anywhere?”</div>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “There is. Look at the grave mounds over there, high and round, heaped up, standing apart. Then you will know where your rest is.”</div>
-      <div class="fb-bubble bubble-zigong"><span class="spk">Zigong</span> “How great death is! The gentleman rests there, and the petty man lies down there too.”</div>
-      <div class="fb-bubble"><span class="spk">Confucius</span> “Ci, now you understand. Everyone knows the joy of being alive, but not the hardship of it.”</div>
-      <div class="fb-bubble">“Everyone knows how bad death is, but not that death is rest. Death is where virtue arrives.”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “I wish I could have some rest.”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “In life there is no rest.”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “Then is there no rest for me anywhere?”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “There is. Look at the grave mounds over there, high and round, heaped up, standing apart. Then you will know where your rest is.”</div>
+      <div class="fb-bubble bubble-zigong lz-turn"><span class="spk">Zigong</span> “How great death is! The gentleman rests there, and the petty man lies down there too.”</div>
+      <div class="fb-bubble lz-turn"><span class="spk">Confucius</span> “Ci, now you understand. Everyone knows the joy of being alive, but not the hardship of it.”</div>
+      <div class="fb-bubble lz-cont"><span class="spk">Confucius</span> “Everyone knows how bad death is, but not that death is rest. Death is where virtue arrives.”</div>
       <figure class="panel-frame">
         <img src="panels/P3_09_Split_woodblock_composition_comparing_a.webp" alt="Split woodblock composition comparing a lone wanderer leaving home with a proud gentleman clutching bronze vessels and scrolls" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
@@ -227,10 +232,10 @@
       <figure class="panel-frame">
         <img src="panels/P3_11_Liezi_seated_still_in_a_sparse_swept_cou.webp" alt="Liezi seated still in a sparse swept courtyard as a single autumn leaf drifts through the open doorway" width="1200" height="675" loading="lazy" decoding="async">
       </figure>
-      <div class="fb-bubble bubble-liezi"><span class="spk">Liezi</span> “Emptiness has nothing to do with prizing.”</div>
+      <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “Emptiness has nothing to do with prizing.”</div>
       <p class="pause-beat">It isn’t a matter of the name.</p>
-      <div class="fb-bubble bubble-liezi"><span class="spk">Liezi</span> “Nothing is as good as stillness, nothing as good as emptiness. Be still, be empty, and you have found your dwelling place.”</div>
-      <div class="fb-bubble bubble-liezi">“Take and give, and you have lost your place. When things are already broken, kindness and rightness cannot put them back together.”</div>
+      <div class="fb-bubble bubble-liezi lz-turn"><span class="spk">Liezi</span> “Nothing is as good as stillness, nothing as good as emptiness. Be still, be empty, and you have found your dwelling place.”</div>
+      <div class="fb-bubble bubble-liezi lz-cont"><span class="spk">Liezi</span> “Take and give, and you have lost your place. When things are already broken, kindness and rightness cannot put them back together.”</div>
       <figure class="panel-frame splash">
         <img src="panels/P3_12_Carved_woodblock_valley_basin_between_su.webp" alt="Carved-woodblock valley basin between sumi cliffs holding clear cerulean mist beneath a crescent sky" width="756" height="1344" loading="lazy" decoding="async">
       </figure>
