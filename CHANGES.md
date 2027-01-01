@@ -312,3 +312,4 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - About menu: The Alloys added after How we work, on every page that already has the site menu. The five top-level items stay Learn, Read, Listen, Goods, About.
 - Home About section links to `/alloys/`. `sitemap.xml` and `llms.txt` list the page.
 - Judging and eligibility copy rewritten as page prose. The no-winner line stays “Nothing clears the bar.”
+- Tagline on `/alloys/` changed from “Great work is an alloy of both.” to “Great work can be an alloy of both.” (Joel, Jan 1).
