@@ -1042,7 +1042,7 @@ async function grammarCard(k) {
     <div id="guse"></div>
     <nav class="gnav">${i > 0 ? `<a href="#grammar-${keys[i - 1]}">‹ <span lang="ko">${esc(KGRAMMAR[keys[i - 1]].t)}</span></a>` : "<span></span>"}${i < keys.length - 1 ? `<a href="#grammar-${keys[i + 1]}"><span lang="ko">${esc(KGRAMMAR[keys[i + 1]].t)}</span> ›</a>` : ""}</nav>`;
   const use = (await grammarUse())[k];
-  if (!use) { $("guse").innerHTML = `<p class="gnone">None of our stories use this one yet.</p>`; return; }
+  if (!use) { $("guse").innerHTML = g.deep ? "" : `<p class="gnone">None of our stories use this one yet.</p>`; return; }
   const byStory = new Map(); use.forEach(u => { if (!byStory.has(u.st.id)) byStory.set(u.st.id, []); byStory.get(u.st.id).push(u); });
   $("guse").innerHTML = `<p class="eyebrow">In the stories</p><p class="gcount">${use.length} ${use.length === 1 ? "time" : "times"} in ${byStory.size} ${byStory.size === 1 ? "story" : "stories"}</p><ul class="guse">${[...byStory.values()].map(list => {
     const st = list[0].st, shown = list.slice(0, 2);
