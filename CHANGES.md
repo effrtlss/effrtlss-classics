@@ -331,3 +331,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Jan 2 2027, effrtlss / mandarin: tapping Cards opens a deck menu under the tab bar (every deck, with its Chinese name and size); the Deck line opens the same menu; the header at phone width now uses effrtlss / korean's sizes, and the breadcrumb reads mandarin.
 
 - Jan 2 2027, effrtlss / korean: the Cards deck menu from effrtlss / mandarin: tapping Cards opens every deck under the tab bar, and the Deck line opens the same menu (the row of deck chips is gone).
+
+- Jan 2 2027, effrtlss / mandarin and effrtlss / korean: Cards is a plain tab again; the deck's own name at the top (Numbers 数字 / 숫자 ▾) opens a bottom sheet of every deck, grouped Your words, Topics and Top 100; Mandarin gains a Top 100 deck.

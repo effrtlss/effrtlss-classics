@@ -713,22 +713,6 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 
 /* Cards, calm version: a Deck line and a deck menu under the tab bar, quiet side switch and footer */
 .on-cards .rcredits{display:none}
-.tabs .tcar{width:10px;height:10px;margin-left:4px;vertical-align:1px;fill:none;stroke:currentColor;stroke-width:2.4}
-.deckmenu{margin:0;padding:10px 0 6px;border-bottom:1px solid var(--hair-strong)}
-.dmh{margin:0 0 4px;font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
-.cdlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10em,1fr));column-gap:18px}
-.cdlist a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid var(--hair);color:var(--ink-carbon);text-decoration:none;font-size:14px}
-.cdlist li:nth-last-child(-n+1) a{border-bottom:0}
-.cdlist .dmn i{font:normal 12px var(--font-prose-zh);color:var(--ink-muted);margin-left:2px}
-.cdlist .dmc{font-size:12px;color:var(--ink-faint,var(--ink-muted));font-variant-numeric:tabular-nums}
-.cdlist a[aria-current]{color:var(--accent-ox);font-weight:600}
-.cdnow{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;width:100%;margin:6px 0 0;padding:11px 0;border:0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.cdlab{font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
-.cdnow b{font:500 16px var(--font-ui);color:var(--ink-carbon)}
-.cdzh{font:400 14px var(--font-prose-zh);color:var(--ink-muted)}
-.cdct{font-size:12.5px;color:var(--ink-muted)}
-.cdcar{align-self:center;margin-left:auto;width:16px;height:16px;fill:none;stroke:var(--ink-muted);stroke-width:2}
-.cdnow[aria-expanded=true] .cdcar{transform:rotate(180deg)}
 .cside{display:flex;justify-content:center;align-items:center;gap:8px;margin:2px 0 0;font-size:13px;color:var(--hair-strong)}
 .cside button{border:0;background:none;padding:6px 2px;font:inherit;color:var(--ink-muted);cursor:pointer}
 .cside button[aria-pressed=true]{color:var(--ink-carbon);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent-ox)}
@@ -750,3 +734,26 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
  .libh,.rbox h3{font-size:18px}
  .libn{font-size:12px}
 }
+
+/* Cards: the deck's own name is the control; tapping it slides up a sheet of every deck (both readers) */
+.dkname{display:inline-flex;align-items:baseline;gap:.35em;max-width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;cursor:pointer}
+.dkname .dkn{font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink-muted);font-size:.8em}
+.dkname svg{align-self:center;width:.72em;height:.72em;flex:none;fill:none;stroke:var(--accent-ox);stroke-width:2.6}
+.dsheet{position:fixed;inset:0;z-index:2147482000}
+.dsheet[hidden]{display:none}
+.dsback{position:absolute;inset:0;background:rgba(20,18,16,.32);animation:dsfade .2s ease}
+.dsbox{position:absolute;left:0;right:0;bottom:0;max-height:calc(82vh / var(--tz,1));max-height:calc(82dvh / var(--tz,1));overflow-y:auto;overscroll-behavior:contain;padding:6px 20px calc(18px + env(safe-area-inset-bottom));background:var(--bg-ivory,#faf8f4);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.14);animation:dsup .24s cubic-bezier(.2,.8,.2,1);transition:transform .2s ease}
+@media(min-width:700px){.dsbox{left:50%;right:auto;width:560px;transform:translateX(-50%)}}
+.dsgrab{display:block;width:38px;height:4px;margin:4px auto 10px;border-radius:2px;background:var(--hair-strong)}
+.dsg{margin:14px 0 2px;font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
+.dsg:first-of-type{margin-top:2px}
+.dslist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr}
+.dslist button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;width:100%;padding:10px 0;border:0;border-bottom:1px solid var(--hair);background:none;color:var(--ink-carbon);font:inherit;font-size:14.5px;text-align:left;cursor:pointer}
+.dslist .dmn i{font-style:normal;font-size:12px;color:var(--ink-muted);margin-left:3px}
+.dslist .dmc{font-size:12px;color:var(--ink-faint,var(--ink-muted));font-variant-numeric:tabular-nums}
+.dslist button[aria-current]{color:var(--accent-ox);font-weight:600}
+.ds-open{overflow:hidden}
+@keyframes dsup{from{transform:translateY(100%)}to{transform:none}}
+@keyframes dsfade{from{opacity:0}to{opacity:1}}
+@media(min-width:700px){@keyframes dsup{from{transform:translate(-50%,100%)}to{transform:translateX(-50%)}}}
+@media(prefers-reduced-motion:reduce){.dsbox,.dsback{animation:none}}
