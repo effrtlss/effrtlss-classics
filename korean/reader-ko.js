@@ -730,7 +730,7 @@ function writeSheet() {
     const sortW = l => l.slice().sort((x, y) => x[1].length - y[1].length), cnt = (done, n) => done ? `${done}/${n}` : n;
     DS.open([["Letters", WGROUPS.map(([k, n, ls]) => [k, n, "", cnt([...ls].filter(c => WKNOWN[c]).length, ls.length)])],
       ["Words", [["s", "Starter words", "", cnt(D.starter.filter(x => WWORDS[x[1]]).length, D.starter.length)], ...(D.mine.length ? [["b", "Your words", "", cnt(D.mine.filter(x => WWORDS[x[1]]).length, D.mine.length)]] : [])]]],
-      WSET, k => { WSET = k; store.set("ko-wset", k); if (k === "s" || k === "b") { WDECK = k; store.set("ko-wdeck", k); } if (location.hash === "#write") write(); else location.hash = "write"; });
+      WSET, k => { WSET = k; store.set("ko-wset", k); if (k === "s" || k === "b") { WDECK = k; store.set("ko-wdeck", k); } if (location.hash === "#write") write(); else location.hash = "write"; }, "Pick a set");
   });
 }
 document.addEventListener("click", ev => { if (ev.target.closest("[data-wsets]")) writeSheet(); });
@@ -833,9 +833,9 @@ async function cards() {
 function kDecks() { return [...(BANK.length ? [["b", "Your words"]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n, d.ko, d.w.length])]; }
 /* the deck sheet (shared shape with the other reader): open(groups, current, onPick) */
 const DS = {
-  open(groups, cur, pick) {
+  open(groups, cur, pick, label = "Pick a deck") {
     const m = $("deckmenu");
-    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="Pick a deck"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
+    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="${esc(label)}"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
     m.hidden = false; document.documentElement.classList.add("ds-open"); DS.pick = pick;
     document.querySelectorAll("[data-decks]").forEach(b => b.setAttribute("aria-expanded", "true"));
     const box = m.querySelector(".dsbox"); let y0 = null, dy = 0;
