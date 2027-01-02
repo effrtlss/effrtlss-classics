@@ -657,7 +657,7 @@ async function lexicon() {
   if (!S.vocab.every(i => BYID.has(i))) await loadDict();
   const ids = S.vocab.slice();
   $("lexn").textContent = ids.length;
-  $("lex").innerHTML = ids.map(id => BYID.get(id)).filter(Boolean).sort((a, b) => lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9)).map(e => `<li><div class="lx" role="button" tabindex="0" data-entry="${e.id}"><span class="z" lang="ko">${esc(e.w)}<i>${esc(e.rom)}</i></span><span class="g">${esc(e.en)}</span><span class="side"><span class="lv">${esc(LVNAME(lvOf(e)))}</span><button type="button" class="lnk" data-save="${esc(e.w)}" data-id="${e.id}" data-en="${esc(e.en)}" aria-pressed="${isSaved(e.w)}" aria-label="Save">${STAR}</button></span></div></li>`).join("");
+  $("lex").innerHTML = ids.map(id => BYID.get(id)).filter(Boolean).sort((a, b) => lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9)).map(e => `<li><div class="lx" role="button" tabindex="0" data-entry="${e.id}"><span class="z" lang="ko">${esc(e.w)}<i>${esc(e.rom)}</i></span><span class="g">${esc(glossOf(e) || POS_EN[e.p] || "")}</span><span class="side"><span class="lv">${esc(LVNAME(lvOf(e)))}</span><button type="button" class="lnk" data-save="${esc(e.w)}" data-id="${e.id}" data-en="${esc(e.en)}" aria-pressed="${isSaved(e.w)}" aria-label="Save">${STAR}</button></span></div></li>`).join("");
 }
 
 /* ---------------------------------------------- library */
@@ -679,10 +679,18 @@ async function stories() {
 
 /* ---------------------------------------------- dictionary */
 let dsel = "all", dshow = 60, dq = "";
-const DCHIPS = [["all", "All"], ["s", "Starter"], ["1", "TOPIK 1"], ["2", "TOPIK 2"], ["34", "TOPIK 3–4"], ["56", "TOPIK 5–6"], ["g", "Grammar"], ["sj", "사자성어"], ["sd", "속담"], ["gw", "관용어"]];
-const DNOTES = {sj: "사자성어 (sajaseongeo): four-character idioms written with Hanja, Korea's cousins of Chinese chengyu. Listed when the dictionary explains one by its literal picture or CC-CEDICT knows it as a Chinese idiom.", sd: "속담 (sokdam): proverbs in plain Korean, the sayings everyone grows up with.", gw: "관용어 (gwanyongeo): everyday idiomatic phrases whose meaning isn't the sum of their words, many of them about the body: 발이 넓다, wide feet, means you know a lot of people."};
+const DCHIPS = [["all", "All"], ["top", "Top 100"], ["s", "Starter"], ["1", "TOPIK 1"], ["2", "TOPIK 2"], ["34", "TOPIK 3–4"], ["56", "TOPIK 5–6"], ["g", "Grammar"], ["sj", "사자성어"], ["sd", "속담"], ["gw", "관용어"]];
+const DNOTES = {top: "The 100 words heard most often in Korean, #1 first, counted from film and TV subtitles (FrequencyWords, OpenSubtitles 2018). Words spelled alike share one count, so the most basic meaning is shown.", sj: "사자성어 (sajaseongeo): four-character idioms written with Hanja, Korea's cousins of Chinese chengyu. Listed when the dictionary explains one by its literal picture or CC-CEDICT knows it as a Chinese idiom.", sd: "속담 (sokdam): proverbs in plain Korean, the sayings everyone grows up with.", gw: "관용어 (gwanyongeo): everyday idiomatic phrases whose meaning isn't the sum of their words, many of them about the body: 발이 넓다, wide feet, means you know a lot of people."};
 const foldR = s => String(s || "").toLowerCase().replace(/[^a-z]/g, "");
+let TOP100 = null, TOPSET = null;
+function top100() {
+  if (TOP100) return TOP100;
+  const by = new Map(); DICT.forEach(e => { if (!(e.rank > 0) || e.lv === 8) return; const c = by.get(e.rank); if (!c || lvOf(e) < lvOf(c) || (lvOf(e) === lvOf(c) && e.st && !c.st)) by.set(e.rank, e); });
+  TOP100 = [...by.values()].sort((a, b) => a.rank - b.rank).slice(0, 100); TOPSET = new Map(TOP100.map((e, i) => [e.id, i + 1])); return TOP100;
+}
+const glossOf = e => e.en && foldR(e.en) !== foldR(e.rom) ? e.en : "";
 function dmatch(e) {
+  if (dsel === "top" && !(top100() && TOPSET.has(e.id))) return false;
   if (dsel === "s" && !e.st) return false;
   if (dsel === "1" && e.lv !== 1) return false; if (dsel === "2" && e.lv !== 2) return false;
   if (dsel === "34" && !(e.lv === 3 || e.lv === 4)) return false; if (dsel === "56" && !(e.lv === 5 || e.lv === 6)) return false;
@@ -699,7 +707,8 @@ async function dict() {
   $("dn").textContent = `${DICT.length.toLocaleString("en-US")} entries`;
   const q = dq.trim(), qk = /[가-힣ㄱ-ㅣ]/.test(q), qr = !qk && foldR(q), ql = q.toLowerCase();
   let L;
-  if (!q) L = DICT.filter(e => dmatch(e) && (dsel !== "all" || (e.lv >= 0 && e.lv <= 2))).sort((a, b) => lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9));
+  if (!q && dsel === "top") { L = top100(); dshow = Math.max(dshow, 100); }
+  else if (!q) L = DICT.filter(e => dmatch(e) && (dsel !== "all" || (e.lv >= 0 && e.lv <= 2))).sort((a, b) => lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9));
   else if (qk) { const exact = [], pre = [], inn = []; DICT.forEach(e => { if (!dmatch(e)) return; const w = e.w.replace(/[-^]/g, ""); if (w === q) exact.push(e); else if (w.startsWith(q)) pre.push(e); else if (w.includes(q)) inn.push(e); });
     const s = (a, b) => lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9) || a.w.length - b.w.length; L = [...exact.sort(s), ...pre.sort(s), ...inn.sort(s)]; }
   else { const re = new RegExp(`\\b${ql.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i"), rom = [], eng = [];
@@ -707,7 +716,7 @@ async function dict() {
     const fit = e => { const ps = (e.en || "").toLowerCase().split(/;\s*/); return ps.includes(ql) ? 0 : ps[0].startsWith(ql) ? 1 : 2; };
     const s = (a, b) => (a.rank || 9e9) - (b.rank || 9e9) || lvOf(a) - lvOf(b), se = (a, b) => fit(a) - fit(b) || lvOf(a) - lvOf(b) || (a.rank || 9e9) - (b.rank || 9e9);
     L = [...rom.slice(0, 40).sort(s), ...eng.sort(se)]; }
-  $("dres").innerHTML = L.slice(0, dshow).map(e => `<li><button type="button" class="drow" data-entry="${e.id}"><span class="dw1"><b lang="ko">${esc(e.w)}</b>${e.h ? `<sup>${e.h}</sup>` : ""}<i>${esc(e.rom)}</i></span>${e.o && hanjaOf(e.o).length ? `<span class="dhj" lang="zh-Hant">${esc(e.o)}</span>` : ""}<span class="den">${esc(POS_EN[e.p] ? POS_EN[e.p] + " · " : "")}${esc(e.en || "")}</span><span class="lv">${esc(KIND(e) || LVNAME(lvOf(e)))}</span></button></li>`).join("") || `<li class="empty">No match. Try Hangul (학교), romanization (hakgyo) or an English word.</li>`;
+  $("dres").innerHTML = L.slice(0, dshow).map(e => `<li><button type="button" class="drow" data-entry="${e.id}"><span class="dw1">${dsel === "top" && TOPSET && TOPSET.has(e.id) ? `<span class="drk">${TOPSET.get(e.id)}</span>` : ""}<b lang="ko">${esc(e.w)}</b>${e.h ? `<sup>${e.h}</sup>` : ""}<i>${esc(e.rom)}</i></span>${e.o && hanjaOf(e.o).length ? `<span class="dhj" lang="zh-Hant">${esc(e.o)}</span>` : ""}<span class="den">${esc(POS_EN[e.p] ? POS_EN[e.p] + (glossOf(e) ? " · " : "") : "")}${esc(glossOf(e))}</span><span class="lv">${esc(KIND(e) || LVNAME(lvOf(e)))}</span></button></li>`).join("") || `<li class="empty">No match. Try Hangul (학교), romanization (hakgyo) or an English word.</li>`;
   $("dmore").hidden = L.length <= dshow;
 }
 let dqt = 0; $("dq").addEventListener("input", ev => { $("dclear").hidden = !ev.target.value; clearTimeout(dqt); dqt = setTimeout(() => { dq = ev.target.value; dshow = 60; dict(); }, 180); });
@@ -754,14 +763,14 @@ function write(L) {
 const SRS = jget("ko-srs", {});   // w -> {due, iv, n}
 const csvCell = v => /[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
 function bankCsv() { return "Korean,Romanization,Meaning\n" + BANK.map(b => [b.w, b.r, b.en].map(csvCell).join(",")).join("\n"); }
-let CMODE = store.get("ko-cmode") || "m", DDECK = store.get("ko-ddeck") || "";
+let CMODE = store.get("ko-cmode") || "m", DDECK = store.get("ko-ddeck") || "", CDECK = store.get("ko-cdeck") || "";
 const srsGrade = (key, r) => { const s = SRS[key] || {iv: 0, n: 0}, day = 864e5;
   s.iv = r === "again" ? 0 : r === "hard" ? Math.max(1, s.iv * 1.2) : r === "good" ? Math.max(1, s.iv * 2.5) : Math.max(4, s.iv * 4);
   s.n++; s.due = Date.now() + (s.iv ? s.iv * day : 60e3); SRS[key] = s; jset("ko-srs", SRS); };
 async function cards() {
-  document.title = "Cards · effrtlss / korean"; $("lvl").textContent = "Word Bank";
+  document.title = "Cards · effrtlss / korean"; $("lvl").textContent = "Cards";
   const now = Date.now(), due = BANK.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
-  $("cards").innerHTML = `<div class="libhead"><div><p class="eyebrow">Word Bank</p><h2 id="cards-h" class="libh">Your words</h2></div><span class="libn" id="cn">${BANK.length} saved</span></div>
+  $("cards").innerHTML = `<div class="libhead"><div><p class="eyebrow">Study</p><h2 id="cards-h" class="libh">Cards</h2></div><span class="libn" id="cn">${BANK.length} saved</span></div>
     <div class="rseg cmode" role="group" aria-label="Kind of card"><button type="button" data-cm="m" aria-pressed="${CMODE === "m"}">Meaning cards</button><button type="button" data-cm="d" aria-pressed="${CMODE === "d"}">Dictation</button></div>
     <div id="cbody"></div>
     ${BANK.length ? `<details class="wall cwall" id="cwall"><summary>All saved words · ${BANK.length}</summary>
@@ -770,19 +779,30 @@ async function cards() {
   document.querySelectorAll("[data-cm]").forEach(x => x.addEventListener("click", () => { CMODE = x.dataset.cm; store.set("ko-cmode", CMODE); cards().then(svgLabels); }));
   if (BANK.length) $("ccopy").addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(bankCsv()).then(() => toast("Copied for Anki"), () => toast("Couldn't copy here")); });
   if (CMODE === "d") return dictation();
-  if (!BANK.length) { $("cbody").innerHTML = `<p class="lead">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll come back here as flash cards, spaced out so you see each one just before you'd forget it. Dictation works now with the Starter words.</p>`; return; }
-  $("cbody").innerHTML = `<div class="fcard" id="fcard"></div>`;
-  const box = $("fcard"); let q = shuffle(due);
+  const decks = [...(BANK.length ? [["b", `Your words · ${BANK.length}`]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n])];
+  let dk = decks.some(d => d[0] === CDECK) ? CDECK : decks[0][0];
+  const deckName = k => (decks.find(d => d[0] === k) || ["", ""])[1].replace(/ · \d+$/, "");
+  let items;
+  if (dk === "b") items = due;
+  else if (dk === "top") { await loadDict(); items = top100().filter(e => glossOf(e)).map(e => ({w: e.w.replace(/[-^]/g, ""), r: e.rom, en: glossOf(e).split(";").slice(0, 2).join(";")})); }
+  else items = ((window.KDECKS || []).find(d => d.k === dk) || {w: []}).w.map(([w, en]) => ({w, r: romOf(w), en}));
+  const all = items.length; if (dk !== "b") items = items.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
+  $("cbody").innerHTML = `<div class="cdecks" role="group" aria-label="Decks"><span>Decks</span>${decks.map(([k, n]) => `<button type="button" class="chip" data-ck="${k}" aria-pressed="${k === dk}">${esc(n)}</button>`).join("")}</div>${BANK.length ? "" : `<p class="hint">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll join these decks as Your words.</p>`}<div class="fcard" id="fcard"></div>`;
+  document.querySelectorAll("[data-ck]").forEach(x => x.addEventListener("click", () => { CDECK = x.dataset.ck; store.set("ko-cdeck", CDECK); cards().then(svgLabels); }));
+  const box = $("fcard"); let q = shuffle(items).slice(0, dk === "b" ? 999 : 20), firstOk = 0; const seen = new Set(), total = q.length;
   const show = () => {
-    $("cn").textContent = `${BANK.length} saved · ${q.length} to review`;
+    $("cn").textContent = dk === "b" ? `${BANK.length} saved · ${q.length} to review` : `${deckName(dk)} · ${q.length} to go`;
     const b = q[0];
-    if (!b) { $("cwall").open = true; box.innerHTML = `<p class="fdone">Nothing to review right now. Come back later, or keep reading.</p>`; return; }
+    if (!b) { if (total && dk !== "b") { const i = decks.findIndex(d => d[0] === dk), nd = decks[i + 1];
+        finishMoment({pass: true, right: firstOk, total, kicker: `${deckName(dk)} deck`, msg: "Right the first time out of the cards you studied. They'll come back just before you'd forget them.",
+          next: nd ? {label: `Next deck: ${deckName(nd[0])}`, fn: () => { CDECK = nd[0]; store.set("ko-cdeck", CDECK); cards().then(svgLabels); }} : null}); }
+      if ($("cwall")) $("cwall").open = dk === "b"; box.innerHTML = `<p class="fdone">${dk === "b" ? "Nothing to review right now. Come back later, or keep reading." : all ? `All ${all} cards in ${esc(deckName(dk))} are done for now. Pick another deck, or come back later.` : ""}</p>`; return; }
     box.innerHTML = `<p class="fprog">${q.length} to go</p><button type="button" class="ffront" data-tts="${esc(b.w)}"><b lang="ko">${esc(b.w)}</b><span>${SAY} tap to hear</span></button><div class="fback" hidden><p class="fr">${esc(b.r)}</p><p class="fe">${esc(b.en)}</p></div>
       <p class="fbtns"><button type="button" class="lk solid" id="fshow">Show</button></p>`;
     $("fshow").addEventListener("click", () => {
       box.querySelector(".fback").hidden = false;
       box.querySelector(".fbtns").innerHTML = [["again", "Again"], ["hard", "Hard"], ["good", "Good"], ["easy", "Easy"]].map(([k, n]) => `<button type="button" class="lk" data-r="${k}">${n}</button>`).join("");
-      box.querySelectorAll("[data-r]").forEach(x => x.addEventListener("click", () => { const r = x.dataset.r; srsGrade(b.w, r); q.shift(); if (r === "again") q.push(b); show(); }));
+      box.querySelectorAll("[data-r]").forEach(x => x.addEventListener("click", () => { const r = x.dataset.r; srsGrade(b.w, r); if (!seen.has(b.w) && (r === "good" || r === "easy")) firstOk++; seen.add(b.w); q.shift(); if (r === "again") q.push(b); show(); }));
     });
   };
   show();
@@ -1021,10 +1041,10 @@ function finishMoment(o) {
     <p class="kfin-msg">${o.msg}</p>
     ${o.gained ? `<p class="kfin-gain">${o.gained}</p>` : ""}
     ${o.missed && o.missed.length ? `<div class="kfin-miss"><p class="eyebrow">To review</p><ul>${o.missed.map(m => `<li>${m}</li>`).join("")}</ul></div>` : ""}
-    <div class="kfin-acts">${o.next ? `<a class="lk solid kfin-next" href="${esc(o.next.href)}">${esc(o.next.label)} ›</a>` : ""}<button type="button" class="lnk kfin-stay">${esc(o.stay || "Stay here")}</button></div></div>`;
+    <div class="kfin-acts">${o.next ? (o.next.fn ? `<button type="button" class="lk solid kfin-next">${esc(o.next.label)} ›</button>` : `<a class="lk solid kfin-next" href="${esc(o.next.href)}">${esc(o.next.label)} ›</a>`) : ""}<button type="button" class="lnk kfin-stay">${esc(o.stay || "Stay here")}</button></div></div>`;
   document.body.appendChild(d);
   const close = () => d.remove();
-  d.addEventListener("click", ev => { if (ev.target === d || ev.target.closest(".kfin-stay")) { close(); if (ev.target.closest(".kfin-stay") && o.onStay) o.onStay(); } if (ev.target.closest(".kfin-next")) close(); });
+  d.addEventListener("click", ev => { if (ev.target === d || ev.target.closest(".kfin-stay")) { close(); if (ev.target.closest(".kfin-stay") && o.onStay) o.onStay(); } if (ev.target.closest(".kfin-next")) { close(); if (o.next && o.next.fn) o.next.fn(); } });
   const r = $("kfin-r"), steps = Math.max(1, o.right), dur = calm ? 0 : Math.min(900, 120 * steps);
   if (!dur) r.textContent = o.right; else { const t0 = performance.now(); const tick = now => { const k = Math.min(1, (now - t0) / dur); r.textContent = Math.round(k * o.right); if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
   if (o.pass) setTimeout(() => { d.querySelector(".kfin-chop")?.classList.add("down"); thud(); }, calm ? 0 : dur + 150); else chime();
