@@ -769,16 +769,17 @@ async function cards() {
   document.querySelectorAll("[data-cm]").forEach(x => x.addEventListener("click", () => { CMODE = x.dataset.cm; store.set("ko-cmode", CMODE); cards().then(svgLabels); }));
   if (BANK.length) $("ccopy").addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(bankCsv()).then(() => toast("Copied for Anki"), () => toast("Couldn't copy here")); });
   if (CMODE === "d") return dictation();
-  const decks = [...(BANK.length ? [["b", `Your words · ${BANK.length}`]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n])];
+  const decks = kDecks();
   let dk = decks.some(d => d[0] === CDECK) ? CDECK : BANK.length ? "b" : "num";
   const deckName = k => (decks.find(d => d[0] === k) || ["", ""])[1].replace(/ · \d+$/, "");
   let items;
   if (dk === "b") items = due;
   else if (dk === "top") { await loadDict(); items = top100().filter(e => glossOf(e)).map(e => ({w: e.w.replace(/[-^]/g, ""), r: e.rom, en: glossOf(e).split(";").slice(0, 2).join(";")})); }
   else items = ((window.KDECKS || []).find(d => d.k === dk) || {w: []}).w.map(([w, en]) => ({w, r: romOf(w), en}));
-  const all = items.length; if (dk !== "b") items = items.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
-  $("cbody").innerHTML = `<div class="cdecks" role="group" aria-label="Decks"><span>Decks</span>${decks.map(([k, n]) => `<button type="button" class="chip" data-ck="${k}" aria-pressed="${k === dk}">${esc(n)}</button>`).join("")}</div>${BANK.length ? "" : `<p class="hint">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll join these decks as Your words.</p>`}<div class="fcard" id="fcard"></div>`;
-  document.querySelectorAll("[data-ck]").forEach(x => x.addEventListener("click", () => { CDECK = x.dataset.ck; store.set("ko-cdeck", CDECK); cards().then(svgLabels); }));
+  const all = dk === "b" ? BANK.length : items.length, lrn = (dk === "b" ? BANK : items).filter(b => SRS[b.w] && SRS[b.w].iv >= 1).length; CDECK = dk;
+  if (dk !== "b") items = items.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
+  const kd = (window.KDECKS || []).find(d => d.k === dk);
+  $("cbody").innerHTML = `<button type="button" class="cdnow" data-decks aria-expanded="${!$("deckmenu").hidden}" aria-controls="deckmenu"><span class="cdlab">Deck</span><b>${esc(deckName(dk))}</b>${kd && kd.ko ? `<span class="cdzh" lang="ko">${esc(kd.ko)}</span>` : ""}<span class="cdct">${lrn} of ${all} learned</span><svg class="cdcar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${BANK.length ? "" : `<p class="hint">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll join these decks as Your words.</p>`}<div class="fcard" id="fcard"></div>`;
   const box = $("fcard"); let q = shuffle(items).slice(0, dk === "b" ? 999 : 20), firstOk = 0; const seen = new Set(), total = q.length;
   const show = () => {
     $("cn").textContent = dk === "b" ? `${BANK.length} saved · ${q.length} to review` : `${deckName(dk)} · ${q.length} to go`;
@@ -797,6 +798,26 @@ async function cards() {
   };
   show();
 }
+/* the deck menu, as in effrtlss / mandarin: opens under the tab bar from the Cards tab or the Deck line; every deck, one tap each */
+function kDecks() { return [...(BANK.length ? [["b", "Your words"]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n, d.ko, d.w.length])]; }
+function deckMenu(open) {
+  const m = $("deckmenu"), on = open === undefined ? m.hidden : open;
+  if (on) {
+    const cur = location.hash === "#cards" && CMODE === "m" ? CDECK : "";
+    m.innerHTML = `<p class="dmh">Pick a deck</p><ul class="cdlist">${kDecks().map(([k, n, ko, len]) => `<li><button type="button" data-ck="${k}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${ko ? ` <i lang="ko">${esc(ko)}</i>` : ""}</span><span class="dmc">${k === "b" ? BANK.length : k === "top" ? 100 : len}</span></button></li>`).join("")}</ul>`;
+  }
+  m.hidden = !on;
+  document.querySelectorAll("[data-decks],#tabs a[data-tab=cards]").forEach(b => b.setAttribute("aria-expanded", on));
+}
+document.addEventListener("click", ev => {
+  const t = ev.target;
+  if (t.closest("#tabs a[data-tab=cards]")) { ev.preventDefault(); if (location.hash !== "#cards") { location.hash = "#cards"; setTimeout(() => deckMenu(true), 0); } else deckMenu(); return; }
+  if (t.closest("[data-decks]")) { deckMenu(); if (!$("deckmenu").hidden) $("tabs").scrollIntoView({block: "start", behavior: "smooth"}); return; }
+  const c = t.closest("#deckmenu [data-ck]");
+  if (c) { CDECK = c.dataset.ck; store.set("ko-cdeck", CDECK); CMODE = "m"; store.set("ko-cmode", "m"); deckMenu(false); if (location.hash !== "#cards") location.hash = "#cards"; else cards().then(svgLabels); return; }
+  if (!$("deckmenu").hidden && !t.closest("#deckmenu")) deckMenu(false);
+});
+addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("deckmenu").hidden) deckMenu(false); });
 /* dictation: hear a word, type it in Hangul */
 async function dictation() {
   const starter = (await loadStarter()).map(([id, w, en]) => ({w, en, id}));
@@ -1060,7 +1081,7 @@ function doneCard(o) {
 
 /* ---------------------------------------------- routing */
 function view(name) {
-  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits"].forEach(k => $(k).hidden = k !== name);
+  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits"].forEach(k => $(k).hidden = k !== name); if (name !== "cards") deckMenu(false);
   document.querySelector(".kfoot").hidden = name === "credits"; $("rd").hidden = name !== "rd"; $("bar").hidden = name !== "rd"; $("tabs").hidden = false;
   document.querySelectorAll("#tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (name === "rd" ? "stories" : name)));
   if (name !== "rd") { stopAll(); whole = false; paused = false; cur = -1; if (S) mark(); }
