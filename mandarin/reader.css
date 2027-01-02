@@ -796,3 +796,11 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .pgr li b{font:400 22px var(--font-prose-zh);min-width:1.6em}
 .pgr li span{flex:1;font-size:13px;color:var(--ink-muted)}
 .pgfoot{margin:22px 0 0;font-size:12.5px;color:var(--ink-muted);text-align:center}
+.dslist .dmx{display:block;margin-top:2px;font-size:12px;font-weight:400;color:var(--ink-muted);line-height:1.35}
+.dslist .dmn{min-width:0}
+.pgl li.pgtap{padding:0}
+.pgtap button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.pgtap small{display:block;font-size:12.5px;color:var(--ink-muted)}
+.pgtap b{display:inline-flex;align-items:center;gap:4px;font-weight:500}
+.pgtap svg{width:15px;height:15px;fill:none;stroke:var(--ink-muted);stroke-width:2}
+.dslist .dmc{white-space:nowrap;flex:none}

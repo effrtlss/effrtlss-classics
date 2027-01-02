@@ -528,7 +528,9 @@ function quiz() {
   const done = qset.length && Object.keys(picks).length === qset.length;
   const right = Object.entries(picks).filter(([qi, a]) => qset[qi].ok === a).length;
   if (done && !recorded) { recorded = true; record(right === qset.length, right >= passAt(qset.length)); fresh = true;
-    const qz = jget("rd-quiz", {r: 0, n: 0, k: 0}); qz.r += right; qz.n += qset.length; qz.k++; store.set("rd-quiz", JSON.stringify(qz)); act(); }
+    const qz = jget("rd-quiz", {r: 0, n: 0, k: 0}); qz.r += right; qz.n += qset.length; qz.k++; store.set("rd-quiz", JSON.stringify(qz));
+    const ql = jget("rd-qlog", {}), o = ql[S.id] || {k: 0}; if (!o.n || right / qset.length >= o.b / o.n) { o.b = right; o.n = qset.length; }
+    o.l = right; o.ln = qset.length; o.k++; o.t = Date.now(); ql[S.id] = o; store.set("rd-qlog", JSON.stringify(ql)); act(); }
   $("quiz").innerHTML = qset.map((q, qi) => `<div class="q"><p>${qi + 1}. ${esc(q.q)}${q.type ? ` <span class="qt">${esc(q.type)}</span>` : ""}</p>${q.a.map((a, ai) => {
       const p = picks[qi], cls = p == null ? "" : ai === q.ok ? " ok" : ai === p ? " no" : "";
       return `<button type="button" class="opt${cls}" data-a="${qi}.${ai}"${p != null ? ` aria-disabled="true"` : ""}>${esc(a)}</button>`; }).join("")}
@@ -916,9 +918,9 @@ function drawCards() {
 }
 /* the deck sheet (shared shape with the other reader): open(groups, current, onPick) */
 const DS = {
-  open(groups, cur, pick) {
+  open(groups, cur, pick, label) {
     const m = $("deckmenu");
-    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="Pick a deck"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
+    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="${esc(label || "Pick a deck")}"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len, note]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}${note ? `<small class="dmx">${esc(note)}</small>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
     m.hidden = false; document.documentElement.classList.add("ds-open"); DS.pick = pick;
     document.querySelectorAll("[data-decks]").forEach(b => b.setAttribute("aria-expanded", "true"));
     const box = m.querySelector(".dsbox"); let y0 = null, dy = 0;
@@ -987,8 +989,10 @@ function progressView() {
     const wk = Object.keys(W), wm = wk.filter(k => wlast(W[k])), wh = wk.filter(k => !wlast(W[k]));
     const lv = [...new Set(IDX.map(e => e.hsk))].sort((a, b) => a - b);
     const row = (l, v) => `<li><span>${l}</span><b>${v}</b></li>`;
+    const ql = jget("rd-qlog", {}), qids = Object.keys(ql).filter(id => IDX.some(e => e.id === id));
+    const qavg = qids.length ? Math.round(100 * qids.reduce((a, id) => a + ql[id].b / ql[id].n, 0) / qids.length) : 0;
     $("pgbody").innerHTML = `<div class="pgtop"><div><b>${read.length}</b><span>Stories read</span></div><div><b>${known.size}</b><span>Words known</span></div><div><b>${streak()}</b><span>Days in a row</span></div></div>
-      <p class="pgh">Reading</p><ul class="pgl">${lv.map(n => row(LVN(n), `${read.filter(e => e.hsk === n).length} of ${IDX.filter(e => e.hsk === n).length}`)).join("")}${row("Quiz average", qz.n ? `${Math.round(100 * qz.r / qz.n)}% <i>over ${qz.k} ${qz.k === 1 ? "quiz" : "quizzes"}</i>` : `<i>No quizzes yet</i>`)}</ul>
+      <p class="pgh">Reading</p><ul class="pgl">${lv.map(n => row(LVN(n), `${read.filter(e => e.hsk === n).length} of ${IDX.filter(e => e.hsk === n).length}`)).join("")}${qids.length ? `<li class="pgtap"><button type="button" data-qscores><span>Quiz average<small>best score on ${qids.length} ${qids.length === 1 ? "story" : "stories"}</small></span><b>${qavg}%<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></b></button></li>` : row("Quiz average", `<i>No quizzes yet</i>`)}</ul>
       <p class="pgh">Words</p><ul class="pgl">${row("Met in stories", met.size)}${row("Learning", learning.size)}${row("Known", known.size)}</ul>
       <p class="pgnote">Known means recalled in Cards on two days at least two days apart, or written from memory with no help. A later miss moves a word back to Learning.</p>
       <p class="pgh">Cards</p><ul class="pgl">${row("Words studied", studied.length)}${row("Due today", due)}</ul>
@@ -998,7 +1002,18 @@ function progressView() {
       <p class="cfoot"><a href="credits/">Sources and credits</a></p>`;
   });
 }
+function titlePy(t) {   // longest dictionary match first, so 银行 reads yínháng
+  const out = []; for (let i = 0; i < t.length;) { let j = Math.min(t.length, i + 4); while (j > i + 1 && !(DMAP && DMAP.get(t.slice(i, j)))) j--;
+    const w = t.slice(i, j), e = DMAP && DMAP.get(w); out.push(e ? e.jp : [...w].map(pyOf).join("")); i = j; } return out.filter(Boolean).join(" ");
+}
+function quizSheet() {
+  const ql = jget("rd-qlog", {}), md = t => new Date(t).toLocaleDateString("en-US", {month: "short", day: "numeric"});
+  const rows = Object.keys(ql).map(id => [IDX.find(e => e.id === id), ql[id]]).filter(([e]) => e).sort((a, b) => b[1].t - a[1].t)
+    .map(([e, o]) => [e.id, e.title, titlePy(e.title), `${o.b} of ${o.n}`, `${e.subtitle} · ${e.level} · ${md(o.t)} · ${o.k === 1 ? "1 try" : `${o.k} tries, last ${o.l} of ${o.ln}`}`]);
+  DS.open([["Best score on each story", rows]], "", id => { location.hash = "#" + id; }, "Quiz scores");
+}
 document.addEventListener("click", ev => {
+  if (ev.target.closest("[data-qscores]")) { quizSheet(); return; }
   const r = ev.target.closest("[data-wreset]"); if (r) { const d = wget(); delete d[r.dataset.wreset]; store.set("rd-write", JSON.stringify(d)); toast(`Reset ${r.dataset.wreset}`); progressView(); return; }
   if (ev.target.closest("#pgbtn")) location.hash = "#progress";
 });
