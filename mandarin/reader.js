@@ -742,7 +742,7 @@ function route() {
   const e = IDX.find(x => x.id === id);
   const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); if (!isCards) deckMenu(false); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
   document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
@@ -895,11 +895,9 @@ function cardsView(args) {
   }).catch(() => { $("cbody").innerHTML = `<p class="hint">The cards could not load just now. Please try again in a moment.</p>`; });
 }
 function drawCards() {
-  const nb = bankWords().length, d = DECKS.find(x => x[0] === cdeck), ws = deckWords(cdeck), l = learned(ws);
-  const row = (k, name, all) => { const n = learned(all); return `<li><a href="#cards/${k}"${cdeck === k ? ' aria-current="true"' : ""}>${esc(name)}<span>${n ? `${n}/${all.length}` : all.length}</span></a></li>`; };
+  const d = DECKS.find(x => x[0] === cdeck), ws = deckWords(cdeck), l = learned(ws);
   $("cn").textContent = "";
-  $("cbody").innerHTML = `<details class="cdpick"><summary><span class="cdlab">Deck</span><b>${esc(d ? d[1] : "Word Bank")}</b>${d ? `<span class="cdzh" lang="zh-Hans">${esc(d[2])}</span>` : ""}<span class="cdct">${l} of ${ws.length} learned</span><span class="cdchg">Change</span></summary>
-      <ul class="cdlist">${row("bank", "Word Bank", bankWords())}${DECKS.map(x => row(x[0], x[1], x[3])).join("")}</ul></details>
+  $("cbody").innerHTML = `<button type="button" class="cdnow" data-decks aria-expanded="${!$("deckmenu").hidden}" aria-controls="deckmenu"><span class="cdlab">Deck</span><b>${esc(d ? d[1] : "Word Bank")}</b>${d ? `<span class="cdzh" lang="zh-Hans">${esc(d[2])}</span>` : ""}<span class="cdct">${l} of ${ws.length} learned</span><svg class="cdcar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
     <div class="fcard" id="fcard" aria-live="polite"></div>
     <p class="cside" role="group" aria-label="Which side first"><button type="button" data-cdir="zh" aria-pressed="${CDIR === "zh"}">Chinese first</button><span aria-hidden="true">/</span><button type="button" data-cdir="en" aria-pressed="${CDIR === "en"}">English first</button></p>
     ${ws.length ? `<details class="cwords"><summary>See all ${ws.length} words</summary><ul class="dres">${ws.map(z => { const e = DMAP.get(z); return `<li><button type="button" class="dw" data-entry="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(cgloss(z))}</span></span><span class="lv">${esc(LVL(e.lv))}${SRS[z] && SRS[z].iv >= 1 ? " ✓" : ""}</span></button></li>`; }).join("")}</ul></details>` : ""}
@@ -907,6 +905,25 @@ function drawCards() {
   document.querySelectorAll("[data-cdir]").forEach(b => b.addEventListener("click", () => { CDIR = b.dataset.cdir; store.set("rd-cdir", CDIR); drawCards(); }));
   showCard();
 }
+/* the deck menu: opens under the tab bar from the Cards tab or the Deck line; every deck, one tap each */
+function deckMenu(open) {
+  const m = $("deckmenu"), on = open === undefined ? m.hidden : open;
+  if (on) {
+    const cur = location.hash.startsWith("#cards") ? cdeck : "";
+    const row = (k, name, zh, all) => { const n = learned(all); return `<li><a href="#cards/${k}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(name)}${zh ? ` <i lang="zh-Hans">${esc(zh)}</i>` : ""}</span><span class="dmc">${n ? `${n}/${all.length}` : all.length}</span></a></li>`; };
+    m.innerHTML = `<p class="dmh">Pick a deck</p><ul class="cdlist">${row("bank", "Word Bank", "", DMAP ? bankWords() : [])}${DECKS.map(x => row(x[0], x[1], x[2], x[3])).join("")}</ul>`;
+  }
+  m.hidden = !on;
+  document.querySelectorAll("[data-decks],#cardstab").forEach(b => b.setAttribute("aria-expanded", on));
+}
+document.addEventListener("click", ev => {
+  const t = ev.target;
+  if (t.closest("#cardstab")) { ev.preventDefault(); const go = () => deckMenu(); if (!location.hash.startsWith("#cards")) { location.hash = "#cards"; loadDict().then(() => deckMenu(true)); } else loadDict().then(go); return; }
+  if (t.closest("[data-decks]")) { deckMenu(); if (!$("deckmenu").hidden) $("tabs").scrollIntoView({block: "start", behavior: "smooth"}); return; }
+  if (t.closest("#deckmenu a")) { deckMenu(false); return; }
+  if (!$("deckmenu").hidden && !t.closest("#deckmenu")) deckMenu(false);
+});
+addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("deckmenu").hidden) deckMenu(false); });
 function showCard() {
   const box = $("fcard"), ws = deckWords(cdeck), z = cq[0];
   if (cdeck === "bank" && !ws.length) { box.innerHTML = `<p class="fdone">Save words from the stories or the dictionary with ☆ Save, and they come back here as flash cards, spaced out so you see each one just before you'd forget it. Until then, try a topic deck.</p>`; return; }

@@ -327,3 +327,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Jan 2 2027, effrtlss / mandarin: a Cards tab like effrtlss / korean's (meaning cards with spaced review for the Word Bank and 19 premade topic decks: numbers, colors, family, time, food, school, sports, tech, weather, body, animals, nature, travel, town, home, clothes, jobs, feelings, shopping), and a Top 100 option in the dictionary: the 100 most used words in order, from the Shiberu 2026 frequency list (CC BY-SA 4.0).
 
 - Jan 2 2027, effrtlss / mandarin: Cards tab redesigned for calm: every deck kept, now one deck line with Change that opens a plain list; Chinese first / English first as quiet text; See all words; long credits replaced on Cards by a Sources and credits link.
+
+- Jan 2 2027, effrtlss / mandarin: tapping Cards opens a deck menu under the tab bar (every deck, with its Chinese name and size); the Deck line opens the same menu; the header at phone width now uses effrtlss / korean's sizes, and the breadcrumb reads mandarin.

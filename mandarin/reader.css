@@ -711,21 +711,24 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 @media(max-width:560px){.ffront b{font-size:40px}.fbtns .lk{min-width:0;flex:1 1 0}}
 #cards{padding-top:16px}
 
-/* Cards, calm version: one deck line that opens a plain list, quiet side switch and footer */
+/* Cards, calm version: a Deck line and a deck menu under the tab bar, quiet side switch and footer */
 .on-cards .rcredits{display:none}
-.cdpick{margin:6px 0 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
-.cdpick summary{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;padding:11px 0;list-style:none;cursor:pointer}
-.cdpick summary::-webkit-details-marker{display:none}
+.tabs .tcar{width:10px;height:10px;margin-left:4px;vertical-align:1px;fill:none;stroke:currentColor;stroke-width:2.4}
+.deckmenu{margin:0;padding:10px 0 6px;border-bottom:1px solid var(--hair-strong)}
+.dmh{margin:0 0 4px;font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
+.cdlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10em,1fr));column-gap:18px}
+.cdlist a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid var(--hair);color:var(--ink-carbon);text-decoration:none;font-size:14px}
+.cdlist li:nth-last-child(-n+1) a{border-bottom:0}
+.cdlist .dmn i{font:normal 12px var(--font-prose-zh);color:var(--ink-muted);margin-left:2px}
+.cdlist .dmc{font-size:12px;color:var(--ink-faint,var(--ink-muted));font-variant-numeric:tabular-nums}
+.cdlist a[aria-current]{color:var(--accent-ox);font-weight:600}
+.cdnow{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;width:100%;margin:6px 0 0;padding:11px 0;border:0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .cdlab{font:500 10.5px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
-.cdpick summary b{font:500 16px var(--font-ui);color:var(--ink-carbon)}
+.cdnow b{font:500 16px var(--font-ui);color:var(--ink-carbon)}
 .cdzh{font:400 14px var(--font-prose-zh);color:var(--ink-muted)}
 .cdct{font-size:12.5px;color:var(--ink-muted)}
-.cdchg{margin-left:auto;font-size:13px;color:var(--accent-ox)}
-.cdpick[open] .cdchg{color:var(--ink-muted)}
-.cdlist{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5em,1fr));column-gap:18px}
-.cdlist a{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--hair);color:var(--ink-carbon);text-decoration:none;font-size:14px}
-.cdlist a span{font-size:12px;color:var(--ink-faint,var(--ink-muted));font-variant-numeric:tabular-nums}
-.cdlist a[aria-current]{color:var(--accent-ox);font-weight:600}
+.cdcar{align-self:center;margin-left:auto;width:16px;height:16px;fill:none;stroke:var(--ink-muted);stroke-width:2}
+.cdnow[aria-expanded=true] .cdcar{transform:rotate(180deg)}
 .cside{display:flex;justify-content:center;align-items:center;gap:8px;margin:2px 0 0;font-size:13px;color:var(--hair-strong)}
 .cside button{border:0;background:none;padding:6px 2px;font:inherit;color:var(--ink-muted);cursor:pointer}
 .cside button[aria-pressed=true]{color:var(--ink-carbon);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent-ox)}
@@ -734,3 +737,16 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .cwords .dres{margin-top:4px}
 .cfoot{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin:26px 0 8px;font-size:12.5px;color:var(--ink-muted)}
 .cfoot a{color:var(--ink-muted);text-decoration:underline;text-decoration-color:var(--hair-strong);text-underline-offset:3px}
+/* the header at phone width, the same sizes as effrtlss / korean */
+@media(max-width:600px){
+ .top .wrap{padding-top:2px}
+ .crumbs{margin:0 0 6px}
+ .mark{gap:4px 8px}
+ .mark h1{font-size:min(22px,6vw)}
+ .hsk{font-size:9.5px;min-height:18px;padding:0 7px}
+ .sub{font-size:12px;line-height:1.4;margin:2px 0 8px}
+ .mylist{min-height:30px;font-size:12.5px;padding:1px 4px 1px 10px}
+ .eyebrow{font-size:10px}
+ .libh,.rbox h3{font-size:18px}
+ .libn{font-size:12px}
+}

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
-<link rel="stylesheet" href="reader.css?v=7">
+<link rel="stylesheet" href="reader.css?v=8">
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
 <body>
@@ -38,7 +38,7 @@
 
 <header class="top">
  <div class="wrap">
-  <p class="crumbs"><a class="home" href="#">Library</a></p>
+  <p class="crumbs"><a class="home" href="#">mandarin</a></p>
   <div class="mark"><h1 id="wm">effrtlss<span>/</span>mandarin</h1><span class="hsk" id="lvl">Starter to HSK 1</span></div>
   <p class="sub">Editorial graded reading with character radicals, literal breakdowns &amp; sentence audio</p>
   <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
@@ -70,7 +70,8 @@
 </div>
 
 <main class="wrap">
- <nav class="tabs" id="tabs" aria-label="Sections"><a href="#" data-tab="lib">Library</a><a href="#dict" data-tab="dict">Dictionary</a><a href="#write" data-tab="write">Write</a><a href="#cards" data-tab="cards">Cards</a></nav>
+ <nav class="tabs" id="tabs" aria-label="Sections"><a href="#" data-tab="lib">Library</a><a href="#dict" data-tab="dict">Dictionary</a><a href="#write" data-tab="write">Write</a><a href="#cards" data-tab="cards" id="cardstab" aria-haspopup="true" aria-expanded="false" aria-controls="deckmenu">Cards<svg class="tcar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a></nav>
+ <div class="deckmenu" id="deckmenu" hidden></div>
 
  <section id="lib" aria-labelledby="lib-h">
   <div class="libhead"><div><p class="eyebrow">Library</p><h2 id="lib-h" class="libh">Graded stories</h2></div><span class="libn" id="libn"></span></div>
@@ -140,7 +141,7 @@
  <button type="button" class="nb-x" id="nb-x" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 <script src="cyx.js?v=1"></script>
-<script src="reader.js?v=9"></script>
+<script src="reader.js?v=10"></script>
 <script src="/topbar.js?v=2" defer></script>
 </body>
 </html>
