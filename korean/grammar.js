@@ -71,7 +71,7 @@ Object.assign(window.KGRAMMAR, {
       {h: "Particles let the order move", p: "Each particle tags its word's job, so the words before the verb can trade places. The meaning stays; the word you move to the front gets a little more weight.",
        ex: [[[["저는", "s", "I (topic)"], ["친구를", "o", "friend (object)"], ["기다려요", "v", "wait"]], "I'm waiting for a friend."],
             [[["친구를", "o", "friend (object)"], ["저는", "s", "I (topic)"], ["기다려요", "v", "wait"]], "A friend is who I'm waiting for."]]},
-      {h: "The subject is often left out", p: "When it's clear who you mean, Korean drops the subject. English has to say I or you.",
+      {h: "The subject is often left out", p: "When it's clear who you mean, Korean drops the subject. English has to say I or you. In the story translations, words in [brackets] are ones English adds that the Korean leaves out.",
        ex: [[[["기다려요", "v", "wait"]], "(I'm) waiting."],
             [[["어디", "t", "where"], ["가요", "v", "go"]], "Where are (you) going?", "q"]]},
       {h: "Questions keep the same order", p: "No words move for a question. Only the voice changes: it rises at the end.",

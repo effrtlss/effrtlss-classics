@@ -595,3 +595,7 @@ svg.inl{width:1.05em;height:1.05em;vertical-align:-.15em;fill:none;stroke:curren
 .otile .rz{display:block;margin:1px 0 0;font:normal 12px/1.3 var(--font-ui);color:var(--accent-ox)}
 .otile em{font:normal 11.5px/1.3 var(--font-ui);color:var(--ink-muted)}
 .oex{margin-top:6px}.oex li>div{min-width:0}
+
+/* Words English adds that the Korean leaves out: [Yuna] */
+.sup{color:var(--ink-faint,#9a948a);font-style:normal;white-space:nowrap}
+a.sup{text-decoration:underline dotted;text-underline-offset:3px;text-decoration-thickness:1px}

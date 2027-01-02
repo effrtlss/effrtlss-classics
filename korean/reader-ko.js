@@ -6,6 +6,8 @@ const $ = id => document.getElementById(id);
 const root = document.documentElement;
 const ZH = root.dataset.zh || "https://effrtlss.one/mandarin/";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+// English words the Korean leaves out (dropped subjects and objects) are written [like this] in a story's translation.
+const enHtml = (en, link) => esc(en).replace(/\[([^\]]+)\]/g, (m, w) => { const h = link ? `<a class="sup" href="#grammar-order" aria-label="${w}, added in English (Korean leaves it out)">[${w}]</a>` : `<span class="sup">[${w}]</span>`; link = false; return h; });
 const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} }};
 const jget = (k, d) => { try { return JSON.parse(store.get(k) || "null") ?? d; } catch { return d; } };
 const jset = (k, v) => store.set(k, JSON.stringify(v));
@@ -337,11 +339,11 @@ function renderStory() {
     <p class="wplegend" aria-hidden="true"><span class="wp s">stem</span><span class="wp e">ending</span><span class="wp p">particle</span><span class="wp x">blended</span></p>
     <h2 lang="ko">${esc(S.title)}</h2>${RZ(S.title)}<p class="en-t">${esc(S.en)}</p>
     <p class="sum">${esc(S.summary)}</p>
-    <ol class="sens" id="sens">${S.sentences.map((s, si) => `<li class="sen">
+    <ol class="sens" id="sens">${S.sentences.map((s, si, all) => `<li class="sen">
       <button type="button" class="sp" data-sen="${si}" aria-label="Listen to sentence ${si + 1}">${SAY}</button>
       <div class="lrow"><span class="num">${si + 1}</span><button type="button" class="lk mini" data-sen="${si}">${AGAIN}Replay</button><button type="button" class="lk mini" data-peek="${si}" aria-pressed="false">Peek</button></div>
       <div class="zl" lang="ko">${s.t.map((t, ti) => tokenHtml(t, si, ti)).join("")}</div>
-      <p class="rtr">${esc(s.en)}</p></li>`).join("")}</ol>
+      <p class="rtr">${enHtml(s.en, all.findIndex(x => x.en.includes("[")) === si)}</p></li>`).join("")}</ol>
     ${nx ? `<a class="nexttrack" href="#${esc(nx.id)}"><span>Next story</span><b lang="ko">${esc(nx.title)}</b>${RZ(nx.title)}<i>${esc(nx.en)} · ${esc(nx.level)}</i></a>` : ""}`;
   newSet(); lexicon(); paint(); mark(); ladderLine();
   setState(S.id, "reading");
@@ -442,7 +444,7 @@ async function fromStory(si, ti) {
       <div class="ins-sec"><p class="eyebrow">How it's said</p>${saidHtml(t.z, t.s, t.ru)}</div>
       ${e ? hanjaHtml(e.o, e.id) : ""}
       ${e ? `<div class="ins-sec"><p class="eyebrow">In the dictionary</p>${entryHead(e)}${sensesHtml(d, e)}</div>` : name ? `<div class="ins-sec"><p class="eyebrow">Name</p><p>${esc(S.names[name[0]])}</p></div>` : ""}
-      <div class="ins-sec"><p class="eyebrow">In the story</p><p class="insen" lang="ko">${S.sentences[si].t.map((x, i) => i === ti ? `<mark>${esc(tokText(x))}</mark>` : esc(tokText(x))).join(" ")}</p><p class="rtr2">${esc(S.sentences[si].en)}</p></div>`);
+      <div class="ins-sec"><p class="eyebrow">In the story</p><p class="insen" lang="ko">${S.sentences[si].t.map((x, i) => i === ti ? `<mark>${esc(tokText(x))}</mark>` : esc(tokText(x))).join(" ")}</p><p class="rtr2">${enHtml(S.sentences[si].en)}</p></div>`);
   };
   show();
 }
@@ -950,7 +952,7 @@ async function grammarCard(k) {
   $("guse").innerHTML = `<p class="eyebrow">In the stories</p><p class="gcount">${use.length} ${use.length === 1 ? "time" : "times"} in ${byStory.size} ${byStory.size === 1 ? "story" : "stories"}</p><ul class="guse">${[...byStory.values()].map(list => {
     const st = list[0].st, shown = list.slice(0, 2);
     return `<li><a class="gst" href="#${esc(st.id)}"><span lang="ko">${esc(st.title)}</span><i>${esc(st.en)}</i></a>${shown.map(u => { const sen = st.sentences[u.si]; const ko = sen.t.map((t, ti) => { const w = esc(t.z) + esc(t.p || ""); return ti >= u.ti && ti < u.ti + u.n ? `<mark>${w}</mark>` : w; }).join(" ");
-      return `<p class="gsen"><span lang="ko" data-tts="${esc(sen.t.map(t => t.z + (t.p || "")).join(" "))}" role="button" tabindex="0">${ko}</span>${RZ(sen.t.map(t => t.z + (t.p || "")).join(" "))}<span class="ge">${esc(sen.en)}</span></p>`; }).join("")}${list.length > 2 ? `<p class="gmore">and ${list.length - 2} more</p>` : ""}</li>`;
+      return `<p class="gsen"><span lang="ko" data-tts="${esc(sen.t.map(t => t.z + (t.p || "")).join(" "))}" role="button" tabindex="0">${ko}</span>${RZ(sen.t.map(t => t.z + (t.p || "")).join(" "))}<span class="ge">${enHtml(sen.en)}</span></p>`; }).join("")}${list.length > 2 ? `<p class="gmore">and ${list.length - 2} more</p>` : ""}</li>`;
   }).join("")}</ul>`;
 }
 
