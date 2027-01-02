@@ -195,6 +195,8 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Quiz finish: a check mark that draws itself, a soft two-note chime (the same as Korean's), the score, any seal earned, "N of 20 stories read" with a bar, and buttons for the next story or the next reading mode.
 - Library: a progress line with a bar ("N of 20 stories read") and a ✓ Read mark on finished stories.
 
+## 2027-01-02: Webtoons: tap any picture in an episode to see it full size (pinch or double-tap to zoom, swipe for the next picture, swipe down or × to close). Shared script webtoons/viewer.js, loaded on every episode page.
+
 ## 2026-12-31: Webtoons: a "Who's here" strip under each page's cover lists that page's characters, in the words of the book's Who's Who. The artist's end-of-page Who's Who notes are gone. Three chapter 5 names fixed earlier the same day.
 
 ## 2026-12-31: The whole of Zhuangzi Vol. I as a webtoon
