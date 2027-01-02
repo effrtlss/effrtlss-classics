@@ -742,7 +742,7 @@ function route() {
   const e = IDX.find(x => x.id === id);
   const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
   document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
@@ -895,15 +895,15 @@ function cardsView(args) {
   }).catch(() => { $("cbody").innerHTML = `<p class="hint">The cards could not load just now. Please try again in a moment.</p>`; });
 }
 function drawCards() {
-  const nb = bankWords().length, d = DECKS.find(x => x[0] === cdeck), ws = deckWords(cdeck);
-  const chip = (k, name, n, l) => `<a class="chip" href="#cards/${k}" aria-pressed="${cdeck === k}">${esc(name)} <b>${l}/${n}</b></a>`;
-  $("cn").textContent = `${ws.length} ${ws.length === 1 ? "word" : "words"} · ${learned(ws)} learned`;
-  $("cbody").innerHTML = `<div class="rseg cdir" role="group" aria-label="Which side first"><button type="button" data-cdir="zh" aria-pressed="${CDIR === "zh"}">Chinese first</button><button type="button" data-cdir="en" aria-pressed="${CDIR === "en"}">English first</button></div>
+  const nb = bankWords().length, d = DECKS.find(x => x[0] === cdeck), ws = deckWords(cdeck), l = learned(ws);
+  const row = (k, name, all) => { const n = learned(all); return `<li><a href="#cards/${k}"${cdeck === k ? ' aria-current="true"' : ""}>${esc(name)}<span>${n ? `${n}/${all.length}` : all.length}</span></a></li>`; };
+  $("cn").textContent = "";
+  $("cbody").innerHTML = `<details class="cdpick"><summary><span class="cdlab">Deck</span><b>${esc(d ? d[1] : "Word Bank")}</b>${d ? `<span class="cdzh" lang="zh-Hans">${esc(d[2])}</span>` : ""}<span class="cdct">${l} of ${ws.length} learned</span><span class="cdchg">Change</span></summary>
+      <ul class="cdlist">${row("bank", "Word Bank", bankWords())}${DECKS.map(x => row(x[0], x[1], x[3])).join("")}</ul></details>
     <div class="fcard" id="fcard" aria-live="polite"></div>
-    <p class="cdh">Your words</p><div class="cdecks">${chip("bank", "Word Bank", nb, learned(bankWords()))}</div>
-    <p class="cdh">Topic decks</p><div class="cdecks">${DECKS.map(x => chip(x[0], x[1], x[3].length, learned(x[3]))).join("")}</div>
-    ${ws.length ? `<details class="wall cwall"><summary>${esc(d ? `${d[1]} · ${d[2]}` : "Word Bank")}: all ${ws.length} words</summary><ul class="dres">${ws.map(z => { const e = DMAP.get(z); return `<li><button type="button" class="dw" data-entry="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(cgloss(z))}</span></span><span class="lv">${esc(LVL(e.lv))}${SRS[z] && SRS[z].iv >= 1 ? " ✓" : ""}</span></button></li>`; }).join("")}</ul></details>` : ""}
-    <p class="cnote">Saved chengyu have their own deck: <a href="${esc(CARDS)}" data-deck>Chengyu flash cards ›</a></p>`;
+    <p class="cside" role="group" aria-label="Which side first"><button type="button" data-cdir="zh" aria-pressed="${CDIR === "zh"}">Chinese first</button><span aria-hidden="true">/</span><button type="button" data-cdir="en" aria-pressed="${CDIR === "en"}">English first</button></p>
+    ${ws.length ? `<details class="cwords"><summary>See all ${ws.length} words</summary><ul class="dres">${ws.map(z => { const e = DMAP.get(z); return `<li><button type="button" class="dw" data-entry="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(cgloss(z))}</span></span><span class="lv">${esc(LVL(e.lv))}${SRS[z] && SRS[z].iv >= 1 ? " ✓" : ""}</span></button></li>`; }).join("")}</ul></details>` : ""}
+    <p class="cfoot"><a href="${esc(CARDS)}" data-deck>Chengyu cards</a><a href="credits/">Sources and credits</a></p>`;
   document.querySelectorAll("[data-cdir]").forEach(b => b.addEventListener("click", () => { CDIR = b.dataset.cdir; store.set("rd-cdir", CDIR); drawCards(); }));
   showCard();
 }
@@ -915,7 +915,7 @@ function showCard() {
   const zhSide = `<button type="button" class="ffront" data-say="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span>tap to hear</span></button>`;
   const front = CDIR === "zh" ? zhSide : `<p class="fe big">${esc(cgloss(z))}</p>`;
   const back = CDIR === "zh" ? `<p class="fr">${esc(e.jp)}</p><p class="fe">${esc(cgloss(z))}</p>` : `${zhSide}<p class="fr">${esc(e.jp)}</p>`;
-  box.innerHTML = `<p class="fprog">${esc(cdeck === "bank" ? "Word Bank" : DECKS.find(x => x[0] === cdeck)[1])} · ${cq.length} to go</p>${front}<div class="fback" hidden>${back}<p class="fmeta">${lv}<button type="button" class="lnk" data-save="${esc(z)}">☆ Save</button><button type="button" class="lnk" data-entry="${esc(z)}">More ›</button></p></div>
+  box.innerHTML = `<p class="fprog">${cq.length} to go</p>${front}<div class="fback" hidden>${back}<p class="fmeta">${lv}<button type="button" class="lnk" data-save="${esc(z)}">☆ Save</button><button type="button" class="lnk" data-entry="${esc(z)}">More ›</button></p></div>
     <p class="fbtns"><button type="button" class="lk solid" id="fshow">Show</button></p>`;
   $("fshow").addEventListener("click", () => {
     box.querySelector(".fback").hidden = false; if (CDIR === "en") tts.say(z, 0.9);
