@@ -9,8 +9,10 @@
   if (!main) return;
 
   function pics() {
+    var seen = {};
     return Array.prototype.filter.call(main.querySelectorAll("img"), function (im) {
-      return !im.closest("a, button, .ewu-cast, .eo-top") && (im.naturalWidth || im.width || 0) >= 200;
+      if (im.closest("a, button, .ewu-cast, .eo-top") || (im.naturalWidth || im.width || 0) < 200) return false;
+      var k = im.currentSrc || im.src; if (seen[k]) return false; seen[k] = 1; return true; /* close-up insets repeat a picture: show it once */
     });
   }
 
@@ -96,7 +98,9 @@
 
   function open(pic) {
     if (!box) build();
-    list = pics(); var i = list.indexOf(pic); if (i < 0) { list = [pic]; i = 0; }
+    list = pics(); var k = pic.currentSrc || pic.src, i = -1;
+    for (var j = 0; j < list.length; j++) if ((list[j].currentSrc || list[j].src) === k) { i = j; break; }
+    if (i < 0) { list = [pic]; i = 0; }
     lastFocus = document.activeElement;
     oldOverflow = document.documentElement.style.overflow;
     document.documentElement.style.overflow = "hidden";
