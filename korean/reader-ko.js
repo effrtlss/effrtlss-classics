@@ -915,6 +915,20 @@ async function grammarIndex() {
   }).join("");
   $("gn").textContent = `${used} cards in use`;
 }
+/* the deeper card for sentence order: each sentence as tiles, Hangul, romanization and gloss, colored by job */
+const ROLE = {s: "subject", o: "object", v: "verb"};
+function orderTiles(ws, q) {
+  return `<span class="otiles">${ws.map(([ko, r, gl], i) => `<span class="otile r-${r}"><b lang="ko">${esc(ko)}${i === ws.length - 1 ? (q === "q" ? "?" : q === "p" ? "" : ".") : ""}</b><i class="rz">${esc(romOf(ko))}</i><em>${esc(gl)}</em></span>`).join("")}</span>`;
+}
+function orderSen([ws, en, q]) {
+  const say = ws.map(w => w[0]).join(" ") + (q === "q" ? "?" : q === "p" ? "" : ".");
+  return `<li><button type="button" class="sp gsp" data-tts="${esc(say)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div>${orderTiles(ws, q)}<p class="ge">${esc(en)}</p></div></li>`;
+}
+function deepHtml(deep) {
+  return `<p class="olegend" aria-hidden="true"><span class="r-s">subject</span><span class="r-o">object</span><span class="r-v">verb</span></p>` + deep.map(sec => `<section class="osec"><h3>${esc(sec.h)}</h3><p class="op">${esc(sec.p)}</p>
+    ${sec.en ? `<div class="ocmp"><p class="olab">English</p><span class="otiles">${sec.en.map(([w, r, gl]) => `<span class="otile r-${r}"><b>${esc(w)}</b><em>${esc(gl)}</em></span>`).join("")}</span><p class="olab">Korean</p><ul class="gex oex">${orderSen(sec.ko)}</ul></div>` : ""}
+    ${sec.ex ? `<ul class="gex oex">${sec.ex.map(orderSen).join("")}</ul>` : ""}</section>`).join("");
+}
 async function grammarCard(k) {
   const g = KGRAMMAR[k]; if (!g) { location.hash = "#grammar"; return; }
   document.title = `${g.t} · Grammar · effrtlss / korean`; $("lvl").textContent = "Grammar";
@@ -925,7 +939,7 @@ async function grammarCard(k) {
   $("grammar").innerHTML = `<p class="crback"><a href="#grammar">‹ Grammar</a></p>
     <p class="eyebrow">${esc(gr ? gr.t : "Grammar")} · ${esc(gLevel(g.lv))}</p>
     <h2 class="gtitle" id="grammar-h"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span>${esc(g.n)}</span></h2>
-    <p class="lead">${esc(g.e)}</p>${forms}
+    <p class="lead">${esc(g.e)}</p>${forms}${g.deep ? deepHtml(g.deep) : ""}
     ${ex ? `<p class="eyebrow">Examples</p><ul class="gex">${ex}</ul>` : ""}
     <div id="guse"></div>
     <nav class="gnav">${i > 0 ? `<a href="#grammar-${keys[i - 1]}">‹ <span lang="ko">${esc(KGRAMMAR[keys[i - 1]].t)}</span></a>` : "<span></span>"}${i < keys.length - 1 ? `<a href="#grammar-${keys[i + 1]}"><span lang="ko">${esc(KGRAMMAR[keys[i + 1]].t)}</span> ›</a>` : ""}</nav>`;
