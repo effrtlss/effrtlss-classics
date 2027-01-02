@@ -91,7 +91,7 @@ const loadDict = () => DICT ? Promise.resolve(DICT) : Promise.all([fetch("data/d
   return DICT;
 });
 let STARTER = null;
-const loadStarter = () => STARTER ? Promise.resolve(STARTER) : fetch("data/starter.json").then(r => r.json()).then(d => (STARTER = d));
+const loadStarter = () => STARTER ? Promise.resolve(STARTER) : fetch("data/starter.json?v=2").then(r => r.json()).then(d => (STARTER = d));
 const loadHanja = () => HANJA ? Promise.resolve(HANJA) : fetch("data/hanja.json").then(r => r.json()).then(d => (HANJA = d));
 const PDET = {}, PKIN = {};
 const loadDetail = id => { if (PDET[id]) return Promise.resolve({[id]: PDET[id]}); const k = String(id % 64).padStart(2, "0"); return DET[k] ? Promise.resolve(DET[k]) : fetch(`data/detail/${k}.json`).then(r => r.json()).then(d => (DET[k] = d)); };
@@ -719,18 +719,45 @@ $("dmore").addEventListener("click", () => { dshow += 120; dict(); });
 /* ---------------------------------------------- Write */
 const WKNOWN = jget("ko-write", {});
 const WSTEPS = [["watch", "Watch"], ["trace", "Trace"], ["hints", "With hints"], ["memory", "From memory"]];
+/* Write: one set at a time. The set's own name at the top is the control and opens the same sheet as Cards. */
+const WGROUPS = [["c", "Consonants", "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ"], ["t", "Tight consonants", "ㄲㄸㅃㅆㅉ"], ["v", "Vowels", "ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ"], ["m", "More vowels", "ㅐㅒㅔㅖㅘㅙㅚㅝㅞㅟㅢ"]];
+let WSET = store.get("ko-wset") || "c", WDECK = store.get("ko-wdeck") || "s";
+const wsetName = k => ({s: "Starter words", b: "Your words"})[k] || (WGROUPS.find(g => g[0] === k) || [, "Consonants"])[1];
+const wHref = c => `#write-${KSTROKES.ORDER.indexOf(c) + 1}`;
+const CHEV = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+function writeSheet() {
+  wordDeck().then(D => {
+    const sortW = l => l.slice().sort((x, y) => x[1].length - y[1].length), cnt = (done, n) => done ? `${done}/${n}` : n;
+    DS.open([["Letters", WGROUPS.map(([k, n, ls]) => [k, n, "", cnt([...ls].filter(c => WKNOWN[c]).length, ls.length)])],
+      ["Words", [["s", "Starter words", "", cnt(D.starter.filter(x => WWORDS[x[1]]).length, D.starter.length)], ...(D.mine.length ? [["b", "Your words", "", cnt(D.mine.filter(x => WWORDS[x[1]]).length, D.mine.length)]] : [])]]],
+      WSET, k => { WSET = k; store.set("ko-wset", k); if (k === "s" || k === "b") { WDECK = k; store.set("ko-wdeck", k); } if (location.hash === "#write") write(); else location.hash = "write"; });
+  });
+}
+document.addEventListener("click", ev => { if (ev.target.closest("[data-wsets]")) writeSheet(); });
 function write(L) {
   document.title = "Write · effrtlss / korean"; $("lvl").textContent = "Write";
-  const groups = [["Consonants", "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ"], ["Tight consonants", "ㄲㄸㅃㅆㅉ"], ["Vowels", "ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ"], ["More vowels", "ㅐㅒㅔㅖㅘㅙㅚㅝㅞㅟㅢ"]];
+  const groups = WGROUPS.map(g => [g[1], g[2]]);
   L = L && KSTROKES.B[L] ? L : null;
-  const step = jget("ko-wstep", {})[L] || 0;
-  $("write").innerHTML = `<div class="libhead"><div><p class="eyebrow">Write</p><h2 id="write-h" class="libh">Write the letters</h2></div><span class="libn">${Object.keys(WKNOWN).length} of 40 written from memory</span></div>
+  if (L) { const g = WGROUPS.find(x => x[2].includes(L)); if (g && WSET !== g[0]) { WSET = g[0]; store.set("ko-wset", WSET); } }
+  const step = jget("ko-wstep", {})[L] || 0, isWords = WSET === "s" || WSET === "b";
+  const grp = WGROUPS.find(g => g[0] === WSET) || WGROUPS[0];
+  const head = `<div class="libhead"><div><p class="eyebrow">Write</p><h2 id="write-h" class="libh"><button type="button" class="dkname" data-wsets aria-haspopup="dialog" aria-expanded="false"><span>${esc(wsetName(WSET))}</span>${CHEV}</button></h2></div><span class="libn" id="wcount"></span></div>`;
+  if (isWords && !L) {
+    $("write").innerHTML = head + `<div id="wwords"></div>`; wordsIndex(); return;
+  }
+  const ls = [...grp[2]], doneN = ls.filter(c => WKNOWN[c]).length, nx = ls.find(c => !WKNOWN[c]);
+  const gi = WGROUPS.indexOf(grp), nextSet = WGROUPS[gi + 1] ? WGROUPS[gi + 1] : null;
+  $("write").innerHTML = head + `
     ${L ? `<div class="wcard"><div class="wtop"><b lang="ko">${esc(L)}</b><span>${esc((HG.LETTERS[L] || ["", ""])[1])} · <span lang="ko">${esc((HG.LETTERS[L] || [""])[0])}</span> ${RZ((HG.LETTERS[L] || [""])[0])}</span><button type="button" class="lk mini" data-letter="${esc(L)}">About this letter</button></div>
       <div class="rseg kws" role="group" aria-label="How much help">${WSTEPS.map(([k, n], i) => `<button type="button" data-ws="${i}" aria-pressed="${i === step}">${i + 1}. ${n}</button>`).join("")}</div>
       <div class="wpad" id="wpad"></div><p class="wmsg" aria-live="polite"></p><div id="wdone"></div>
-      <p class="wacts"><button type="button" class="lk" id="wagain">${AGAIN}Start over</button>${(() => { const all = groups.map(g => g[1]).join(""), j = all.indexOf(L); return j < all.length - 1 ? `<a class="lk solid" href="#write-${KSTROKES.ORDER.indexOf(all[j + 1]) + 1}">Next: ${esc(all[j + 1])} ›</a>` : ""; })()}</p></div>` : `<p class="lead">Pick a letter. Each one goes from watching the strokes, to tracing over them, to writing with hints, to writing from memory.</p>`}
-    ${groups.map(([n, ls]) => `<p class="eyebrow wg">${esc(n)}</p><div class="wtiles">${[...ls].map(c => `<a class="wt${c === L ? " on" : ""}${WKNOWN[c] ? " known" : ""}" href="#write-${KSTROKES.ORDER.indexOf(c) + 1}" lang="ko">${esc(c)}</a>`).join("")}</div>`).join("")}`;
-  if (!L) { $("write").insertAdjacentHTML("beforeend", `<div id="wwords"></div>`); wordsIndex(); return; }
+      <p class="wacts"><button type="button" class="lk" id="wagain">${AGAIN}Start over</button>${(() => { const all = groups.map(g => g[1]).join(""), j = all.indexOf(L); return j < all.length - 1 ? `<a class="lk solid" href="${wHref(all[j + 1])}">Next: ${esc(all[j + 1])} ›</a>` : ""; })()}</p></div>`
+      : `<div class="wnext">${nx ? `<a class="lk solid" href="${wHref(nx)}">Next: <span lang="ko">${esc(nx)}</span> ›</a>` : `<span class="wall">All written from memory</span>${nextSet ? `<button type="button" class="lk solid" data-wgo="${nextSet[0]}">Next set: ${esc(nextSet[1])} ›</button>` : `<button type="button" class="lk solid" data-wgo="s">Next: Starter words ›</button>`}`}</div>
+    <p class="wlead">Each letter goes watch, trace, write with hints, then write from memory.</p>`}
+    <div class="wtiles">${ls.map(c => `<a class="wt${c === L ? " on" : ""}${WKNOWN[c] ? " known" : ""}" href="${wHref(c)}" lang="ko"${WKNOWN[c] ? ' aria-label="' + c + ', written from memory"' : ""}>${esc(c)}</a>`).join("")}</div>`;
+  $("wcount").textContent = `${doneN} of ${ls.length} from memory`;
+  $("write").querySelectorAll("[data-wgo]").forEach(b => b.addEventListener("click", () => { WSET = b.dataset.wgo; store.set("ko-wset", WSET); if (WSET === "s") { WDECK = "s"; store.set("ko-wdeck", "s"); } write(); }));
+  if (!L) return;
   const go = s => {
     const st = jget("ko-wstep", {}); st[L] = s; jset("ko-wstep", st);
     $("write").querySelectorAll("[data-ws]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.ws === s));
@@ -976,15 +1003,15 @@ function svgLabels() {
 
 
 /* ---------------------------------------------- writing whole blocks and words */
-let WDECK = store.get("ko-wdeck") || "s";
 async function wordsIndex() {
-  const D = await wordDeck(), deck = WDECK === "b" && D.mine.length ? "b" : "s", list = deck === "b" ? D.mine : D.starter;
-  const done = list.filter(x => WWORDS[x[1]]).length;
-  $("wwords").innerHTML = `<div class="wwhead"><h3 class="ggh">Words</h3><span class="libn">${done} of ${list.length} written from memory</span></div>
-    <p class="gd">Whole blocks and words, with the same four steps as the letters. Start with short ones.</p>
-    <div class="ddeck"><button type="button" class="chip" data-wd="s" aria-pressed="${deck === "s"}">Starter words · ${D.starter.length}</button><button type="button" class="chip" data-wd="b" aria-pressed="${deck === "b"}"${D.mine.length ? "" : " disabled"}>Your words · ${D.mine.length}</button><a class="lk solid wtest" href="#write-test">Test yourself</a></div>
-    <div class="wwlist">${list.slice().sort((x, y) => x[1].length - y[1].length).map(([id, w, en]) => `<a class="ww${WWORDS[w] ? " known" : ""}" href="#write-word-${id}"><b lang="ko">${esc(w)}</b><i>${esc(en.split(";")[0])}</i></a>`).join("")}</div>`;
-  $("wwords").querySelectorAll("[data-wd]").forEach(x => x.addEventListener("click", () => { WDECK = x.dataset.wd; store.set("ko-wdeck", WDECK); wordsIndex(); }));
+  const D = await wordDeck(), deck = WSET === "b" && D.mine.length ? "b" : "s", list = (deck === "b" ? D.mine : D.starter).slice().sort((x, y) => x[1].length - y[1].length);
+  if (deck !== WDECK) { WDECK = deck; store.set("ko-wdeck", deck); }
+  const box = $("wwords"); if (!box) return;
+  const done = list.filter(x => WWORDS[x[1]]).length, nx = list.find(x => !WWORDS[x[1]]);
+  if ($("wcount")) $("wcount").textContent = `${done} of ${list.length} from memory`;
+  box.innerHTML = `<div class="wnext">${nx ? `<a class="lk solid" href="#write-word-${nx[0]}">Next: <span lang="ko">${esc(nx[1])}</span> ›</a>` : `<span class="wall">All written from memory</span>`}<a class="lk wtest" href="#write-test">Test yourself</a></div>
+    <p class="wlead">Whole words, with the same four steps as the letters. Short ones come first.</p>
+    <div class="wwlist">${list.map(([id, w, en]) => `<a class="ww${WWORDS[w] ? " known" : ""}" href="#write-word-${id}"${WWORDS[w] ? ' aria-label="' + esc(w) + ', written from memory"' : ""}><b lang="ko">${esc(w)}</b><i>${esc((en || "").split(";")[0])}</i></a>`).join("")}</div>`;
 }
 const V_RIGHT = "ㅏㅐㅑㅒㅓㅔㅕㅖㅣ", V_DOWN = "ㅗㅛㅜㅠㅡ";
 const fit2 = (st, x0, y0, x1, y1) => st.map(s => s.map(([x, y]) => [+(x0 + x / 100 * (x1 - x0)).toFixed(1), +(y0 + y / 100 * (y1 - y0)).toFixed(1)]));
