@@ -967,7 +967,7 @@ document.addEventListener("click", ev => { const t = ev.target.closest("[data-sa
    "From memory" means the last step, or the test On your own or With hints, done with no hint and no Show me; anything
    else counts as written with help and comes round again first. The Word Bank deck does the same with saved words.
    Progress: localStorage "rd-write" {key: {m: from memory, h: with help, t: last time}}; mode "rd-wmode", assist "rd-wassist". */
-let WJ = null, wdeck = store.get("rd-wdeck") || "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false, wstage = 0;
+let WJ = null, wdeck = store.get("rd-wdeck") || "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false, wstage = 0, wmiss = 0;
 let wmode = store.get("rd-wmode") === "test" ? "test" : "practice", wassist = ["outline", "hints", "own"].includes(store.get("rd-wassist")) ? store.get("rd-wassist") : "own";
 const WSTEPS = ["Watch", "Trace", "With hints", "From memory"];
 const WASSIST = [["outline", "With outline"], ["hints", "With hints"], ["own", "On your own"]];
@@ -1027,7 +1027,7 @@ function wtiles(items) {
   $("wtiles").innerHTML = items.map(x => `<button type="button" class="wt${wknown(x.k) ? " ok" : ""}" data-wgo="${esc(x.k)}" aria-label="${esc(x.syl.join(" "))}${wknown(x.k) ? ", written from memory" : ""}">${wknown(x.k) || wmode === "practice" ? `<b lang="zh-Hans">${esc(x.k)}</b>` : `<i>${esc(x.syl.join(" "))}</i>`}<small>${esc(gl(x))}</small></button>`).join("");
 }
 function wshow(it) {
-  wstop(); wcur = it; whelp = false; wstage = 0; const g = wgen;
+  wstop(); wcur = it; whelp = false; wmiss = 0; wstage = 0; const g = wgen;
   const chars = [...it.zh], pr = wmode === "practice";
   const blank = new Map(it.at.map((a, j) => [a, j]));
   $("wcard").innerHTML = `${pr ? `<ol class="wsteps" aria-label="Steps">${WSTEPS.map((l, i) => `<li><button type="button" data-wstep="${i}">${l}</button></li>`).join("")}</ol>` : ""}
@@ -1052,7 +1052,7 @@ function wwrite(it, j, g) {
       strokeColor: col("--ink", "#1A1A1A"), radicalColor: col("--ink", "#1A1A1A"), outlineColor: "rgba(26,26,26,.16)", drawingColor: col("--ink", "#1A1A1A"),
       drawingWidth: 48, highlightColor: col("--ver", "#C84B31"), strokeAnimationSpeed: 1.2, delayBetweenStrokes: 180, charDataLoader: (_, ok) => ok(data)});
     it.n = data.strokes.length;
-    if (wmode === "practice") { wstep(it, j, g, 0); return; }
+    if (wmode === "practice") { wstep(it, j, g, it.startAt || 0); return; }
     const opt = wassist === "outline" ? {outline: true, hint: 1} : wassist === "hints" ? {hint: 1} : {hint: 3};
     if (opt.outline) { wwr.showOutline(); whelp = true; }
     wmsg(`${it.at.length > 1 ? `Character ${j + 1} of ${it.at.length}: write` : "Write"} <b>${esc(it.syl[j])}</b>${opt.outline ? " over the outline" : wassist === "own" ? " from memory" : ""}. It has ${it.n} strokes.`);
@@ -1070,18 +1070,19 @@ function wstep(it, j, g, s) {
   wwr.hideCharacter();
   if (s === 0) {
     wwr.showOutline(); wmsg(`Watch how <b lang="zh-Hans">${esc(c)}</b> is written: ${it.n} strokes.`);
-    wwr.animateCharacter({onComplete: () => setTimeout(() => wstep(it, j, g, 1), 600)});
+    wwr.animateCharacter({onComplete: () => setTimeout(() => { if (g === wgen && wstage === 0 && wcur === it) wstep(it, j, g, 1); }, 600)});   // only if no other step was picked meanwhile
     return;
   }
   if (s === 1) { wwr.showOutline(); wmsg(`Trace <b lang="zh-Hans">${esc(c)}</b> over the outline, stroke by stroke.`); }
   else { wwr.hideOutline(); wmsg(s === 2 ? `Now without the outline. A hint shows after 2 misses.` : `From memory: write <b>${esc(it.syl[j])}</b>.`); }
-  if (s === 3) whelp = false;
-  wquiz(it, j, g, {hint: s === 1 ? 1 : s === 2 ? 2 : 3, next: s < 3 ? () => setTimeout(() => wstep(it, j, g, s + 1), 700) : null});
+  if (s === 3 && j === 0) { whelp = false; wmiss = 0; }
+  wquiz(it, j, g, {hint: s === 1 ? 1 : s === 2 ? 2 : 3, next: s < 3 ? () => setTimeout(() => { if (wstage === s) wstep(it, j, g, s + 1); }, 700) : null});
 }
 function wquiz(it, j, g, opt) {
   const n = it.n || 0;
   wwr.quiz({leniency: 1.3, showHintAfterMisses: opt.hint, markStrokeCorrectAfterMisses: opt.hint + 2, highlightOnComplete: true,
-    onMistake: s => { if (g !== wgen) return; if (s.mistakesOnStroke >= opt.hint) { if (!opt.next) whelp = true; wmsg(`Here is a hint for stroke ${s.strokeNum + 1}.`); } else wmsg(`Not quite. Try stroke ${s.strokeNum + 1} again.`); },
+    onMistake: s => { if (g !== wgen) return; if (!opt.next && ++wmiss > 2) whelp = true;
+      if (s.mistakesOnStroke >= opt.hint) { if (!opt.next) whelp = true; wmsg(`Here is a hint for stroke ${s.strokeNum + 1}.`); } else wmsg(`Not quite. Try stroke ${s.strokeNum + 1} again.`); },
     onCorrectStroke: s => { if (g === wgen && s.strokesRemaining) wmsg(`Good. Stroke ${s.strokeNum + 2} of ${n}.`); },
     onComplete: () => {
       if (g !== wgen) return;
@@ -1089,10 +1090,10 @@ function wquiz(it, j, g, opt) {
       const b = document.querySelector(`.wb[data-wb="${j}"]`); if (b) { b.classList.add("done"); b.classList.remove("on", "show"); b.querySelector("b").textContent = it.zh[it.at[j]]; }
       document.querySelectorAll(".wsteps li").forEach(li => { li.classList.remove("on"); li.classList.add("done"); });
       if (j < it.at.length - 1) { setTimeout(() => g === wgen && wwrite(it, j + 1, g), 700); return; }
-      wmark(it.k, whelp ? "h" : "m");
-      wmsg(whelp ? `Written, with some help. It comes round again soon.` : `From memory, with no help. Well done.`);
+      it.startAt = 0; wmark(it.k, whelp ? "h" : "m");
+      wmsg(whelp ? `Written with help. Try again from memory.` : `From memory, with no help. Well done.`);
       const we = document.querySelector(".we"); if (we) we.hidden = false; const wb = document.querySelector("[data-wen]"); if (wb) { wb.textContent = "Hide the English"; wb.setAttribute("aria-expanded", "true"); }
-      const acts = document.querySelector(".wacts"); if (acts && !acts.querySelector('[data-wact="again"]')) acts.insertAdjacentHTML("afterbegin", `<button type="button" class="lk" data-wact="again">Write it again</button>`);
+      const acts = document.querySelector(".wacts"), old = acts && acts.querySelector('[data-wact="again"]'); if (old) old.remove(); if (acts) acts.insertAdjacentHTML("afterbegin", `<button type="button" class="lk${whelp ? " solid" : ""}" data-wact="again">${whelp ? "Try again" : "Write it again"}</button>`);
       const h = document.querySelector('[data-wact="hint"]'); if (h) h.remove();
       if (whelp) { const k = wq.indexOf(it); if (k >= 0) { wq.splice(k, 1); wq.splice(Math.min(wpos + 3, wq.length), 0, it); if (k < wpos) wpos--; } }
       wprog(); wtiles();
@@ -1107,7 +1108,7 @@ $("write").addEventListener("click", ev => {
   const go = ev.target.closest("[data-wgo]"); if (go) { const k = wq.findIndex(x => x.k === go.dataset.wgo); if (k >= 0) { wpos = k; wshow(wq[k]); $("wcard").scrollIntoView({block: "start", behavior: "smooth"}); } return; }
   const a = ev.target.closest("[data-wact]"); if (!a || !wcur) return;
   if (a.dataset.wact === "next") { wpos = (wpos + 1) % wq.length; wshow(wq[wpos]); return; }
-  if (a.dataset.wact === "again") { wshow(wcur); return; }
+  if (a.dataset.wact === "again") { if (wmode === "practice" && whelp) wcur.startAt = 3; wshow(wcur); return; }   // after help, go straight back to From memory
   if (a.dataset.wact === "hint" && wwr) {   // show the strokes once, then write over the outline
     whelp = true; const g = wgen, j = Math.max(0, [...document.querySelectorAll(".wb")].findIndex(b => b.classList.contains("on")));
     try { wwr.cancelQuiz(); } catch {}
