@@ -30,4 +30,4 @@ window.LINKS = {
 window.AUTHOR_PAGE = "https://www.amazon.com/author/effrtlss";
 
 /* effrtlss ONE text size control (A+ / A-), shared by every page: see /textsize.js */
-(() => { if (window.__oneTz || document.querySelector('script[src*="textsize.js"]')) return; const s = document.createElement("script"); s.src = "/textsize.js?v=1"; s.defer = true; (document.head || document.documentElement).appendChild(s); })();
+(() => { if (window.__oneTz || document.querySelector('script[src*="textsize.js"]')) return; const s = document.createElement("script"); s.src = "/textsize.js?v=2"; s.defer = true; (document.head || document.documentElement).appendChild(s); })();

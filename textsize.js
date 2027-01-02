@@ -11,7 +11,7 @@
   root.style.setProperty("--tz", STEPS[i]);
 
   const css = `
-.tz-z,main.wrap>*,#sh-body{zoom:var(--tz,1)}
+.tz-z,main.wrap>*:not(.tabs):not(nav),#sh-body{zoom:var(--tz,1)}
 .tz-z .il.big,.tz-z .mega .big,.tz-z .wuwei .w,.tz-z .dd .big,.tz-z .fan,.tz-z .tz-fixed{zoom:calc(1 / var(--tz,1))}
 .tz-z select,.tz-z input,.tz-z img,.tz-z video{max-width:100%}.tz-z .pager{flex-wrap:wrap}
 html{overflow-x:clip}
