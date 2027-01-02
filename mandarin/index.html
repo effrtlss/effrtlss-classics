@@ -47,7 +47,7 @@
 
 <div class="rbar" id="bar" hidden>
  <div class="wrap">
-  <nav class="backrow" aria-label="Sections"><a class="backlib" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Library</a><a class="backlib" href="#dict">Dictionary</a><a class="backlib" href="#write">Write</a></nav>
+  <nav class="backrow" aria-label="Sections"><a class="backlib" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Library</a><a class="backlib" href="#dict">Dictionary</a><a class="backlib" href="#write">Write</a><a class="backlib" href="#cards">Cards</a></nav>
   <div class="player">
    <button type="button" class="pl go" id="play" aria-label="Play the whole story"></button>
    <button type="button" class="pl" id="stop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
@@ -70,7 +70,7 @@
 </div>
 
 <main class="wrap">
- <nav class="tabs" id="tabs" aria-label="Sections"><a href="#" data-tab="lib">Library</a><a href="#dict" data-tab="dict">Dictionary</a><a href="#write" data-tab="write">Write</a></nav>
+ <nav class="tabs" id="tabs" aria-label="Sections"><a href="#" data-tab="lib">Library</a><a href="#dict" data-tab="dict">Dictionary</a><a href="#write" data-tab="write">Write</a><a href="#cards" data-tab="cards">Cards</a></nav>
 
  <section id="lib" aria-labelledby="lib-h">
   <div class="libhead"><div><p class="eyebrow">Library</p><h2 id="lib-h" class="libh">Graded stories</h2></div><span class="libn" id="libn"></span></div>
@@ -100,6 +100,11 @@
   <div class="wprog" id="wprog" aria-live="polite"></div>
   <div class="wcard" id="wcard"></div>
   <details class="wall" id="wall"><summary id="wall-h">All the characters</summary><div class="wtiles" id="wtiles"></div></details>
+ </section>
+
+ <section id="cards" hidden aria-labelledby="cards-h">
+  <div class="libhead"><div><p class="eyebrow">Cards</p><h2 id="cards-h" class="libh">Flash cards</h2></div><span class="libn" id="cn"></span></div>
+  <div id="cbody"></div>
  </section>
 
  <div id="rd" hidden>

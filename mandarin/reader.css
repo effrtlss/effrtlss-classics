@@ -691,3 +691,33 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 .rsrow .size input{width:140px}
 .rsrow .size .lnk{display:inline-flex}
 .rbar .speeds{width:100%}
+
+/* ---------- Cards: topic decks and the Word Bank, meaning cards with spaced review; Top 100 in the dictionary ---------- */
+.cdir{margin:10px 0 0}
+.cdh{margin:12px 0 6px;font:500 11px var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.cdecks{display:flex;flex-wrap:wrap;gap:6px}
+.cdecks .chip{display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:var(--ink-carbon)}
+.cdecks .chip b{font:500 11px var(--font-ui);color:var(--ink-muted)}
+.cdecks .chip[aria-pressed=true] b{color:inherit;opacity:.8}
+.fcard{margin:10px 0 6px;padding:18px 14px;background:var(--bg-surface);border-radius:var(--radius-sm);text-align:center}
+.fprog{margin:0 0 8px;font:500 11px var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}
+.ffront{display:grid;justify-items:center;gap:4px;margin:0 auto;border:0;background:none;cursor:pointer;color:var(--ink-carbon);font:inherit}
+.ffront b{font:600 44px/1.15 var(--font-prose-zh)}
+.ffront span{font-size:12px;color:var(--ink-muted)}
+.fback .fr{margin:8px 0 0;font:500 17px var(--font-ui);color:var(--accent-ox)}
+.fback .fe,.fcard .fe{margin:2px 0 0;font-size:15px;color:var(--ink-carbon)}
+.fcard .fe.big{margin:10px 0 6px;font:500 22px/1.3 var(--font-prose-latin,var(--serif))}
+.fmeta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin:10px 0 0}
+.fmeta .lv{font:500 10.5px var(--font-display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);padding:2px 6px;border:1px solid var(--hair);border-radius:var(--radius-sm)}
+.fbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0}
+.fbtns .lk{min-width:64px;justify-content:center}
+.fdone{margin:0;color:var(--ink-muted);line-height:1.5}
+.cwall .dres{margin-top:6px}
+.cnote{margin:14px 0 0;font-size:13px;color:var(--ink-muted)}
+.cnote a{color:var(--accent-ox)}
+.dw.top{grid-template-columns:1.8em auto minmax(0,1fr) auto}
+.dw .rk{font:500 13px var(--font-ui);color:var(--ink-muted);text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.ffront b{font-size:40px}.fbtns .lk{min-width:0;flex:1 1 0}}
+.cdir{grid-template-columns:1fr 1fr;max-width:360px}
+.cdecks .chip[aria-pressed=true]{color:var(--bg-ivory)}
+#cards{padding-top:16px}

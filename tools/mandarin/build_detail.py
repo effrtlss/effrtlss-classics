@@ -238,6 +238,17 @@ if A.chengyu:
         else: rows.append([zh, '', e['py'], 8, [x for x in [e.get('en', ''), e.get('m', '')] if x], zh])
     dj['fields'] = dj['fields'][:5] + ['chengyu page (Explore Chengyu), if one of ours']
     dj['source'] = dj['source'].rstrip('.') + '. Chengyu: Explore Chengyu (effrtlss).'
+    # the 100 most common words (Shiberu rank), in order, for the dictionary's Top 100: [rank, zh, pinyin, meaning, per million]
+    TOPFIX = {'一个': ['yí gè', 'one; a, an'], '不是': ['bú shì', 'is not; no'], '真的': ['zhēn de', 'really; truly'], '还有': ['hái yǒu', 'also; there is still']}
+    inDict = {r[0]: r for r in dj['w']}; top = []
+    for w, (rk, pm) in sorted(OV.items(), key=lambda kv: kv[1][0]):
+        if len(top) == 100: break
+        if w in TOPFIX: py, en = TOPFIX[w]
+        elif w in inDict: py, en = inDict[w][2], inDict[w][4][0] if inDict[w][4] else ''
+        elif w in R: py, en = R[w][0][0], R[w][0][2][0]
+        else: continue
+        top.append([rk, w, py, en, pm])
+    dj['top'] = top
     json.dump(dj, open(os.path.join(A.out, 'data', 'dict.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 ext = []
 for simp, rs in CEX.items():

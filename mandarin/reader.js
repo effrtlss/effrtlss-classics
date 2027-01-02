@@ -661,7 +661,7 @@ function wordBank(from) {
     ${words.length ? `<ul class="rmine">${words.map(z => { const f = info(z); return `<li><button type="button" class="in-open" data-entry="${esc(z)}" lang="zh-Hans" aria-label="Open ${esc(z)} in the Word Inspector">${esc(z)}</button><span>${esc(f.en || (f.story && f.story.zh) || "")}</span>${DMAP && DMAP.get(z) && [...z].every(c => !HAN.test(c) || DSTROKES.has(c)) ? `<button type="button" class="pen" data-write="${esc(z)}" data-py="${esc(DMAP.get(z).py)}" aria-label="Write ${esc(z)}">✎</button>` : ""}<button type="button" class="star" data-save="${esc(z)}" aria-pressed="true" aria-label="Take ${esc(z)} off the ${esc(LIST)}">★</button></li>`; }).join("")}</ul>`
       : `<p class="empty">No saved words yet. Tap a word in a story or the dictionary, then ☆ Save.</p>`}
     ${other > 0 ? `<p class="rnote">Also in your ${esc(LIST)}: ${other} ${other === 1 ? "item" : "items"} saved elsewhere, such as chengyu.</p>` : ""}
-    <p class="racts" style="margin-top:12px"><a class="lk solid" href="${esc(CARDS)}" data-deck>Open flash cards</a>${words.length ? `<a class="lk" href="#write/bank">✎ Write them from memory</a>` : ""}<button type="button" class="lk" id="csvcopy"${words.length ? "" : " disabled"}>Copy Anki CSV</button><button type="button" class="lk" id="csvsave"${words.length ? "" : " disabled"}>Download CSV</button><button type="button" class="lk" data-skritter>Copy for Skritter</button></p>
+    <p class="racts" style="margin-top:12px"><a class="lk solid" href="#cards/bank">Open flash cards</a>${words.length ? `<a class="lk" href="#write/bank">✎ Write them from memory</a>` : ""}<button type="button" class="lk" id="csvcopy"${words.length ? "" : " disabled"}>Copy Anki CSV</button><button type="button" class="lk" id="csvsave"${words.length ? "" : " disabled"}>Download CSV</button><button type="button" class="lk" data-skritter>Copy for Skritter</button></p>
     <p class="rnote">Anki: File › Import, pick the file or paste into a text file, with the first row as field names.</p>`;
   $("csvcopy") && $("csvcopy").addEventListener("click", () => { const t = ankiCsv(words); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast(`Copied ${words.length} ${words.length === 1 ? "card" : "cards"} for Anki`), () => toast("Copying is not allowed here")); });
   $("csvsave") && $("csvsave").addEventListener("click", () => { try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + ankiCsv(words)], {type: "text/csv"})); a.download = "effrtlss-mandarin-word-bank.csv"; document.body.appendChild(a); a.click(); a.remove(); } catch { toast("Downloads are not allowed here; use Copy Anki CSV"); } });
@@ -740,14 +740,15 @@ function route() {
   stopAll(); whole = false; paused = false; cur = -1;
   const id = decodeURIComponent(location.hash.slice(1));
   const e = IDX.find(x => x.id === id);
-  const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/");
+  const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
-  document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : "lib")));
+  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
   if (isDict) { allLevels(); dictView(id.slice(5)); scrollTo(0, 0); return; }
   if (isWrite) { writeView(id.split("/").slice(1)); scrollTo(0, 0); return; }
+  if (isCards) { cardsView(id.split("/").slice(1)); scrollTo(0, 0); return; }
   if (!e) { library(); scrollTo(0, 0); return; }
   const go = st => { S = st; loaded[st.id] = st; renderStory(); scrollTo(0, 0); };
   if (loaded[e.id]) go(loaded[e.id]);
@@ -772,7 +773,7 @@ if (window.visualViewport) visualViewport.addEventListener("resize", fitMark);
    from each character, and the stories that use it. */
 let WRITE = {}, WLV = new Map(), wlv = "1-2";
 const WLEVELS = ["1-2", "3", "4", "5", "6", "7-9"], WLAB = l => "HSK " + l.replace("-", "–");
-let dgrp = "", STARTER = new Set(), DJ = null, DMAP = null, DSTROKES = new Set(), dsel = "all", dshow = 60, dq = "", CEX = null, cexLoad = null;
+let TOP = [], TOPR = new Map(), dgrp = "", STARTER = new Set(), DJ = null, DMAP = null, DSTROKES = new Set(), dsel = "all", dshow = 60, dq = "", CEX = null, cexLoad = null;
 const LVL = n => n === 0 ? "Starter" : n === 7 ? "HSK 7–9" : n === 8 ? "Chengyu" : n === -2 ? "Beyond HSK" : n > 0 ? "HSK " + n : "Character";
 const lvRank = n => n === -1 ? 9 : n === -2 ? 10 : n;
 const plainPy = s => s.toLowerCase().replace(/[ǖǘǚǜü]/g, "v").replace(/u:/g, "v").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -783,7 +784,10 @@ const loadDict = () => DJ ? Promise.resolve(DJ) : fetch(RD + "data/dict.json").t
   WRITE = d.write || {}; WLV = new Map(); Object.entries(WRITE).forEach(([l, cs]) => [...cs].forEach((c, i) => WLV.set(c, {l, i})));
   DJ = d.w.map(([zh, trad, py, lv, en, cy]) => ({zh, trad, py, lv, en, cy, jp: joinPy(py), pp: plainPy(py).replace(/[\s']/g, ""),
     mp: py.toLowerCase().replace(/[\s']/g, ""), el: en.join(" ; ").toLowerCase()}));
-  DMAP = new Map(DJ.map(e => [e.zh, e])); return DJ;
+  DMAP = new Map(DJ.map(e => [e.zh, e]));
+  TOP = d.top || []; TOPR = new Map(TOP.map(([rk, zh]) => [zh, rk]));
+  for (const [, zh, py, en] of TOP) if (!DMAP.has(zh)) { const e = {zh, trad: "", py, lv: -2, en: [en], jp: joinPy(py), pp: plainPy(py).replace(/[\s']/g, ""), mp: py.toLowerCase().replace(/[\s']/g, ""), el: en.toLowerCase()}; DJ.push(e); DMAP.set(zh, e); }
+  return DJ;
 });
 /* The rest of CC-CEDICT (about 98,000 entries not on the HSK lists, data/cedict.json, 3.5 MB on the wire): loaded the
    first time someone searches, then searched with everything else; its entries show as "Beyond HSK". */
@@ -822,18 +826,20 @@ function dictView(entry) {
 function renderDict() {
   document.title = "Dictionary · effrtlss / mandarin";
   const inStories = new Set(IDX.flatMap(e => e.vocab));
-  const opts = [["all", "All"], ["story", "In the stories"], ["w", "Read & write"], ["8", "Chengyu"], ["0", "Starter 170"], ["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["-1", "Characters"]];
+  const opts = [["all", "All"], ["top", "Top 100"], ["story", "In the stories"], ["w", "Read & write"], ["8", "Chengyu"], ["0", "Starter 170"], ["1", "HSK 1"], ["2", "HSK 2"], ["3", "HSK 3"], ["4", "HSK 4"], ["5", "HSK 5"], ["6", "HSK 6"], ["7", "HSK 7–9"], ["-1", "Characters"]];
   $("dchips").innerHTML = opts.map(([v, l]) => `<button type="button" class="chip" data-dsel="${v}" aria-pressed="${dsel === v}">${esc(l)}</button>`).join("");
   $("dsub").innerHTML = (dsel === "w" ? `<p class="dnote">The characters the HSK exam asks you to read <em>and</em> write by hand: 1,200 in all, listed level by level in the 2025 syllabus. <a href="#write/${wlv}">Practise ${esc(WLAB(wlv))} from memory ›</a></p><div class="wlvrow" role="group" aria-label="Which level">${WLEVELS.map(l => `<button type="button" class="chip sm" data-wlv="${l}" aria-pressed="${wlv === l}">${esc(WLAB(l))} <b>${[...(WRITE[l] || "")].length}</b></button>`).join("")}</div>`
        : dsel === "8" ? `<p class="dnote">Our own chengyu: every four-character idiom from the effrtlss classics. Each one opens its full page in <a href="/chengyu/">Explore Chengyu</a>.</p>`
        : dsel === "all" && !dq ? `<p class="dnote">Every HSK 3.0 word and character, our chengyu, and the rest of CC-CEDICT, about 110,000 entries, as soon as you search.</p>`
+       : dsel === "top" ? `<p class="dnote">The 100 words used most in Chinese, in order from #1, ranked by the Shiberu 2026 frequency list. Together they make up about ${Math.round(TOP.reduce((n, r) => n + r[4], 0) / 1e4)}% of everyday text and speech.</p>`
        : dsel === "0" ? `<p class="dnote">The Starter list: the 170 most common HSK 1 words, ranked by the Shiberu frequency list. Starter stories use only these.</p>` : "");
   const hits = dsearch(dq);
   let H = hits || DJ.map(e => ({e, g: ""}));
-  const keep = e => dsel === "8" ? !!e.cy : dsel === "w" ? e.zh.length === 1 && WLV.has(e.zh) && WLV.get(e.zh).l === wlv : dsel === "story" ? inStories.has(e.zh) : dsel === "0" ? STARTER.has(e.zh) : dsel === "-1" ? e.zh.length === 1 : dsel === "all" ? true : String(e.lv) === dsel;
+  const keep = e => dsel === "top" ? TOPR.has(e.zh) : dsel === "8" ? !!e.cy : dsel === "w" ? e.zh.length === 1 && WLV.has(e.zh) && WLV.get(e.zh).l === wlv : dsel === "story" ? inStories.has(e.zh) : dsel === "0" ? STARTER.has(e.zh) : dsel === "-1" ? e.zh.length === 1 : dsel === "all" ? true : String(e.lv) === dsel;
   H = H.filter(h => keep(h.e));
   let L = H.map(h => h.e);
   if (!dq && dsel === "w") { H = H.slice().sort((a, b) => WLV.get(a.e.zh).i - WLV.get(b.e.zh).i); L = H.map(h => h.e); }
+  if (!dq && dsel === "top") { H = H.slice().sort((a, b) => TOPR.get(a.e.zh) - TOPR.get(b.e.zh)); L = H.map(h => h.e); }
   if (!dq && dsel === "story") { H = H.slice().sort((a, b) => lvRank(a.e.lv) - lvRank(b.e.lv) || a.e.zh.length - b.e.zh.length); L = H.map(h => h.e); }
   $("dn").textContent = `${L.length.toLocaleString()} ${L.length === 1 ? "entry" : "entries"}${dq && !CEX && cexLoad ? " · searching all of CC-CEDICT…" : ""}`;
   let both = H.some(h => h.g === "py") && H.some(h => h.g === "en");
@@ -841,10 +847,10 @@ function renderDict() {
   const full = {py: H.filter(x => x.g === "py").length, en: H.filter(x => x.g === "en").length};
   if (both) { H = H.filter(h => h.g === "en").slice(0, 8).concat(H.filter(h => h.g === "py").slice(0, 8)); L = H.map(h => h.e); }
   const head = (h, i) => both && (i === 0 || H[i - 1].g !== h.g) ? `<li class="dgroup">${h.g === "py" ? `Pinyin · ${esc(dq.trim())}` : `English · “${esc(dq.trim())}”`}${full[h.g] > 8 ? `<button type="button" class="lk mini" data-dgrp="${h.g}">See all ${full[h.g]}</button>` : `<span>${full[h.g]}</span>`}</li>` : "";
-  $("dres").innerHTML = L.length ? H.slice(0, dshow).map((h, i) => [h.e, head(h, i)]).map(([e, hd]) => `${hd}<li><button type="button" class="dw" data-entry="${esc(e.zh)}">
-      <b lang="zh-Hans">${esc(e.zh)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(e.en[0] || "")}</span></span><span class="lv">${esc(LVL(e.lv))}${e.zh.length === 1 && WLV.has(e.zh) ? `<b class="mwd" title="Read and write: ${esc(WLAB(WLV.get(e.zh).l))}">✎</b>` : ""}</span></button></li>`).join("")
+  $("dres").innerHTML = L.length ? H.slice(0, dsel === "top" && !dq ? 100 : dshow).map((h, i) => [h.e, head(h, i)]).map(([e, hd]) => `${hd}<li><button type="button" class="dw${dsel === "top" ? " top" : ""}" data-entry="${esc(e.zh)}">
+      ${dsel === "top" ? `<span class="rk">${TOPR.get(e.zh)}</span>` : ""}<b lang="zh-Hans">${esc(e.zh)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(e.en[0] || "")}</span></span><span class="lv">${esc(LVL(e.lv))}${e.zh.length === 1 && WLV.has(e.zh) ? `<b class="mwd" title="Read and write: ${esc(WLAB(WLV.get(e.zh).l))}">✎</b>` : ""}</span></button></li>`).join("")
     : `<li class="empty">${dq ? `Nothing matches “${esc(dq)}”${dsel !== "all" ? " here. Try All." : "."}` : "No entries here yet."}</li>`;
-  $("dmore").hidden = L.length <= dshow;
+  $("dmore").hidden = L.length <= (dsel === "top" && !dq ? 100 : dshow);
 }
 function dentry(zh, nav) {
   const e = DMAP && DMAP.get(zh); if (!e) return;
@@ -860,6 +866,65 @@ $("dchips").addEventListener("click", ev => {
 $("dmore").addEventListener("click", () => { dshow += 120; renderDict(); });
 document.addEventListener("click", ev => { const t = ev.target.closest("[data-entry]"); if (!t || !DJ) return; ev.preventDefault();
   const inSheet = !!t.closest("#sh-body") && !$("sheet").hidden && curZ; if (inSheet) { ihist.push(curZ); dentry(t.dataset.entry, true); } else dentry(t.dataset.entry); });
+/* ---------------------------------------------- Cards: meaning cards with spaced review
+   Decks: your Word Bank (the words you saved) and premade topic decks of everyday words (numbers, colors, school,
+   sports, tech and more), each word with its reading, meaning and HSK level from the dictionary. Two ways round:
+   Chinese first (say what it means) or English first (recall the word). Again / Hard / Good / Easy spaces each card
+   out; progress lives in this browser: localStorage "rd-srs" {word: {iv: days, n: answers, due: time}}, deck "rd-cdeck",
+   direction "rd-cdir". Chengyu keep their own flash cards (CARDS). */
+const DECKS = [["numbers","Numbers","数字",["一","二","三","四","五","六","七","八","九","十","零","百","千","万","两","第","半","几","多少"]],["colors","Colors","颜色",["颜色","红色","白色","黑色","黄色","绿色","红","白","黑","黄","蓝","绿","灰色","深","浅"]],["family","Family","家人",["家","爸爸","妈妈","哥哥","姐姐","弟弟","妹妹","儿子","女儿","爷爷","奶奶","丈夫","妻子","孩子","家人","父母","叔叔","阿姨"]],["time","Time & days","时间",["今天","明天","昨天","现在","早上","上午","中午","下午","晚上","星期","周末","月","年","点","分钟","小时","时候","生日"]],["food","Food & drink","吃喝",["饭","米饭","面","包子","菜","水果","苹果","鸡蛋","肉","鱼","面包","蛋糕","茶","咖啡","水","牛奶","饭店","好吃","饿","渴"]],["school","School","学校",["学校","学生","老师","同学","教室","上课","下课","书","本子","笔","考试","作业","学习","问题","回答","汉字","大学","年级","数学","历史","黑板"]],["sports","Sports & hobbies","运动",["运动","跑步","游泳","足球","篮球","网球","比赛","赢","输","队","球","体育","爱好","跳舞","音乐","电影","游戏"]],["tech","Tech","科技",["手机","电脑","电视","电话","网","上网","网站","邮件","打电话","发","照片","视频","号码","密码","短信","充电","软件","下载","屏幕","电池","机器人"]],["weather","Weather & seasons","天气",["天气","下雨","冷","热","晴","阴","风","雨","雪","云","太阳","温度","春天","夏天","秋天","冬天","季节"]],["body","The body","身体",["头","眼睛","耳朵","鼻子","嘴","手","脚","腿","头发","脸","肚子","牙","心","身体","生病","医生","医院","疼"]],["animals","Animals","动物",["动物","狗","猫","鸟","鱼","马","牛","羊","猪","鸡","老虎","猴子","兔子","蛇"]],["nature","Nature","大自然",["山","河","海","树","花","草","太阳","月亮","星星","天","地","石头","森林","湖"]],["travel","Getting around","交通",["车","汽车","出租车","公交车","地铁","火车","飞机","自行车","船","机场","车站","路","开车","坐","走","左边","右边","前面","后面","地图"]],["town","Places in town","地方",["商店","超市","银行","医院","饭馆","公园","图书馆","邮局","酒店","宾馆","电影院","学校","公司","洗手间","街"]],["home","At home","家里",["房子","房间","门","窗户","桌子","椅子","床","电视","冰箱","厨房","洗澡","睡觉","起床","钥匙","灯","沙发"]],["clothes","Clothes","衣服",["衣服","裤子","裙子","鞋","帽子","衬衫","大衣","袜子","穿","戴"]],["jobs","Jobs","工作",["工作","医生","老师","司机","警察","律师","经理","记者","工人","农民","厨师","公司","上班","下班","同事"]],["feelings","Feelings","心情",["高兴","快乐","难过","生气","害怕","着急","累","开心","喜欢","爱","担心","紧张","舒服","失望","笑","哭"]],["shopping","Shopping","买东西",["买","卖","钱","块","元","贵","便宜","商店","东西","打折","付","信用卡","现金"]]];
+const DGL = {"一":"one","零":"zero","两":"two (of something)","第":"makes order words: 第一 first, 第二 second","几":"how many; a few","深":"dark (of a color)","浅":"light (of a color)","爸爸":"dad","妈妈":"mom","爷爷":"grandpa (father's father)","奶奶":"grandma (father's mother)","叔叔":"uncle","阿姨":"aunt; auntie","家人":"family","家":"home; family","月":"month","年":"year","点":"o'clock","时候":"time; moment","早上":"morning","饭":"meal; cooked rice","面":"noodles","包子":"steamed stuffed bun","菜":"dish; vegetable","饭店":"restaurant; hotel","牛奶":"milk","咖啡":"coffee","同学":"classmate","笔":"pen","考试":"exam; to take an exam","问题":"question; problem","年级":"grade (in school)","学习":"to study; to learn","运动":"sports; to exercise","跑步":"to run; jogging","游泳":"to swim","比赛":"match; competition","赢":"to win","队":"team","爱好":"hobby","游戏":"game","网":"the internet","发":"to send","照片":"photo","号码":"number","密码":"password","屏幕":"screen","电池":"battery","充电":"to charge (a battery)","软件":"software","机器人":"robot","邮件":"mail; email","热":"hot","晴":"sunny; clear","阴":"cloudy; overcast","季节":"season","冷":"cold","春天":"spring","头发":"hair","肚子":"belly; tummy","嘴":"mouth","疼":"to hurt; sore","心":"heart","身体":"body; health","生病":"to get sick","牛":"cow; ox","兔子":"rabbit","羊":"sheep; goat","天":"sky; day","地":"earth; ground","星星":"star","月亮":"the moon","车":"car; vehicle","汽车":"car","公交车":"bus","车站":"station","路":"road","坐":"to sit; to ride (a bus, train)","走":"to walk; to go","右边":"right side","左边":"left side","前面":"in front","后面":"behind","地铁":"subway","宾馆":"hotel","洗手间":"restroom","超市":"supermarket","公园":"park","公司":"company","床":"bed","洗澡":"to bathe; to shower","灯":"lamp; light","睡觉":"to sleep","起床":"to get up","沙发":"sofa","戴":"to wear (a hat, glasses, a watch)","裤子":"pants; trousers","大衣":"coat","袜子":"socks","穿":"to wear; to put on","工作":"job; to work","司机":"driver","农民":"farmer","厨师":"chef; cook","下班":"to finish work","上班":"to go to work","快乐":"happy; joyful","难过":"sad","生气":"angry","害怕":"afraid","着急":"worried; in a hurry","开心":"happy; glad","喜欢":"to like","爱":"to love","笑":"to laugh; to smile","哭":"to cry","块":"kuai (yuan, in speech)","元":"yuan","东西":"thing; stuff","打折":"discount; on sale","付":"to pay","便宜":"cheap","贵":"expensive"};
+const SRS = jget("rd-srs", {});
+let CDIR = store.get("rd-cdir") === "en" ? "en" : "zh", cq = [], cdeck = "";
+const srsGrade = (z, r) => { const s = SRS[z] || {iv: 0, n: 0}, day = 864e5;
+  s.iv = r === "again" ? 0 : r === "hard" ? Math.max(1, s.iv * 1.2) : r === "good" ? Math.max(1, s.iv * 2.5) : Math.max(4, s.iv * 4);
+  s.n++; s.due = Date.now() + (s.iv ? s.iv * day : 60e3); SRS[z] = s; store.set("rd-srs", JSON.stringify(SRS)); };
+const learned = ws => ws.filter(z => SRS[z] && SRS[z].iv >= 1).length;
+const cgloss = z => DGL[z] || short((DMAP.get(z) || {en: [""]}).en[0]).replace(/^\((coll|loanword)\.?\)\s*/i, "");
+const bankWords = () => (window.CYX ? CYX.saved() : []).filter(z => { const e = DMAP.get(z); return e && e.lv !== 8; });
+function deckWords(k) { if (k === "bank") return bankWords(); const d = DECKS.find(x => x[0] === k); return d ? d[3].filter(z => DMAP.has(z)) : []; }
+function cardsView(args) {
+  document.title = "Cards · effrtlss / mandarin"; allLevels();
+  $("cbody").innerHTML = `<p class="hint">Loading the cards…</p>`;
+  loadDict().then(() => {
+    const want = args[0] || store.get("rd-cdeck") || (bankWords().length ? "bank" : "numbers");
+    cdeck = want === "bank" || DECKS.some(d => d[0] === want) ? want : "numbers"; store.set("rd-cdeck", cdeck);
+    const now = Date.now(), ws = deckWords(cdeck);
+    cq = shuffle(ws.filter(z => !SRS[z] || SRS[z].due <= now)).slice(0, 20);
+    drawCards();
+  }).catch(() => { $("cbody").innerHTML = `<p class="hint">The cards could not load just now. Please try again in a moment.</p>`; });
+}
+function drawCards() {
+  const nb = bankWords().length, d = DECKS.find(x => x[0] === cdeck), ws = deckWords(cdeck);
+  const chip = (k, name, n, l) => `<a class="chip" href="#cards/${k}" aria-pressed="${cdeck === k}">${esc(name)} <b>${l}/${n}</b></a>`;
+  $("cn").textContent = `${ws.length} ${ws.length === 1 ? "word" : "words"} · ${learned(ws)} learned`;
+  $("cbody").innerHTML = `<div class="rseg cdir" role="group" aria-label="Which side first"><button type="button" data-cdir="zh" aria-pressed="${CDIR === "zh"}">Chinese first</button><button type="button" data-cdir="en" aria-pressed="${CDIR === "en"}">English first</button></div>
+    <div class="fcard" id="fcard" aria-live="polite"></div>
+    <p class="cdh">Your words</p><div class="cdecks">${chip("bank", "Word Bank", nb, learned(bankWords()))}</div>
+    <p class="cdh">Topic decks</p><div class="cdecks">${DECKS.map(x => chip(x[0], x[1], x[3].length, learned(x[3]))).join("")}</div>
+    ${ws.length ? `<details class="wall cwall"><summary>${esc(d ? `${d[1]} · ${d[2]}` : "Word Bank")}: all ${ws.length} words</summary><ul class="dres">${ws.map(z => { const e = DMAP.get(z); return `<li><button type="button" class="dw" data-entry="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span class="dmid"><i>${esc(e.jp)}</i><span class="den">${esc(cgloss(z))}</span></span><span class="lv">${esc(LVL(e.lv))}${SRS[z] && SRS[z].iv >= 1 ? " ✓" : ""}</span></button></li>`; }).join("")}</ul></details>` : ""}
+    <p class="cnote">Saved chengyu have their own deck: <a href="${esc(CARDS)}" data-deck>Chengyu flash cards ›</a></p>`;
+  document.querySelectorAll("[data-cdir]").forEach(b => b.addEventListener("click", () => { CDIR = b.dataset.cdir; store.set("rd-cdir", CDIR); drawCards(); }));
+  showCard();
+}
+function showCard() {
+  const box = $("fcard"), ws = deckWords(cdeck), z = cq[0];
+  if (cdeck === "bank" && !ws.length) { box.innerHTML = `<p class="fdone">Save words from the stories or the dictionary with ☆ Save, and they come back here as flash cards, spaced out so you see each one just before you'd forget it. Until then, try a topic deck.</p>`; return; }
+  if (!z) { const l = learned(ws); box.innerHTML = `<p class="fdone">${l === ws.length ? "You've learned every word in this deck." : "Nothing more to review in this deck right now."} ${l} of ${ws.length} learned. Come back later, or pick another deck.</p>`; return; }
+  const e = DMAP.get(z), lv = `<span class="lv">${esc(LVL(e.lv))}</span>`;
+  const zhSide = `<button type="button" class="ffront" data-say="${esc(z)}"><b lang="zh-Hans">${esc(z)}</b><span>tap to hear</span></button>`;
+  const front = CDIR === "zh" ? zhSide : `<p class="fe big">${esc(cgloss(z))}</p>`;
+  const back = CDIR === "zh" ? `<p class="fr">${esc(e.jp)}</p><p class="fe">${esc(cgloss(z))}</p>` : `${zhSide}<p class="fr">${esc(e.jp)}</p>`;
+  box.innerHTML = `<p class="fprog">${esc(cdeck === "bank" ? "Word Bank" : DECKS.find(x => x[0] === cdeck)[1])} · ${cq.length} to go</p>${front}<div class="fback" hidden>${back}<p class="fmeta">${lv}<button type="button" class="lnk" data-save="${esc(z)}">☆ Save</button><button type="button" class="lnk" data-entry="${esc(z)}">More ›</button></p></div>
+    <p class="fbtns"><button type="button" class="lk solid" id="fshow">Show</button></p>`;
+  $("fshow").addEventListener("click", () => {
+    box.querySelector(".fback").hidden = false; if (CDIR === "en") tts.say(z, 0.9);
+    box.querySelector(".fbtns").innerHTML = [["again", "Again"], ["hard", "Hard"], ["good", "Good"], ["easy", "Easy"]].map(([k, n]) => `<button type="button" class="lk${k === "good" ? " solid" : ""}" data-r="${k}">${n}</button>`).join("");
+    box.querySelectorAll("[data-r]").forEach(x => x.addEventListener("click", () => { const r = x.dataset.r; srsGrade(z, r); cq.shift(); if (r === "again") cq.push(z); drawCards(); }));
+  });
+}
+document.addEventListener("click", ev => { const t = ev.target.closest("[data-say]"); if (t) tts.say(t.dataset.say, 0.9); });
+
 /* ---------------------------------------------- Write: practice and test
    The HSK exam asks you to write 1,200 characters by hand (the 书写字 of the November 2025 syllabus): 100 shared by
    levels 1 and 2, 150 each for levels 3 to 6, and 500 for 7–9. Two modes, each going from more help to less, like the
