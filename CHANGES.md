@@ -335,3 +335,5 @@ When `index.html` is next copied from the artifact, run `patch_classics.py` (in 
 - Jan 2 2027, effrtlss / korean: the Cards deck menu from effrtlss / mandarin: tapping Cards opens every deck under the tab bar, and the Deck line opens the same menu (the row of deck chips is gone).
 
 - Jan 2 2027, effrtlss / mandarin and effrtlss / korean: Cards is a plain tab again; the deck's own name at the top (Numbers 数字 / 숫자 ▾) opens a bottom sheet of every deck, grouped Your words, Topics and Top 100; Mandarin gains a Top 100 deck.
+
+- Jan 2 2027, effrtlss / mandarin Write: one set at a time, its name (HSK 1–2 ▾) opens a sheet of sets; Practice / Test and help levels as quiet text; short sans intro; one Next: <character> button; every tile shows its meaning, with a small dot once written from memory; remembers the last set; the writing box now fits the card at any text size.

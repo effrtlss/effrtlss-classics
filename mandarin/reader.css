@@ -757,3 +757,20 @@ html,body{overflow-x:hidden;overscroll-behavior-x:none}
 @keyframes dsfade{from{opacity:0}to{opacity:1}}
 @media(min-width:700px){@keyframes dsup{from{transform:translate(-50%,100%)}to{transform:translateX(-50%)}}}
 @media(prefers-reduced-motion:reduce){.dsbox,.dsback{animation:none}}
+/* Write, calm version: the set's name is the control (the same sheet as Cards), quiet switches, one Next button, quiet tiles */
+.wsw{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:8px 0 0;font-size:13.5px;color:var(--hair-strong)}
+.wsw+.wsw{margin-top:0}
+.wsw button{border:0;background:none;padding:4px 1px;font:inherit;color:var(--ink-muted);cursor:pointer}
+.wsw button[aria-pressed=true]{color:var(--ink-carbon);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent-ox)}
+#write .wintro{margin:6px 0 12px;font:400 13px/1.5 var(--font-ui);color:var(--ink-muted)}
+#wchips:empty,#wprog:empty{display:none}
+#write .wall{margin-top:18px}
+#write .wall summary{font:400 13.5px var(--font-ui);letter-spacing:0;text-transform:none;color:var(--ink-muted);cursor:pointer;padding:6px 0}
+.wtiles{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));margin-top:6px}
+.wt{position:relative;display:grid;place-items:center;align-content:center;gap:1px;height:auto;min-height:62px;padding:5px 3px}
+.wt small{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:400 10.5px var(--font-ui);color:var(--ink-muted)}
+.wt.ok{border-color:var(--hair);background:var(--bg-ivory)}
+.wt.ok::after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--accent-ox)}
+.wacts [data-wact=next] span{font-family:var(--font-prose-zh)}
+.wacts .lk{white-space:nowrap}
+#write .wstage{max-width:100%}

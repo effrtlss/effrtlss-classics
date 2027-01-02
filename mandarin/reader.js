@@ -742,7 +742,7 @@ function route() {
   const e = IDX.find(x => x.id === id);
   const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); if (!isCards) DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
   document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
@@ -933,7 +933,11 @@ function deckMenu(open) {
   const row = k => { const d = DECKS.find(x => x[0] === k), all = deckWords(k), n = learned(all); return [k, d ? d[1] : k === "top" ? "Top 100" : "Word Bank", d ? d[2] : k === "top" ? "最常用" : "", n ? `${n}/${all.length}` : all.length]; };
   DS.open([["Your words", [row("bank")]], ["Topics", DECKS.map(x => row(x[0]))], ["Top 100", TOP.length ? [row("top")] : []]], cur, k => { location.hash = "#cards/" + k; });
 }
-document.addEventListener("click", ev => { if (ev.target.closest("[data-decks]")) deckMenu(); });
+document.addEventListener("click", ev => { if (ev.target.closest("[data-decks]")) deckMenu(); if (ev.target.closest("[data-wsets]")) wsetMenu(); });
+function wsetMenu() {
+  const cnt = its => { const n = its.filter(x => wknown(x.k)).length; return n ? `${n}/${its.length}` : its.length; };
+  DS.open([["Characters to write", WLEVELS.map(l => [l, WLAB(l), "", cnt(witems(l))])], ["Your words", [["bank", "Word Bank", "", cnt(wbank())]]]], wdeck, k => { location.hash = "#write/" + k; });
+}
 function showCard() {
   const box = $("fcard"), ws = deckWords(cdeck), z = cq[0];
   if (cdeck === "bank" && !ws.length) { box.innerHTML = `<p class="fdone">Save words from the stories or the dictionary with ☆ Save, and they come back here as flash cards, spaced out so you see each one just before you'd forget it. Until then, try a topic deck.</p>`; return; }
@@ -963,7 +967,7 @@ document.addEventListener("click", ev => { const t = ev.target.closest("[data-sa
    "From memory" means the last step, or the test On your own or With hints, done with no hint and no Show me; anything
    else counts as written with help and comes round again first. The Word Bank deck does the same with saved words.
    Progress: localStorage "rd-write" {key: {m: from memory, h: with help, t: last time}}; mode "rd-wmode", assist "rd-wassist". */
-let WJ = null, wdeck = "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false, wstage = 0;
+let WJ = null, wdeck = store.get("rd-wdeck") || "1-2", wq = [], wcur = null, wgen = 0, wwr = null, wpos = 0, whelp = false, wstage = 0;
 let wmode = store.get("rd-wmode") === "test" ? "test" : "practice", wassist = ["outline", "hints", "own"].includes(store.get("rd-wassist")) ? store.get("rd-wassist") : "own";
 const WSTEPS = ["Watch", "Trace", "With hints", "From memory"];
 const WASSIST = [["outline", "With outline"], ["hints", "With hints"], ["own", "On your own"]];
@@ -982,33 +986,28 @@ function witems(deck) {
     return {k: c, zh, at: [at], syl: [syl], en, py, word: kind === "w"}; }).filter(Boolean);
 }
 function wmodes() {
-  $("wmodes").innerHTML = `<div class="rseg wseg" role="group" aria-label="Practice or test">${[["practice", "Practice"], ["test", "Test"]].map(([v, l]) => `<button type="button" data-wmode="${v}" aria-pressed="${wmode === v}">${l}</button>`).join("")}</div>`
-    + (wmode === "test" ? `<div class="wassist" role="group" aria-label="How much help"><span>Help</span>${WASSIST.map(([v, l]) => `<button type="button" class="chip sm" data-wassist="${v}" aria-pressed="${wassist === v}">${l}</button>`).join("")}</div>` : "");
+  const sw = (attr, cur, opts, label) => `<p class="wsw" role="group" aria-label="${label}">${opts.map(([v, l], i) => `${i ? `<span aria-hidden="true">/</span>` : ""}<button type="button" data-${attr}="${v}" aria-pressed="${cur === v}">${l}</button>`).join("")}</p>`;
+  $("wmodes").innerHTML = sw("wmode", wmode, [["practice", "Practice"], ["test", "Test"]], "Practice or test") + (wmode === "test" ? sw("wassist", wassist, WASSIST, "How much help") : "");
 }
 function writeView(args) {
   wstop();
   const [deck, start] = [args[0] || wdeck, args[1] ? decodeURIComponent(args[1]) : ""];
-  document.title = "Write · effrtlss / mandarin";
+  document.title = "Write · effrtlss / mandarin"; allLevels();
   $("wcard").innerHTML = `<p class="hint">Loading…</p>`;
   Promise.all([loadDict(), loadWriting()]).then(() => {
-    wdeck = deck === "bank" || WJ.levels[deck] ? deck : "1-2";
+    wdeck = deck === "bank" || WJ.levels[deck] ? deck : "1-2"; store.set("rd-wdeck", wdeck);
     const items = witems(wdeck);
-    const nb = wbank().length;
-    $("write-h").textContent = wmode === "practice" ? "Practice" : "Test yourself";
-    wmodes();
-    $("wchips").innerHTML = WLEVELS.map(l => `<a class="chip" href="#write/${l}" aria-pressed="${wdeck === l}">${esc(WLAB(l))} <b>${[...WJ.levels[l]].length}</b></a>`).join("")
-      + `<a class="chip" href="#write/bank" aria-pressed="${wdeck === "bank"}">Word Bank <b>${nb}</b></a>`;
-    $("wintro").innerHTML = wmode === "practice"
-      ? `Learn each one in four steps: watch the strokes, trace over the outline, write it with hints, then from memory.${wdeck === "bank" ? " These are your saved words." : " The HSK exam asks you to read <em>and</em> write these by hand."}`
-      : wdeck === "bank" ? `Your saved words: you see the pinyin and the meaning, and write the whole word.`
-      : `The HSK exam asks you to read <em>and</em> write these by hand. ${items.every(x => !x.word) ? "As in the exam, each character hides in a sentence as pinyin." : "Each character hides in a word from the list as pinyin; exam-style sentences for this level are still to come."} Choose how much help you want.`;
-    $("wn").textContent = wdeck === "bank" ? `${items.length} ${items.length === 1 ? "word" : "words"}` : `${items.length} characters`;
+    $("write-h").innerHTML = `<button type="button" class="dkname" data-wsets aria-haspopup="dialog" aria-expanded="false"><span>${esc(wdeck === "bank" ? "Word Bank" : WLAB(wdeck))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`;
+    wmodes(); $("wchips").innerHTML = "";
+    $("wintro").textContent = wmode === "practice"
+      ? (wdeck === "bank" ? "Four steps for each saved word: watch, trace, with hints, then from memory." : "Four steps for each character: watch, trace, with hints, then from memory.")
+      : (wdeck === "bank" ? "You see the pinyin and the meaning, and write the whole word." : items.every(x => !x.word) ? "As in the exam: each character hides in a sentence as pinyin. Write it." : "Each character hides in a word as pinyin. Write it.");
     if (!items.length) {
       $("wcard").innerHTML = `<p class="empty">${wdeck === "bank" ? "No saved words to write yet. Tap a word in a story or the dictionary, then ☆ Save." : "Nothing to write here yet."}</p>`;
       $("wprog").innerHTML = ""; $("wall").hidden = true; return;
     }
     $("wall").hidden = false;
-    const todo = shuffle(items.filter(x => !wknown(x.k))), done = shuffle(items.filter(x => wknown(x.k)));
+    const todo = items.filter(x => !wknown(x.k)), done = items.filter(x => wknown(x.k));
     wq = todo.concat(done);
     const s0 = start ? wq.findIndex(x => x.k === start) : -1;
     if (s0 > 0) wq.unshift(wq.splice(s0, 1)[0]);
@@ -1017,13 +1016,15 @@ function writeView(args) {
 }
 function wprog(items) {
   items = items || witems(wdeck);
-  const n = items.filter(x => wknown(x.k)).length;
-  $("wprog").innerHTML = `<p><b>${n}</b> of ${items.length} written from memory</p><span class="wbar"><i style="width:${items.length ? (n / items.length * 100).toFixed(1) : 0}%"></i></span>`;
+  $("wprog").innerHTML = ""; $("wn").textContent = `${items.filter(x => wknown(x.k)).length} of ${items.length} from memory`;
 }
+// the label of the next one: the character in practice, its pinyin in a test (so it isn't given away)
+function wnextLab() { if (!wq.length) return ""; const x = wq[(wpos + 1) % wq.length]; return wmode === "practice" ? `<span lang="zh-Hans">${esc(x.k)}</span>` : esc(x.syl.join(" ")); }
 function wtiles(items) {
   items = items || witems(wdeck);
-  $("wall-h").textContent = wdeck === "bank" ? `All ${items.length} words` : `All ${items.length} characters of ${WLAB(wdeck)}`;
-  $("wtiles").innerHTML = items.map(x => `<button type="button" class="wt${wknown(x.k) ? " ok" : ""}" data-wgo="${esc(x.k)}" aria-label="${esc(x.syl.join(" "))}">${wknown(x.k) || wmode === "practice" ? `<b lang="zh-Hans">${esc(x.k)}</b>` : `<i>${esc(x.syl.join(" "))}</i>`}</button>`).join("");
+  $("wall-h").textContent = wdeck === "bank" ? `See all ${items.length} words` : `See all ${items.length} characters`;
+  const gl = x => { const a = short(DMAP && DMAP.get(x.k) ? DMAP.get(x.k).en[0] : ""); return a.replace(/\s*\([^)]*\)/g, "").split(",")[0].trim() || a.replace(/[()]/g, "").split(",")[0].trim(); };
+  $("wtiles").innerHTML = items.map(x => `<button type="button" class="wt${wknown(x.k) ? " ok" : ""}" data-wgo="${esc(x.k)}" aria-label="${esc(x.syl.join(" "))}${wknown(x.k) ? ", written from memory" : ""}">${wknown(x.k) || wmode === "practice" ? `<b lang="zh-Hans">${esc(x.k)}</b>` : `<i>${esc(x.syl.join(" "))}</i>`}<small>${esc(gl(x))}</small></button>`).join("");
 }
 function wshow(it) {
   wstop(); wcur = it; whelp = false; wstage = 0; const g = wgen;
@@ -1035,7 +1036,7 @@ function wshow(it) {
     <p class="we"${it.word || pr ? "" : " hidden"}>${esc(it.en)}</p>
     <div class="wr-stage wstage"><svg class="wr-grid" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100M50 0V100M0 50H100"/></svg><div class="wr-hw" id="whw"></div></div>
     <p class="wr-msg" id="wmsg" aria-live="polite"></p>
-    <div class="wacts">${pr ? "" : `<button type="button" class="lk" data-wact="hint">Show me</button>`}<button type="button" class="lk ac" data-wact="next">Skip ›</button></div>`;
+    <div class="wacts">${pr ? "" : `<button type="button" class="lk" data-wact="hint">Show me</button>`}<button type="button" class="lk ac" data-wact="next">Next: ${wnextLab()} ›</button></div>`;
   wwrite(it, 0, g);
 }
 const wmsg = h => { const m = $("wmsg"); if (m) m.innerHTML = h; };
@@ -1043,7 +1044,7 @@ function wwrite(it, j, g) {
   const c = it.zh[it.at[j]], host = $("whw"); if (!host) return;
   document.querySelectorAll(".wb").forEach(b => b.classList.toggle("on", +b.dataset.wb === j));
   host.innerHTML = ""; wmsg("Loading the strokes…"); wstage = 0;
-  const stage = host.parentElement, size = Math.round(stage.getBoundingClientRect().width) || Math.min(320, innerWidth - 72);
+  const stage = host.parentElement, size = Math.round(stage.clientWidth) || Math.min(320, innerWidth - 72);   // clientWidth: the stage's own width, before the page text size scales it
   const col = (n, f) => (window.CYX && CYX.hw.css(n)) || f;
   (window.CYX ? CYX.hw.load().then(() => CYX.hw.data(c)) : Promise.reject()).then(data => {
     if (g !== wgen) return;
@@ -1091,7 +1092,6 @@ function wquiz(it, j, g, opt) {
       wmark(it.k, whelp ? "h" : "m");
       wmsg(whelp ? `Written, with some help. It comes round again soon.` : `From memory, with no help. Well done.`);
       const we = document.querySelector(".we"); if (we) we.hidden = false; const wb = document.querySelector("[data-wen]"); if (wb) { wb.textContent = "Hide the English"; wb.setAttribute("aria-expanded", "true"); }
-      const nx = document.querySelector('[data-wact="next"]'); if (nx) nx.textContent = "Next ›";
       const acts = document.querySelector(".wacts"); if (acts && !acts.querySelector('[data-wact="again"]')) acts.insertAdjacentHTML("afterbegin", `<button type="button" class="lk" data-wact="again">Write it again</button>`);
       const h = document.querySelector('[data-wact="hint"]'); if (h) h.remove();
       if (whelp) { const k = wq.indexOf(it); if (k >= 0) { wq.splice(k, 1); wq.splice(Math.min(wpos + 3, wq.length), 0, it); if (k < wpos) wpos--; } }
