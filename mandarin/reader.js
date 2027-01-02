@@ -26,7 +26,7 @@ const toast = m => window.CYX && CYX.toast(m);
 
 /* ---------------------------------------------- reading state */
 const state = (() => { try { return JSON.parse(store.get("rd-state") || "{}") || {}; } catch { return {}; } })();
-const setState = (id, v) => { if (state[id] === "done" && v === "reading") return; state[id] = v; store.set("rd-state", JSON.stringify(state)); };
+const setState = (id, v) => { if (typeof act === "function") act(); if (state[id] === "done" && v === "reading") return; state[id] = v; store.set("rd-state", JSON.stringify(state)); };
 
 /* ---------------------------------------------- the mastery ladder (all in this browser, no streaks)
    Per story, one seal for each way it was read through to the end of the quiz:
@@ -36,6 +36,10 @@ const setState = (id, v) => { if (state[id] === "done" && v === "reading") retur
 const LADDER = [["bi", "Read"], ["py", "Decoded"], ["zh", "Independent"], ["li", "Mastered"]];
 const jget = (k, d) => { try { return JSON.parse(store.get(k) || "null") || d; } catch { return d; } };
 const prog = jget("rd-prog", {}), origin = jget("rd-origin", {}), recycled = new Set(jget("rd-recycled", []));
+/* Progress tracking (from Jan 2 2027; all in this browser): days with any study "rd-days" [day numbers], quiz totals
+   "rd-quiz" {r, n, k}, words looked up "rd-looked" [words]. A day number counts local days. */
+const dayNo = t => Math.floor(((t || Date.now()) - new Date(t || Date.now()).getTimezoneOffset() * 6e4) / 864e5);
+function act() { const d = jget("rd-days", []), t = dayNo(); if (d[d.length - 1] !== t) { d.push(t); store.set("rd-days", JSON.stringify(d.slice(-800))); } }
 const saveProg = () => { store.set("rd-prog", JSON.stringify(prog)); store.set("rd-origin", JSON.stringify(origin)); store.set("rd-recycled", JSON.stringify([...recycled])); };
 const pOf = id => prog[id] || (prog[id] = {m: {}});
 function seals(id, withLabel) {
@@ -285,6 +289,7 @@ let lockY = null;
 function lockPage() { if (lockY !== null) return; lockY = scrollY; const b = document.body.style; b.position = "fixed"; b.top = -lockY + "px"; b.left = "0"; b.right = "0"; b.width = "100%"; root.classList.add("wr-open", "sh-open"); }
 function unlockPage() { if (lockY === null) return; const y = lockY, b = document.body.style; lockY = null; b.position = b.top = b.left = b.right = b.width = ""; root.classList.remove("wr-open", "sh-open"); scrollTo(0, y); }
 function inspect(z, o) {
+  if ([...z].some(c => HAN.test(c))) { const lk = jget("rd-looked", []); if (!lk.includes(z)) { lk.push(z); store.set("rd-looked", JSON.stringify(lk.slice(-3000))); } }
   if (!o.nav) ihist = []; curZ = z;
   back = o.from || back || null;
   const chars = [...z].filter(c => HAN.test(c)), syl = o.syl || [];
@@ -522,7 +527,8 @@ function newSet() {
 function quiz() {
   const done = qset.length && Object.keys(picks).length === qset.length;
   const right = Object.entries(picks).filter(([qi, a]) => qset[qi].ok === a).length;
-  if (done && !recorded) { recorded = true; record(right === qset.length, right >= passAt(qset.length)); fresh = true; }
+  if (done && !recorded) { recorded = true; record(right === qset.length, right >= passAt(qset.length)); fresh = true;
+    const qz = jget("rd-quiz", {r: 0, n: 0, k: 0}); qz.r += right; qz.n += qset.length; qz.k++; store.set("rd-quiz", JSON.stringify(qz)); act(); }
   $("quiz").innerHTML = qset.map((q, qi) => `<div class="q"><p>${qi + 1}. ${esc(q.q)}${q.type ? ` <span class="qt">${esc(q.type)}</span>` : ""}</p>${q.a.map((a, ai) => {
       const p = picks[qi], cls = p == null ? "" : ai === q.ok ? " ok" : ai === p ? " no" : "";
       return `<button type="button" class="opt${cls}" data-a="${qi}.${ai}"${p != null ? ` aria-disabled="true"` : ""}>${esc(a)}</button>`; }).join("")}
@@ -740,15 +746,16 @@ function route() {
   stopAll(); whole = false; paused = false; cur = -1;
   const id = decodeURIComponent(location.hash.slice(1));
   const e = IDX.find(x => x.id === id);
-  const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
+  const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/"), isProg = id === "progress";
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards || isWrite); DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
-  document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
+  $("lib").hidden = !!e || isDict || isWrite || isCards || isProg; $("progress").hidden = !isProg; $("pgbtn").setAttribute("aria-current", isProg ? "page" : "false"); $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards || isWrite || isProg); DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : isProg ? "" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
   if (isDict) { allLevels(); dictView(id.slice(5)); scrollTo(0, 0); return; }
   if (isWrite) { writeView(id.split("/").slice(1)); scrollTo(0, 0); return; }
   if (isCards) { cardsView(id.split("/").slice(1)); scrollTo(0, 0); return; }
+  if (isProg) { progressView(); scrollTo(0, 0); return; }
   if (!e) { library(); scrollTo(0, 0); return; }
   const go = st => { S = st; loaded[st.id] = st; renderStory(); scrollTo(0, 0); };
   if (loaded[e.id]) go(loaded[e.id]);
@@ -876,7 +883,8 @@ const DECKS = [["numbers","Numbers","数字",["一","二","三","四","五","六
 const DGL = {"一":"one","零":"zero","两":"two (of something)","第":"makes order words: 第一 first, 第二 second","几":"how many; a few","深":"dark (of a color)","浅":"light (of a color)","爸爸":"dad","妈妈":"mom","爷爷":"grandpa (father's father)","奶奶":"grandma (father's mother)","叔叔":"uncle","阿姨":"aunt; auntie","家人":"family","家":"home; family","月":"month","年":"year","点":"o'clock","时候":"time; moment","早上":"morning","饭":"meal; cooked rice","面":"noodles","包子":"steamed stuffed bun","菜":"dish; vegetable","饭店":"restaurant; hotel","牛奶":"milk","咖啡":"coffee","同学":"classmate","笔":"pen","考试":"exam; to take an exam","问题":"question; problem","年级":"grade (in school)","学习":"to study; to learn","运动":"sports; to exercise","跑步":"to run; jogging","游泳":"to swim","比赛":"match; competition","赢":"to win","队":"team","爱好":"hobby","游戏":"game","网":"the internet","发":"to send","照片":"photo","号码":"number","密码":"password","屏幕":"screen","电池":"battery","充电":"to charge (a battery)","软件":"software","机器人":"robot","邮件":"mail; email","热":"hot","晴":"sunny; clear","阴":"cloudy; overcast","季节":"season","冷":"cold","春天":"spring","头发":"hair","肚子":"belly; tummy","嘴":"mouth","疼":"to hurt; sore","心":"heart","身体":"body; health","生病":"to get sick","牛":"cow; ox","兔子":"rabbit","羊":"sheep; goat","天":"sky; day","地":"earth; ground","星星":"star","月亮":"the moon","车":"car; vehicle","汽车":"car","公交车":"bus","车站":"station","路":"road","坐":"to sit; to ride (a bus, train)","走":"to walk; to go","右边":"right side","左边":"left side","前面":"in front","后面":"behind","地铁":"subway","宾馆":"hotel","洗手间":"restroom","超市":"supermarket","公园":"park","公司":"company","床":"bed","洗澡":"to bathe; to shower","灯":"lamp; light","睡觉":"to sleep","起床":"to get up","沙发":"sofa","戴":"to wear (a hat, glasses, a watch)","裤子":"pants; trousers","大衣":"coat","袜子":"socks","穿":"to wear; to put on","工作":"job; to work","司机":"driver","农民":"farmer","厨师":"chef; cook","下班":"to finish work","上班":"to go to work","快乐":"happy; joyful","难过":"sad","生气":"angry","害怕":"afraid","着急":"worried; in a hurry","开心":"happy; glad","喜欢":"to like","爱":"to love","笑":"to laugh; to smile","哭":"to cry","块":"kuai (yuan, in speech)","元":"yuan","东西":"thing; stuff","打折":"discount; on sale","付":"to pay","便宜":"cheap","贵":"expensive"};
 const SRS = jget("rd-srs", {});
 let CDIR = store.get("rd-cdir") === "en" ? "en" : "zh", cq = [], cdeck = "";
-const srsGrade = (z, r) => { const s = SRS[z] || {iv: 0, n: 0}, day = 864e5;
+const srsGrade = (z, r) => { const s = SRS[z] || {iv: 0, n: 0}, day = 864e5; act();
+  s.ok = r === "again" ? [] : [...new Set([...(s.ok || []), dayNo()])];   // the days it was recalled; a miss starts over
   s.iv = r === "again" ? 0 : r === "hard" ? Math.max(1, s.iv * 1.2) : r === "good" ? Math.max(1, s.iv * 2.5) : Math.max(4, s.iv * 4);
   s.n++; s.due = Date.now() + (s.iv ? s.iv * day : 60e3); SRS[z] = s; store.set("rd-srs", JSON.stringify(SRS)); };
 const learned = ws => ws.filter(z => SRS[z] && SRS[z].iv >= 1).length;
@@ -956,6 +964,44 @@ function showCard() {
 }
 document.addEventListener("click", ev => { const t = ev.target.closest("[data-say]"); if (t) tts.say(t.dataset.say, 0.9); });
 
+/* ---------------------------------------------- Progress: one calm page for how it's going (all in this browser)
+   Words: Met = in a story you opened; Learning = studied in Cards, looked up, or written; Known = recalled in Cards on
+   two days at least two days apart (a miss starts that over), or last written from memory with no help (Joel, Jan 2). */
+const wlast = r => r && (r.l ? r.l === "m" : r.m > 0);
+function streak() {
+  const d = new Set(jget("rd-days", [])); let t = dayNo(); if (!d.has(t)) t--; let n = 0; while (d.has(t)) { n++; t--; } return n;
+}
+function progressView() {
+  document.title = "Progress · effrtlss / mandarin"; allLevels();
+  $("pgbody").innerHTML = `<p class="hint">Loading…</p>`;
+  loadDict().catch(() => {}).then(() => {
+    const W = wget(), looked = jget("rd-looked", []), qz = jget("rd-quiz", {r: 0, n: 0, k: 0});
+    const dd = new Set(jget("rd-days", [])); [...Object.values(W), ...Object.values(marks)].forEach(r => r && r.t && dd.add(dayNo(r.t))); store.set("rd-days", JSON.stringify([...dd].sort((a, b) => a - b).slice(-800)));   // days already studied before this page existed
+    const read = IDX.filter(e => state[e.id] === "done"), opened = IDX.filter(e => state[e.id]);
+    const met = new Set(opened.flatMap(e => e.vocab));
+    const cardKnown = z => { const ok = (SRS[z] || {}).ok || []; return ok.length >= 2 && Math.max(...ok) - Math.min(...ok) >= 2; };
+    const known = new Set([...Object.keys(SRS).filter(cardKnown), ...Object.keys(W).filter(k => wlast(W[k]))]);
+    const learning = new Set([...Object.keys(SRS).filter(z => SRS[z].n), ...looked, ...Object.keys(W)].filter(z => !known.has(z)));
+    const studied = Object.keys(SRS).filter(z => SRS[z].n), end = (dayNo() + 1) * 864e5 + new Date().getTimezoneOffset() * 6e4;
+    const due = studied.filter(z => SRS[z].due < end).length;
+    const wk = Object.keys(W), wm = wk.filter(k => wlast(W[k])), wh = wk.filter(k => !wlast(W[k]));
+    const lv = [...new Set(IDX.map(e => e.hsk))].sort((a, b) => a - b);
+    const row = (l, v) => `<li><span>${l}</span><b>${v}</b></li>`;
+    $("pgbody").innerHTML = `<div class="pgtop"><div><b>${read.length}</b><span>Stories read</span></div><div><b>${known.size}</b><span>Words known</span></div><div><b>${streak()}</b><span>Days in a row</span></div></div>
+      <p class="pgh">Reading</p><ul class="pgl">${lv.map(n => row(LVN(n), `${read.filter(e => e.hsk === n).length} of ${IDX.filter(e => e.hsk === n).length}`)).join("")}${row("Quiz average", qz.n ? `${Math.round(100 * qz.r / qz.n)}% <i>over ${qz.k} ${qz.k === 1 ? "quiz" : "quizzes"}</i>` : `<i>No quizzes yet</i>`)}</ul>
+      <p class="pgh">Words</p><ul class="pgl">${row("Met in stories", met.size)}${row("Learning", learning.size)}${row("Known", known.size)}</ul>
+      <p class="pgnote">Known means recalled in Cards on two days at least two days apart, or written from memory with no help. A later miss moves a word back to Learning.</p>
+      <p class="pgh">Cards</p><ul class="pgl">${row("Words studied", studied.length)}${row("Due today", due)}</ul>
+      <p class="pgh">Writing</p><ul class="pgl">${row("From memory", wm.length)}${row("With help", wh.length)}</ul>
+      ${wk.length ? `<details class="cwords pgw"><summary>Reset a written character</summary><ul class="pgr">${wk.sort((a, b) => (W[b].t || 0) - (W[a].t || 0)).map(k => `<li><b lang="zh-Hans">${esc(k)}</b><span>${wlast(W[k]) ? "From memory" : "With help"}</span><button type="button" class="lnk" data-wreset="${esc(k)}">Reset</button></li>`).join("")}</ul></details>` : ""}
+      <p class="pgfoot">Saved on this device only. Another phone or computer keeps its own count.</p>
+      <p class="cfoot"><a href="credits/">Sources and credits</a></p>`;
+  });
+}
+document.addEventListener("click", ev => {
+  const r = ev.target.closest("[data-wreset]"); if (r) { const d = wget(); delete d[r.dataset.wreset]; store.set("rd-write", JSON.stringify(d)); toast(`Reset ${r.dataset.wreset}`); progressView(); return; }
+  if (ev.target.closest("#pgbtn")) location.hash = "#progress";
+});
 /* ---------------------------------------------- Write: practice and test
    The HSK exam asks you to write 1,200 characters by hand (the 书写字 of the November 2025 syllabus): 100 shared by
    levels 1 and 2, 150 each for levels 3 to 6, and 500 for 7–9. Two modes, each going from more help to less, like the
@@ -973,7 +1019,7 @@ const WSTEPS = ["Watch", "Trace", "With hints", "From memory"];
 const WASSIST = [["outline", "With outline"], ["hints", "With hints"], ["own", "On your own"]];
 const loadWriting = () => WJ ? Promise.resolve(WJ) : fetch(RD + "data/writing.json").then(r => r.json()).then(d => (WJ = d));
 const wget = () => { try { return JSON.parse(store.get("rd-write") || "{}"); } catch { return {}; } };
-function wmark(k, how) { const d = wget(), r = d[k] || {m: 0, h: 0}; r[how] = (r[how] || 0) + 1; r.t = Date.now(); d[k] = r; store.set("rd-write", JSON.stringify(d)); }
+function wmark(k, how) { const d = wget(), r = d[k] || {m: 0, h: 0}; r[how] = (r[how] || 0) + 1; r.l = how; r.t = Date.now(); d[k] = r; store.set("rd-write", JSON.stringify(d)); act(); }
 const wknown = k => { const r = wget()[k]; return !!(r && r.m); };
 function wstop() { wgen++; if (wwr) try { wwr.cancelQuiz(); } catch {} wwr = null; }
 function wbank() {

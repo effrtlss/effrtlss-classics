@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
-<link rel="stylesheet" href="reader.css?v=10">
+<link rel="stylesheet" href="reader.css?v=11">
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
 <body>
@@ -41,7 +41,7 @@
   <p class="crumbs"><a class="home" href="#">mandarin</a></p>
   <div class="mark"><h1 id="wm">effrtlss<span>/</span>mandarin</h1><span class="hsk" id="lvl">Starter to HSK 1</span></div>
   <p class="sub">Editorial graded reading with character radicals, literal breakdowns &amp; sentence audio</p>
-  <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+  <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button><button type="button" class="mylist pgpill" id="pgbtn" aria-current="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V11M12 19V5M19 19v-6"/></svg>Progress</button>
  </div>
 </header>
 
@@ -109,6 +109,11 @@
   <div id="cbody"></div>
  </section>
 
+ <section id="progress" hidden aria-labelledby="pg-h">
+  <div class="libhead"><div><p class="eyebrow">Progress</p><h2 id="pg-h" class="libh">How it's going</h2></div></div>
+  <div id="pgbody"></div>
+ </section>
+
  <div id="rd" hidden>
  <article class="story" id="story"><p class="hint">Loading the story…</p></article>
 
@@ -142,7 +147,7 @@
  <button type="button" class="nb-x" id="nb-x" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 <script src="cyx.js?v=1"></script>
-<script src="reader.js?v=14"></script>
+<script src="reader.js?v=15"></script>
 <script src="/topbar.js?v=2" defer></script>
 </body>
 </html>
