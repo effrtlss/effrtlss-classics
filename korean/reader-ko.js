@@ -123,17 +123,7 @@ function syncRom() {
   document.querySelectorAll("[data-wl]").forEach(x => { if (x.dataset.wl !== "li") x.setAttribute("aria-pressed", (localStorage.getItem("ko-wlayer") || "ro") !== "li" && (x.dataset.wl === "ro") === set.ro); });
 }
 const RATE_LABEL = {0: "Slow", 0.25: "¼x", 0.5: "½x", 0.75: "¾x", 1: "1x", 2: "2x"};
-// one text size for the whole Korean resource, remembered on this device
-const TZ = [0.9, 1, 1.12, 1.25, 1.4, 1.6, 1.8, 2];
-let tzi = Math.max(0, TZ.indexOf(+store.get("ko-tz"))); if (store.get("ko-tz") === null) tzi = 1;
-function applyTz() {
-  document.documentElement.style.setProperty("--tz", TZ[tzi]);
-  document.querySelectorAll(".tzv").forEach(x => { x.textContent = Math.round(TZ[tzi] * 100) + "%"; });
-  document.querySelectorAll(".tzb[data-tz='-1']").forEach(b => { b.disabled = tzi === 0; });
-  document.querySelectorAll(".tzb[data-tz='1']").forEach(b => { b.disabled = tzi === TZ.length - 1; });
-}
-document.addEventListener("click", ev => { const b = ev.target.closest(".tzb"); if (!b) return; tzi = Math.min(TZ.length - 1, Math.max(0, tzi + +b.dataset.tz)); store.set("ko-tz", TZ[tzi]); applyTz(); });
-applyTz();
+// text size: the shared effrtlss ONE control (/textsize.js) sets --tz and remembers it
 function paint() {
   syncRom();
   const sens = $("sens"); if (!sens) return;

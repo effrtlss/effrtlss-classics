@@ -8,3 +8,6 @@
  document.addEventListener("click", e => menus.forEach(d => { if (!d.contains(e.target)) d.open = false; }));
  document.addEventListener("keydown", e => { if (e.key === "Escape") menus.forEach(d => { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
 })();
+
+/* effrtlss ONE text size control (A+ / A-), shared by every page: see /textsize.js */
+(() => { if (window.__oneTz || document.querySelector('script[src*="textsize.js"]')) return; const s = document.createElement("script"); s.src = "/textsize.js?v=1"; s.defer = true; (document.head || document.documentElement).appendChild(s); })();
