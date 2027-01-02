@@ -638,3 +638,16 @@ a.sup{text-decoration:underline dotted;text-underline-offset:3px;text-decoration
 .ptap svg{align-self:center;width:14px;height:14px;flex:none;fill:none;stroke:var(--accent-ox);stroke-width:2.4}
 .dslist .dmn:has(.dmm) i{display:block;margin:1px 0 0}
 .dslist .dmn{flex:1 1 auto}.dslist .dmc{flex:none}
+/* verb pieces: stem, time, ending, respect */
+:root{--r-stm:light-dark(#3a3a3a,#d8d4cc);--r-tns:light-dark(#8A5A00,#E3B55A);--r-end:light-dark(#1560DC,#7FAEFF);--r-hon:light-dark(#0E6F86,#6FC7DB)}
+.olegend .r-stm,.otile.r-stm b{color:var(--r-stm)}.olegend .r-tns,.otile.r-tns b{color:var(--r-tns)}.olegend .r-end,.otile.r-end b{color:var(--r-end)}.olegend .r-hon,.otile.r-hon b{color:var(--r-hon)}
+.otile.r-stm,.otile.r-tns,.otile.r-end,.otile.r-hon{border-bottom-width:3px}.otile.r-stm{border-bottom-color:var(--r-stm)}.otile.r-tns{border-bottom-color:var(--r-tns)}.otile.r-end{border-bottom-color:var(--r-end)}.otile.r-hon{border-bottom-color:var(--r-hon)}
+.orow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.otiles.pieces{gap:6px 4px;align-items:center}
+.oplus{font:400 16px var(--font-ui);color:var(--ink-faint,var(--ink-muted))}
+.ofuse{display:inline-grid;grid-template-columns:auto auto;column-gap:6px;align-items:center}
+.ofuse .oarr{grid-row:span 2;font:400 16px var(--font-ui);color:var(--ink-muted)}
+.ofuse b{font:600 21px/1.2 var(--ko);color:var(--ink-carbon)}
+.ofuse .rz{grid-column:2;margin:0}
+.omore{margin:8px 0 0;font:400 13px/1.5 var(--font-ui);color:var(--ink-muted)}
+.omore a{color:var(--accent-ox);text-decoration:none}

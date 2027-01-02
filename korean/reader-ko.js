@@ -1011,16 +1011,21 @@ async function grammarIndex() {
 /* the deeper card for sentence order: each sentence as tiles, Hangul, romanization and gloss, colored by job */
 const ROLE = {s: "subject", o: "object", v: "verb"};
 function orderTiles(ws, q) {
-  return `<span class="otiles">${ws.map(([ko, r, gl], i) => `<span class="otile r-${r}"><b lang="ko">${esc(ko)}${i === ws.length - 1 ? (q === "q" ? "?" : q === "p" ? "" : ".") : ""}</b><i class="rz">${esc(romOf(ko))}</i><em>${esc(gl)}</em></span>`).join("")}</span>`;
+  // a sentence as word tiles, or (q "w") one word as its pieces, with a + between them
+  const tile = ([ko, r, gl, rz], i) => `<span class="otile r-${r}"><b lang="ko">${esc(ko)}${q !== "w" && i === ws.length - 1 ? (q === "q" ? "?" : q === "p" ? "" : ".") : ""}</b><i class="rz">${esc(rz || romOf(ko))}</i><em>${esc(gl)}</em></span>`;
+  return `<span class="otiles${q === "w" ? " pieces" : ""}">${ws.map((w, i) => (q === "w" && i ? `<span class="oplus" aria-hidden="true">+</span>` : "") + tile(w, i)).join("")}</span>`;
 }
-function orderSen([ws, en, q]) {
-  const say = ws.map(w => w[0]).join(" ") + (q === "q" ? "?" : q === "p" ? "" : ".");
-  return `<li><button type="button" class="sp gsp" data-tts="${esc(say)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div>${orderTiles(ws, q)}<p class="ge">${esc(en)}</p></div></li>`;
+function orderSen([ws, en, q, fused]) {
+  const say = q === "w" ? fused : ws.map(w => w[0]).join(" ") + (q === "q" ? "?" : q === "p" ? "" : ".");
+  const fuse = q === "w" ? `<span class="ofuse"><span class="oarr" aria-hidden="true">→</span><b lang="ko">${esc(fused)}</b><i class="rz">${esc(romOf(fused))}</i></span>` : "";
+  return `<li><button type="button" class="sp gsp" data-tts="${esc(say)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div><div class="orow">${orderTiles(ws, q)}${fuse}</div><p class="ge">${esc(en)}</p></div></li>`;
 }
-function deepHtml(deep) {
-  return `<p class="olegend" aria-hidden="true"><span class="r-s">subject</span><span class="r-o">object</span><span class="r-v">verb</span></p>` + deep.map(sec => `<section class="osec"><h3>${esc(sec.h)}</h3><p class="op">${esc(sec.p)}</p>
-    ${sec.en ? `<div class="ocmp"><p class="olab">English</p><span class="otiles">${sec.en.map(([w, r, gl]) => `<span class="otile r-${r}"><b>${esc(w)}</b><em>${esc(gl)}</em></span>`).join("")}</span><p class="olab">Korean</p><ul class="gex oex">${orderSen(sec.ko)}</ul></div>` : ""}
-    ${sec.ex ? `<ul class="gex oex">${sec.ex.map(orderSen).join("")}</ul>` : ""}</section>`).join("");
+function deepHtml(deep, legend) {
+  const lg = legend || [["s", "subject"], ["o", "object"], ["v", "verb"]];
+  return `<p class="olegend" aria-hidden="true">${lg.map(([r, n]) => `<span class="r-${r}">${esc(n)}</span>`).join("")}</p>` + deep.map(sec => `<section class="osec"><h3>${esc(sec.h)}</h3><p class="op">${esc(sec.p)}</p>
+    ${sec.en ? `<div class="ocmp"><p class="olab">${esc(sec.enLab || "English")}</p><span class="otiles">${sec.en.map(([w, r, gl]) => `<span class="otile r-${r}"><b>${esc(w)}</b><em>${esc(gl)}</em></span>`).join("")}</span><p class="olab">Korean</p><ul class="gex oex">${orderSen(sec.ko)}</ul></div>` : ""}
+    ${sec.ex ? `<ul class="gex oex">${sec.ex.map(orderSen).join("")}</ul>` : ""}
+    ${sec.more ? `<p class="omore">More: ${sec.more.map(k => KGRAMMAR[k] ? `<a href="#grammar-${k}"><span lang="ko">${esc(KGRAMMAR[k].t)}</span> ${esc(KGRAMMAR[k].n)}</a>` : "").filter(Boolean).join(" · ")}</p>` : ""}</section>`).join("");
 }
 async function grammarCard(k) {
   const g = KGRAMMAR[k]; if (!g) { location.hash = "#grammar"; return; }
@@ -1032,7 +1037,7 @@ async function grammarCard(k) {
   $("grammar").innerHTML = `<p class="crback"><a href="#grammar">‹ Grammar</a></p>
     <p class="eyebrow">${esc(gr ? gr.t : "Grammar")} · ${esc(gLevel(g.lv))}</p>
     <h2 class="gtitle" id="grammar-h"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span>${esc(g.n)}</span></h2>
-    <p class="lead">${esc(g.e)}</p>${forms}${g.deep ? deepHtml(g.deep) : ""}
+    <p class="lead">${esc(g.e)}</p>${forms}${g.deep ? deepHtml(g.deep, g.legend) : ""}
     ${ex ? `<p class="eyebrow">Examples</p><ul class="gex">${ex}</ul>` : ""}
     <div id="guse"></div>
     <nav class="gnav">${i > 0 ? `<a href="#grammar-${keys[i - 1]}">‹ <span lang="ko">${esc(KGRAMMAR[keys[i - 1]].t)}</span></a>` : "<span></span>"}${i < keys.length - 1 ? `<a href="#grammar-${keys[i + 1]}"><span lang="ko">${esc(KGRAMMAR[keys[i + 1]].t)}</span> ›</a>` : ""}</nav>`;
