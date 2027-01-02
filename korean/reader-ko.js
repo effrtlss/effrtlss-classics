@@ -760,7 +760,11 @@ const srsGrade = (key, r) => { const s = SRS[key] || {iv: 0, n: 0}, day = 864e5;
 async function cards() {
   document.title = "Cards · effrtlss / korean"; $("lvl").textContent = "Cards";
   const now = Date.now(), due = BANK.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
-  $("cards").innerHTML = `<div class="libhead"><div><p class="eyebrow">Study</p><h2 id="cards-h" class="libh">Cards</h2></div><span class="libn" id="cn">${BANK.length} saved</span></div>
+  const decks = kDecks();
+  let dk = decks.some(d => d[0] === CDECK) ? CDECK : BANK.length ? "b" : "num"; CDECK = dk;
+  const kd = (window.KDECKS || []).find(d => d.k === dk), dname = (decks.find(d => d[0] === dk) || ["", ""])[1];
+  const dbtn = `<button type="button" class="dkname" data-decks aria-haspopup="dialog" aria-expanded="false"><span>${esc(dname)}</span>${kd && kd.ko ? `<span class="dkn" lang="ko">${esc(kd.ko)}</span>` : ""}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`;
+  $("cards").innerHTML = `<div class="libhead"><div><p class="eyebrow">Cards</p><h2 id="cards-h" class="libh">${CMODE === "m" ? dbtn : "Dictation"}</h2></div><span class="libn" id="cn">${BANK.length} saved</span></div>
     <div class="rseg cmode" role="group" aria-label="Kind of card"><button type="button" data-cm="m" aria-pressed="${CMODE === "m"}">Meaning cards</button><button type="button" data-cm="d" aria-pressed="${CMODE === "d"}">Dictation</button></div>
     <div id="cbody"></div>
     ${BANK.length ? `<details class="wall cwall" id="cwall"><summary>All saved words · ${BANK.length}</summary>
@@ -769,20 +773,17 @@ async function cards() {
   document.querySelectorAll("[data-cm]").forEach(x => x.addEventListener("click", () => { CMODE = x.dataset.cm; store.set("ko-cmode", CMODE); cards().then(svgLabels); }));
   if (BANK.length) $("ccopy").addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(bankCsv()).then(() => toast("Copied for Anki"), () => toast("Couldn't copy here")); });
   if (CMODE === "d") return dictation();
-  const decks = kDecks();
-  let dk = decks.some(d => d[0] === CDECK) ? CDECK : BANK.length ? "b" : "num";
   const deckName = k => (decks.find(d => d[0] === k) || ["", ""])[1].replace(/ · \d+$/, "");
   let items;
   if (dk === "b") items = due;
   else if (dk === "top") { await loadDict(); items = top100().filter(e => glossOf(e)).map(e => ({w: e.w.replace(/[-^]/g, ""), r: e.rom, en: glossOf(e).split(";").slice(0, 2).join(";")})); }
   else items = ((window.KDECKS || []).find(d => d.k === dk) || {w: []}).w.map(([w, en]) => ({w, r: romOf(w), en}));
-  const all = dk === "b" ? BANK.length : items.length, lrn = (dk === "b" ? BANK : items).filter(b => SRS[b.w] && SRS[b.w].iv >= 1).length; CDECK = dk;
+  const all = dk === "b" ? BANK.length : items.length, lrn = (dk === "b" ? BANK : items).filter(b => SRS[b.w] && SRS[b.w].iv >= 1).length;
   if (dk !== "b") items = items.filter(b => !SRS[b.w] || SRS[b.w].due <= now);
-  const kd = (window.KDECKS || []).find(d => d.k === dk);
-  $("cbody").innerHTML = `<button type="button" class="cdnow" data-decks aria-expanded="${!$("deckmenu").hidden}" aria-controls="deckmenu"><span class="cdlab">Deck</span><b>${esc(deckName(dk))}</b>${kd && kd.ko ? `<span class="cdzh" lang="ko">${esc(kd.ko)}</span>` : ""}<span class="cdct">${lrn} of ${all} learned</span><svg class="cdcar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${BANK.length ? "" : `<p class="hint">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll join these decks as Your words.</p>`}<div class="fcard" id="fcard"></div>`;
+  $("cbody").innerHTML = `${BANK.length ? "" : `<p class="hint">Save words from the stories or the dictionary with the ${STAR.replace("<svg", '<svg class="inl"')} button, and they'll join these decks as Your words.</p>`}<div class="fcard" id="fcard"></div>`;
   const box = $("fcard"); let q = shuffle(items).slice(0, dk === "b" ? 999 : 20), firstOk = 0; const seen = new Set(), total = q.length;
   const show = () => {
-    $("cn").textContent = dk === "b" ? `${BANK.length} saved · ${q.length} to review` : `${deckName(dk)} · ${q.length} to go`;
+    $("cn").textContent = dk === "b" ? `${BANK.length} saved · ${q.length} to review` : `${lrn} of ${all} learned`;
     const b = q[0];
     if (!b) { if (total && dk !== "b") { const i = decks.findIndex(d => d[0] === dk), nd = decks[i + 1];
         finishMoment({pass: true, right: firstOk, total, kicker: `${deckName(dk)} deck`, msg: "Right the first time out of the cards you studied. They'll come back just before you'd forget them.",
@@ -798,26 +799,37 @@ async function cards() {
   };
   show();
 }
-/* the deck menu, as in effrtlss / mandarin: opens under the tab bar from the Cards tab or the Deck line; every deck, one tap each */
+/* the deck sheet, as in effrtlss / mandarin: the deck's own name at the top of Cards is the control */
 function kDecks() { return [...(BANK.length ? [["b", "Your words"]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n, d.ko, d.w.length])]; }
-function deckMenu(open) {
-  const m = $("deckmenu"), on = open === undefined ? m.hidden : open;
-  if (on) {
-    const cur = location.hash === "#cards" && CMODE === "m" ? CDECK : "";
-    m.innerHTML = `<p class="dmh">Pick a deck</p><ul class="cdlist">${kDecks().map(([k, n, ko, len]) => `<li><button type="button" data-ck="${k}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${ko ? ` <i lang="ko">${esc(ko)}</i>` : ""}</span><span class="dmc">${k === "b" ? BANK.length : k === "top" ? 100 : len}</span></button></li>`).join("")}</ul>`;
-  }
-  m.hidden = !on;
-  document.querySelectorAll("[data-decks],#tabs a[data-tab=cards]").forEach(b => b.setAttribute("aria-expanded", on));
-}
+/* the deck sheet (shared shape with the other reader): open(groups, current, onPick) */
+const DS = {
+  open(groups, cur, pick) {
+    const m = $("deckmenu");
+    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="Pick a deck"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
+    m.hidden = false; document.documentElement.classList.add("ds-open"); DS.pick = pick;
+    document.querySelectorAll("[data-decks]").forEach(b => b.setAttribute("aria-expanded", "true"));
+    const box = m.querySelector(".dsbox"); let y0 = null, dy = 0;
+    box.addEventListener("touchstart", ev => { y0 = box.scrollTop <= 0 ? ev.touches[0].clientY : null; dy = 0; box.style.transition = "none"; }, {passive: true});
+    box.addEventListener("touchmove", ev => { if (y0 === null) return; dy = Math.max(0, ev.touches[0].clientY - y0); box.style.translate = `0 ${dy}px`; }, {passive: true});
+    box.addEventListener("touchend", () => { box.style.transition = ""; box.style.translate = ""; if (dy > 70) DS.close(); y0 = null; });
+    const f = m.querySelector("[aria-current]") || m.querySelector("[data-ck]"); if (f) f.focus({preventScroll: true});
+  },
+  close() { const m = $("deckmenu"); if (m.hidden) return; m.hidden = true; m.innerHTML = ""; document.documentElement.classList.remove("ds-open"); document.querySelectorAll("[data-decks]").forEach(b => b.setAttribute("aria-expanded", "false")); }
+};
 document.addEventListener("click", ev => {
-  const t = ev.target;
-  if (t.closest("#tabs a[data-tab=cards]")) { ev.preventDefault(); if (location.hash !== "#cards") { location.hash = "#cards"; setTimeout(() => deckMenu(true), 0); } else deckMenu(); return; }
-  if (t.closest("[data-decks]")) { deckMenu(); if (!$("deckmenu").hidden) $("tabs").scrollIntoView({block: "start", behavior: "smooth"}); return; }
-  const c = t.closest("#deckmenu [data-ck]");
-  if (c) { CDECK = c.dataset.ck; store.set("ko-cdeck", CDECK); CMODE = "m"; store.set("ko-cmode", "m"); deckMenu(false); if (location.hash !== "#cards") location.hash = "#cards"; else cards().then(svgLabels); return; }
-  if (!$("deckmenu").hidden && !t.closest("#deckmenu")) deckMenu(false);
+  const m = $("deckmenu"); if (m.hidden) return;
+  const c = ev.target.closest("#deckmenu [data-ck]"); if (c) { const k = c.dataset.ck; DS.close(); DS.pick && DS.pick(k); return; }
+  if (ev.target.closest("[data-dsclose]")) DS.close();
 });
-addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("deckmenu").hidden) deckMenu(false); });
+addEventListener("keydown", ev => { if (ev.key === "Escape") DS.close(); });
+function deckMenu(open) {
+  if (open === false) return DS.close();
+  const n = k => { const all = k === "b" ? BANK : k === "top" ? [] : ((window.KDECKS || []).find(d => d.k === k) || {w: []}).w.map(([w]) => ({w})), l = all.filter(b => SRS[b.w] && SRS[b.w].iv >= 1).length;
+    const len = k === "top" ? 100 : all.length; return l ? `${l}/${len}` : len; };
+  DS.open([["Your words", BANK.length ? [["b", "Word Bank", "", n("b")]] : []], ["Topics", (window.KDECKS || []).map(d => [d.k, d.n, d.ko, n(d.k)])], ["Top 100", [["top", "Top 100", "", 100]]]], CDECK,
+    k => { CDECK = k; store.set("ko-cdeck", k); CMODE = "m"; store.set("ko-cmode", "m"); cards().then(svgLabels); });
+}
+document.addEventListener("click", ev => { if (ev.target.closest("[data-decks]")) deckMenu(); });
 /* dictation: hear a word, type it in Hangul */
 async function dictation() {
   const starter = (await loadStarter()).map(([id, w, en]) => ({w, en, id}));
@@ -1081,7 +1093,7 @@ function doneCard(o) {
 
 /* ---------------------------------------------- routing */
 function view(name) {
-  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits"].forEach(k => $(k).hidden = k !== name); if (name !== "cards") deckMenu(false);
+  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits"].forEach(k => $(k).hidden = k !== name); if (name !== "cards") DS.close();
   document.querySelector(".kfoot").hidden = name === "credits"; $("rd").hidden = name !== "rd"; $("bar").hidden = name !== "rd"; $("tabs").hidden = false;
   document.querySelectorAll("#tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (name === "rd" ? "stories" : name)));
   if (name !== "rd") { stopAll(); whole = false; paused = false; cur = -1; if (S) mark(); }
