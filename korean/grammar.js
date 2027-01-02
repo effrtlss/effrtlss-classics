@@ -77,7 +77,7 @@ Object.assign(window.KGRAMMAR, {
       {h: "Questions keep the same order", p: "No words move for a question. Only the voice changes: it rises at the end.",
        ex: [[[["친구를", "o", "friend (object)"], ["기다려요", "v", "wait"]], "I'm waiting for a friend."],
             [[["친구를", "o", "friend (object)"], ["기다려요", "v", "wait"]], "Are you waiting for a friend?", "q"]]},
-      {h: "Not goes right before the verb", p: "안 (not) sits just in front of the verb. With a 하다 verb like 공부하다 (study), it goes before 하다.",
+      {h: "Not goes right before the verb", p: "안 (an, not) sits just in front of the verb. With a 하다 (hada) verb like 공부하다 (gongbuhada, study), it goes before 하다.",
        ex: [[[["저는", "s", "I (topic)"], ["학교에", "t", "to school"], ["안", "ng", "not"], ["가요", "v", "go"]], "I'm not going to school."],
             [[["공부", "x", "study"], ["안", "ng", "not"], ["해요", "v", "do"]], "I don't study."]]}
     ]},
