@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+TC:wght@500&display=swap">
 <link rel="stylesheet" href="cy.css?v=1">
 <link rel="stylesheet" href="reader.css?v=1">
-<link rel="stylesheet" href="ko.css?v=19">
+<link rel="stylesheet" href="ko.css?v=20">
 <link rel="stylesheet" href="/topbar.css?v=2">
 </head>
 <body>
@@ -44,6 +44,7 @@
   <p class="sub">Learn to read Korean from the first letter: syllable blocks, sound changes, Hanja roots &amp; sentence audio</p>
   <div class="tbtns">
    <button type="button" class="mylist" id="mylist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Word Bank <b id="myn">0</b></button>
+   <button type="button" class="mylist" id="progbtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Progress</button>
    <button type="button" class="mylist romtg" id="romtg" aria-pressed="true" title="Show or hide romanization under the Hangul everywhere"><span lang="ko" class="rzk">가</span>Romanization <b class="st">On</b></button>
   </div>
  </div>
@@ -103,6 +104,7 @@
 
  <section id="write" hidden aria-labelledby="write-h"></section>
  <section id="cards" hidden aria-labelledby="cards-h"></section>
+ <section id="progress" hidden aria-labelledby="progress-h"></section>
 
  <div id="rd" hidden>
   <article class="story" id="story"><p class="hint">Loading the story…</p></article>
@@ -144,7 +146,7 @@
 <script src="grammar.js?v=4"></script>
 <script src="course.js?v=1"></script>
 <script src="decks.js?v=1"></script>
-<script src="reader-ko.js?v=25"></script>
+<script src="reader-ko.js?v=26"></script>
 <script src="/topbar.js?v=2" defer></script>
 </body>
 </html>

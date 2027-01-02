@@ -225,7 +225,16 @@ document.addEventListener("keydown", ev => { if (ev.key !== " " || $("rd").hidde
 
 /* ---------------------------------------------- progress */
 const state = jget("ko-state", {}), prog = jget("ko-prog", {});
-const setState = (id, v) => { if (state[id] === "done" && v === "reading") return; state[id] = v; jset("ko-state", state); };
+const setState = (id, v) => { touchDay(); if (state[id] === "done" && v === "reading") return; state[id] = v; jset("ko-state", state); };
+/* Progress tracking, all kept on this device: study days, words looked up, correct recalls by day, writing done with help */
+const DAYS = jget("ko-days", {}), LOOK = jget("ko-look", {}), RECALL = jget("ko-recall", {}), WHELP = jget("ko-whelp", {});
+const dayOf = t => new Date(t).toLocaleDateString("en-CA");
+function touchDay() { const d = dayOf(Date.now()); if (!DAYS[d]) { DAYS[d] = 1; jset("ko-days", DAYS); } }
+const wkey = w => String(w || "").replace(/^d:/, "").replace(/[-^]/g, "");
+function noteRecall(w, ok) { const k = wkey(w); if (!k) return; const r = RECALL[k] || (RECALL[k] = {d: []}); if (ok) { const d = dayOf(Date.now()); if (!r.d.includes(d)) r.d.push(d); } else r.d = []; jset("ko-recall", RECALL); }
+// Known: recalled correctly on two separate days at least three days apart (a miss starts over), or written from memory with no help
+const recallKnown = k => { const d = (RECALL[k] || {}).d || []; if (d.length < 2) return false; const t = d.map(x => Date.parse(x)); return (Math.max(...t) - Math.min(...t)) / 864e5 >= 3; };
+function noteLook(w) { const k = wkey(w); if (k && !LOOK[k]) { LOOK[k] = Date.now(); jset("ko-look", LOOK); } }
 const LADDER = [["bi", "Read"], ["ro", "Decoded"], ["ko", "Independent"], ["li", "Mastered"]];
 function seals(id, label) {
   const m = (prog[id] || {}).m || {}, top = LADDER.filter(([k]) => m[k]).pop();
@@ -422,7 +431,7 @@ async function fromStory(si, ti) {
   const show = async () => {
     ihist.push(show);
     if (!BYID.size) await Promise.all([loadDict(), loadHanja()]);
-    const head = t.m.find(m => m[2]) || null, e = head ? BYID.get(head[2]) : null;
+    const head = t.m.find(m => m[2]) || null, e = head ? BYID.get(head[2]) : null; if (e) noteLook(e.w);
     const name = t.m.find(m => m[1] === "N" && !m[2] && S.names && S.names[m[0]]);
     const blends = wparts(t).filter(p => p.c === "x"), wpc = m => PCLS(m[1]);
     const mms = t.m.filter(m => !/^S/.test(m[1]));
@@ -450,7 +459,7 @@ async function fromStory(si, ti) {
 }
 async function inspectEntry(id, push) {
   if (!BYID.has(id)) await Promise.all([loadDict(), loadHanja()]);
-  const e = BYID.get(id); if (!e) return;
+  const e = BYID.get(id); if (!e) return; noteLook(e.w);
   if (!push) ihist = [];
   const show = async () => {
     ihist.push(show);
@@ -531,7 +540,7 @@ function tracer(box, L, how, done, strokes, onMiss) {
   const up = () => {
     if (!pts) return; const v = KSTROKES.judge(pts, st[k], (how === "memory" ? 17 : 15) * (strokes ? 0.85 : 1)); pts = null;
     if (v === "ok") { path.setAttribute("d", KSTROKES.d(st[k])); path.setAttribute("class", "good"); k++; misses = 0; msg(k < st.length ? `Stroke ${k} of ${st.length}. Next one.` : "");
-      if (how !== "memory") hint(); if (k >= st.length) { svg.querySelector(".nums").innerHTML = ""; done && done(!helped && total <= allow); } }
+      if (how !== "memory") hint(); if (k >= st.length) { svg.querySelector(".nums").innerHTML = ""; if (how === "memory") touchDay(); done && done(!helped && total <= allow); } }
     else { path.remove(); misses++; total++; onMiss && onMiss(misses); msg(v === "reversed" ? "Right place, other direction: start from the other end." : "Not quite. Try that stroke again."); if (misses >= hintAt && how !== "trace") { helped = true; hint(); model.classList.add("faint"); model.classList.remove("hide"); } }
   };
   svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up); svg.addEventListener("pointerleave", up);
@@ -590,7 +599,7 @@ function courseQuiz(L, i) {
     const q = qs[+div.dataset.k], j = +b.dataset.j; div.classList.add("qdone"); answered++;
     div.querySelectorAll(".opt")[q.ok].classList.add("ok"); if (j !== q.ok) b.classList.add("no"); else right++;
     if (q.kind !== "hear") sayOnce(q.show, 0.6);
-    if (answered === qs.length) { const pass = right >= 5; if (pass) { CDONE[L.id] = Date.now(); jset("ko-course", CDONE); }
+    if (answered === qs.length) { const pass = right >= 5; if (pass) { CDONE[L.id] = Date.now(); jset("ko-course", CDONE); } touchDay();
       $("cres").innerHTML = `${right} of ${qs.length} right. ${pass ? `Lesson ${i + 1} is done.` : "Five right marks the lesson done."} <button type="button" class="lnk" id="cagain">Another set</button>`;
       $("cagain").addEventListener("click", () => courseQuiz(L, i));
       const nL = KCOURSE[i + 1], nH = KCOURSE.filter(x => CDONE[x.id]).length;
@@ -623,6 +632,7 @@ function finish() {
   const need = qset.length >= 10 ? 8 : qset.length - 1, pass = qright >= need, p = prog[S.id] || (prog[S.id] = {m: {}}), m = set.mode === "custom" ? "bi" : set.mode;
   if (pass && (m !== "li" || (qright === qset.length && !peeks))) p.m[m] = Date.now();
   if (!p.best || qright / qset.length > p.best[0] / p.best[1]) p.best = [qright, qset.length];
+  p.n = (p.n || 0) + 1; touchDay();
   let gained = "";
   if (pass) {
     setState(S.id, "done");
@@ -766,8 +776,8 @@ function write(L) {
     if (s === 0) { demo(pad, L, {}); msg.textContent = "Watch the order and direction of each stroke, then go on to Trace."; return; }
     msg.textContent = s === 1 ? "Trace each stroke over the grey letter, starting at the dot." : s === 2 ? "Write it with no letter showing. After two misses, a hint appears." : "Write it from memory, with no guide. A hint shows after three misses, and then it counts as written with help.";
     tracer(pad, L, WSTEPS[s][0], clean => {
-      if (s === 3 && !clean) { msg.textContent = ""; $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
-      if (s === 3) { WKNOWN[L] = Date.now(); jset("ko-write", WKNOWN); msg.textContent = "";
+      if (s === 3 && !clean) { WHELP[L] = Date.now(); jset("ko-whelp", WHELP); msg.textContent = ""; $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
+      if (s === 3) { WKNOWN[L] = Date.now(); jset("ko-write", WKNOWN); if (WHELP[L]) { delete WHELP[L]; jset("ko-whelp", WHELP); } msg.textContent = "";
         const all = groups.map(g => g[1]).join(""), nx = all[all.indexOf(L) + 1], isV = /[ㅏ-ㅣ]/.test(L), syl = isV ? HG.join("ㅇ", L) : HG.join(L, "ㅏ");
         pad.querySelector("svg").classList.add("won");
         loadStarter().then(SW => { const w = SW.find(([, x]) => [...x].some(ch => (HG.blocks(ch)[0] || {parts: []}).parts.includes(L)));
@@ -786,7 +796,7 @@ const SRS = jget("ko-srs", {});   // w -> {due, iv, n}
 const csvCell = v => /[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
 function bankCsv() { return "Korean,Romanization,Meaning\n" + BANK.map(b => [b.w, b.r, b.en].map(csvCell).join(",")).join("\n"); }
 let CMODE = store.get("ko-cmode") || "m", DDECK = store.get("ko-ddeck") || "", CDECK = store.get("ko-cdeck") || "";
-const srsGrade = (key, r) => { const s = SRS[key] || {iv: 0, n: 0}, day = 864e5;
+const srsGrade = (key, r) => { touchDay(); noteRecall(key, r !== "again"); const s = SRS[key] || {iv: 0, n: 0}, day = 864e5;
   s.iv = r === "again" ? 0 : r === "hard" ? Math.max(1, s.iv * 1.2) : r === "good" ? Math.max(1, s.iv * 2.5) : Math.max(4, s.iv * 4);
   s.n++; s.due = Date.now() + (s.iv ? s.iv * day : 60e3); SRS[key] = s; jset("ko-srs", SRS); };
 async function cards() {
@@ -906,6 +916,47 @@ async function dictation() {
   show();
 }
 $("mylist").addEventListener("click", () => { location.hash = "#cards"; });
+$("progbtn").addEventListener("click", () => { location.hash = location.hash === "#progress" && lastH && lastH !== "progress" ? "#" + lastH : "#progress"; });
+
+/* ---------------------------------------------- Progress: one calm page of how it's going, all from this device */
+async function progressPage() {
+  document.title = "Progress · effrtlss / korean"; $("lvl").textContent = "Progress";
+  await loadIndex();
+  const seen = jget("ko-seen", {w: {}, g: {}}), lv = ["Starter", "TOPIK 1", "TOPIK 2"];
+  const read = IDX.filter(e => state[e.id] === "done");
+  const bests = IDX.map(e => (prog[e.id] || {}).best).filter(Boolean), qavg = bests.length ? Math.round(100 * bests.reduce((a, b) => a + b[0] / b[1], 0) / bests.length) : null;
+  const quizzes = IDX.reduce((n, e) => n + ((prog[e.id] || {}).n || 0), 0), seals = IDX.reduce((n, e) => n + Object.keys((prog[e.id] || {}).m || {}).length, 0);
+  const studied = new Set(Object.keys(SRS).map(wkey)), known = new Set([...Object.keys(RECALL).filter(recallKnown), ...Object.keys(WWORDS)]);
+  const learning = new Set([...studied, ...Object.keys(LOOK)].filter(k => !known.has(k)));
+  const eod = new Date(); eod.setHours(23, 59, 59, 999); const due = Object.values(SRS).filter(x => x.due <= +eod).length;
+  // study days: what's been logged since this page existed, plus the dates of earlier work already saved
+  const days = new Set(Object.keys(DAYS));
+  [WKNOWN, WWORDS, CDONE, WHELP].forEach(o => Object.values(o).forEach(t => t && days.add(dayOf(t))));
+  BANK.forEach(b => b.t && days.add(dayOf(b.t))); Object.values(prog).forEach(p => Object.values(p.m || {}).forEach(t => days.add(dayOf(t))));
+  let streak = 0; const d0 = new Date(); if (!days.has(dayOf(d0))) d0.setDate(d0.getDate() - 1);
+  while (days.has(dayOf(d0))) { streak++; d0.setDate(d0.getDate() - 1); }
+  const helpN = Object.keys(WHELP).filter(k => !WKNOWN[k] && !WWORDS[k]).length;
+  const row = (k, v, sub) => `<li><span class="pk">${k}${sub ? `<i>${sub}</i>` : ""}</span><b>${v}</b></li>`;
+  const mem = [...Object.keys(WKNOWN).sort((a, b) => KSTROKES.ORDER.indexOf(a) - KSTROKES.ORDER.indexOf(b)).map(k => ["l", k]), ...Object.keys(WWORDS).map(k => ["w", k])];
+  $("progress").innerHTML = `<div class="libhead"><div><p class="eyebrow">Progress</p><h2 id="progress-h" class="libh">How it's going</h2></div></div>
+    <div class="pgbig"><div><b>${read.length}</b><span>stories read</span></div><div><b>${known.size}</b><span>words known</span></div><div><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></div></div>
+    <section class="psec"><h3 class="ggh">Reading</h3><ul class="prows">${lv.map(l => { const all = IDX.filter(e => e.level === l); return row(l, `${read.filter(e => e.level === l).length} of ${all.length}`); }).join("")}
+      ${row("Quiz average", qavg === null ? "–" : `${qavg}%`, bests.length ? `best score on ${bests.length} ${bests.length === 1 ? "story" : "stories"}` : "")}${quizzes ? row("Quizzes taken", quizzes) : ""}${row("Seals earned", `${seals} of ${IDX.length * LADDER.length}`)}</ul></section>
+    <section class="psec"><h3 class="ggh">Words</h3><ul class="prows">${row("Met", Object.keys(seen.w).length, "in stories you finished")}${row("Learning", learning.size, "studied in Cards or looked up")}${row("Known", known.size, "recalled on two days, three or more days apart, or written from memory")}</ul>
+      <p class="pnote">A word goes back to Learning if you miss it in Cards.</p></section>
+    <section class="psec"><h3 class="ggh">Cards</h3><ul class="prows">${row("Cards studied", studied.size)}${row("Due today", due)}${row("In your Word Bank", BANK.length)}</ul></section>
+    <section class="psec"><h3 class="ggh">Writing</h3><ul class="prows">${row("Letters from memory", `${Object.keys(WKNOWN).length} of 40`)}${row("Words from memory", Object.keys(WWORDS).length)}${row("Written with help", helpN, "not counted yet")}</ul>
+      ${mem.length ? `<p class="pnote">Didn't really earn one? Tap it twice to reset it.</p><div class="preset">${mem.map(([t, k]) => `<button type="button" class="chip" data-reset="${t}:${esc(k)}" lang="ko">${esc(k)}<span aria-hidden="true">×</span></button>`).join("")}</div>` : ""}</section>
+    <section class="psec"><h3 class="ggh">Hangul lessons</h3><ul class="prows">${row("Lessons done", `${KCOURSE.filter(L => CDONE[L.id]).length} of ${KCOURSE.length}`)}</ul></section>
+    <p class="pdev">Saved on this device only. Another phone or computer keeps its own count.</p>`;
+  $("progress").querySelectorAll("[data-reset]").forEach(b => b.addEventListener("click", () => {
+    const [t, k] = b.dataset.reset.split(/:(.*)/s);
+    if (!b.classList.contains("arm")) { $("progress").querySelectorAll(".arm").forEach(x => { x.classList.remove("arm"); x.innerHTML = `${esc(x.dataset.reset.split(/:(.*)/s)[1])}<span aria-hidden="true">×</span>`; });
+      b.classList.add("arm"); b.innerHTML = `Reset <span lang="ko">${esc(k)}</span>?`; return; }
+    if (t === "l") { delete WKNOWN[k]; jset("ko-write", WKNOWN); } else { delete WWORDS[k]; jset("ko-wwords", WWORDS); }
+    toast(`Reset ${k}`); progressPage();
+  }));
+}
 
 
 /* ---------------------------------------------- grammar tab */
@@ -1053,8 +1104,8 @@ async function writeWord(id) {
       $("wprev").innerHTML = wordPreview(w, i, s < 3);
       if (i >= blocks.length) {
         if (s < 3) { msg(`Well done. Next: ${WSTEPS[s + 1][1]}.`); setTimeout(() => go(s + 1), 900); return; }
-        if (!wclean) { msg(""); $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
-        WWORDS[w] = Date.now(); jset("ko-wwords", WWORDS); msg(""); sayText(w);
+        if (!wclean) { WHELP[w] = Date.now(); jset("ko-whelp", WHELP); msg(""); $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
+        WWORDS[w] = Date.now(); jset("ko-wwords", WWORDS); if (WHELP[w]) { delete WHELP[w]; jset("ko-whelp", WHELP); } msg(""); sayText(w);
         $("wdone").innerHTML = doneCard({t: `<span lang="ko">${esc(w)}</span> written from memory`, sub: esc(en), prog: [list.filter(x => WWORDS[x[1]]).length, list.length, D.mine.some(x => x[0] === id) ? "of your words written" : "Starter words written"],
           acts: `${nx ? `<a class="lk solid" href="#write-word-${nx[0]}">Next word: <span lang="ko">${esc(nx[1])}</span></a>` : ""}<a class="lk" href="#write-test">Test yourself</a>`});
         return;
@@ -1143,7 +1194,7 @@ function doneCard(o) {
 
 /* ---------------------------------------------- routing */
 function view(name) {
-  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits"].forEach(k => $(k).hidden = k !== name); if (name !== "cards") DS.close();
+  ["hangul", "stories", "grammar", "dict", "write", "cards", "credits", "progress"].forEach(k => $(k).hidden = k !== name); $("progbtn").setAttribute("aria-pressed", name === "progress"); if (name !== "cards") DS.close();
   document.querySelector(".kfoot").hidden = name === "credits"; $("rd").hidden = name !== "rd"; $("bar").hidden = name !== "rd"; $("tabs").hidden = false;
   document.querySelectorAll("#tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (name === "rd" ? "stories" : name)));
   if (name !== "rd") { stopAll(); whole = false; paused = false; cur = -1; if (S) mark(); }
@@ -1165,6 +1216,7 @@ async function route() {
   if (h.startsWith("write-word-")) { view("write"); writeWord(+h.slice(11)); window.scrollTo(0, 0); return; }
   if (h === "write" || h.startsWith("write-")) { view("write"); write([...KSTROKES.ORDER][+h.slice(6) - 1]); return; }
   if (h === "cards") { view("cards"); await cards(); return; }
+  if (h === "progress") { view("progress"); await progressPage(); window.scrollTo(0, 0); return; }
   await loadIndex();
   const e = IDX.find(x => x.id === h); if (!e) { view("stories"); stories(); return; }
   view("rd"); window.scrollTo(0, 0);
