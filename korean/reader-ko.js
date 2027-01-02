@@ -993,20 +993,25 @@ async function grammarUse() {
 }
 const gStories = list => new Set((list || []).map(u => u.st.id)).size;
 const gLevel = lv => lv === 0 ? "Starter" : lv === 1 ? "TOPIK 1" : "TOPIK 2";
+let GOPEN = jget("ko-gopen", []), LASTG = "";   // groups left open; the card last opened, so coming back lands on it
 async function grammarIndex() {
   document.title = "Grammar · effrtlss / korean"; $("lvl").textContent = "Grammar";
   const box = $("grammar");
   box.innerHTML = `<div class="libhead"><div><p class="eyebrow">Grammar</p><h2 id="grammar-h" class="libh">How Korean fits together</h2></div><span class="libn" id="gn"></span></div>
-    <p class="lead">In Korean the meaning rides on the end of a word: a little tag after a noun says what job it does, and the ending on a verb says when, how politely and whether it's a question. These cards start with the patterns our stories use. Tap an ending in any story to open its card.</p><div id="glist"><p class="hint">Loading…</p></div>`;
+    <p class="wlead">In Korean the meaning rides on the ends of words. Open a group to see its cards, or tap an ending in any story.</p><div id="glist"><p class="hint">Loading…</p></div>`;
   const use = await grammarUse();
   let used = 0;
   $("glist").innerHTML = KGROUPS.map(gr => {
     const on = gr.keys.filter(k => use[k] || ["order", "levels", "counters", "nums_native", "nums_sino"].includes(k)), later = gr.keys.filter(k => !on.includes(k));
     used += on.length;
     const row = k => { const g = KGRAMMAR[k], u = use[k]; return `<li><a class="grow" href="#grammar-${k}"><b lang="ko">${esc(g.t)}</b>${RZ(g.t)}<span class="gn">${esc(g.n)}</span><span class="gu">${u ? `${gStories(u)} ${gStories(u) === 1 ? "story" : "stories"}` : esc(gLevel(g.lv))}</span></a></li>`; };
-    return `<section class="ggroup"><h3>${esc(gr.t)}</h3><p class="gd">${esc(gr.d)}</p><ul class="glist">${on.map(row).join("")}</ul>${later.length ? `<details class="glater"><summary>${later.length} more for later stories</summary><ul class="glist">${later.map(row).join("")}</ul></details>` : ""}</section>`;
+    const open = GOPEN.includes(gr.id) || gr.keys.includes(LASTG);
+    return `<details class="ggroup" data-g="${esc(gr.id)}"${open ? " open" : ""}><summary><span class="gsum"><span class="gtop"><h3>${esc(gr.t)}</h3><span class="gcnt">${gr.keys.length} ${gr.keys.length === 1 ? "card" : "cards"}</span></span><p class="gd">${esc(gr.d)}</p></span><svg class="gchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul class="glist">${on.map(row).join("")}</ul>${later.length ? `<details class="glater"${later.includes(LASTG) ? " open" : ""}><summary>${later.length} more for later stories</summary><ul class="glist">${later.map(row).join("")}</ul></details>` : ""}</details>`;
   }).join("");
   $("gn").textContent = `${used} cards in use`;
+  $("glist").querySelectorAll("details.ggroup").forEach(d => d.addEventListener("toggle", () => {
+    const id = d.dataset.g; GOPEN = GOPEN.filter(x => x !== id); if (d.open) GOPEN.push(id); jset("ko-gopen", GOPEN); }));
+  if (LASTG) { const a = $("glist").querySelector(`a[href="#grammar-${LASTG}"]`); if (a) { a.classList.add("glast"); requestAnimationFrame(() => a.scrollIntoView({block: "center"})); } }
 }
 /* the deeper card for sentence order: each sentence as tiles, Hangul, romanization and gloss, colored by job */
 const ROLE = {s: "subject", o: "object", v: "verb"};
@@ -1028,7 +1033,7 @@ function deepHtml(deep, legend) {
     ${sec.more ? `<p class="omore">More: ${sec.more.map(k => KGRAMMAR[k] ? `<a href="#grammar-${k}"><span lang="ko">${esc(KGRAMMAR[k].t)}</span> ${esc(KGRAMMAR[k].n)}</a>` : "").filter(Boolean).join(" · ")}</p>` : ""}</section>`).join("");
 }
 async function grammarCard(k) {
-  const g = KGRAMMAR[k]; if (!g) { location.hash = "#grammar"; return; }
+  const g = KGRAMMAR[k]; if (!g) { location.hash = "#grammar"; return; } LASTG = k;
   document.title = `${g.t} · Grammar · effrtlss / korean`; $("lvl").textContent = "Grammar";
   const gr = KGROUPS.find(x => x.keys.includes(k)), keys = KGROUPS.flatMap(x => x.keys), i = keys.indexOf(k);
   const ex = (g.x || []).map(([ko, en]) => `<li><button type="button" class="sp gsp" data-tts="${esc(ko)}" data-rate="0.7" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/></svg></button><div><p lang="ko">${esc(ko)}</p><p class="gr">${esc(HG.rom(ko))}</p><p class="ge">${esc(en)}</p></div></li>`).join("");

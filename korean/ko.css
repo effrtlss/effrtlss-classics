@@ -651,3 +651,17 @@ a.sup{text-decoration:underline dotted;text-underline-offset:3px;text-decoration
 .ofuse .rz{grid-column:2;margin:0}
 .omore{margin:8px 0 0;font:400 13px/1.5 var(--font-ui);color:var(--ink-muted)}
 .omore a{color:var(--accent-ox);text-decoration:none}
+
+/* Grammar: groups start collapsed */
+details.ggroup{margin:0;border-bottom:1px solid var(--hair)}
+details.ggroup>summary{display:flex;align-items:center;gap:10px;padding:14px 0;cursor:pointer;list-style:none}
+details.ggroup>summary::-webkit-details-marker{display:none}
+.gsum{flex:1;min-width:0}.gsum h3{margin:0}.gsum .gd{margin:3px 0 0}
+.gcnt{font:400 12px var(--font-ui);color:var(--ink-faint,var(--ink-muted));white-space:nowrap}
+.gchev{width:16px;height:16px;flex:none;fill:none;stroke:var(--accent-ox);stroke-width:2.4;transition:transform .2s}
+details.ggroup[open]>summary .gchev{transform:rotate(180deg)}
+details.ggroup[open]>summary{padding-bottom:8px}
+details.ggroup>.glist,details.ggroup>.glater{margin-bottom:14px}
+.grow.glast{background:var(--accent-ox-soft,rgba(180,80,50,.07))}
+#glist{border-top:1px solid var(--ink-carbon);margin-top:6px}
+.gtop{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
