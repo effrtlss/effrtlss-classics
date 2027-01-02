@@ -660,10 +660,11 @@ async function stories() {
   $("lvchips").querySelectorAll("[data-lv]").forEach(b => b.addEventListener("click", () => { libLv = b.dataset.lv; stories(); }));
   const L = IDX.filter(e => libLv === "all" || e.level === libLv);
   $("libn").textContent = `${L.length} ${L.length === 1 ? "story" : "stories"}`;
-  const done = IDX.filter(e => state[e.id] === "done").length, hdone = KCOURSE.filter(x => CDONE[x.id]).length;
-  const sealN = IDX.reduce((n, e) => n + Object.keys((prog[e.id] || {}).m || {}).length, 0);
-  $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${IDX.length} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, IDX.length))}%"></i></span></span><span class="pg"><b>${sealN}</b> of ${IDX.length * LADDER.length} seals</span><span class="pg"><b>${hdone}</b> of ${KCOURSE.length} Hangul lessons</span>`;
-  $("shelf").innerHTML = (hdone < KCOURSE.length ? `<li><a class="card hstart" href="#hangul"><span class="ctop"><span class="pill">Start here</span></span><b lang="ko">한글</b>${RZ("한글")}<i>Hangul from zero</i><span class="cs">New to Korean? Learn the letters first: ten short lessons, then come back to the stories.</span></a></li>` : "") +
+  const done = L.filter(e => state[e.id] === "done").length, hdone = KCOURSE.filter(x => CDONE[x.id]).length;
+  const sealN = L.reduce((n, e) => n + Object.keys((prog[e.id] || {}).m || {}).length, 0), early = libLv === "all" || libLv === "Starter";
+  const lvName = libLv === "all" ? "" : ` ${libLv}`;
+  $("miles").innerHTML = `<span class="pg"><b>${done}</b> of ${L.length}${esc(lvName)} stories read<span class="pgbar"><i style="width:${Math.round(100 * done / Math.max(1, L.length))}%"></i></span></span><span class="pg"><b>${sealN}</b> of ${L.length * LADDER.length} seals</span>${early ? `<span class="pg"><b>${hdone}</b> of ${KCOURSE.length} Hangul lessons</span>` : ""}`;
+  $("shelf").innerHTML = (early && hdone < KCOURSE.length ? `<li><a class="card hstart" href="#hangul"><span class="ctop"><span class="pill">Start here</span></span><b lang="ko">한글</b>${RZ("한글")}<i>Hangul from zero</i><span class="cs">New to Korean? Learn the letters first: ten short lessons, then come back to the stories.</span></a></li>` : "") +
     L.map(e => { const st = state[e.id] === "done" ? "Read" : state[e.id] === "reading" ? "In progress" : ""; return `<li><a class="card${st === "Read" ? " stamped" : ""}" href="#${esc(e.id)}">${st === "Read" ? CHOP("완", "cchop") : ""}<span class="ctop"><span class="pill">${esc(e.level)}</span><span class="tr">${esc(e.track)}</span></span><b lang="ko">${esc(e.title)}</b>${RZ(e.title)}<i>${esc(e.en)}</i><span class="cs">${esc(e.summary)}</span><span class="cfoot"><span>~${esc(e.minutes)} min · ${esc(e.words)} words · ${esc(e.blocks)} blocks</span>${st ? `<span class="stt ${st === "Read" ? "done" : "mid"}">${st === "Read" ? "✓ " : ""}${st}</span>` : ""}${prog[e.id] && prog[e.id].best ? `<span class="best">Best ${prog[e.id].best[0]}/${prog[e.id].best[1]}</span>` : ""}${prog[e.id] && Object.keys(prog[e.id].m || {}).length ? `<span class="cseal">${seals(e.id, true)}</span>` : ""}</span></a></li>`; }).join("");
 }
 
