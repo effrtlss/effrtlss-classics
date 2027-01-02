@@ -770,7 +770,7 @@ async function cards() {
   if (BANK.length) $("ccopy").addEventListener("click", () => { navigator.clipboard && navigator.clipboard.writeText(bankCsv()).then(() => toast("Copied for Anki"), () => toast("Couldn't copy here")); });
   if (CMODE === "d") return dictation();
   const decks = [...(BANK.length ? [["b", `Your words · ${BANK.length}`]] : []), ["top", "Top 100"], ...(window.KDECKS || []).map(d => [d.k, d.n])];
-  let dk = decks.some(d => d[0] === CDECK) ? CDECK : decks[0][0];
+  let dk = decks.some(d => d[0] === CDECK) ? CDECK : BANK.length ? "b" : "num";
   const deckName = k => (decks.find(d => d[0] === k) || ["", ""])[1].replace(/ · \d+$/, "");
   let items;
   if (dk === "b") items = due;
