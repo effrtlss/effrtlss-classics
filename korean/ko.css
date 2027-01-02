@@ -606,3 +606,4 @@ a.sup{text-decoration:underline dotted;text-underline-offset:3px;text-decoration
 .wall{font:500 13px var(--font-ui);color:var(--ink-muted)}
 .wlead{margin:0 0 12px;font:400 13.5px/1.5 var(--font-ui);color:var(--ink-muted);max-width:60ch}
 .wnext .lk{gap:.3em}
+.kdone.khelp{border-top-color:var(--hair-strong);animation:none}.khelp .kd-s{max-width:36ch;color:var(--ink-muted)}

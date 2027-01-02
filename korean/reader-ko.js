@@ -520,7 +520,8 @@ function tracer(box, L, how, done, strokes, onMiss) {
   box.innerHTML = letterSvg(L, "trace " + how, st);
   const svg = box.querySelector("svg"), ink = svg.querySelector(".ink"), model = svg.querySelector(".model");
   if (how === "memory") model.classList.add("hide"); else if (how === "hints") model.classList.add("hide"); else model.classList.add("faint");
-  let k = 0, pts = null, path = null, misses = 0;
+  let k = 0, pts = null, path = null, misses = 0, total = 0, helped = false;
+  const allow = st.length > 6 ? 3 : 2, hintAt = how === "memory" ? 3 : 2;   // From memory: a hint, or more than a couple of misses, means written with help
   const toBox = ev => { const r = svg.getBoundingClientRect(); return [(ev.clientX - r.left) / r.width * 100, (ev.clientY - r.top) / r.height * 100]; };
   const hint = () => { svg.querySelector(".nums").innerHTML = ""; if (k >= st.length) return; const s = st[k]; const c = document.createElementNS(SVGNS, "circle"); c.setAttribute("cx", s[0][0]); c.setAttribute("cy", s[0][1]); c.setAttribute("r", 4); c.setAttribute("class", "hintdot"); svg.querySelector(".nums").appendChild(c); };
   if (how === "trace") hint();
@@ -530,8 +531,8 @@ function tracer(box, L, how, done, strokes, onMiss) {
   const up = () => {
     if (!pts) return; const v = KSTROKES.judge(pts, st[k], (how === "memory" ? 17 : 15) * (strokes ? 0.85 : 1)); pts = null;
     if (v === "ok") { path.setAttribute("d", KSTROKES.d(st[k])); path.setAttribute("class", "good"); k++; misses = 0; msg(k < st.length ? `Stroke ${k} of ${st.length}. Next one.` : "");
-      if (how !== "memory") hint(); if (k >= st.length) { done && done(true); } }
-    else { path.remove(); misses++; onMiss && onMiss(misses); msg(v === "reversed" ? "Right place, other direction: start from the other end." : "Not quite. Try that stroke again."); if (misses >= 2 && how !== "trace") { hint(); model.classList.add("faint"); model.classList.remove("hide"); } }
+      if (how !== "memory") hint(); if (k >= st.length) { svg.querySelector(".nums").innerHTML = ""; done && done(!helped && total <= allow); } }
+    else { path.remove(); misses++; total++; onMiss && onMiss(misses); msg(v === "reversed" ? "Right place, other direction: start from the other end." : "Not quite. Try that stroke again."); if (misses >= hintAt && how !== "trace") { helped = true; hint(); model.classList.add("faint"); model.classList.remove("hide"); } }
   };
   svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up); svg.addEventListener("pointerleave", up);
 }
@@ -763,8 +764,9 @@ function write(L) {
     $("write").querySelectorAll("[data-ws]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.ws === s));
     const pad = $("wpad"), msg = $("write").querySelector(".wmsg"); $("wdone").innerHTML = "";
     if (s === 0) { demo(pad, L, {}); msg.textContent = "Watch the order and direction of each stroke, then go on to Trace."; return; }
-    msg.textContent = s === 1 ? "Trace each stroke over the grey letter, starting at the dot." : s === 2 ? "Write it with no letter showing. After two misses, a hint appears." : "Write it from memory.";
-    tracer(pad, L, WSTEPS[s][0], () => {
+    msg.textContent = s === 1 ? "Trace each stroke over the grey letter, starting at the dot." : s === 2 ? "Write it with no letter showing. After two misses, a hint appears." : "Write it from memory, with no guide. A hint shows after three misses, and then it counts as written with help.";
+    tracer(pad, L, WSTEPS[s][0], clean => {
+      if (s === 3 && !clean) { msg.textContent = ""; $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
       if (s === 3) { WKNOWN[L] = Date.now(); jset("ko-write", WKNOWN); msg.textContent = "";
         const all = groups.map(g => g[1]).join(""), nx = all[all.indexOf(L) + 1], isV = /[ㅏ-ㅣ]/.test(L), syl = isV ? HG.join("ㅇ", L) : HG.join(L, "ㅏ");
         pad.querySelector("svg").classList.add("won");
@@ -1046,11 +1048,12 @@ async function writeWord(id) {
   const go = s => {
     const st = jget("ko-wwstep", {}); st[w] = s; jset("ko-wwstep", st);
     $("write").querySelectorAll("[data-ws]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.ws === s)); $("wdone").innerHTML = "";
-    const blocks = [...w]; let i = 0;
+    const blocks = [...w]; let i = 0, wclean = true;
     const one = () => {
       $("wprev").innerHTML = wordPreview(w, i, s < 3);
       if (i >= blocks.length) {
         if (s < 3) { msg(`Well done. Next: ${WSTEPS[s + 1][1]}.`); setTimeout(() => go(s + 1), 900); return; }
+        if (!wclean) { msg(""); $("wdone").innerHTML = helpCard(); $("wdone").querySelector("[data-wretry]").addEventListener("click", () => go(3)); return; }
         WWORDS[w] = Date.now(); jset("ko-wwords", WWORDS); msg(""); sayText(w);
         $("wdone").innerHTML = doneCard({t: `<span lang="ko">${esc(w)}</span> written from memory`, sub: esc(en), prog: [list.filter(x => WWORDS[x[1]]).length, list.length, D.mine.some(x => x[0] === id) ? "of your words written" : "Starter words written"],
           acts: `${nx ? `<a class="lk solid" href="#write-word-${nx[0]}">Next word: <span lang="ko">${esc(nx[1])}</span></a>` : ""}<a class="lk" href="#write-test">Test yourself</a>`});
@@ -1060,8 +1063,8 @@ async function writeWord(id) {
       if (s === 0) { demo($("wpad"), ch, {strokes}); msg(`Block ${i + 1} of ${blocks.length}. Watch, then tap Next block.`);
         $("wpad").insertAdjacentHTML("beforeend", `<p class="wnext"><button type="button" class="lk solid" id="wnb">${i < blocks.length - 1 ? "Next block ›" : "Go on to Trace ›"}</button></p>`);
         $("wnb").addEventListener("click", () => { i++; if (i >= blocks.length) go(1); else one(); }); return; }
-      msg(`Block ${i + 1} of ${blocks.length}: ${s === 1 ? "trace over the grey block" : s === 2 ? "write it; a hint shows after two misses" : "write it from memory"}.`);
-      tracer($("wpad"), ch, WSTEPS[s][0], () => { $("wpad").querySelector("svg").classList.add("won"); setTimeout(() => { i++; one(); }, 450); }, strokes);
+      msg(`Block ${i + 1} of ${blocks.length}: ${s === 1 ? "trace over the grey block" : s === 2 ? "write it; a hint shows after two misses" : "write it from memory, with no guide"}.`);
+      tracer($("wpad"), ch, WSTEPS[s][0], clean => { if (s === 3 && !clean) wclean = false; $("wpad").querySelector("svg").classList.add("won"); setTimeout(() => { i++; one(); }, 450); }, strokes);
     };
     one();
   };
@@ -1125,6 +1128,9 @@ function chime() {
     [[659.3, 0], [987.8, 0.12]].forEach(([f, d]) => { const o = ACX.createOscillator(), g = ACX.createGain(); o.type = "sine"; o.frequency.value = f;
       g.gain.setValueAtTime(0, t + d); g.gain.linearRampToValueAtTime(0.07, t + d + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.55);
       o.connect(g); g.connect(ACX.destination); o.start(t + d); o.stop(t + d + 0.6); }); } catch {}
+}
+function helpCard(more) {
+  return `<div class="kdone soft khelp"><p class="kd-t">Written with help</p><p class="kd-s">It counts as written from memory when you get through with no hints and only a slip or two.${more || ""}</p><p class="kd-acts"><button type="button" class="lk solid" data-wretry>Try again from memory</button></p></div>`;
 }
 function doneCard(o) {
   chime();
