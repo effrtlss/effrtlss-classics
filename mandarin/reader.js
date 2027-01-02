@@ -742,7 +742,7 @@ function route() {
   const e = IDX.find(x => x.id === id);
   const isDict = id === "dict" || id.startsWith("dict/"), isWrite = id === "write" || id.startsWith("write/"), isCards = id === "cards" || id.startsWith("cards/");
   if (!isWrite) wstop();
-  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards); DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
+  $("lib").hidden = !!e || isDict || isWrite || isCards; $("dict").hidden = !isDict; $("write").hidden = !isWrite; $("cards").hidden = !isCards; document.body.classList.toggle("on-cards", isCards || isWrite); DS.close(); $("rd").hidden = !e; $("bar").hidden = !e; $("tabs").hidden = !!e;
   document.querySelectorAll("[data-tab]").forEach(a => a.toggleAttribute("aria-current", a.dataset.tab === (isDict ? "dict" : isWrite ? "write" : isCards ? "cards" : "lib")));
   if (document.querySelector(".wr")) dispatchEvent(new KeyboardEvent("keydown", {key: "Escape"}));   // close an open parts or Write it panel
   if (!$("sheet").hidden) shut();
