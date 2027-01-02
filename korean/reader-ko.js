@@ -632,7 +632,7 @@ function finish() {
   const need = qset.length >= 10 ? 8 : qset.length - 1, pass = qright >= need, p = prog[S.id] || (prog[S.id] = {m: {}}), m = set.mode === "custom" ? "bi" : set.mode;
   if (pass && (m !== "li" || (qright === qset.length && !peeks))) p.m[m] = Date.now();
   if (!p.best || qright / qset.length > p.best[0] / p.best[1]) p.best = [qright, qset.length];
-  p.n = (p.n || 0) + 1; touchDay();
+  p.n = (p.n || 0) + 1; p.last = [qright, qset.length, Date.now()]; touchDay();
   let gained = "";
   if (pass) {
     setState(S.id, "done");
@@ -847,7 +847,7 @@ function kDecks() { return [...(BANK.length ? [["b", "Your words"]] : []), ["top
 const DS = {
   open(groups, cur, pick, label = "Pick a deck") {
     const m = $("deckmenu");
-    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="${esc(label)}"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn">${esc(n)}${sub ? ` <i>${esc(sub)}</i>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
+    m.innerHTML = `<div class="dsback" data-dsclose></div><div class="dsbox" role="dialog" aria-modal="true" aria-label="${esc(label)}"><span class="dsgrab" aria-hidden="true"></span>${groups.filter(g => g[1].length).map(([h, rows]) => `<p class="dsg">${esc(h)}</p><ul class="dslist">${rows.map(([k, n, sub, len, meta, lang]) => `<li><button type="button" data-ck="${esc(k)}"${cur === k ? ' aria-current="true"' : ""}><span class="dmn"><span${lang ? ` lang="${lang}"` : ""}>${esc(n)}</span>${sub ? ` <i>${esc(sub)}</i>` : ""}${meta ? `<small class="dmm">${esc(meta)}</small>` : ""}</span><span class="dmc">${len}</span></button></li>`).join("")}</ul>`).join("")}</div>`;
     m.hidden = false; document.documentElement.classList.add("ds-open"); DS.pick = pick;
     document.querySelectorAll("[data-decks]").forEach(b => b.setAttribute("aria-expanded", "true"));
     const box = m.querySelector(".dsbox"); let y0 = null, dy = 0;
@@ -918,6 +918,15 @@ async function dictation() {
 $("mylist").addEventListener("click", () => { location.hash = "#cards"; });
 $("progbtn").addEventListener("click", () => { location.hash = location.hash === "#progress" && lastH && lastH !== "progress" ? "#" + lastH : "#progress"; });
 
+/* every story quizzed, newest first, in the same sheet as the Cards decks; a tap opens the story */
+function quizSheet() {
+  const when = t => t ? new Date(t).toLocaleDateString(undefined, {month: "short", day: "numeric"}) : "";
+  const pct = a => `${Math.round(100 * a[0] / a[1])}%`;
+  const rows = IDX.filter(e => (prog[e.id] || {}).best).map(e => { const p = prog[e.id], t = (p.last || [])[2] || Math.max(0, ...Object.values(p.m || {}));
+    const meta = [e.level, `best ${p.best[0]}/${p.best[1]}`, p.last ? `last ${p.last[0]}/${p.last[1]}` : "", p.n ? `${p.n} ${p.n === 1 ? "try" : "tries"}` : "", when(t)].filter(Boolean).join(" · ");
+    return {t, r: [e.id, e.title, romOf(e.title), pct(p.best), meta, "ko"]}; }).sort((a, b) => b.t - a.t).map(x => x.r);
+  DS.open([["Quiz scores · best score", rows]], "", k => { location.hash = "#" + k; }, "Quiz scores");
+}
 /* ---------------------------------------------- Progress: one calm page of how it's going, all from this device */
 async function progressPage() {
   document.title = "Progress · effrtlss / korean"; $("lvl").textContent = "Progress";
@@ -941,7 +950,7 @@ async function progressPage() {
   $("progress").innerHTML = `<div class="libhead"><div><p class="eyebrow">Progress</p><h2 id="progress-h" class="libh">How it's going</h2></div></div>
     <div class="pgbig"><div><b>${read.length}</b><span>stories read</span></div><div><b>${known.size}</b><span>words known</span></div><div><b>${streak}</b><span>${streak === 1 ? "day" : "days"} in a row</span></div></div>
     <section class="psec"><h3 class="ggh">Reading</h3><ul class="prows">${lv.map(l => { const all = IDX.filter(e => e.level === l); return row(l, `${read.filter(e => e.level === l).length} of ${all.length}`); }).join("")}
-      ${row("Quiz average", qavg === null ? "–" : `${qavg}%`, bests.length ? `best score on ${bests.length} ${bests.length === 1 ? "story" : "stories"}` : "")}${quizzes ? row("Quizzes taken", quizzes) : ""}${row("Seals earned", `${seals} of ${IDX.length * LADDER.length}`)}</ul></section>
+      ${bests.length ? `<li class="ptap"><button type="button" id="quizlist"><span class="pk">Quiz average<i>best score on ${bests.length} ${bests.length === 1 ? "story" : "stories"} · see each</i></span><b>${qavg}%</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>` : row("Quiz average", "–")}${quizzes ? row("Quizzes taken", quizzes) : ""}${row("Seals earned", `${seals} of ${IDX.length * LADDER.length}`)}</ul></section>
     <section class="psec"><h3 class="ggh">Words</h3><ul class="prows">${row("Met", Object.keys(seen.w).length, "in stories you finished")}${row("Learning", learning.size, "studied in Cards or looked up")}${row("Known", known.size, "recalled on two days, three or more days apart, or written from memory")}</ul>
       <p class="pnote">A word goes back to Learning if you miss it in Cards.</p></section>
     <section class="psec"><h3 class="ggh">Cards</h3><ul class="prows">${row("Cards studied", studied.size)}${row("Due today", due)}${row("In your Word Bank", BANK.length)}</ul></section>
@@ -949,6 +958,7 @@ async function progressPage() {
       ${mem.length ? `<p class="pnote">Didn't really earn one? Tap it twice to reset it.</p><div class="preset">${mem.map(([t, k]) => `<button type="button" class="chip" data-reset="${t}:${esc(k)}" lang="ko">${esc(k)}<span aria-hidden="true">×</span></button>`).join("")}</div>` : ""}</section>
     <section class="psec"><h3 class="ggh">Hangul lessons</h3><ul class="prows">${row("Lessons done", `${KCOURSE.filter(L => CDONE[L.id]).length} of ${KCOURSE.length}`)}</ul></section>
     <p class="pdev">Saved on this device only. Another phone or computer keeps its own count.</p>`;
+  const ql = $("quizlist"); if (ql) ql.addEventListener("click", quizSheet);
   $("progress").querySelectorAll("[data-reset]").forEach(b => b.addEventListener("click", () => {
     const [t, k] = b.dataset.reset.split(/:(.*)/s);
     if (!b.classList.contains("arm")) { $("progress").querySelectorAll(".arm").forEach(x => { x.classList.remove("arm"); x.innerHTML = `${esc(x.dataset.reset.split(/:(.*)/s)[1])}<span aria-hidden="true">×</span>`; });
